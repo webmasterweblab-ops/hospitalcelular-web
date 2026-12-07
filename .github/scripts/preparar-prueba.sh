@@ -25,6 +25,12 @@ printf 'User-agent: *\nDisallow: /\n' > "$OUT/robots.txt"
   echo '  Header always set X-Robots-Tag "noindex, nofollow"'
   echo '</IfModule>'
   echo 'RedirectMatch 404 /\.git'
+  echo '<IfModule mod_rewrite.c>'
+  echo '  RewriteEngine On'
+  echo '  # Si alguien entra por hospitalcelular.net/prueba/, mandarlo al subdominio'
+  echo '  RewriteCond %{HTTP_HOST} !^prueba\.hospitalcelular\.net$ [NC]'
+  echo '  RewriteRule ^(.*)$ https://prueba.hospitalcelular.net/$1 [R=302,L]'
+  echo '</IfModule>'
   echo ''
   cat site/.htaccess
 } > "$OUT/.htaccess"
