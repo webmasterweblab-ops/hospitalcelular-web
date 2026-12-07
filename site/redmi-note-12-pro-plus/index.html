@@ -21,17 +21,25 @@
 <script>
 (function(){var t;try{t=localStorage.getItem("hc-theme")}catch(e){t=null}if(t!=="light"&&t!=="dark"){t="light"}document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t})();
 </script>
-<link rel="icon" href="assets/hc/favicon-32.png?v=75" type="image/png" sizes="32x32">
-<link rel="icon" href="assets/hc/favicon-48.png?v=75" type="image/png" sizes="48x48">
-<link rel="apple-touch-icon" href="assets/hc/apple-touch-180.png?v=75">
-<link rel="stylesheet" href="vendor/fonts/fonts.css?v=75">
-<link rel="preload" as="image" href="assets/hc/hero-v4-bg.webp?v=75">
-<link rel="preload" as="image" href="assets/hc/hero-v4-2-bg.webp?v=75">
-<link rel="stylesheet" href="css/styles.css?v=75">
+<link rel="icon" href="assets/hc/favicon-32.png?v=76" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/hc/favicon-48.png?v=76" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/hc/apple-touch-180.png?v=76">
+<link rel="stylesheet" href="vendor/fonts/fonts.css?v=76">
+<link rel="preload" as="image" href="assets/hc/hero-v4-bg.webp?v=76">
+<link rel="preload" as="image" href="assets/hc/hero-v4-2-bg.webp?v=76">
+<link rel="stylesheet" href="css/styles.css?v=76">
 <style>.hc-label{display:none!important}</style>
-<link rel="stylesheet" href="css/hc-home.css?v=75">
+<link rel="stylesheet" href="css/hc-home.css?v=76">
 <style>.mod-card-name a{color:inherit;text-decoration:none}.mod-card-name a:hover{text-decoration:underline}.seo-pre{padding:120px 0 40px}.seo-pre h1{font-size:clamp(28px,5vw,48px);line-height:1.1;margin:0 0 12px}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://hospitalcelular.net/"},{"@type":"ListItem","position":2,"name":"Reparación Redmi","item":"https://hospitalcelular.net/reparacion-de-celular-redmi-en-monterrey/"},{"@type":"ListItem","position":3,"name":"Reparación Redmi Note 12 Pro Plus","item":"https://hospitalcelular.net/redmi-note-12-pro-plus/"}]}</script>
+<!-- WL ChatBot (solo hospitalcelular.net; carga diferida) -->
+<script>(function(w,d){var h=(location.hostname||"").toLowerCase();if(h!=="hospitalcelular.net"&&h!=="www.hospitalcelular.net"){try{if(localStorage.getItem("hc_chatbot")!=="prueba")return;}catch(e){return;}}
+// GTM-only: el install.js carga gtag directo si el chatbot trae Google Ads "direct"; esto lo bloquea (marca todo ID como ya cargado).
+if(typeof Proxy!=="function")return;try{w.__WEBLAB_GOOGLE_TAGS__=new Proxy({},{get:function(){return true;}});}catch(e){return;}
+var s="https://weblab-chatbot-backend-dxxn.onrender.com/api/chatbot-integration/c78cc703-abfc-45e2-a5cc-cfcd3f7feab1/install",done=false,ev=["touchstart","scroll","mousemove","keydown","wheel"];
+function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventListener(e,load,{passive:true});});var el=d.createElement("script");el.src=s;el.async=true;var go=function(){d.body.appendChild(el);};if("requestIdleCallback" in w)requestIdleCallback(go,{timeout:1500});else setTimeout(go,1);}
+ev.forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});setTimeout(load,5000);})(window,document);</script>
+<!-- End WL ChatBot -->
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -45,7 +53,7 @@
   <span class="hc-label" aria-hidden="true">hc01</span>
   <div class="wrap">
     <a href="/" class="logo" aria-label="Hospital Celular, inicio">
-      <img src="assets/hc/logo-v3-400.png?v=75" srcset="assets/hc/logo-v3-400.png 1x, assets/hc/logo-v3-800.png 2x" width="450" height="97" alt="Hospital Celular">
+      <img src="assets/hc/logo-v3-400.png?v=76" srcset="assets/hc/logo-v3-400.png 1x, assets/hc/logo-v3-800.png 2x" width="450" height="97" alt="Hospital Celular">
     </a>
     <nav class="nav" aria-label="Principal">
       <a href="/servicios/">Servicios</a>
@@ -70,7 +78,7 @@
 
 <nav class="mnav" id="mnav" aria-label="Menú móvil">
   <a href="/" class="logo mnav-logo" aria-label="Hospital Celular, inicio">
-    <img src="assets/hc/logo-v3-400.png?v=75" srcset="assets/hc/logo-v3-400.png 1x, assets/hc/logo-v3-800.png 2x" width="450" height="97" alt="Hospital Celular">
+    <img src="assets/hc/logo-v3-400.png?v=76" srcset="assets/hc/logo-v3-400.png 1x, assets/hc/logo-v3-800.png 2x" width="450" height="97" alt="Hospital Celular">
   </a>
   <button type="button" class="ico-btn close" id="mclose" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <a href="/servicios/">Servicios</a>
@@ -115,7 +123,7 @@
         </ul>
       </div>
       <div class="ft-cta-art" aria-hidden="true">
-        <img src="assets/hc/cta-robot.webp?v=75" width="1577" height="1024" alt="">
+        <img src="assets/hc/cta-robot.webp?v=76" width="1577" height="1024" alt="">
       </div>
     </div>
   </section>
@@ -123,7 +131,7 @@
     <div class="ft-cols">
       <div class="ft-brand">
         <a href="/" class="ft-seal" aria-label="Hospital Celular, inicio">
-          <img src="assets/hc/logo-seal.webp?v=75" width="512" height="512" alt="Hospital Celular">
+          <img src="assets/hc/logo-seal.webp?v=76" width="512" height="512" alt="Hospital Celular">
         </a>
         <p>Reparación profesional de celulares. Especialistas en microsoldadura y reparación a nivel componente.</p>
         <p class="hc-25"><b>Más de 25 años nos respaldan.</b></p>
@@ -168,9 +176,9 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>window.HC_BOOT={"route":"modelos","marcas":["redmi"],"q":"Redmi Note 12 Pro Plus"};</script>
-<script src="js/data.js?v=75" defer></script>
-<script src="js/modelos.js?v=75" defer></script>
-<script src="js/rutas.js?v=75" defer></script>
-<script src="js/app.js?v=75" defer></script>
+<script src="js/data.js?v=76" defer></script>
+<script src="js/modelos.js?v=76" defer></script>
+<script src="js/rutas.js?v=76" defer></script>
+<script src="js/app.js?v=76" defer></script>
 </body>
 </html>
