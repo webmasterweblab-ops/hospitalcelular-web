@@ -1,6 +1,6 @@
 # Hospital Celular · hospitalcelular.net (Método B: GitHub → Hostinger por SSH)
 
-Sitio estático de Hospital Celular (reparación de celulares y pantallas, Monterrey) con la capa SEO de producción integrada. Versión **v73** (7 dic 2026).
+Sitio estático de Hospital Celular (reparación de celulares y pantallas, Monterrey) con la capa SEO de producción integrada. Versión **v74** (7 dic 2026): v73 + envío del formulario por correo (`send.php`).
 
 ## Estructura
 
@@ -51,3 +51,12 @@ El workflow FTP anterior (`deploy-hostinger.yml`) queda inactivo: no se crean se
 - Antes de cada publicación importante: respaldo de `public_html` fuera de esa carpeta (p. ej. `~/respaldos-hospitalcelular/`).
 - No tocar DNS, correo (MX), otros sitios del hosting ni `wp-viejo-2026-11-25.zip`.
 - Un solo camino de publicación: si otro flujo publica su propio build sobre `public_html`, pisa esta versión.
+
+## Formulario de cotización (`send.php`, v74)
+
+- `#cForm` («Solicita tu cotización» en `/#/contacto` y `/#/cotizar`): **Enviar por WhatsApp** (principal) abre el chat; **Enviar por correo** hace `fetch` POST a `/send.php`.
+- `send.php` envía por SMTP de Zoho (`smtp.zoho.com:587` STARTTLS) como `info@hospitalcelular.net` («Hospital Celular») con PHPMailer (`lib/phpmailer/`, bloqueado por `lib/.htaccess`). Asunto `Nueva cotización · Marca Modelo`, Reply-To = correo del visitante. Responde JSON.
+- Anti-spam: honeypot `website`, tiempo mínimo de llenado (campo `t`, 4 s), validación, 5 envíos/hora por IP, Origin del propio dominio.
+- **Credenciales y destinatarios** en `~/domains/hospitalcelular.net/hc-mail.php` (fuera de `public_html`, chmod 600). **Nunca** en el repositorio. Destinatarios actuales: los mismos que usaban los formularios de WordPress.
+- GTM: evento `form_submit` (`form_id: cForm`, `form_method: whatsapp|correo`, `form_ok`).
+- La vista previa de Vercel no lleva `send.php` (no ejecuta PHP).

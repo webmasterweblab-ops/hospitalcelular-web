@@ -1,0 +1,1 @@
+PHPMailer v7.5.0 (LGPL-2.1) · https://github.com/PHPMailer/PHPMailer · solo src/PHPMailer.php, SMTP.php, Exception.php

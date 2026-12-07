@@ -2789,6 +2789,14 @@ html[data-theme="dark"] .band-marcas .band-txt { color: #1a1a1a; }
 .cot-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .cot-actions .btn { min-height: 50px; display: inline-flex; align-items: center; gap: 8px; }
 .cot-note { margin: 0; font-size: 13px; opacity: .8; }
+/* v74: envío por correo (send.php) */
+.cot-hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }
+.cot-form { position: relative; }
+.cot-status { margin: 0; padding: 10px 12px; border-radius: 10px; font-weight: 700; font-size: 14px; }
+.cot-status.is-ok { background: #e9f8ee; color: #0f6b2f; border: 1px solid #b9e6c8; }
+.cot-status.is-err { background: #fff1f1; color: #b00000; border: 1px solid #ffd0d0; }
+.cot-status a { color: inherit; text-decoration: underline; }
+.cot-mail[disabled] { opacity: .65; cursor: progress; }
 .cot-foot { margin: 4px 0 0; padding-top: 12px; border-top: 1px solid rgba(0,0,0,.12); font-size: 13px; font-weight: 700; letter-spacing: .02em; text-align: center; }
 html[data-theme="dark"] .cot-foot { border-top-color: rgba(255,255,255,.16); }
 html[data-theme="dark"] .cot-err { color: #ff6b6b; }

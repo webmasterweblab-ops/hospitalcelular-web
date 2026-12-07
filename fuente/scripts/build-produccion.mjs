@@ -445,6 +445,8 @@ if (MODE === "produccion") {
     // Clarity directo retirado el 1-dic-2026: ahora se carga desde GTM-WXGPKQRD (etiqueta Clarity activa). No volver a inyectarlo aquí.
     if (t !== o) fs.writeFileSync(f, t);
   }
+  // v74: librería PHPMailer de send.php no accesible por web (solo la incluye send.php).
+  fs.writeFileSync(path.join(OUT, "lib", ".htaccess"), "Require all denied\n");
   const rx = s => s.replace(/^\//, "").replace(/[.]/g, "\\.");
   const rules = REDIRECTS.filter(([s]) => s !== "/index.html").map(([s, d]) => `  RewriteRule ^${rx(s)}/?$ ${d} [R=301,L]`).join("\n");
   fs.writeFileSync(path.join(OUT, ".htaccess"), `DirectoryIndex index.html
@@ -488,6 +490,9 @@ ${rules}
 `);
 }
 if (MODE !== "produccion") {
+  // v74: Vercel no ejecuta PHP: sin send.php ni PHPMailer en la vista previa (el botón de correo muestra la opción de WhatsApp).
+  fs.rmSync(path.join(OUT, "send.php"), { force: true });
+  fs.rmSync(path.join(OUT, "lib"), { recursive: true, force: true });
   // Vercel (vista previa): noindex en cabecera, mismas 301 que el .htaccess, barra final.
   fs.writeFileSync(path.join(OUT, "vercel.json"), JSON.stringify({
     trailingSlash: true,

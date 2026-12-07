@@ -387,7 +387,10 @@
             <button class="btn btn-main" type="submit">${WA_ICO_S} Enviar por WhatsApp</button>
             <button class="btn btn-line cot-mail" type="button" id="cotMail">Enviar por correo</button>
           </div>
-          <p class="cot-note">Al enviar se abre WhatsApp (o tu correo) con tus datos listos. No enviamos el mensaje por ti.</p>
+          <label class="cot-hp" aria-hidden="true">No llenar este campo<input name="website" tabindex="-1" autocomplete="off"></label>
+          <input type="hidden" name="t" value="">
+          <p class="cot-status" id="cot-status" role="status" aria-live="polite" hidden></p>
+          <p class="cot-note">«Enviar por WhatsApp» abre tu chat con los datos listos. «Enviar por correo» nos manda tu solicitud directamente.</p>
           <p class="cot-foot">Hospital Celular · Centro de servicio especializado</p>
         </form>
       </div>
@@ -437,14 +440,48 @@
       $("#cot-wa-err").hidden = okWa || !f.whatsapp.value.trim();
       f.whatsapp.classList.toggle("is-bad", !okWa && !!f.whatsapp.value.trim());
     });
+    /* v74: tiempo de llenado (anti-spam) y envío por correo directo con send.php (SMTP Zoho). */
+    f.t.value = String(Date.now());
+    const st = $("#cot-status");
+    const showStatus = (ok, text) => {
+      st.hidden = false;
+      st.className = "cot-status " + (ok ? "is-ok" : "is-err");
+      st.innerHTML = ok ? esc(text)
+        : `${esc(text)} <a href="${wa(msg())}" target="_blank" rel="noopener">Enviar por WhatsApp</a>`;
+    };
+    const pushSubmit = (metodo, ok) => {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: "form_submit", form_id: "cForm", form_method: metodo, form_ok: ok, marca: f.marca.value });
+    };
     f.addEventListener("submit", e => {
       e.preventDefault();
       if (!check()) { (f.querySelector(".is-bad") || f.querySelector(":invalid"))?.focus(); return; }
+      pushSubmit("whatsapp", true);
       window.open(wa(msg()), "_blank", "noopener");
     });
-    $("#cotMail")?.addEventListener("click", () => {
+    const mailBtn = $("#cotMail");
+    mailBtn?.addEventListener("click", async () => {
       if (!check()) { (f.querySelector(".is-bad") || f.querySelector(":invalid"))?.focus(); return; }
-      location.href = `mailto:${MAIL}?subject=${encodeURIComponent("Solicitud de cotización · " + f.marca.value + " " + f.modelo.value.trim())}&body=${encodeURIComponent(msg())}`;
+      const fd = new FormData(f);
+      fd.set("whatsapp", waNum());
+      fd.set("pagina", location.pathname + location.hash);
+      mailBtn.disabled = true;
+      const label = mailBtn.textContent;
+      mailBtn.textContent = "Enviando…";
+      st.hidden = true;
+      let ok = false, text = "No pudimos enviar tu solicitud por correo. Por favor envíala por WhatsApp.";
+      try {
+        const r = await fetch("/send.php", { method: "POST", body: fd, headers: { Accept: "application/json" } });
+        const j = await r.json().catch(() => ({}));
+        ok = r.ok && j.ok === true;
+        if (ok) text = j.mensaje || "Pronto nos pondremos en contacto";
+        else if (j.error) text = j.error;
+      } catch (_) { /* red caída: se ofrece WhatsApp */ }
+      pushSubmit("correo", ok);
+      showStatus(ok, ok ? "¡Gracias! Pronto nos pondremos en contacto." : text);
+      mailBtn.disabled = false;
+      mailBtn.textContent = label;
+      if (ok) { f.reset(); f.t.value = String(Date.now()); }
     });
   };
   /* v67: #/cotizar abre contacto y baja al formulario «Solicita tu cotización». */
