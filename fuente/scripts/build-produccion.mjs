@@ -427,6 +427,21 @@ const GTM_BODY = `<!-- Google Tag Manager (noscript) -->
 <!-- End Google Tag Manager (noscript) -->`;
 const CLARITY_SNIPPET = `<!-- Microsoft Clarity (directo; quitar al instalar GTM para no duplicar) -->
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "${CLARITY_ID}");</script>`;
+// WL ChatBot (ANFETA / WebLab), mismo esquema que mhad.com.mx. El ID es por sitio: se crea en
+// https://wl-chatbot.vercel.app (Instalación -> dominio hospitalcelular.net) y se pega aquí (o env HC_CHATBOT_PID).
+// En el panel: posición "bottom-left" (el WhatsApp propio .wa-float va abajo a la derecha), color #d60000,
+// Google Ads "direct" DESACTIVADO (analítica solo por GTM-WXGPKQRD; el script ya empuja chatbot_lead a dataLayer),
+// y NO instalar el "whatsapp-widget" del panel (ya tenemos el botón propio).
+const CHATBOT_BASE = "https://weblab-chatbot-backend-dxxn.onrender.com";
+const CHATBOT_PID = process.env.HC_CHATBOT_PID ?? "c78cc703-abfc-45e2-a5cc-cfcd3f7feab1"; // ID por defecto (mhad, una sola línea); HC_CHATBOT_PID="" desactiva
+const CHATBOT_SNIPPET = CHATBOT_PID ? `<!-- WL ChatBot (solo hospitalcelular.net; carga diferida) -->
+<script>(function(w,d){var h=(location.hostname||"").toLowerCase();if(h!=="hospitalcelular.net"&&h!=="www.hospitalcelular.net"){try{if(localStorage.getItem("hc_chatbot")!=="prueba")return;}catch(e){return;}}
+// GTM-only: el install.js carga gtag directo si el chatbot trae Google Ads "direct"; esto lo bloquea (marca todo ID como ya cargado).
+if(typeof Proxy!=="function")return;try{w.__WEBLAB_GOOGLE_TAGS__=new Proxy({},{get:function(){return true;}});}catch(e){return;}
+var s="${CHATBOT_BASE}/api/chatbot-integration/${CHATBOT_PID}/install",done=false,ev=["touchstart","scroll","mousemove","keydown","wheel"];
+function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventListener(e,load,{passive:true});});var el=d.createElement("script");el.src=s;el.async=true;var go=function(){d.body.appendChild(el);};if("requestIdleCallback" in w)requestIdleCallback(go,{timeout:1500});else setTimeout(go,1);}
+ev.forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});setTimeout(load,5000);})(window,document);</script>
+<!-- End WL ChatBot -->` : "";
 if (MODE === "produccion") {
   const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
   for (const f of walk(OUT).filter(f => f.endsWith(".html"))) {
@@ -441,6 +456,7 @@ if (MODE === "produccion") {
       t = t.replace(/<head>/i, "<head>\n" + GTM_HEAD);
       t = t.replace(/<body([^>]*)>/i, (m) => m + "\n" + GTM_BODY);
     }
+    if (CHATBOT_SNIPPET && !t.includes("/api/chatbot-integration/")) t = t.replace(/<\/head>/i, CHATBOT_SNIPPET + "\n</head>");
     // Microsoft Clarity directo (solo producción). Quitar cuando se instale GTM y Clarity se cargue desde GTM.
     // Clarity directo retirado el 1-dic-2026: ahora se carga desde GTM-WXGPKQRD (etiqueta Clarity activa). No volver a inyectarlo aquí.
     if (t !== o) fs.writeFileSync(f, t);
