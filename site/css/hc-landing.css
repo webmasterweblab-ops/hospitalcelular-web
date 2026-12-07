@@ -1,0 +1,81 @@
+/* Landing pages (v63+, v67 Honor): /reparacion-de-celular-motorola-en-monterrey/ y /reparacion-de-celular-honor-en-monterrey/ */
+.land-sec { padding-top: 48px; padding-bottom: 24px; }
+.land-models { padding-bottom: 80px; }
+.land-h2 { margin: 0 0 10px; }
+.land-lead { max-width: 62ch; margin: 0 0 28px; }
+.land-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 48px;
+}
+.land-cta-bottom { margin: 36px 0 0; }
+.land-svcs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.land-svc {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(10,12,16,.07);
+  padding: 20px 20px 22px;
+}
+.land-svc h3 {
+  margin: 0 0 8px;
+  font-family: var(--f-cond);
+  font-weight: 800;
+  font-size: 20px;
+  color: #d60000;
+}
+.land-svc p { margin: 0; font-size: 15px; line-height: 1.45; color: inherit; opacity: .86; }
+.land-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+@media (max-width: 1100px) {
+  .land-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .land-svcs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* H1 del hero: la mitad del tamaño de v63, solo en esta landing.
+   Base .phd .big era clamp(76px, 15vw, 220px); en móvil teníamos clamp(36px, 11vw, 64px). */
+.land-hero h1.big {
+  font-size: clamp(38px, 7.5vw, 110px) !important;
+  line-height: 1.05;
+  position: relative;
+  z-index: 2;
+}
+.land-hero p {
+  position: relative;
+  z-index: 2;
+  margin-top: 16px;
+  max-width: 56ch;
+}
+.land-hero {
+  overflow: hidden;
+  padding-bottom: 48px;
+}
+
+/* Anula .phd .big !important de hc-home (max-width: 720px, era clamp(40px, 13vw, 64px)). */
+@media (max-width: 720px) {
+  .land-hero h1.big { font-size: clamp(20px, 6.5vw, 32px) !important; }
+}
+
+@media (max-width: 640px) {
+  .land-grid, .land-svcs { grid-template-columns: 1fr; }
+  .land-sec { padding-top: 32px; }
+  .land-cta { margin-bottom: 36px; }
+  .land-hero { padding-bottom: 36px; }
+}
+
+html[data-theme="dark"] body[data-route="landing"],
+html[data-theme="dark"] body[data-landing] {
+  background: var(--hc-bg);
+  color: var(--hc-fg);
+}
+html[data-theme="dark"] .land-svc {
+  background: #1c1d24;
+  box-shadow: 0 8px 28px rgba(0,0,0,.28);
+}
+html[data-theme="dark"] .land-svc h3 { color: var(--hc-link, #ff6b6b); }

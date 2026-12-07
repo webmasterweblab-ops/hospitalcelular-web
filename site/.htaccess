@@ -1,0 +1,90 @@
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # www -> sin www (siempre https)
+  RewriteCond %{HTTP_HOST} ^www\.hospitalcelular\.net$ [NC]
+  RewriteRule ^(.*)$ https://hospitalcelular.net/$1 [R=301,L]
+
+  # http -> https: Google ya ve esta redirección (la hace Hostinger/hPanel).
+  # Si se desactiva "Forzar HTTPS" en hPanel, descomentar estas 2 líneas:
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^(.*)$ https://hospitalcelular.net/$1 [R=301,L]
+
+  # /index.html -> /
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ / [R=301,L]
+
+  # URLs duplicadas o con error de escritura -> URL histórica (Search Console)
+  RewriteRule ^iphone-reparaciones-monterrey/?$ /iphone-reparacion-en-monterrey/ [R=301,L]
+  RewriteRule ^samsung-reparacion-monterrey/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^huawei-reparaciones-moterrey/?$ /reparacion-de-celular-huawei-monterrey/ [R=301,L]
+  RewriteRule ^xiaomi-reparaciones-moterrey/?$ /reparacion-de-celular-xiaomi-en-monterrey/ [R=301,L]
+  RewriteRule ^motorola-reparaciones-moterrey/?$ /reparacion-de-celular-motorola-en-monterrey/ [R=301,L]
+  RewriteRule ^lg-reparaciones-monterrey/?$ /reparacion-de-celular-lg-en-monterrey/ [R=301,L]
+  RewriteRule ^alcatel-reparaciones-moterrey/?$ /reparacion-de-celular-alcatel-en-monterrey/ [R=301,L]
+  RewriteRule ^google-pixel-reparaciones-monterrey/?$ /reparacion-de-celular-google-pixel-en-monterrey/ [R=301,L]
+  RewriteRule ^oppo-reparaciones-monterrey/?$ /reparacion-de-celular-oppo-en-monterrey/ [R=301,L]
+  RewriteRule ^one-plus-reparaciones-monterrey/?$ /reparacion-de-celulare-oneplus-en-monterrey/ [R=301,L]
+  RewriteRule ^realme-reparaciones-monterrey/?$ /reparacion-celular-realme-monterrey/ [R=301,L]
+  RewriteRule ^lenovo-reparaciones-monterrey/?$ /reparacion-de-celular-lenovo-en-monterrey/ [R=301,L]
+  RewriteRule ^zte-reparaciones-monterrey/?$ /reparacion-de-celular-zte-monterrey/ [R=301,L]
+  RewriteRule ^reporacion-de-celular-zte-monterrey/?$ /reparacion-de-celular-zte-monterrey/ [R=301,L]
+  RewriteRule ^apple-whatch-reparacion-monterrey/?$ /apple-watch-reparacion-monterrey/ [R=301,L]
+  RewriteRule ^reparacion-ipad-monterrey/?$ /ipad-reparacion-monterrey/ [R=301,L]
+  RewriteRule ^readme-reparaciones-monterrey/?$ /reparacion-de-celular-redmi-en-monterrey/ [R=301,L]
+  RewriteRule ^reparacion-de-celular-htc-en-monterrey/?$ /modelos/ [R=301,L]
+  RewriteRule ^responde/?$ / [R=301,L]
+  RewriteRule ^honor-reparaciones-moterrey/?$ /reparacion-de-celular-honor-en-monterrey/ [R=301,L]
+  RewriteRule ^cubot-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-cubot-en-monterrey/?$ / [R=301,L]
+  RewriteRule ^hisense-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-hisense-en-monterrey/?$ / [R=301,L]
+  RewriteRule ^infinix-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-infinix-en-monterrey/?$ / [R=301,L]
+  RewriteRule ^lanix-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-lanix-en-monterrey/?$ / [R=301,L]
+  RewriteRule ^nokia-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-nokia-en-monterrey/?$ / [R=301,L]
+  RewriteRule ^sony-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-sony-monterrey/?$ / [R=301,L]
+  RewriteRule ^tecno-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-tecno-monterrey/?$ / [R=301,L]
+  RewriteRule ^vivo-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-vivo-monterrey/?$ / [R=301,L]
+  RewriteRule ^wiko-reparaciones-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-wiko-en-monterrey/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-tcl/?$ / [R=301,L]
+  RewriteRule ^reparacion-de-celular-tcl-monterrey/?$ / [R=301,L]
+  RewriteRule ^watch-active-2-40mm/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^watch-active-2-44mm/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^watch-6-samsung-classic-43mm/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^watch-gear-s3-frontier/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^watch-gear-s3-classic/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^watch-4-classic-46mm/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^watch-6-40-mm/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^watch-3-45mm/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^watch-5-40mm/?$ /reparacion-de-celular-samsung-monterrey/ [R=301,L]
+  RewriteRule ^moto-g84/?$ /g84-xt2347-2023/ [R=301,L]
+  RewriteRule ^moto-g54/?$ /g54-xt2343-2023/ [R=301,L]
+  RewriteRule ^edge-40/?$ /edge-40-xt2303-2023/ [R=301,L]
+  RewriteRule ^razr-40/?$ /razr-40-xt2323-2023/ [R=301,L]
+
+  # Si /iphone-13 existe como carpeta, enviar /iphone-13 a /iphone-13/
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.+)$ /$1/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|htm)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|webp|png|jpg|jpeg|svg|woff2)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>

@@ -1,0 +1,15 @@
+# Generados localmente
+fuente/reportes/
+fuente/vista-previa/
+fuente/site/
+node_modules/
+.vercel/
+# Nunca subir secretos
+.env
+.env.*
+*.pem
+*.key
+.ftp-deploy-sync-state.json
+# Sistema
+.DS_Store
+Thumbs.db

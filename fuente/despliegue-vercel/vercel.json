@@ -1,0 +1,551 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node scripts/build-produccion.mjs vista vista-previa",
+  "outputDirectory": "vista-previa",
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/iphone-reparaciones-monterrey",
+      "destination": "/iphone-reparacion-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/iphone-reparaciones-monterrey/",
+      "destination": "/iphone-reparacion-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/samsung-reparacion-monterrey",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/samsung-reparacion-monterrey/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/huawei-reparaciones-moterrey",
+      "destination": "/reparacion-de-celular-huawei-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/huawei-reparaciones-moterrey/",
+      "destination": "/reparacion-de-celular-huawei-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/xiaomi-reparaciones-moterrey",
+      "destination": "/reparacion-de-celular-xiaomi-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/xiaomi-reparaciones-moterrey/",
+      "destination": "/reparacion-de-celular-xiaomi-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/motorola-reparaciones-moterrey",
+      "destination": "/reparacion-de-celular-motorola-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/motorola-reparaciones-moterrey/",
+      "destination": "/reparacion-de-celular-motorola-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/lg-reparaciones-monterrey",
+      "destination": "/reparacion-de-celular-lg-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/lg-reparaciones-monterrey/",
+      "destination": "/reparacion-de-celular-lg-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/alcatel-reparaciones-moterrey",
+      "destination": "/reparacion-de-celular-alcatel-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/alcatel-reparaciones-moterrey/",
+      "destination": "/reparacion-de-celular-alcatel-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/google-pixel-reparaciones-monterrey",
+      "destination": "/reparacion-de-celular-google-pixel-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/google-pixel-reparaciones-monterrey/",
+      "destination": "/reparacion-de-celular-google-pixel-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/oppo-reparaciones-monterrey",
+      "destination": "/reparacion-de-celular-oppo-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/oppo-reparaciones-monterrey/",
+      "destination": "/reparacion-de-celular-oppo-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/one-plus-reparaciones-monterrey",
+      "destination": "/reparacion-de-celulare-oneplus-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/one-plus-reparaciones-monterrey/",
+      "destination": "/reparacion-de-celulare-oneplus-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/realme-reparaciones-monterrey",
+      "destination": "/reparacion-celular-realme-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/realme-reparaciones-monterrey/",
+      "destination": "/reparacion-celular-realme-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/lenovo-reparaciones-monterrey",
+      "destination": "/reparacion-de-celular-lenovo-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/lenovo-reparaciones-monterrey/",
+      "destination": "/reparacion-de-celular-lenovo-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/zte-reparaciones-monterrey",
+      "destination": "/reparacion-de-celular-zte-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/zte-reparaciones-monterrey/",
+      "destination": "/reparacion-de-celular-zte-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/reporacion-de-celular-zte-monterrey",
+      "destination": "/reparacion-de-celular-zte-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/reporacion-de-celular-zte-monterrey/",
+      "destination": "/reparacion-de-celular-zte-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/apple-whatch-reparacion-monterrey",
+      "destination": "/apple-watch-reparacion-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/apple-whatch-reparacion-monterrey/",
+      "destination": "/apple-watch-reparacion-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-ipad-monterrey",
+      "destination": "/ipad-reparacion-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-ipad-monterrey/",
+      "destination": "/ipad-reparacion-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/readme-reparaciones-monterrey",
+      "destination": "/reparacion-de-celular-redmi-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/readme-reparaciones-monterrey/",
+      "destination": "/reparacion-de-celular-redmi-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-htc-en-monterrey",
+      "destination": "/modelos/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-htc-en-monterrey/",
+      "destination": "/modelos/",
+      "permanent": true
+    },
+    {
+      "source": "/responde",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/responde/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/honor-reparaciones-moterrey",
+      "destination": "/reparacion-de-celular-honor-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/honor-reparaciones-moterrey/",
+      "destination": "/reparacion-de-celular-honor-en-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/cubot-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cubot-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-cubot-en-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-cubot-en-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hisense-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hisense-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-hisense-en-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-hisense-en-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/infinix-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/infinix-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-infinix-en-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-infinix-en-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lanix-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lanix-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-lanix-en-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-lanix-en-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/nokia-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/nokia-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-nokia-en-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-nokia-en-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sony-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sony-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-sony-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-sony-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tecno-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tecno-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-tecno-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-tecno-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/vivo-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/vivo-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-vivo-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-vivo-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wiko-reparaciones-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wiko-reparaciones-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-wiko-en-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-wiko-en-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-tcl",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-tcl/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-tcl-monterrey",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reparacion-de-celular-tcl-monterrey/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-active-2-40mm",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-active-2-40mm/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-active-2-44mm",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-active-2-44mm/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-6-samsung-classic-43mm",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-6-samsung-classic-43mm/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-gear-s3-frontier",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-gear-s3-frontier/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-gear-s3-classic",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-gear-s3-classic/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-4-classic-46mm",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-4-classic-46mm/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-6-40-mm",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-6-40-mm/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-3-45mm",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-3-45mm/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-5-40mm",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/watch-5-40mm/",
+      "destination": "/reparacion-de-celular-samsung-monterrey/",
+      "permanent": true
+    },
+    {
+      "source": "/moto-g84",
+      "destination": "/g84-xt2347-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/moto-g84/",
+      "destination": "/g84-xt2347-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/moto-g54",
+      "destination": "/g54-xt2343-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/moto-g54/",
+      "destination": "/g54-xt2343-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/edge-40",
+      "destination": "/edge-40-xt2303-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/edge-40/",
+      "destination": "/edge-40-xt2303-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/razr-40",
+      "destination": "/razr-40-xt2323-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/razr-40/",
+      "destination": "/razr-40-xt2323-2023/",
+      "permanent": true
+    }
+  ]
+}

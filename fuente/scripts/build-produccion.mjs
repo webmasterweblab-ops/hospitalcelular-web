@@ -1,0 +1,499 @@
+#!/usr/bin/env node
+// v73 · Fuente única de Hospital Celular (maqueta replica-ludis) -> dos salidas.
+// Basado en el build.mjs del bot SEO (capa SEO de producción v70, 1-dic-2026), integrado a la maqueta.
+// Uso (desde /workspace/hospitalcelular/replica-ludis):
+//   node scripts/build-produccion.mjs produccion   -> ./site/         (Hostinger, Método B: sin noindex, etiquetas hc ocultas, GTM, .htaccess, robots con sitemap, sin vercel.json)
+//   node scripts/build-produccion.mjs vista        -> ./vista-previa/ (Vercel: noindex, etiquetas hc visibles, robots Disallow, sin GTM, vercel.json)
+// Diferencias contra el build.mjs del bot SEO: Honor vuelve a estar publicada (sin el 301 a inicio),
+// landings completas de Motorola y Honor (diseño de la maqueta v72), horario en el JSON-LD, rutas de modelo
+// fijadas a las de producción (scripts/rutas-produccion-v70.json) y versión de assets tomada de index.html.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const PROJ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const ROOT = path.join(PROJ, "sitio");
+const MODE = process.argv[2] === "produccion" ? "produccion" : "maqueta";
+const OUT = path.resolve(process.argv[3] || path.join(PROJ, MODE === "produccion" ? "site" : "vista-previa"));
+const PINNED = JSON.parse(fs.readFileSync(path.join(PROJ, "scripts/rutas-produccion-v70.json"), "utf8")).modelos;
+const DOMAIN = "https://hospitalcelular.net";
+const TODAY = new Date().toISOString().slice(0, 10);
+const TEL = "tel:+528183707373";
+const WA = t => "https://wa.me/528111138300?text=" + encodeURIComponent(t);
+const SKIP = new Set(["scripts", "salida", "vercel.json", ".vercel", ".git", "node_modules", ".htaccess", "LEEME-SEO.md", ".DS_Store"]);
+
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const fold = s => String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const slugify = s => fold(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "modelo";
+
+// ---------- datos ----------
+const raw = fs.readFileSync(path.join(ROOT, "js/modelos.js"), "utf8");
+const DATA = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
+const MODELOS = DATA.modelos || [];
+
+const SERVICIOS = [
+  ["Cambio de pantalla", "Reparamos o sustituimos la pantalla de tu equipo. Te explicamos el servicio y el tiempo estimado al revisarlo."],
+  ["Batería", "Si la batería ya no dura o el equipo se apaga solo, la revisamos y te indicamos la reparación recomendada."],
+  ["Cámara", "Atendemos fallas de cámara, enfoque o imagen. El diagnóstico se confirma al revisar el equipo."],
+  ["Puerto de carga", "Si tu equipo no carga o el puerto falla, lo revisamos y te explicamos cómo proceder."],
+  ["Microsoldadura", "Reparación a nivel componente cuando el daño lo permite. Te informamos antes de comenzar."],
+  ["Diagnóstico", "Revisamos tu equipo y te explicamos el servicio antes de comenzar."],
+];
+
+// Páginas de marca en sus URLs históricas (las que Google ya posiciona, según Search Console).
+const M = (key, p, nombre, filtro, title, desc, extra = {}) => ({ key, path: p, nombre, filtro, title, desc, ...extra });
+const descMarca = n => `Reparamos ${n} en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Busca tu modelo y cotiza por WhatsApp.`;
+const descSinCat = n => `Reparación de celulares ${n} en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Cotiza por WhatsApp.`;
+const tMarca = n => { const a = `Reparación de Celulares ${n} en Monterrey | Hospital Celular`; return a.length <= 60 ? a : `Reparación de Celulares ${n} en Monterrey`; };
+const byBrand = id => m => m.marcaId === id;
+const BRANDS = [
+  M("samsung", "/reparacion-de-celular-samsung-monterrey/", "Samsung", byBrand("samsung"), "Reparación de Celulares Samsung en Monterrey", "Reparamos Samsung Galaxy en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Busca tu modelo y cotiza por WhatsApp.", { marcaId: "samsung" }),
+  M("motorola", "/reparacion-de-celular-motorola-en-monterrey/", "Motorola", byBrand("motorola"), tMarca("Motorola"), descMarca("Motorola"), { marcaId: "motorola", completa: true, logo: "assets/hc/marcas/v69-motorola.webp", series: "Moto G, Edge o Razr" }),
+  M("iphone", "/iphone-reparacion-en-monterrey/", "iPhone", m => m.marcaId === "apple" && m.familia === "iPhone", "Reparación de iPhone en Monterrey | Hospital Celular", descMarca("iPhone"), { marcaId: "apple", catalogo: "#/modelos?marca=apple&serie=iPhone" }),
+  M("xiaomi", "/reparacion-de-celular-xiaomi-en-monterrey/", "Xiaomi", byBrand("xiaomi"), tMarca("Xiaomi"), descMarca("Xiaomi"), { marcaId: "xiaomi" }),
+  M("redmi", "/reparacion-de-celular-redmi-en-monterrey/", "Redmi", byBrand("redmi"), tMarca("Redmi"), descMarca("Redmi"), { marcaId: "redmi" }),
+  M("poco", "/reparacion-de-celular-poco-en-monterrey/", "POCO", byBrand("poco"), tMarca("POCO"), descMarca("POCO"), { marcaId: "poco" }),
+  M("honor", "/reparacion-de-celular-honor-en-monterrey/", "Honor", byBrand("honor"), tMarca("Honor"), descMarca("Honor"), { marcaId: "honor", completa: true, logo: "assets/hc/marcas/v69-honor.webp", series: "Honor, Honor X, Magic o Play" }),
+  M("pixel", "/reparacion-de-celular-google-pixel-en-monterrey/", "Google Pixel", byBrand("pixel"), "Reparación de Google Pixel en Monterrey | Hospital Celular", descMarca("Google Pixel"), { marcaId: "pixel" }),
+  M("oppo", "/reparacion-de-celular-oppo-en-monterrey/", "OPPO", byBrand("oppo"), tMarca("OPPO"), descMarca("OPPO"), { marcaId: "oppo" }),
+  M("oneplus", "/reparacion-de-celulare-oneplus-en-monterrey/", "OnePlus", byBrand("oneplus"), tMarca("OnePlus"), descMarca("OnePlus"), { marcaId: "oneplus" }),
+  M("realme", "/reparacion-celular-realme-monterrey/", "Realme", byBrand("realme"), tMarca("Realme"), descMarca("Realme"), { marcaId: "realme" }),
+  M("huawei", "/reparacion-de-celular-huawei-monterrey/", "Huawei", byBrand("huawei"), tMarca("Huawei"), descMarca("Huawei"), { marcaId: "huawei" }),
+  M("lenovo", "/reparacion-de-celular-lenovo-en-monterrey/", "Lenovo", byBrand("lenovo"), tMarca("Lenovo"), descMarca("Lenovo"), { marcaId: "lenovo" }),
+  M("zte", "/reparacion-de-celular-zte-monterrey/", "ZTE", byBrand("zte"), tMarca("ZTE"), descMarca("ZTE"), { marcaId: "zte" }),
+  M("lg", "/reparacion-de-celular-lg-en-monterrey/", "LG", byBrand("lg"), tMarca("LG"), descMarca("LG"), { marcaId: "lg" }),
+  M("alcatel", "/reparacion-de-celular-alcatel-en-monterrey/", "Alcatel", byBrand("alcatel"), tMarca("Alcatel"), descMarca("Alcatel"), { marcaId: "alcatel" }),
+  M("applewatch", "/apple-watch-reparacion-monterrey/", "Apple Watch", m => m.marcaId === "apple" && /^Apple Watch/.test(m.familia || ""), "Reparación de Apple Watch en Monterrey | Hospital Celular", "Reparamos Apple Watch en Monterrey: pantalla, batería y más. Garantía por escrito. Busca tu modelo y cotiza por WhatsApp al (81) 1113 8300.", { catalogo: "#/modelos?marca=apple&q=Apple%20Watch", sustantivo: "reloj" }),
+  M("ipad", "/ipad-reparacion-monterrey/", "iPad", m => m.marcaId === "apple" && /^iPad/.test(m.familia || ""), "Reparación de iPad en Monterrey | Hospital Celular", "Reparamos iPad, iPad Air, iPad Pro y iPad Mini en Monterrey: pantalla, batería y puerto de carga. Garantía por escrito. Cotiza por WhatsApp.", { catalogo: "#/modelos?marca=apple&q=iPad", sustantivo: "iPad" }),
+];
+const BRAND_BY_MARCA = { samsung: "samsung", motorola: "motorola", honor: "honor", xiaomi: "xiaomi", redmi: "redmi", poco: "poco", pixel: "pixel", oppo: "oppo", oneplus: "oneplus", realme: "realme", huawei: "huawei", lenovo: "lenovo", zte: "zte", lg: "lg", alcatel: "alcatel" };
+const brandForModel = m => {
+  if (m.marcaId === "apple") {
+    if (m.familia === "iPhone") return BRANDS.find(b => b.key === "iphone");
+    if (/^iPad/.test(m.familia || "")) return BRANDS.find(b => b.key === "ipad");
+    if (/^Apple Watch/.test(m.familia || "")) return BRANDS.find(b => b.key === "applewatch");
+    return BRANDS.find(b => b.key === "iphone");
+  }
+  return BRANDS.find(b => b.key === BRAND_BY_MARCA[m.marcaId]) || null;
+};
+
+// Secundarias (stubs de la SPA con URL real)
+const SECUNDARIAS = [
+  { path: "/servicios/", route: "servicios", nombre: "Servicios", h1: "Reparación de celulares en Monterrey: servicios", title: "Cambio de Pantalla y Batería en Monterrey | Hospital Celular", desc: "Cambio de pantalla, batería, cámara y puerto de carga, microsoldadura y diagnóstico en Monterrey. Garantía por escrito. Cotiza por WhatsApp." },
+  { path: "/modelos/", route: "modelos", nombre: "Modelos", h1: "Modelos de celular que reparamos en Monterrey", title: "Modelos de Celular que Reparamos en Monterrey", desc: "Reparamos iPhone, Samsung, Xiaomi, Redmi, Huawei, OPPO, Motorola y más en Monterrey. Busca tu modelo y cotiza tu reparación por WhatsApp." },
+  { path: "/preguntas-frecuentes/", route: "ayuda", nombre: "Preguntas frecuentes", h1: "Preguntas frecuentes sobre reparación de celulares", title: "Preguntas Frecuentes sobre Reparación | Hospital Celular", desc: "Resolvemos tus dudas sobre reparación de celulares en Monterrey: diagnóstico, tiempos, garantía por escrito y cómo agendar. Escríbenos." },
+  { path: "/nosotros/", route: "nosotros", nombre: "Nosotros", h1: "Taller de reparación de celulares en Monterrey", title: "Taller de Reparación de Celulares en Mitras, Monterrey", desc: "Hospital Celular: taller de reparación de celulares en Monterrey, especialistas en microsoldadura y reparación a nivel componente." },
+  { path: "/contacto/", route: "contacto", nombre: "Contacto", h1: "Contacto y ubicación en Monterrey", title: "Contacto y Ubicación en Monterrey | Hospital Celular", desc: "Visítanos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Llama al (81) 8370 7373 o escríbenos por WhatsApp para cotizar.", local: true },
+  { path: "/recuperacion-de-datos/", route: "ayuda", nombre: "Recuperación de datos", h1: "Recuperación de datos de celular en Monterrey", title: "Recuperación de Datos de Celular en Monterrey", desc: "Recuperación de información de celulares en Monterrey en Hospital Celular. Cotiza tu caso por WhatsApp al (81) 1113 8300." },
+];
+
+// Redirecciones 301: URLs con typo / duplicadas -> URL histórica
+const REDIRECTS = [
+  ["/index.html", "/"],
+  ["/iphone-reparaciones-monterrey", "/iphone-reparacion-en-monterrey/"],
+  ["/samsung-reparacion-monterrey", "/reparacion-de-celular-samsung-monterrey/"],
+  ["/huawei-reparaciones-moterrey", "/reparacion-de-celular-huawei-monterrey/"],
+  ["/xiaomi-reparaciones-moterrey", "/reparacion-de-celular-xiaomi-en-monterrey/"],
+  ["/motorola-reparaciones-moterrey", "/reparacion-de-celular-motorola-en-monterrey/"],
+  ["/lg-reparaciones-monterrey", "/reparacion-de-celular-lg-en-monterrey/"],
+  ["/alcatel-reparaciones-moterrey", "/reparacion-de-celular-alcatel-en-monterrey/"],
+  ["/google-pixel-reparaciones-monterrey", "/reparacion-de-celular-google-pixel-en-monterrey/"],
+  ["/oppo-reparaciones-monterrey", "/reparacion-de-celular-oppo-en-monterrey/"],
+  ["/one-plus-reparaciones-monterrey", "/reparacion-de-celulare-oneplus-en-monterrey/"],
+  ["/realme-reparaciones-monterrey", "/reparacion-celular-realme-monterrey/"],
+  ["/lenovo-reparaciones-monterrey", "/reparacion-de-celular-lenovo-en-monterrey/"],
+  ["/zte-reparaciones-monterrey", "/reparacion-de-celular-zte-monterrey/"],
+  ["/reporacion-de-celular-zte-monterrey", "/reparacion-de-celular-zte-monterrey/"],
+  ["/apple-whatch-reparacion-monterrey", "/apple-watch-reparacion-monterrey/"],
+  ["/reparacion-ipad-monterrey", "/ipad-reparacion-monterrey/"],
+  ["/readme-reparaciones-monterrey", "/reparacion-de-celular-redmi-en-monterrey/"],
+  ["/reparacion-de-celular-htc-en-monterrey", "/modelos/"],
+  ["/responde", "/"],
+  // Marcas sin modelos en el catálogo, retiradas el 1-dic-2026 (decisión de John): 301 a inicio.
+  // v73: Honor vuelve (159 modelos reales). Se quitó el 301 de /reparacion-de-celular-honor-en-monterrey a inicio
+  // y la URL vieja con typo apunta a la landing nueva.
+  ["/honor-reparaciones-moterrey", "/reparacion-de-celular-honor-en-monterrey/"],
+  ["/cubot-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-cubot-en-monterrey", "/"],
+  ["/hisense-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-hisense-en-monterrey", "/"],
+  ["/infinix-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-infinix-en-monterrey", "/"],
+  ["/lanix-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-lanix-en-monterrey", "/"],
+  ["/nokia-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-nokia-en-monterrey", "/"],
+  ["/sony-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-sony-monterrey", "/"],
+  ["/tecno-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-tecno-monterrey", "/"],
+  ["/vivo-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-vivo-monterrey", "/"],
+  ["/wiko-reparaciones-monterrey", "/"],
+  ["/reparacion-de-celular-wiko-en-monterrey", "/"],
+  ["/reparacion-de-celular-tcl", "/"],
+  ["/reparacion-de-celular-tcl-monterrey", "/"],
+  ...["watch-active-2-40mm", "watch-active-2-44mm", "watch-6-samsung-classic-43mm", "watch-gear-s3-frontier", "watch-gear-s3-classic", "watch-4-classic-46mm", "watch-6-40-mm", "watch-3-45mm", "watch-5-40mm"]
+    .map(s => [`/${s}`, "/reparacion-de-celular-samsung-monterrey/"]),
+];
+// v73: modelos publicados en v70 que ya no están en el catálogo (4 Motorola de ejemplo) -> su modelo real equivalente
+// (o, si no hay, la landing de su marca).
+const EQUIVALENTE = { "/moto-g84/": "/g84-xt2347-2023/", "/moto-g54/": "/g54-xt2343-2023/", "/edge-40/": "/edge-40-xt2303-2023/", "/razr-40/": "/razr-40-xt2323-2023/" };
+{
+  const ids = new Set(MODELOS.map(m => m.id));
+  const vivos = new Set(Object.entries(PINNED).filter(([id]) => ids.has(id)).map(([, p]) => p));
+  for (const [id, p] of Object.entries(PINNED)) {
+    if (ids.has(id) || vivos.has(p)) continue;
+    const marca = id.split("-")[0];
+    const b = BRANDS.find(x => x.marcaId === marca);
+    REDIRECTS.push([p.replace(/\/$/, ""), EQUIVALENTE[p] || (b ? b.path : "/modelos/")]);
+  }
+}
+const REDIRECT_SOURCES = new Set(REDIRECTS.map(r => r[0].replace(/\/$/, "")));
+
+// Rutas que ya usaba el generador original (para conservar los mismos slugs de modelo)
+const OLD_STUB_PATHS = ["contacto", "preguntas-frecuentes", "recuperacion-de-datos", "iphone-reparaciones-monterrey", "iphone-reparacion-en-monterrey", "samsung-reparacion-monterrey", "reparacion-de-celular-samsung-monterrey", "huawei-reparaciones-moterrey", "xiaomi-reparaciones-moterrey", "motorola-reparaciones-moterrey", "lg-reparaciones-monterrey", "alcatel-reparaciones-moterrey", "google-pixel-reparaciones-monterrey", "oppo-reparaciones-monterrey", "one-plus-reparaciones-monterrey", "realme-reparaciones-monterrey", "lenovo-reparaciones-monterrey", "zte-reparaciones-monterrey", "apple-whatch-reparacion-monterrey", "reparacion-ipad-monterrey", "readme-reparaciones-monterrey", "honor-reparaciones-moterrey", "cubot-reparaciones-monterrey", "hisense-reparaciones-monterrey", "infinix-reparaciones-monterrey", "lanix-reparaciones-monterrey", "nokia-reparaciones-monterrey", "sony-reparaciones-monterrey", "tecno-reparaciones-monterrey", "vivo-reparaciones-monterrey", "wiko-reparaciones-monterrey", "reparacion-de-celular-tcl", "reparacion-de-celular-motorola-en-monterrey"];
+
+// ---------- títulos de modelo (plantilla) ----------
+const cleanName = n => String(n || "").replace(/\s*\(NEW\)/i, "").replace(/"/g, "″").replace(/\)″$/, ")").replace(/\s+/g, " ").trim();
+function fullName(m) {
+  let n = cleanName(m.nombre || m.modelo);
+  if (m.marcaId === "apple") return /^(iPhone|iPad|Apple)/.test(n) ? n : "Apple " + n;
+  const b = m.marca === "Google Pixel" ? "Pixel" : (m.marca || "");
+  if (b && !fold(n).startsWith(fold(b).split(" ")[0])) n = (m.marcaId === "pixel" ? "Google " : b + " ") + n;
+  return n;
+}
+function modelTitle(m) {
+  const f = fullName(m);
+  for (const t of [`Reparación ${f} en Monterrey | Hospital Celular`, `Reparación ${f} Monterrey | Hospital Celular`, `Reparación ${f} en Monterrey`, `Reparación ${f} Monterrey`, `Reparación ${f}`]) if (t.length <= 60) return t;
+  return `Reparación ${f}`.slice(0, 60);
+}
+function modelDesc(m) {
+  const f = fullName(m);
+  for (const d of [`Reparación de ${f} en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Cotiza por WhatsApp (81) 1113 8300.`, `Reparación de ${f} en Monterrey: pantalla, batería, cámara y carga. Garantía por escrito. Cotiza por WhatsApp.`, `Reparación de ${f} en Monterrey. Pantalla, batería y más, con garantía por escrito. Cotiza por WhatsApp.`]) if (d.length <= 155) return d;
+  return `Reparación de ${f} en Monterrey. Cotiza por WhatsApp.`;
+}
+
+// ---------- JSON-LD ----------
+const NEGOCIO = {
+  "@context": "https://schema.org", "@type": "LocalBusiness", "@id": `${DOMAIN}/#negocio`,
+  name: "Hospital Celular", url: `${DOMAIN}/`,
+  description: "Reparación de celulares en Monterrey: pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito.",
+  image: `${DOMAIN}/assets/hc/hero-tecnico.webp`, logo: `${DOMAIN}/assets/hc/logo-v3-800.png`,
+  telephone: "+52 81 8370 7373", email: "info@hospitalcelular.net",
+  contactPoint: [
+    { "@type": "ContactPoint", contactType: "customer service", name: "Llamadas", telephone: "+52 81 8370 7373", email: "info@hospitalcelular.net", areaServed: "MX", availableLanguage: "es" },
+    { "@type": "ContactPoint", contactType: "customer service", name: "WhatsApp", telephone: "+52 81 1113 8300", url: "https://wa.me/528111138300", areaServed: "MX", availableLanguage: "es" },
+  ],
+  openingHoursSpecification: [
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "10:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "10:00", closes: "15:00" },
+  ],
+  address: { "@type": "PostalAddress", streetAddress: "Jaumave 4269, Col. Jardín de las Mitras", addressLocality: "Monterrey", addressRegion: "Nuevo León", addressCountry: "MX" },
+  areaServed: { "@type": "City", name: "Monterrey" },
+  sameAs: ["https://www.facebook.com/hospitalcelular.net", "https://www.instagram.com/hospitalcelular/"],
+  hasOfferCatalog: { "@type": "OfferCatalog", name: "Servicios de reparación", itemListElement: SERVICIOS.map(([n]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })) },
+};
+const crumbs = list => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: list.map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: DOMAIN + p })) });
+const servicio = (nombre, p) => ({ "@context": "https://schema.org", "@type": "Service", serviceType: `Reparación de ${nombre}`, name: `Reparación de ${nombre} en Monterrey`, url: DOMAIN + p, provider: { "@id": `${DOMAIN}/#negocio` }, areaServed: { "@type": "City", name: "Monterrey" } });
+const ld = objs => objs.map(o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n");
+
+// ---------- plantilla ----------
+let TEMPLATE = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
+const VER = (TEMPLATE.match(/css\/hc-home\.css\?v=(\d+)/) || [])[1] || "0";
+function setHead(t, { title, desc, p }) {
+  t = t.replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`);
+  t = t.replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${DOMAIN}${p}">`);
+  t = t.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(desc)}">`);
+  t = t.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(title)}">`);
+  t = t.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(desc)}">`);
+  t = t.replace('<meta property="og:type" content="website">', `<meta property="og:type" content="website">\n<meta property="og:url" content="${DOMAIN}${p}">`);
+  return t;
+}
+const withLd = (t, objs) => t.replace("<!--SEO_JSONLD-->", objs.length ? ld(objs) : "");
+const bootScript = (route, marcas, q) => { const o = { route }; if (marcas) o.marcas = marcas; if (q) o.q = q; return `<script>window.HC_BOOT=${JSON.stringify(o)};</script>\n`; };
+
+function stub({ title, desc, p, route, marcas, q, pre, objs }) {
+  let t = setHead(TEMPLATE, { title, desc, p });
+  t = withLd(t, objs || []);
+  t = t.replace('<script src="js/data.js', bootScript(route, marcas, q) + '<script src="js/data.js');
+  if (pre) t = t.replace('<main id="app" tabindex="-1"></main>', `<main id="app" tabindex="-1">${pre}</main>`);
+  return t;
+}
+function rootify(t) {
+  return t.replace(/href="(#[^"]*)"/g, (m, h) => (h.startsWith("#/") ? `href="/${h}"` : m));
+}
+function landingPage({ title, desc, p, main, objs, key }) {
+  let t = setHead(TEMPLATE, { title, desc, p });
+  t = withLd(t, objs || []);
+  t = rootify(t);
+  if (!t.includes("css/hc-landing.css")) t = t.replace(/(<link rel="stylesheet" href="css\/hc-home\.css\?v=[^"]*">)/, `$1\n<link rel="stylesheet" href="css/hc-landing.css?v=${VER}">`);
+  t = t.replace("<body>", `<body data-landing="${esc(key)}" data-route="landing">`);
+  t = t.replace('<main id="app" tabindex="-1"></main>', `<main id="app" tabindex="-1">${main}</main>`);
+  t = t.replace('<script src="js/data.js', '<script>window.HC_STATIC_PAGE=true;</script>\n<script src="js/data.js');
+  return t;
+}
+
+// ---------- salida ----------
+function copyTree(src, dst) {
+  fs.mkdirSync(dst, { recursive: true });
+  for (const e of fs.readdirSync(src, { withFileTypes: true })) {
+    if (SKIP.has(e.name) || e.name === path.basename(OUT)) continue;
+    const s = path.join(src, e.name), d = path.join(dst, e.name);
+    if (e.isDirectory()) copyTree(s, d); else fs.copyFileSync(s, d);
+  }
+}
+fs.rmSync(OUT, { recursive: true, force: true });
+copyTree(ROOT, OUT);
+// quitar stubs/landing antiguos copiados desde la fuente
+fs.rmSync(path.join(OUT, "reparacion-de-celular-motorola-en-monterrey"), { recursive: true, force: true });
+fs.rmSync(path.join(OUT, "reparacion-de-celular-honor-en-monterrey"), { recursive: true, force: true });
+
+const written = []; // {p, kind, prioridad}
+function writePage(p, html, kind) {
+  const dir = path.join(OUT, p.replace(/^\/|\/$/g, ""));
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "index.html"), html);
+  written.push({ p, kind });
+}
+
+// 1) inicio
+fs.writeFileSync(path.join(OUT, "index.html"), withLd(TEMPLATE, [NEGOCIO]));
+written.push({ p: "/", kind: "inicio" });
+
+// 2) rutas de modelo (mismos slugs que el generador original)
+const used = new Set(OLD_STUB_PATHS);
+for (const b of BRANDS) used.add(b.path.replace(/^\/|\/$/g, ""));
+SECUNDARIAS.forEach(s => used.add(s.path.replace(/^\/|\/$/g, "")));
+used.add("aviso-de-confidencialidad");
+const RUTA_MODELO = {};
+// v73: primero las rutas ya publicadas (no cambian), luego las nuevas evitando choques.
+for (const m of MODELOS) if (PINNED[m.id]) { RUTA_MODELO[m.id] = PINNED[m.id]; used.add(PINNED[m.id].replace(/^\/|\/$/g, "")); }
+for (const m of MODELOS) {
+  if (RUTA_MODELO[m.id]) continue;
+  const nombre = m.nombre || m.modelo || "";
+  let slug = slugify(nombre);
+  if (used.has(slug) && !OLD_STUB_PATHS.includes(slug)) {
+    const alt = slugify((m.marca || "") + " " + nombre);
+    if (!used.has(alt)) slug = alt; else { let n = 2; while (used.has(`${slug}-${n}`)) n++; slug = `${slug}-${n}`; }
+  } else if (OLD_STUB_PATHS.includes(slug)) {
+    const alt = slugify((m.marca || "") + " " + nombre); slug = used.has(alt) ? `${alt}-2` : alt;
+  }
+  used.add(slug);
+  RUTA_MODELO[m.id] = `/${slug}/`;
+}
+const RUTA_MARCA = {};
+for (const b of BRANDS) if (b.marcaId && !RUTA_MARCA[b.marcaId]) RUTA_MARCA[b.marcaId] = b.path;
+fs.writeFileSync(path.join(OUT, "js/rutas.js"), `/* Generado por scripts/build.mjs — rutas reales de modelos y marcas (SEO). */\nwindow.HC_RUTAS=${JSON.stringify({ modelos: RUTA_MODELO, marcas: RUTA_MARCA })};\n`);
+
+// 3) secundarias
+for (const s of SECUNDARIAS) {
+  const pre = `<section class="sec seo-pre"><div class="wrap"><h1>${esc(s.h1)}</h1><p>${esc(s.desc)}</p></div></section>`;
+  const objs = [crumbs([["Inicio", "/"], [s.nombre, s.path]])];
+  if (s.local) objs.unshift(NEGOCIO);
+  writePage(s.path, stub({ title: s.title, desc: s.desc, p: s.path, route: s.route, pre, objs }), "secundaria");
+}
+
+// 4) páginas de marca (contenido estático real)
+const WA_ICO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1z"/></svg>';
+function brandMain(b) {
+  const mods = MODELOS.filter(b.filtro);
+  const sust = b.sustantivo || "celular";
+  const svcs = SERVICIOS.map(([n, t]) => `        <article class="land-svc"><h3>${esc(n)}</h3><p>${esc(t)}</p></article>`).join("\n");
+  const catalogo = b.catalogo || (b.marcaId ? `#/modelos?marca=${b.marcaId}` : `#/modelos?q=${encodeURIComponent(b.nombre)}`);
+  const waTxt = `Hola, quiero cotizar la reparación de mi ${b.nombre === "iPhone" || b.nombre === "iPad" || b.nombre === "Apple Watch" ? b.nombre : sust + " " + b.nombre}.`;
+  let modelos = "";
+  if (mods.length) {
+    const shown = b.completa ? mods : mods.slice(0, 24);
+    const cards = shown.map(m => {
+      const r = RUTA_MODELO[m.id];
+      const sub = [m.familia, m.ejemplo ? "Ejemplo" : ""].filter(Boolean).join(" · ");
+      return `      <article class="mod-card">
+        <div class="mod-card-media"><img src="${esc(m.imagen || "")}" alt="${esc(m.nombre)}" width="160" height="200" loading="lazy"></div>
+        ${m.imagenPrueba ? '<span class="mod-card-imgflag">Imagen de prueba</span>' : ""}
+        <span class="mod-card-k">${esc(m.marca)}</span>
+        <h3 class="mod-card-name"><a href="${esc(r)}">${esc(m.nombre)}</a></h3>
+        <p class="mod-card-sub">${esc(sub)}</p>
+        <div class="mod-card-btn"><a class="btn btn-main" href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${fullName(m)}.`))}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a></div>
+      </article>`;
+    }).join("\n");
+    const note = mods.some(m => m.ejemplo) ? `<p class="mod-note">Algunos modelos de ${esc(b.nombre)} son de ejemplo y se actualizarán con el catálogo real.</p>\n` : "";
+    modelos = `
+<section class="sec land-sec land-models">
+  <div class="wrap">
+    <h2 class="h2 land-h2">Modelos ${esc(b.nombre)} que reparamos</h2>
+    <p class="lead land-lead">${mods.length} ${mods.length === 1 ? "modelo" : "modelos"} en el catálogo${mods.length > shown.length ? `; aquí ves ${shown.length}` : ""}. Elige el tuyo y cotiza la reparación por WhatsApp.</p>
+    ${note}<div class="land-grid">
+${cards}
+    </div>
+    <div class="land-cta land-cta-bottom"><a class="btn btn-main" href="/${catalogo}">Ver todos los modelos ${esc(b.nombre)}</a><a class="btn btn-line" href="/contacto/">Ir a contacto</a></div>
+  </div>
+</section>`;
+  } else {
+    modelos = `
+<section class="sec land-sec land-models">
+  <div class="wrap">
+    <h2 class="h2 land-h2">¿Tu ${esc(b.nombre)} no aparece en el catálogo?</h2>
+    <p class="lead land-lead">Escríbenos con el modelo exacto de tu ${esc(b.nombre)} y la falla que presenta. Te orientamos y te decimos cómo agendar tu diagnóstico.</p>
+    <div class="land-cta land-cta-bottom"><a class="btn btn-main" href="${esc(WA(waTxt))}" target="_blank" rel="noopener">${WA_ICO} Cotizar por WhatsApp</a><a class="btn btn-line" href="/modelos/">Ver modelos que reparamos</a></div>
+  </div>
+</section>`;
+  }
+  return `
+<section class="phd hc-sec land-hero" id="land-${esc(b.key)}-hero">
+  <div class="wrap">
+    ${b.logo ? `<img class="land-logo" src="/${esc(b.logo)}" alt="Logo ${esc(b.nombre)}" height="64">\n    ` : ""}<span class="big ghost" aria-hidden="true">${esc(b.nombre)}</span>
+    <span class="kick" style="color:#fff">Hospital Celular · Monterrey</span>
+    <h1 class="big">Reparación de ${b.nombre === "iPhone" || b.nombre === "iPad" || b.nombre === "Apple Watch" ? esc(b.nombre) : "celulares " + esc(b.nombre)} en Monterrey</h1>
+    <p>Reparamos ${esc(b.nombre)}: cambio de pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito. Estamos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Cotiza por WhatsApp al (81) 1113 8300 o llámanos al (81) 8370 7373.</p>
+  </div>
+</section>
+
+<section class="sec land-sec">
+  <div class="wrap">
+    <div class="land-cta">
+      <a class="btn btn-main" href="${esc(WA(waTxt))}" target="_blank" rel="noopener">${WA_ICO} Cotizar por WhatsApp</a>
+      <a class="btn btn-line" href="/contacto/">Contacto</a>
+      <a class="btn btn-line" href="${TEL}" aria-label="Llamar a Hospital Celular">Llamar</a>
+      <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
+    </div>
+    <h2 class="h2 land-h2">Servicios para tu ${esc(b.nombre)}</h2>
+    <p class="lead land-lead">Te explicamos el servicio antes de comenzar y cada reparación lleva garantía por escrito.</p>
+    <div class="land-svcs">
+${svcs}
+    </div>
+  </div>
+</section>
+${modelos}
+`;
+}
+for (const b of BRANDS) {
+  const objs = [servicio(b.nombre, b.path), crumbs([["Inicio", "/"], ["Modelos", "/modelos/"], [`Reparación ${b.nombre}`, b.path]])];
+  writePage(b.path, landingPage({ title: b.title, desc: b.desc, p: b.path, main: brandMain(b), objs, key: b.key }), "marca");
+}
+
+// 5) aviso de privacidad (BORRADOR para validar con el cliente)
+{
+  const p = "/aviso-de-confidencialidad/";
+  const main = `
+<section class="phd hc-sec land-hero" id="land-aviso-hero"><div class="wrap"><span class="kick" style="color:#fff">Hospital Celular · Monterrey</span><h1 class="big">Aviso de privacidad</h1><p>Versión simplificada. Texto pendiente de validación por Hospital Celular.</p></div></section>
+<section class="sec land-sec"><div class="wrap">
+  <h2 class="h2 land-h2">Responsable</h2>
+  <p class="lead land-lead">Hospital Celular, con domicilio en Jaumave #4269, Col. Jardín de las Mitras, Monterrey, N.L., es responsable del uso de los datos personales que nos proporcionas.</p>
+  <h2 class="h2 land-h2">¿Para qué usamos tus datos?</h2>
+  <p class="lead land-lead">Para atender tus solicitudes de cotización, darte seguimiento a la reparación de tu equipo y comunicarnos contigo por teléfono, WhatsApp o correo.</p>
+  <h2 class="h2 land-h2">Analítica del sitio</h2>
+  <p class="lead land-lead">Este sitio puede usar herramientas de medición (por ejemplo Google Analytics y Microsoft Clarity) para conocer cómo se usa y mejorarlo.</p>
+  <h2 class="h2 land-h2">Tus derechos</h2>
+  <p class="lead land-lead">Puedes solicitar el acceso, rectificación, cancelación u oposición al uso de tus datos escribiendo a <a href="mailto:info@hospitalcelular.net">info@hospitalcelular.net</a>.</p>
+</div></section>`;
+  writePage(p, landingPage({ title: "Aviso de Privacidad | Hospital Celular", desc: "Aviso de privacidad de Hospital Celular, taller de reparación de celulares en Monterrey: uso de datos personales y cómo ejercer tus derechos.", p, main, objs: [crumbs([["Inicio", "/"], ["Aviso de privacidad", p]])], key: "aviso" }), "legal");
+}
+
+// 6) stubs de modelo
+const modelRows = [];
+for (const m of MODELOS) {
+  const p = RUTA_MODELO[m.id];
+  if (REDIRECT_SOURCES.has(p.replace(/\/$/, ""))) continue;
+  const f = fullName(m), b = brandForModel(m);
+  const pre = `<section class="sec seo-pre"><div class="wrap"><h1>Reparación de ${esc(f)} en Monterrey</h1><p>Cambio de pantalla, batería, cámara, puerto de carga y microsoldadura para tu ${esc(f)}, con garantía por escrito. Hospital Celular, Jaumave #4269, Col. Jardín de las Mitras, Monterrey.</p><p><a href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${f}.`))}">Cotizar por WhatsApp</a> · <a href="${TEL}">(81) 8370 7373</a>${b ? ` · <a href="${b.path}">Reparación ${esc(b.nombre)}</a>` : ""}</p></div></section>`;
+  const cr = [["Inicio", "/"]]; if (b) cr.push([`Reparación ${b.nombre}`, b.path]); cr.push([`Reparación ${f}`, p]);
+  const title = modelTitle(m), desc = modelDesc(m);
+  writePage(p, stub({ title, desc, p, route: "modelos", marcas: m.marcaId ? [m.marcaId] : null, q: m.nombre, pre, objs: [crumbs(cr)] }), "modelo");
+  modelRows.push([m.marcaId, m.nombre, p, title, desc]);
+}
+fs.mkdirSync(path.join(PROJ, "reportes"), { recursive: true });
+fs.writeFileSync(path.join(PROJ, "reportes", `modelos-${MODE}.tsv`), modelRows.map(r => r.join("\t")).join("\n"));
+
+// 7) sitemap + robots
+const urlset = list => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.map(u => `  <url><loc>${DOMAIN}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join("\n")}\n</urlset>\n`;
+const paginas = written.filter(w => w.kind !== "modelo").map(w => w.p);
+const modelos = written.filter(w => w.kind === "modelo").map(w => w.p);
+fs.writeFileSync(path.join(OUT, "sitemap-paginas.xml"), urlset(paginas));
+fs.writeFileSync(path.join(OUT, "sitemap-modelos.xml"), urlset(modelos));
+fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>${DOMAIN}/sitemap-paginas.xml</loc><lastmod>${TODAY}</lastmod></sitemap>\n  <sitemap><loc>${DOMAIN}/sitemap-modelos.xml</loc><lastmod>${TODAY}</lastmod></sitemap>\n</sitemapindex>\n`);
+fs.writeFileSync(path.join(OUT, "robots.txt"), MODE === "produccion"
+  ? `User-agent: *\nAllow: /\n\nSitemap: ${DOMAIN}/sitemap.xml\n`
+  : `# Maqueta de revisión: no indexar.\nUser-agent: *\nDisallow: /\n`);
+
+// 8) producción: sin noindex, etiquetas ocultas, .htaccess
+const CLARITY_ID = "zlxl7x3ng0";
+const GTM_ID = "GTM-WXGPKQRD";
+const GTM_HEAD = `<!-- Google Tag Manager -->
+<script>window.dataLayer=window.dataLayer||[];(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');</script>
+<!-- End Google Tag Manager -->`;
+const GTM_BODY = `<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->`;
+const CLARITY_SNIPPET = `<!-- Microsoft Clarity (directo; quitar al instalar GTM para no duplicar) -->
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "${CLARITY_ID}");</script>`;
+if (MODE === "produccion") {
+  const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+  for (const f of walk(OUT).filter(f => f.endsWith(".html"))) {
+    let t = fs.readFileSync(f, "utf8");
+    const o = t;
+    t = t.replace(/[ \t]*<meta name="robots" content="[^"]*"\s*\/?>\s*\n?/i, "");
+    t = t.replace(/[ \t]*<link rel="stylesheet" href="(?:\/)?css\/hc-labels\.css(?:\?v=[^"]*)?"\s*\/?>\s*\n?/i, "<style>.hc-label{display:none!important}</style>\n");
+    // Google Tag Manager (solo producción): quitar bloques comentados viejos e insertar el snippet estándar.
+    t = t.replace(/<!-- ===== Google Tag Manager \(PENDIENTE[\s\S]*?===== Fin Microsoft Clarity ===== -->\s*\n?/, "");
+    t = t.replace(/<!-- ===== Google Tag Manager \(noscript\)[\s\S]*?===== Fin GTM noscript ===== -->\s*\n?/, "");
+    if (!t.includes(GTM_ID)) {
+      t = t.replace(/<head>/i, "<head>\n" + GTM_HEAD);
+      t = t.replace(/<body([^>]*)>/i, (m) => m + "\n" + GTM_BODY);
+    }
+    // Microsoft Clarity directo (solo producción). Quitar cuando se instale GTM y Clarity se cargue desde GTM.
+    // Clarity directo retirado el 1-dic-2026: ahora se carga desde GTM-WXGPKQRD (etiqueta Clarity activa). No volver a inyectarlo aquí.
+    if (t !== o) fs.writeFileSync(f, t);
+  }
+  const rx = s => s.replace(/^\//, "").replace(/[.]/g, "\\.");
+  const rules = REDIRECTS.filter(([s]) => s !== "/index.html").map(([s, d]) => `  RewriteRule ^${rx(s)}/?$ ${d} [R=301,L]`).join("\n");
+  fs.writeFileSync(path.join(OUT, ".htaccess"), `DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # www -> sin www (siempre https)
+  RewriteCond %{HTTP_HOST} ^www\\.hospitalcelular\\.net$ [NC]
+  RewriteRule ^(.*)$ https://hospitalcelular.net/$1 [R=301,L]
+
+  # http -> https: Google ya ve esta redirección (la hace Hostinger/hPanel).
+  # Si se desactiva "Forzar HTTPS" en hPanel, descomentar estas 2 líneas:
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^(.*)$ https://hospitalcelular.net/$1 [R=301,L]
+
+  # /index.html -> /
+  RewriteCond %{THE_REQUEST} \\s/+index\\.html[\\s?] [NC]
+  RewriteRule ^index\\.html$ / [R=301,L]
+
+  # URLs duplicadas o con error de escritura -> URL histórica (Search Console)
+${rules}
+
+  # Si /iphone-13 existe como carpeta, enviar /iphone-13 a /iphone-13/
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.+)$ /$1/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\\.(html|htm)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\\.(css|js|webp|png|jpg|jpeg|svg|woff2)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>
+`);
+}
+if (MODE !== "produccion") {
+  // Vercel (vista previa): noindex en cabecera, mismas 301 que el .htaccess, barra final.
+  fs.writeFileSync(path.join(OUT, "vercel.json"), JSON.stringify({
+    trailingSlash: true,
+    headers: [{ source: "/(.*)", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }],
+    // Con trailingSlash, Vercel primero agrega la barra: se declaran ambas formas (con y sin "/").
+    redirects: REDIRECTS.filter(([s]) => s !== "/index.html").flatMap(([s, d]) => { const x = s.replace(/\/$/, ""); return [{ source: x, destination: d, permanent: true }, { source: x + "/", destination: d, permanent: true }]; }),
+  }, null, 2) + "\n");
+}
+console.log(`[${MODE}] ${written.length} páginas (${paginas.length} principales, ${modelos.length} modelos) -> ${OUT}`);

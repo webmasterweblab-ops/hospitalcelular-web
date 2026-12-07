@@ -1,0 +1,1639 @@
+(() => {
+  const D = window.HC;
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const app = $("#app");
+  const WA = "https://wa.me/528111138300";
+  const wa = t => `${WA}?text=${encodeURIComponent(t)}`;
+  const TEL = "tel:+528183707373";
+  const MAIL = "info@hospitalcelular.net";
+  /* v67: horario de atención (cliente, 3 dic 2026). */
+  const HORARIO = ["Lunes a viernes: 10:00 a.m. – 8:00 p.m.", "Sábados: 10:00 a.m. – 3:00 p.m.", "Domingo: cerrado"];
+  /* v67: frase destacada pedida por el cliente. */
+  const ANIOS = `<p class="hc-25"><b>Más de 25 años nos respaldan.</b></p>`;
+  /* v67: slides activos del hero. Para reactivar uno, quita "oculto: true" en js/data.js. */
+  const HEROS = (D.hero || []).filter(s => !s.oculto);
+  const heroOn = id => HEROS.some(s => s.id === id);
+  /* v67: marcas del selector del formulario, en el orden pedido por el cliente. */
+  const COT_MARCAS = ["iPhone", "iPad", "Apple Watch", "Samsung", "Samsung Tab", "Motorola", "Google Pixel", "Honor", "Huawei", "Xiaomi", "Poco", "Redmi", "Oppo", "OnePlus", "Realme", "ZTE", "TCL", "Vivo", "Lenovo", "Infinix", "Tecno", "Cubot", "Otra marca"];
+  const WA_ICO_S = `<svg class="cot-wa-ico" viewBox="0 0 32 32" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3z"/></svg>`;
+  const ARROW = `<svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
+  const hcl = (id, name) => `<!-- ${id}: ${name} --><span class="hc-label" aria-hidden="true">${id}</span>`;
+  const letters = w => [...w.toUpperCase()].map((c, i) => `<span style="--d:${i * 45}ms">${c}</span>`).join("");
+
+  function toast(msg) {
+    const t = $("#toast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove("show"), 3200);
+  }
+
+  const faqList = (items, openFirst = true) => items.map(([q, a], i) =>
+    `<details class="q" ${openFirst && i === 0 ? "open" : ""}><summary>${q}<i aria-hidden="true"></i></summary><div class="a">${a}</div></details>`
+  ).join("");
+
+  const phd = (ghost, kick, title, lead, id, name) =>
+    `<section class="phd hc-sec" id="${id}">${hcl(id, name)}<div class="wrap"><span class="big ghost" aria-hidden="true">${ghost}</span><span class="kick" style="color:#fff">${kick}</span><h1 class="big">${title}</h1>${lead ? `<p>${lead}</p>` : ""}</div></section>`;
+
+  const V = {};
+
+  /* v67: slide «Tu celular, en buenas manos» (Pantallas / Baterías / Reparaciones).
+     Oculto de momento a pedido del cliente (en móvil «brincaba»). No se borra:
+     para reactivarlo, quita "oculto: true" del slide "buenas-manos" en js/data.js. */
+  const heroSlide2 = () => `
+      <div class="hero-slide hero-s2" data-id="buenas-manos">
+        <div class="hero-s2-bg" aria-hidden="true"></div>
+        <div class="hero-s2-shade" aria-hidden="true"></div>
+        <div class="hero-s2-in wrap">
+          <div class="hero-s2-copy">
+            <h1>Tu celular,<br><span class="s2-red">en buenas manos.</span></h1>
+            <p class="lead">Reparación y cuidado para seguir conectado.</p>
+            <a class="btn btn-s2" href="${wa("Hola, quiero solicitar una cotización.")}" target="_blank" rel="noopener">Solicitar cotización</a>
+          </div>
+        </div>
+        <div class="hero-s2-bar-wrap">
+          <div class="hero-s2-bar" aria-label="Servicios destacados">
+            <div class="s2-item">
+              <svg viewBox="0 0 40 40" width="44" height="44" aria-hidden="true"><rect x="10" y="3.5" width="20" height="33" rx="4.2" fill="none" stroke="#111" stroke-width="2.3"/><path d="M16.2 13.8l7.6 13.2" fill="none" stroke="#d60000" stroke-width="2.4" stroke-linecap="round"/><path d="M21 12.2l7.6 13.2" fill="none" stroke="#d60000" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <span>Pantallas</span>
+            </div>
+            <div class="s2-item">
+              <svg viewBox="0 0 40 40" width="44" height="44" aria-hidden="true"><rect x="15.5" y="2.8" width="9" height="4.2" rx="1.2" fill="#111"/><rect x="9.5" y="6.2" width="21" height="30.5" rx="4.4" fill="none" stroke="#111" stroke-width="2.3"/><path d="M21.8 12.6l-6.4 9.4h5.6L18 28.8l8-10.4h-5.4L23.4 12.6z" fill="#d60000"/></svg>
+              <span>Baterías</span>
+            </div>
+            <div class="s2-item">
+              <svg viewBox="0 0 40 40" width="44" height="44" aria-hidden="true">
+                <g fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8.4 10.2l2.4-2.4 2.8 1.1-1.3 3.1-2.4 2.4-2.6-2.6 1.1-1.6z"/>
+                  <path d="M12.2 11.8l9.2 9.2"/>
+                </g>
+                <path d="M20.6 20.2l11.2 11.2c.9.9 2.5.9 3.4 0s.9-2.5 0-3.4L24 16.8" fill="#d60000" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+                <g fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22.6 8.2c2.8-2.6 7.2-2.4 9.6.4 2.2 2.6 2 6.6-.4 9.1l-3.2-3.2 1.8-1.8-2.6-2.6-1.8 1.8-3.4 3.4"/>
+                  <path d="M22.4 16.6L10.6 28.4c-1.2 1.2-1.2 3.2 0 4.4s3.2 1.2 4.4 0l8.2-8.2"/>
+                </g>
+              </svg>
+              <span>Reparaciones</span>
+            </div>
+          </div>
+        </div>
+      </div>`;
+
+  V.home = () => {
+    const S0 = HEROS[0];
+    const dots = HEROS.map((s, i) => `<button type="button" class="hero-dot${i===0?" is-on":""}" data-i="${i}" aria-label="Ir a ${s.nombre}" aria-current="${i===0?"true":"false"}"></button>`).join("");
+    return `
+    <section class="hero hero-v4 hc-sec${HEROS.length < 2 ? " hero-single" : ""}" id="hc02" data-slide="${S0.id}">
+      ${hcl("hc02", "Portada principal")}
+
+      <div class="hero-slide hero-s1 is-on" data-id="principal">
+        <div class="hero-v4-bg" aria-hidden="true"></div>
+        <div class="hero-v4-in wrap">
+          <div class="hero-copy">
+            <span class="hero-chip">Abierto hoy · Reparación de celulares</span>
+            <h1>Tu celular,<br>en manos<br><span class="hl">expertas.<img class="brush" src="assets/hc/hero-v4-brush.png" alt="" aria-hidden="true"></span></h1>
+            <p class="lead">Expertos en microsoldadura y reparación a nivel componente, con garantía por escrito en cada reparación.</p>
+            <div class="hero-cta">
+              <a class="btn btn-main btn-cotiza" href="${wa("Hola, quiero cotizar una reparación.")}" target="_blank" rel="noopener"><svg class="ico-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.6 5.6L4 17l3 3 5.1-5.1a4 4 0 0 0 5.6-5.6L16 11l-3-3 1.7-1.7z"/><path d="M16 8l3-3"/></svg> Cotiza tu reparación</a>
+              <a class="link hero-link" href="#/" data-scroll="hc09">Ver servicios ${ARROW}</a>
+            </div>
+            <ul class="hero-checks">
+              <li>Diagnóstico</li>
+              <li>Garantía 30 días</li>
+              <li>Reparación a nivel componente</li>
+              <li>Pago al entregar</li>
+            </ul>
+            ${ANIOS}
+          </div>
+          <div class="hero-visual" aria-hidden="true"></div>
+          <aside class="hero-order" aria-label="Orden de servicio de ejemplo">
+            <span class="hero-order-k">Orden de servicio</span>
+            <ul class="hero-order-rows">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span>Equipo: <b id="hEquipo">${S0.equipo}</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a4.5 4.5 0 0 0 6.4-6.4L16 11l-3-3 1.7-1.7z"/></svg><span>Servicio: <b id="hServ">${S0.servicio}</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Tiempo estimado: <b id="hTime">${S0.tiempo}</b></span></li>
+            </ul>
+            <p class="hero-order-steps">
+              <span class="st is-done"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#d60000"/><path d="M6 10.2l2.4 2.4L14.2 7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Recibido</span>
+              <i></i>
+              <span class="st is-done"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#d60000"/><path d="M6 10.2l2.4 2.4L14.2 7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Reparando</span>
+              <i></i>
+              <span class="st "><span class="step-open" aria-hidden="true"></span> Listo</span>
+            </p>
+          </aside>
+        </div>
+      </div>
+
+      ${heroOn("buenas-manos") ? heroSlide2() : ""}
+
+      <div class="hero-side" aria-hidden="true"><span id="hNum">01</span><span id="hName">${S0.palabra}</span>
+        <div class="hero-side-dots" id="hSideDots">${dots}</div>
+      </div>
+      <div class="hero-dots" id="hDots">${dots}</div>
+    </section>
+
+    <div class="band band-marcas hc-sec" id="hc03">${hcl("hc03", "Marcas que reparamos")}
+      <p class="band-title">Reparamos todas las marcas</p>
+      <div class="band-track">
+        <div class="band-move">
+          <div class="band-row">${(window.HC.marcas||[]).map(m=>m.logo===false?`<span class="band-logo band-txt">${m.nombre}</span>`:`<img class="band-logo" src="assets/hc/marcas/v69-${m.id}.webp" alt="${m.nombre}" height="44">`).join("")}</div>
+          <div class="band-row" aria-hidden="true">${(window.HC.marcas||[]).map(m=>m.logo===false?`<span class="band-logo band-txt">${m.nombre}</span>`:`<img class="band-logo" src="assets/hc/marcas/v69-${m.id}.webp" alt="" height="44">`).join("")}</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="cats-dest hc-sec" id="hc16">
+      ${hcl("hc16", "Categorías destacadas")}
+      <div class="wrap">
+        <h2 class="cats-dest-title">Categorías destacadas</h2>
+        <div class="cats-dest-row">
+          ${[
+            ["iphone", "iPhone", "/iphone-reparacion-en-monterrey/"],
+            ["samsung", "Samsung Galaxy", "/reparacion-de-celular-samsung-monterrey/"],
+            ["motorola", "Motorola", "/reparacion-de-celular-motorola-en-monterrey/"],
+            ["pixel", "Google Pixel", "/reparacion-de-celular-google-pixel-en-monterrey/"],
+            ["huawei", "Huawei", "/reparacion-de-celular-huawei-monterrey/"],
+            ["xiaomi", "Xiaomi / Redmi", "/reparacion-de-celular-xiaomi-en-monterrey/"],
+          ].map(([id, label, href]) => `
+          <a class="cats-dest-card" href="${href}">
+            <span class="cats-dest-name">${label}</span>
+            <img src="assets/hc/categorias/${id}.webp" alt="${label}">
+          </a>`).join("")}
+        </div>
+      </div>
+    </section>
+
+    <section class="sec hc-sec" id="hc04">
+      ${hcl("hc04", "Testimonios")}
+      <div class="wrap">
+        <div class="sec-hd rv"><div><span class="kick" style="color:var(--blue)">Clientes felices</span><h2 class="h2">Lo que dicen de nosotros.</h2></div></div>
+        <div class="quotes rv">
+          <blockquote class="box">
+            <p class="quote-who"><b>María R.</b> <span aria-label="5 de 5 estrellas">★★★★★</span></p>
+            <p>“Mi iPhone tenía la pantalla destrozada. En dos horas me lo entregaron como nuevo. El precio fue exactamente el que me dijeron, sin un peso más.”</p>
+          </blockquote>
+          <blockquote class="box">
+            <p class="quote-who"><b>Jorge L.</b> <span aria-label="5 de 5 estrellas">★★★★★</span></p>
+            <p>“Se me cayó al agua y ya lo daba por muerto. Lo llevé a Hospital Celular y al día siguiente estaba funcionando perfecto. Hasta recuperaron mis fotos.”</p>
+          </blockquote>
+          <blockquote class="box">
+            <p class="quote-who"><b>Ana C.</b> <span aria-label="5 de 5 estrellas">★★★★★</span></p>
+            <p>“La batería de mi Samsung duraba menos de 3 horas. La cambiaron en 40 minutos y ahora me aguanta todo el día. Precios honestos.”</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec posters-sec hc-sec" id="hc06" style="padding-top:0">
+      ${hcl("hc06", "Fallas comunes")}
+      <div class="wrap">
+        <div class="sec-hd rv"><div><span class="kick" style="color:var(--blue)">Fallas comunes</span><h2 class="h2 split">¿Qué le pasó a tu celular?</h2></div>
+          <p class="lead" style="max-width:36ch">Cuéntanos la falla y te orientamos. El diagnóstico se confirma al revisar el equipo.</p></div>
+      </div>
+      <div class="posters" id="posters">${D.fallas.map((s, i) => `
+        <a class="poster" href="${wa(s.wa)}" target="_blank" rel="noopener" style="--bg:${s.bg};--wordc:${s.word};--acc:${s.acc}">
+          <img class="p-photo" src="${s.img}" alt="" loading="lazy">
+          <span class="p-word big" style="--len:${s.palabra.length}">${s.palabra}</span>
+          <span class="p-num">0${i + 1}</span>
+          <span class="p-ft"><b>${s.nombre}</b><span>${s.texto} ${ARROW}</span></span>
+        </a>`).join("")}</div>
+    </section>
+
+    <section class="sec dark hc-sec" id="hc07">
+      ${hcl("hc07", "Cómo funciona")}
+      <div class="wrap">
+        <div class="sec-hd steps-hd rv"><div><span class="kick" style="color:#fff">Cómo funciona</span><h2 class="h2 steps-title-desk">Tu reparación<br>en 3 pasos</h2><h2 class="h2 steps-title-mob">Tu reparación<br>en 4 pasos</h2>
+          <p class="lead">Expertos en microsoldadura y reparación a nivel componente, con garantía por escrito en cada reparación.</p></div>
+          <img class="steps-photo" src="assets/hc/hero-microscopio.webp" alt="" loading="lazy"></div>
+        <div class="plays">
+          ${[["Diagnóstico", "Revisamos tu equipo y te explicamos el servicio antes de comenzar."], ["Reparación", "Pantalla, batería, cámara o puerto de carga, a cargo de técnicos con experiencia."], ["Entrega", "Te avisamos cuando tu equipo esté listo. Lo revisas con nosotros y pagas al entregar."]].map(([t, p], i) => `
+          <div class="play rv rv-d${i}"><span class="num">0${i + 1}</span><h3 class="h3">${t}</h3><p>${p}</p></div>`).join("")}
+          <div class="play play-garantia rv" id="paso-garantia"><span class="num">04</span><h3 class="h3">Garantía de 30 días por escrito</h3><p>Cada reparación sale con garantía por escrito. Si algo falla dentro del periodo, lo revisamos.</p></div>
+        </div>
+        <div style="margin-top:32px" class="rv"><a class="btn btn-main" href="${wa("Hola, quiero cotizar una reparación.")}" target="_blank" rel="noopener">Cotiza tu reparación</a></div>
+      </div>
+    </section>
+
+    <section class="sec hc-sec" id="hc08">
+      ${hcl("hc08", "Confianza en cada reparación")}
+      <div class="wrap">
+        <div class="sec-hd rv"><div><span class="kick" style="color:var(--blue)">Por qué Hospital Celular</span><h2 class="h2">Confianza que se gana en cada reparación.</h2>
+          <p class="lead">Cada equipo que sale de nuestro taller lleva nuestra firma. Por eso damos garantía real y precios honestos.</p></div></div>
+        <div class="score rv">
+          <div><b>30 días</b><h4>Garantía por escrito</h4><p>Si algo falla dentro del periodo, lo revisamos y lo resolvemos sin discusión.</p></div>
+          <div><b>1 a 1</b><h4>Reparación a nivel componente</h4><p>Precio definido tras revisar el equipo. Si durante la reparación aparece una falla adicional, te avisamos antes de continuar.</p></div>
+          <div><b>+25 años</b><h4>De experiencia</h4><p>Más de 25 años de experiencia reparando equipos en el mismo lugar.</p></div>
+          <div><b>+50,000</b><h4>Reparaciones realizadas</h4><p>Más de 50,000 equipos reparados y entregados con garantía por escrito.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec hc-sec svc-tipos" id="hc09">
+      ${hcl("hc09", "Tipos de servicio")}
+      <span class="svc-tipos-brand" aria-hidden="true">Hospital Celular</span>
+      <span class="svc-tipos-url" aria-hidden="true">hospitalcelular.net</span>
+      <div class="wrap">
+        <div class="svc-tipos-hd rv">
+          <span class="kick">Tipos de servicio</span>
+          <h2 class="h2">Elige cómo te ayudamos</h2>
+          <p class="lead">Te explicamos el servicio y el tiempo al revisar tu equipo. El precio se confirma en el taller.</p>
+        </div>
+        <div class="svc-tipos-grid">
+          <div class="svc-tipos-cards">
+            ${D.paquetes.map((p, i) => `
+            <article class="svc-glass ${p.top ? "is-hot" : ""} rv rv-d${i}">
+              ${p.flag ? `<span class="svc-glass-flag">${p.flag}</span>` : ""}
+              <h3 class="svc-glass-name">${p.nombre}</h3>
+              <ul>${p.puntos.map(x => `<li>${x}</li>`).join("")}</ul>
+              <a class="btn btn-main svc-glass-btn" href="${wa("Hola, quiero cotizar: " + p.nombre + ".")}" target="_blank" rel="noopener">Cotiza este servicio</a>
+            </article>`).join("")}
+          </div>
+          <div class="svc-tipos-art" aria-hidden="true">
+            <img src="assets/hc/svc-phone.webp" width="982" height="1260" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec hc-sec" id="hc10" style="padding-top:0">
+      ${hcl("hc10", "Cotiza por WhatsApp")}
+      <div class="wrap">
+        <div class="alert-band rv">
+          <div>
+            <span class="kick" style="color:var(--blue)">Cotización</span>
+            <h2 class="h2">Cuéntanos qué le pasó<br>a tu celular</h2>
+            <p class="lead">Escríbenos por WhatsApp. Te orientamos y te decimos cómo agendar tu diagnóstico.</p>
+          </div>
+          <form id="cotizaForm" class="form-inline">
+            <label class="full"><small>¿Qué le pasa al equipo?</small><textarea class="inp" name="detalle" rows="3" placeholder="Ejemplo: se me rompió la pantalla de un Samsung"></textarea></label>
+            <button class="btn btn-ink" type="submit">Cotiza por WhatsApp ${ARROW}</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec hc-sec faq-scene" id="hc11">
+      ${hcl("hc11", "Preguntas frecuentes")}
+      <div class="wrap">
+        <div class="faq">
+          <div class="faq-copy rv"><span class="kick">Preguntas frecuentes</span><h2 class="h2">Resolvemos tus dudas antes de que las preguntes.</h2></div>
+          <img class="faq-robot" src="assets/hc/faq-robot-v56.webp" width="382" height="441" alt="">
+          <div class="faq-qs">
+            <div class="qs rv">${faqList(D.faqHome.map(i => D.faq[i]))}</div>
+            <p class="faq-more rv"><a href="/preguntas-frecuentes/">Ver todas las preguntas frecuentes</a></p>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  };
+
+  V.servicios = () => phd("Servicios", "Servicios", "Reparación de<br>celulares y pantallas", "Pantalla, batería, cámara, puerto de carga y microsoldadura. Te explicamos el servicio antes de comenzar.", "hc14", "Portada servicios") + `
+    <section class="sec hc-sec" id="hc15" style="padding-top:0">
+      ${hcl("hc15", "Listado de servicios")}
+      <div class="wrap">
+        <div class="svc-grid">
+          ${D.servicios.map((s, i) => `
+          <article class="box svc-card rv rv-d${i % 3}">
+            <img src="${s.img}" alt="" loading="lazy">
+            <h2 class="h3">${s.nombre}</h2>
+            <p>${s.texto}</p>
+            <a class="btn btn-ink" href="${wa(s.wa)}" target="_blank" rel="noopener">Cotiza este servicio</a>
+          </article>`).join("")}
+        </div>
+      </div>
+    </section>`;
+
+  V.nosotros = () => phd("Taller", "Nosotros", "Hospital<br>Celular", "Reparación profesional de celulares y pantallas en Monterrey.", "hc23", "Portada nosotros") + `
+    <section class="sec hc-sec" id="hc24" style="padding-top:0">
+      ${hcl("hc24", "Quiénes somos")}
+      <div class="wrap about">
+        <div class="rv">
+          <span class="kick" style="color:var(--blue)">El taller</span>
+          <h2 class="h2">Expertos en pantallas, baterías y microsoldadura.</h2>
+          <p class="lead">En Hospital Celular atendemos reparación de celulares y pantallas: diagnóstico, reparación a nivel componente y garantía por escrito en cada servicio.</p>
+          <p>Estamos en Jaumave #4269 entre Jardín de Babilonia y Jardín de Versalles, Col. Jardín de las Mitras, Monterrey, N.L. Puedes llamarnos, escribirnos por WhatsApp o visitarnos en el taller.</p>
+          <div class="hero-cta" style="margin-top:24px">
+            <a class="btn btn-main" href="${wa("Hola, quiero cotizar una reparación.")}" target="_blank" rel="noopener">Cotiza tu reparación</a>
+            <a class="link" href="/contacto/">Ver contacto ${ARROW}</a>
+          </div>
+        </div>
+        <img class="rv about-taller" src="assets/hc/nosotros-taller-v62.webp" width="1437" height="1095" alt="Técnico de Hospital Celular reparando la placa de un celular con lupa y desarmador de precisión" loading="lazy">
+      </div>
+    </section>`;
+
+  V.ayuda = () => phd("Ayuda", "Ayuda", "Preguntas<br>frecuentes", "Resolvemos tus dudas antes de que las preguntes.", "hc25", "Portada ayuda") + `
+    <section class="sec hc-sec faq-scene" id="hc26">
+      ${hcl("hc26", "Preguntas frecuentes")}
+      <div class="wrap">
+        <div class="faq">
+          <div class="faq-copy rv"><span class="kick">Preguntas frecuentes</span><h2 class="h2">Lo que más nos preguntan.</h2></div>
+          <img class="faq-robot" src="assets/hc/faq-robot-v56.webp" width="382" height="441" alt="">
+          <div class="faq-qs">
+            <div class="qs rv">${faqList(D.faq)}</div>
+            <p class="faq-more rv">¿No encuentras tu respuesta? Escríbenos a <a href="mailto:info@hospitalcelular.net">info@hospitalcelular.net</a> o por <a href="${wa("Hola, tengo una pregunta sobre una reparación.")}" target="_blank" rel="noopener">WhatsApp</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>`;
+
+  V.contacto = () => phd("Hola", "Contacto", "Contáctanos", "Llámanos, escríbenos o visítanos en Monterrey.", "hc27", "Portada contacto") + `
+    <section class="sec hc-sec" id="hc28" style="padding-top:0">
+      ${hcl("hc28", "Datos y formulario")}
+      <div class="wrap contact-grid">
+        <div class="box rv">
+          <h2 class="h3">Información de contacto</h2>
+          ${ANIOS}
+          <ul class="clist">
+            <li><small>Llamadas</small><a href="${TEL}"><b>(81) 8370 7373</b></a></li>
+            <li><small>WhatsApp</small><a href="${WA}" target="_blank" rel="noopener"><b>(81) 1113 8300</b></a></li>
+            <li><small>Correo</small><a href="mailto:info@hospitalcelular.net"><b>info@hospitalcelular.net</b></a></li>
+            <li class="clist-horario"><small>Horario de atención</small><b>${HORARIO.join("<br>")}</b></li>
+            <li><small>Dirección</small><a href="https://www.google.com/maps/search/?api=1&query=Jaumave%204269%2C%20Col.%20Jard%C3%ADn%20de%20las%20Mitras%2C%20Monterrey%2C%20N.L." target="_blank" rel="noopener"><b>Jaumave #4269 entre Jardín de Babilonia y Jardín de Versalles, Col. Jardín de las Mitras, Monterrey, N.L.</b></a></li>
+          </ul>
+          <div class="contact-actions">
+            <a class="btn btn-line" href="${TEL}">Llamar</a>
+            <a class="btn btn-main" href="${wa("Hola, quiero cotizar una reparación.")}" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
+          </div>
+          <div class="pills" style="margin-top:16px">
+            <a href="https://www.facebook.com/hospitalcelular.net" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/hospitalcelular/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <form class="box rv cot-form" id="cForm" novalidate>
+          <span class="cot-k" id="cotizacion">Hospital Celular</span>
+          <h2 class="h3 cot-title">Solicita tu cotización</h2>
+          <p class="cot-intro">Complete el siguiente formulario con los datos de su equipo y la falla que presenta. Uno de nuestros asesores se pondrá en contacto con usted para brindarle información sobre el costo de reparación.</p>
+          <fieldset class="cot-group">
+            <legend>1. Datos del cliente</legend>
+            <label><b>Nombre completo</b><input class="inp" name="nombre" required autocomplete="name" placeholder="Nombre del cliente"></label>
+            <label><b>Número de contacto</b><input class="inp" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="Teléfono de contacto"></label>
+            <label><b>Número de WhatsApp</b><input class="inp" name="whatsapp" type="tel" inputmode="numeric" required maxlength="14" placeholder="Número de WhatsApp a 10 dígitos" aria-describedby="cot-wa-err"></label>
+            <p class="cot-err" id="cot-wa-err" hidden>Escriba un número de WhatsApp de 10 dígitos.</p>
+            <label><b>Correo electrónico</b><input class="inp" name="correo" type="email" autocomplete="email" placeholder="correo@ejemplo.com"></label>
+          </fieldset>
+          <fieldset class="cot-group">
+            <legend>2. Información del dispositivo</legend>
+            <label><b>Marca del dispositivo</b><select class="inp" name="marca" required>
+              <option value="">Seleccione la marca</option>
+              ${COT_MARCAS.map(m => `<option>${m}</option>`).join("")}
+            </select></label>
+            <label><b>Modelo del dispositivo</b><input class="inp" name="modelo" required placeholder="Ej. iPhone 17 Pro Max"></label>
+          </fieldset>
+          <fieldset class="cot-group">
+            <legend>3. Descripción de la falla que presenta</legend>
+            <label><b>Describa detalladamente la falla del dispositivo</b><textarea class="inp" name="mensaje" rows="4" required placeholder="Ej. El dispositivo presenta pantalla estrellada, no responde al touch, se apaga repentinamente, no carga, etc."></textarea></label>
+          </fieldset>
+          <p class="cot-err" id="cot-err" hidden>Revise los campos obligatorios: nombre, WhatsApp a 10 dígitos, marca, modelo y falla.</p>
+          <div class="cot-actions">
+            <button class="btn btn-main" type="submit">${WA_ICO_S} Enviar por WhatsApp</button>
+            <button class="btn btn-line cot-mail" type="button" id="cotMail">Enviar por correo</button>
+          </div>
+          <p class="cot-note">Al enviar se abre WhatsApp (o tu correo) con tus datos listos. No enviamos el mensaje por ti.</p>
+          <p class="cot-foot">Hospital Celular · Centro de servicio especializado</p>
+        </form>
+      </div>
+    </section>
+    <section class="sec hc-sec" id="hc29" style="padding-top:0">
+      ${hcl("hc29", "Cómo llegar")}
+      <div class="wrap rv">
+        <span class="kick" style="color:var(--blue)">Cómo llegar</span>
+        <h2 class="h2">Visítanos en Jardín de las Mitras.</h2>
+        <p class="lead">Jaumave #4269 entre Jardín de Babilonia y Jardín de Versalles, Col. Jardín de las Mitras, Monterrey, N.L.</p>
+        <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&query=Jaumave%204269%2C%20Col.%20Jard%C3%ADn%20de%20las%20Mitras%2C%20Monterrey%2C%20N.L." target="_blank" rel="noopener">Abrir en Google Maps</a>
+      </div>
+    </section>`;
+
+  V.contacto.after = () => {
+    const f = $("#cForm");
+    if (!f) return;
+    const waNum = () => f.whatsapp.value.replace(/\D/g, "").replace(/^(52|521)(?=\d{10}$)/, "");
+    const check = () => {
+      const okWa = waNum().length === 10;
+      $("#cot-wa-err").hidden = okWa || !f.whatsapp.value.trim();
+      f.whatsapp.classList.toggle("is-bad", !okWa && !!f.whatsapp.value.trim());
+      const req = ["nombre", "marca", "modelo", "mensaje"].every(n => f[n].value.trim());
+      const okMail = !f.correo.value.trim() || f.correo.checkValidity();
+      f.correo.classList.toggle("is-bad", !okMail);
+      const ok = okWa && req && okMail;
+      $("#cot-err").hidden = ok;
+      if (!okWa) $("#cot-wa-err").hidden = false;
+      return ok;
+    };
+    const msg = () => {
+      const L = [
+        "Hola, quiero solicitar una cotización.",
+        `Nombre: ${f.nombre.value.trim()}`,
+        f.tel.value.trim() ? `Teléfono de contacto: ${f.tel.value.trim()}` : "",
+        `WhatsApp: ${waNum()}`,
+        f.correo.value.trim() ? `Correo: ${f.correo.value.trim()}` : "",
+        `Marca: ${f.marca.value}`,
+        `Modelo: ${f.modelo.value.trim()}`,
+        `Falla: ${f.mensaje.value.trim()}`
+      ];
+      return L.filter(Boolean).join("\n");
+    };
+    /* v71: el aviso de WhatsApp se actualiza al escribir (no al salir del campo) para que el botón no se mueva entre mousedown y click. */
+    f.whatsapp.addEventListener("input", () => {
+      const okWa = waNum().length === 10;
+      $("#cot-wa-err").hidden = okWa || !f.whatsapp.value.trim();
+      f.whatsapp.classList.toggle("is-bad", !okWa && !!f.whatsapp.value.trim());
+    });
+    f.addEventListener("submit", e => {
+      e.preventDefault();
+      if (!check()) { (f.querySelector(".is-bad") || f.querySelector(":invalid"))?.focus(); return; }
+      window.open(wa(msg()), "_blank", "noopener");
+    });
+    $("#cotMail")?.addEventListener("click", () => {
+      if (!check()) { (f.querySelector(".is-bad") || f.querySelector(":invalid"))?.focus(); return; }
+      location.href = `mailto:${MAIL}?subject=${encodeURIComponent("Solicitud de cotización · " + f.marca.value + " " + f.modelo.value.trim())}&body=${encodeURIComponent(msg())}`;
+    });
+  };
+  /* v67: #/cotizar abre contacto y baja al formulario «Solicita tu cotización». */
+  V.cotizar = () => V.contacto();
+  V.cotizar.after = () => {
+    V.contacto.after();
+    setTimeout(() => $("#cForm")?.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" }), 60);
+  };
+
+
+  const MDATA = () => window.HC_MODELOS || { marcas: [], modelos: [], familias: {}, omitidos: [], pagina: 12 };
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const WA_ICO = `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.4z"/></svg>`;
+  const FUNNEL = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.5 8v5l-3 1.5v-6.5L4 5z"/></svg>`;
+  const SEARCH_ICO = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>`;
+  const BRAND_ALIAS = {
+    apple: "apple", iphone: "apple", ipad: "apple", "apple-watch": "apple",
+    samsung: "samsung", galaxy: "samsung",
+    xiaomi: "xiaomi", redmi: "xiaomi",
+    motorola: "motorola", moto: "motorola",
+    huawei: "huawei",
+    pixel: "pixel", "google-pixel": "pixel", google: "pixel",
+    zte: "zte", lg: "lg", lge: "lg", alcatel: "alcatel", honor: "honor"
+  };
+  const aliasBrand = s => BRAND_ALIAS[String(s || "").trim().toLowerCase()] || String(s || "").trim().toLowerCase();
+  const foldTxt = s => String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const waModelo = m => {
+    const n = m.nombre || m.modelo;
+    const marca = m.marca || "";
+    if (marca && new RegExp("^" + marca.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i").test(n)) return n;
+    if (/^(iPhone|iPad|Apple Watch)\b/.test(n)) return n;
+    return marca ? `${marca} ${n}` : n;
+  };
+
+  const SEARCH_ALIASES = {
+    samsung: ["samsung","samsumg","samsug","samsnug","sansung","samsun","galaxy","galaxi"],
+    apple: ["apple","aple","aplle","iphone","ipone","ifone","ifhone"],
+    xiaomi: ["xiaomi","xaomi","shaomi"],
+    redmi: ["redmi","redi"],
+    poco: ["poco","poko"],
+    huawei: ["huawei","huawai","hauwei"],
+    motorola: ["motorola","moto","motorla"],
+    oppo: ["oppo"],
+    oneplus: ["oneplus","one plus"],
+    realme: ["realme"],
+    pixel: ["pixel","pixle","google"],
+    lenovo: ["lenovo","lenova"],
+    zte: ["zte"],
+    lg: ["lg"],
+    alcatel: ["alcatel","alcatell"],
+    honor: ["honor","onor","hounor"]
+  };
+
+  function lev(a, b) {
+    if (a === b) return 0;
+    const al = a.length, bl = b.length;
+    if (!al) return bl;
+    if (!bl) return al;
+    const v0 = new Array(bl + 1);
+    const v1 = new Array(bl + 1);
+    for (let i = 0; i <= bl; i++) v0[i] = i;
+    for (let i = 0; i < al; i++) {
+      v1[0] = i + 1;
+      for (let j = 0; j < bl; j++) {
+        v1[j + 1] = Math.min(v1[j] + 1, v0[j + 1] + 1, v0[j] + (a[i] === b[j] ? 0 : 1));
+      }
+      for (let j = 0; j <= bl; j++) v0[j] = v1[j];
+    }
+    return v1[bl];
+  }
+
+  function searchTokens(q) {
+    return foldTxt(q).split(/[^a-z0-9]+/).filter(Boolean);
+  }
+
+  function tokenHits(tok, blob, words, marcaId) {
+    if (!tok) return 0;
+    const aliases = SEARCH_ALIASES[marcaId] || [];
+    if (aliases.some(a => a === tok || (tok.length >= 3 && (a.startsWith(tok) || a.includes(tok))))) return 3;
+    if (/^\d+$/.test(tok)) {
+      const series = ["s","note","z","a","m","f","x","k","c","n","g","i"];
+      if (words.some(w => w === "s" + tok || w === "s" + tok + "fe" || w === "s" + tok + "plus" || w === "s" + tok + "ultra" || w === "s" + tok + "e")) return 8;
+      if (words.some(w => w === tok || series.some(p => w === p + tok))) return 6;
+      if (words.some(w => /^20\d{2}$/.test(w) && w.includes(tok))) return 1;
+      if (words.some(w => w.includes(tok))) return 2;
+      return -1;
+    }
+    if (blob.includes(tok)) return tok.length >= 2 ? 4 : 3;
+    const pool = words.concat(aliases);
+    let best = 99;
+    for (const w of pool) {
+      if (!w) continue;
+      if (w.startsWith(tok) || (tok.length >= 3 && w.includes(tok))) return 3;
+      const allow = tok.length >= 6 && w.length >= 6 ? 2 : (tok.length >= 4 && w.length >= 4 ? 1 : 0);
+      if (!allow) continue;
+      const d = lev(tok, w);
+      if (d <= allow && d < best) best = d;
+    }
+    if (best <= 2) return 1;
+    return -1;
+  }
+
+  function modeloBlob(m) {
+    return foldTxt([m.nombre, m.modelo, m.marca, m.familia, m.categoria, m.marcaId].join(" "));
+  }
+
+  function scoreModelo(m, toks) {
+    if (!toks.length) return 0;
+    const blob = modeloBlob(m);
+    const words = blob.split(/[^a-z0-9]+/).filter(Boolean);
+    let score = 0;
+    for (const tok of toks) {
+      const s = tokenHits(tok, blob, words, m.marcaId);
+      if (s < 0) return -1;
+      score += s;
+    }
+    const name = foldTxt(m.nombre || m.modelo || "");
+    const shortName = foldTxt((m.nombre || m.modelo || "").replace(/\(.*?\)/g, ""));
+    const joined = toks.join(" ");
+    if (name.startsWith(joined) || name.startsWith(toks[toks.length - 1])) score += 3;
+    if (name.includes(joined)) score += 2;
+    if (toks.every(t => shortName.includes(t) || (SEARCH_ALIASES[m.marcaId] || []).includes(t))) score += 3;
+    return score;
+  }
+
+  function filterModelos(state) {
+    const data = MDATA();
+    const toks = searchTokens(state.search);
+    return (data.modelos || []).filter(m => {
+      if (state.marcas.length && !state.marcas.includes(m.marcaId)) return false;
+      if (state.familias.length && !state.familias.includes(m.familia)) return false;
+      if (toks.length && scoreModelo(m, toks) < 0) return false;
+      return true;
+    }).sort((a, b) => {
+      if (!toks.length) return 0;
+      return scoreModelo(b, toks) - scoreModelo(a, toks);
+    });
+  }
+
+  function suggestModelos(q, limit = 8) {
+    const toks = searchTokens(q);
+    if (!toks.length) return [];
+    const data = MDATA();
+    return (data.modelos || [])
+      .map(m => ({ m, s: scoreModelo(m, toks) }))
+      .filter(x => x.s >= 0)
+      .sort((a, b) => b.s - a.s || String(a.m.nombre).localeCompare(String(b.m.nombre), "es"))
+      .slice(0, limit)
+      .map(x => x.m);
+  }
+
+  function parseModelosState() {
+    const q = new URLSearchParams((location.hash.split("?")[1] || ""));
+    const marcas = (q.get("marca") || "").split(",").map(s => aliasBrand(s)).filter(Boolean);
+    const familias = (q.get("serie") || q.get("familia") || "").split(",").map(s => s.trim()).filter(Boolean);
+    const search = (q.get("q") || "").trim();
+    const page = Math.max(1, parseInt(q.get("p") || "1", 10) || 1);
+    return { marcas, familias, search, page };
+  }
+  function writeModelosHash(state, replace = true) {
+    const q = new URLSearchParams();
+    if (state.marcas.length) q.set("marca", state.marcas.join(","));
+    if (state.familias.length) q.set("serie", state.familias.join(","));
+    if (state.search) q.set("q", state.search);
+    if (state.page > 1) q.set("p", String(state.page));
+    const qs = q.toString();
+    const hash = "#/modelos" + (qs ? "?" + qs : "");
+    if ((location.hash || "#/") === hash) return;
+    if (replace) history.replaceState(null, "", hash);
+    else location.hash = hash;
+  }
+  function pageItems(list, page, per) {
+    const pages = Math.max(1, Math.ceil(list.length / per));
+    const p = Math.min(Math.max(1, page), pages);
+    const start = (p - 1) * per;
+    return { page: p, pages, total: list.length, items: list.slice(start, start + per) };
+  }
+  function pagerHtml(page, pages) {
+    if (pages <= 1) return "";
+    const items = [];
+    const push = (n, label, disabled, on) => {
+      items.push(`<button type="button" data-page="${n}" ${disabled ? "disabled" : ""} ${on ? "class=\"is-on\" aria-current=\"page\"" : ""} aria-label="${label}">${label}</button>`);
+    };
+    push(Math.max(1, page - 1), "‹", page === 1, false);
+    const nums = [];
+    if (pages <= 7) {
+      for (let i = 1; i <= pages; i++) nums.push(i);
+    } else {
+      nums.push(1);
+      if (page > 3) nums.push("…");
+      for (let i = Math.max(2, page - 1); i <= Math.min(pages - 1, page + 1); i++) nums.push(i);
+      if (page < pages - 2) nums.push("…");
+      nums.push(pages);
+    }
+    nums.forEach(n => {
+      if (n === "…") items.push(`<span class="mod-ellipsis" aria-hidden="true">…</span>`);
+      else push(n, String(n), false, n === page);
+    });
+    push(Math.min(pages, page + 1), "›", page === pages, false);
+    return `<nav class="mod-pager" aria-label="Paginación de modelos">${items.join("")}</nav>`;
+  }
+  function cardHtml(m) {
+    const sub = [m.familia, m.ejemplo ? "Ejemplo" : ""].filter(Boolean).join(" · ");
+    const label = waModelo(m);
+    const imgFlag = m.imagenPrueba ? `<span class="mod-card-imgflag">Imagen de prueba</span>` : "";
+    return `<article class="mod-card">
+      <div class="mod-card-media"><img src="${esc(m.imagen)}" alt="${esc(m.nombre)}" width="160" height="200" loading="lazy"></div>
+      ${imgFlag}
+      <span class="mod-card-k">${esc(m.marca)}</span>
+      <h3 class="mod-card-name">${hcRuta(m) ? `<a href="${esc(hcRuta(m))}">${esc(m.nombre)}</a>` : esc(m.nombre)}</h3>
+      <p class="mod-card-sub">${esc(sub)}</p>
+      <div class="mod-card-btn">
+        <a class="btn btn-main" href="${wa("Hola, quiero cotizar la reparación de mi " + label + ".")}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a>
+      </div>
+    </article>`;
+  }
+  /* v67: losetas de «Modelos que reparamos» en el orden pedido por el cliente (3 dic 2026).
+     marca = id en HC_MODELOS; familias = filtra series (iPhone/iPad/Apple Watch, Samsung Tab).
+     Sin marca = aún no hay modelos de esa marca: la loseta abre WhatsApp para cotizar. */
+  const TILE_FAM = {
+    iphone: ["iPhone", "Otros"],
+    ipad: ["iPad Pro", "iPad Air", "iPad", "iPad Mini"],
+    watch: f => /^Apple Watch/.test(f),
+    "samsung-tab": f => /^Tab /.test(f),
+    samsung: f => !/^Tab /.test(f)
+  };
+  const BRAND_TILES = [
+    { k: "iphone", n: "iPhone", marca: "apple", img: "assets/hc/marcas/v69t-iphone.webp", dark: true },
+    { k: "ipad", n: "iPad", marca: "apple", img: "assets/hc/marcas/v69t-ipad.webp", dark: true },
+    { k: "watch", n: "Apple Watch", marca: "apple", img: "assets/hc/marcas/v69t-apple-watch.webp", dark: true },
+    { k: "samsung", n: "Samsung", marca: "samsung", img: "assets/hc/marcas/v69t-samsung.webp", dark: true },
+    { k: "samsung-tab", n: "Samsung Tab", marca: "samsung", img: "assets/hc/marcas/v69t-samsung.webp", dark: true },
+    { k: "motorola", n: "Motorola", marca: "motorola", img: "assets/hc/marcas/v69t-motorola.webp", dark: true },
+    { k: "pixel", n: "Google Pixel", marca: "pixel", img: "assets/hc/marcas/v69t-google-pixel.webp", dark: true },
+    { k: "honor", n: "Honor", marca: "honor", img: "assets/hc/marcas/v69t-honor.webp", dark: true },
+    { k: "huawei", n: "Huawei", marca: "huawei", img: "assets/hc/marcas/v69t-huawei.webp", dark: true },
+    { k: "xiaomi", n: "Xiaomi", marca: "xiaomi", img: "assets/hc/marcas/v69t-xiaomi.webp", dark: true },
+    { k: "poco", n: "Poco", marca: "poco", img: "assets/hc/marcas/v69t-poco.webp", dark: true },
+    { k: "redmi", n: "Redmi", marca: "redmi", img: "assets/hc/marcas/v69t-redmi.webp", dark: true },
+    { k: "oppo", n: "Oppo", marca: "oppo", img: "assets/hc/marcas/v69t-oppo.webp", dark: true },
+    { k: "oneplus", n: "OnePlus", marca: "oneplus", img: "assets/hc/marcas/v69t-oneplus.webp", dark: true },
+    { k: "realme", n: "Realme", marca: "realme", img: "assets/hc/marcas/v69t-realme.webp", dark: true },
+    { k: "zte", n: "ZTE", marca: "zte", img: "assets/hc/marcas/v69t-zte.webp", dark: true },
+    { k: "tcl", n: "TCL", img: "assets/hc/marcas/v69t-tcl.webp", dark: true },
+    { k: "vivo", n: "Vivo", img: "assets/hc/marcas/v69t-vivo.webp", dark: true },
+    { k: "lenovo", n: "Lenovo", marca: "lenovo", img: "assets/hc/marcas/v69t-lenovo.webp", dark: true },
+    { k: "infinix", n: "Infinix", img: "assets/hc/marcas/v69t-infinix.webp", dark: true },
+    { k: "tecno", n: "Tecno", img: "assets/hc/marcas/v69t-tecno-mobile.webp", dark: true },
+    { k: "cubot", n: "Cubot", img: "assets/hc/marcas/v69t-cubot.webp", dark: true },
+    { k: "otras", n: "Otras marcas", img: "" }
+  ];
+  const tileFams = (t, data) => {
+    const rule = TILE_FAM[t.k];
+    if (!rule) return [];
+    const fams = ((data.familias || {})[t.marca]) || [];
+    return Array.isArray(rule) ? rule.filter(f => fams.includes(f)) : fams.filter(rule);
+  };
+  function brandsHtml(state) {
+    const data = MDATA();
+    const have = new Set((data.marcas || []).map(b => b.id));
+    const used = new Set();
+    const tiles = BRAND_TILES.map(t => {
+      const real = t.marca && have.has(t.marca);
+      if (real) used.add(t.marca);
+      const fams = real ? tileFams(t, data) : [];
+      const famsKey = fams.join("|");
+      const curKey = state.familias.slice().sort().join("|");
+      const on = real && state.marcas.length === 1 && state.marcas[0] === t.marca &&
+        (fams.length ? curKey === fams.slice().sort().join("|") : !state.familias.length);
+      const tile = t.img
+        ? `<span class="mod-brand-tile is-logo${t.dark ? " is-fit" : ""}"><img src="${esc(t.img)}" alt="" loading="lazy"></span>`
+        : `<span class="mod-brand-tile is-text"><span>Otras<br>marcas</span></span>`;
+      if (!real) {
+        const txt = t.k === "otras" ? "Hola, quiero cotizar la reparación de un celular de otra marca." : `Hola, quiero cotizar la reparación de mi ${t.n}.`;
+        return `<a class="mod-brand mod-brand-wa" href="${wa(txt)}" target="_blank" rel="noopener" data-tile="${esc(t.k)}" title="Cotizar reparación ${esc(t.n)} por WhatsApp">
+        ${tile}
+        <span class="mod-brand-name">${esc(t.n)}</span>
+      </a>`;
+      }
+      return `<a class="mod-brand${on ? " is-on" : ""}" href="${esc(hcTileRuta(t) || "#/modelos?marca=" + encodeURIComponent(t.marca))}" data-brand="${esc(t.marca)}" data-fams="${esc(famsKey)}" data-tile="${esc(t.k)}" aria-pressed="${on ? "true" : "false"}">
+        ${tile}
+        <span class="mod-brand-name">${esc(t.n)}</span>
+      </a>`;
+    });
+    /* Marcas con modelos que no están en la lista del cliente (LG, Alcatel): van al final, antes de «Otras marcas». */
+    const extra = (data.marcas || []).filter(b => !used.has(b.id)).map(b => {
+      const on = state.marcas.length === 1 && state.marcas[0] === b.id && !state.familias.length;
+      return `<a class="mod-brand${on ? " is-on" : ""}" href="${esc(hcMarcaRuta(b.id) || "#/modelos?marca=" + encodeURIComponent(b.id))}" data-brand="${esc(b.id)}" data-fams="" aria-pressed="${on ? "true" : "false"}">
+        <span class="mod-brand-tile${b.tipo === "logo" ? " is-logo" : ""}"><img src="${esc(b.imagen)}" alt="" loading="lazy"></span>
+        <span class="mod-brand-name">${esc(b.nombre)}</span>
+      </a>`;
+    });
+    tiles.splice(tiles.length - 1, 0, ...extra);
+    return tiles.join("");
+  }
+  function filterHtml(state) {
+    const data = MDATA();
+    const counts = {};
+    (data.modelos || []).forEach(m => { counts[m.marcaId] = (counts[m.marcaId] || 0) + 1; });
+    const brandBoxes = (data.marcas || []).map(b => `
+      <label class="mod-check"><input type="checkbox" name="marca" value="${esc(b.id)}" ${state.marcas.includes(b.id) ? "checked" : ""}><span>${esc(b.nombre)}${b.ejemplo ? " <small>(ejemplo)</small>" : ""}</span><span class="mod-check-count">${counts[b.id] || 0}</span></label>`).join("");
+    const showFamFor = state.marcas.length ? state.marcas : [];
+    let famBoxes = "";
+    showFamFor.forEach(bid => {
+      const fams = (data.familias && data.familias[bid]) || [];
+      if (!fams.length) return;
+      const bname = (data.marcas || []).find(x => x.id === bid)?.nombre || bid;
+      famBoxes += `<div class="mod-filter-group"><span class="mod-filter-k">Serie · ${esc(bname)}</span>${fams.map(f => {
+        const n = (data.modelos || []).filter(m => m.marcaId === bid && m.familia === f).length;
+        return `<label class="mod-check"><input type="checkbox" name="familia" value="${esc(f)}" ${state.familias.includes(f) ? "checked" : ""}><span>${esc(f)}</span><span class="mod-check-count">${n}</span></label>`;
+      }).join("")}</div>`;
+    });
+    return `${famBoxes}<div class="mod-filter-group"><span class="mod-filter-k">Marca</span>${brandBoxes}</div>
+      <button type="button" class="mod-filter-clear" ${!state.marcas.length && !state.familias.length && !state.search ? "hidden" : ""}>Quitar filtros</button>`;
+  }
+  function catalogHtml(state) {
+    const data = MDATA();
+    const per = data.pagina || 12;
+    const list = filterModelos(state);
+    const box = pageItems(list, state.page, per);
+    const cards = box.items.length
+      ? box.items.map(cardHtml).join("")
+      : `<div class="mod-empty"><b>No encontramos modelos</b>Prueba con otra marca, serie o nombre.</div>`;
+    const exampleBrands = (data.marcas || []).filter(b => b.ejemplo).map(b => b.nombre);
+    const note = exampleBrands.length
+      ? `<p class="mod-note">Los modelos de ${exampleBrands.join(", ").replace(/, ([^,]*)$/, " y $1")} son de ejemplo. Se sustituirán cuando lleguen los CSV de cada marca.</p>`
+      : "";
+    const from = box.total ? (box.page - 1) * per + 1 : 0;
+    const to = Math.min(box.total, box.page * per);
+    return `${note}
+      <div class="mod-grid" id="mod-grid">${cards}</div>
+      ${pagerHtml(box.page, box.pages)}
+      <p class="mod-count" style="text-align:center;margin-top:12px">${box.total ? `Mostrando <b>${from}–${to}</b> de <b>${box.total}</b>` : "0 modelos"}</p>`;
+  }
+
+  V.modelos = () => {
+    const state = parseModelosState();
+    const data = MDATA();
+    const list = filterModelos(state);
+    const per = data.pagina || 12;
+    const box = pageItems(list, state.page, per);
+    return `
+    <section class="mod-hero hc-sec" id="hc17">
+      ${hcl("hc17", "Cabecera de modelos")}
+      <div class="mod-hero-slash" aria-hidden="true"></div>
+      <div class="wrap">
+        <h1 class="mod-hero-title">Modelos que <em>reparamos</em></h1>
+        <span class="mod-hero-rule" aria-hidden="true"></span>
+        <p class="mod-hero-lead">Elige tu marca y modelo y cotiza la reparación por WhatsApp.</p>
+      </div>
+    </section>
+    <section class="mod-brands hc-sec" id="hc18">
+      ${hcl("hc18", "Marcas")}
+      <div class="wrap">
+        <div class="mod-brands-viewport">
+          <div class="mod-brands-row" id="mod-brands">${brandsHtml(state)}</div>
+        </div>
+        <button type="button" class="mod-brands-next" id="mod-brands-next" aria-label="Ver más marcas">
+          <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M8.6 4.6 15 11l-6.4 6.4 1.4 1.4 7.8-7.8L10 3.2z"/></svg></span>
+        </button>
+      </div>
+    </section>
+    <section class="mod-shop hc-sec" id="hc19">
+      ${hcl("hc19", "Filtro de modelos")}
+      <div class="wrap mod-shop-grid">
+        <div class="mod-filter-bg" id="mod-filter-bg" hidden></div>
+        <aside class="mod-filter" id="mod-filter" aria-label="Filtro">
+          <div class="mod-filter-hd">${FUNNEL} Filtro
+            <button type="button" class="mod-filter-close" id="mod-filter-close" aria-label="Cerrar filtro">✕</button>
+          </div>
+          <div class="mod-filter-bd" id="mod-filter-bd">${filterHtml(state)}</div>
+        </aside>
+        <div class="mod-catalog hc-sec" id="hc20">
+          ${hcl("hc20", "Catálogo de modelos")}
+          <div class="mod-toolbar">
+            <button type="button" class="mod-filter-open" id="mod-filter-open">${FUNNEL} Filtro</button>
+            <p class="mod-count" id="mod-count-top">${box.total} modelo${box.total === 1 ? "" : "s"}</p>
+            <form class="mod-search" id="mod-search" role="search" autocomplete="off">
+              ${SEARCH_ICO}
+              <input type="search" name="q" value="${esc(state.search)}" placeholder="Buscar modelo" aria-label="Buscar modelo" autocomplete="off" aria-autocomplete="list" aria-controls="mod-suggest">
+              <ul class="mod-suggest" id="mod-suggest" role="listbox" hidden></ul>
+            </form>
+          </div>
+          <div id="mod-catalog-body">${catalogHtml(state)}</div>
+        </div>
+      </div>
+    </section>`;
+  };
+
+
+  let brandCarousel = null;
+
+  function setupBrandCarousel() {
+    if (brandCarousel) {
+      brandCarousel.destroy();
+      brandCarousel = null;
+    }
+    const row = $("#mod-brands");
+    if (!row) return;
+
+    const mq = window.matchMedia("(max-width: 900px)");
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const SPEED = 36;
+    const RESUME_MS = 2800;
+    const START_MS = 700;
+    const NUDGE_PX = 72;
+    let raf = 0;
+    let paused = false;
+    let resumeTimer = 0;
+    let lastTs = 0;
+    let setW = 0;
+    let offset = 0;
+    let dragging = false;
+    let startX = 0;
+    let startY = 0;
+    let startOff = 0;
+    let moved = false;
+    let didNudge = false;
+    const nextBtn = $("#mod-brands-next");
+
+    const originals = () => [...row.children].filter(el => !el.hasAttribute("data-clone"));
+
+    const measure = () => {
+      const items = originals();
+      const clone = row.querySelector("[data-clone]");
+      if (!items.length || !clone) return 0;
+      return clone.offsetLeft - items[0].offsetLeft;
+    };
+
+    const clearClones = () => {
+      row.querySelectorAll("[data-clone]").forEach(n => n.remove());
+    };
+
+    const ensureClones = () => {
+      clearClones();
+      if (!mq.matches) return;
+      originals().forEach(n => {
+        const c = n.cloneNode(true);
+        c.setAttribute("data-clone", "");
+        c.setAttribute("aria-hidden", "true");
+        c.tabIndex = -1;
+        row.appendChild(c);
+      });
+      setW = measure();
+    };
+
+    const applyOffset = () => {
+      setW = setW || measure();
+      if (setW > 0) {
+        offset = ((offset % setW) + setW) % setW;
+      }
+      row.style.transform = mq.matches ? `translate3d(${-offset}px,0,0)` : "";
+    };
+
+    const tick = (ts) => {
+      raf = requestAnimationFrame(tick);
+      if (!mq.matches || reduce.matches || paused || dragging) {
+        lastTs = ts;
+        return;
+      }
+      const dt = Math.min(48, ts - (lastTs || ts));
+      lastTs = ts;
+      offset += SPEED * dt / 1000;
+      applyOffset();
+    };
+
+    const pause = () => {
+      paused = true;
+      clearTimeout(resumeTimer);
+    };
+    const resumeLater = (ms) => {
+      clearTimeout(resumeTimer);
+      resumeTimer = setTimeout(() => {
+        paused = reduce.matches || !mq.matches;
+        lastTs = 0;
+      }, ms ?? RESUME_MS);
+    };
+
+    const onPointerDown = (e) => {
+      if (!mq.matches) return;
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      dragging = true;
+      moved = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      startOff = offset;
+      pause();
+      try { row.setPointerCapture(e.pointerId); } catch (_) {}
+    };
+    const onPointerMove = (e) => {
+      if (!dragging) return;
+      const dx = startX - e.clientX;
+      const dy = startY - e.clientY;
+      if (!moved && Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+      if (Math.abs(dx) >= Math.abs(dy)) {
+        e.preventDefault();
+        moved = true;
+        offset = startOff + dx;
+        applyOffset();
+      }
+    };
+    const onPointerUp = (e) => {
+      if (!dragging) return;
+      dragging = false;
+      try { row.releasePointerCapture(e.pointerId); } catch (_) {}
+      resumeLater();
+    };
+    const onClickCapture = (e) => {
+      if (moved) {
+        e.preventDefault();
+        e.stopPropagation();
+        moved = false;
+      }
+    };
+    const onNext = (e) => {
+      e.preventDefault();
+      pause();
+      const tile = row.querySelector(".mod-brand");
+      const step = tile ? tile.getBoundingClientRect().width + 12 : 140;
+      offset += step;
+      applyOffset();
+      resumeLater();
+    };
+    const onVis = () => {
+      if (document.hidden) pause();
+      else if (!reduce.matches) resumeLater();
+    };
+
+    const nudgeOnce = () => {
+      if (didNudge || !mq.matches) return;
+      didNudge = true;
+      nextBtn?.classList.add("is-pulse");
+      const from = offset;
+      const to = offset + NUDGE_PX;
+      const t0 = performance.now();
+      const dur = 700;
+      const stepN = (now) => {
+        const k = Math.min(1, (now - t0) / dur);
+        const ease = 1 - Math.pow(1 - k, 3);
+        offset = from + (to - from) * ease;
+        applyOffset();
+        if (k < 1) requestAnimationFrame(stepN);
+      };
+      requestAnimationFrame(stepN);
+    };
+
+    const applyMode = () => {
+      row.style.transform = "";
+      offset = 0;
+      if (mq.matches) {
+        ensureClones();
+        const on = row.querySelector(".mod-brand.is-on:not([data-clone])");
+        if (on) offset = Math.max(0, on.offsetLeft - 4);
+        applyOffset();
+        if (reduce.matches) {
+          paused = true;
+          setTimeout(nudgeOnce, 600);
+        } else {
+          paused = true;
+          resumeLater(START_MS);
+        }
+      } else {
+        clearClones();
+        paused = true;
+      }
+    };
+
+    row.addEventListener("pointerdown", onPointerDown);
+    row.addEventListener("pointermove", onPointerMove, { passive: false });
+    row.addEventListener("pointerup", onPointerUp);
+    row.addEventListener("pointercancel", onPointerUp);
+    row.addEventListener("click", onClickCapture, true);
+    document.addEventListener("visibilitychange", onVis);
+    nextBtn?.addEventListener("click", onNext);
+    const onMq = () => applyMode();
+    mq.addEventListener("change", onMq);
+
+    applyMode();
+    if (!raf) raf = requestAnimationFrame(tick);
+
+    brandCarousel = {
+      /* Tras elegir una marca, deja esa loseta a la vista y pausa un momento el giro. */
+      revealSelected() {
+        if (!mq.matches) return;
+        const on = row.querySelector(".mod-brand.is-on:not([data-clone])");
+        if (!on) return;
+        pause();
+        offset = Math.max(0, on.offsetLeft - 8);
+        applyOffset();
+        resumeLater(4000);
+      },
+      destroy() {
+        cancelAnimationFrame(raf);
+        raf = 0;
+        clearTimeout(resumeTimer);
+        row.style.transform = "";
+        nextBtn?.classList.remove("is-pulse");
+        row.removeEventListener("pointerdown", onPointerDown);
+        row.removeEventListener("pointermove", onPointerMove);
+        row.removeEventListener("pointerup", onPointerUp);
+        row.removeEventListener("pointercancel", onPointerUp);
+        row.removeEventListener("click", onClickCapture, true);
+        document.removeEventListener("visibilitychange", onVis);
+        mq.removeEventListener("change", onMq);
+        nextBtn?.removeEventListener("click", onNext);
+        clearClones();
+      }
+    };
+  }
+
+  V.modelos.after = () => {
+
+
+    const filter = $("#mod-filter");
+    const bg = $("#mod-filter-bg");
+    const openBtn = $("#mod-filter-open");
+    const closeBtn = $("#mod-filter-close");
+    const setOpen = on => {
+      filter?.classList.toggle("is-open", on);
+      bg?.classList.toggle("is-open", on);
+      if (bg) bg.hidden = !on;
+      document.body.classList.toggle("mod-filter-lock", on);
+      openBtn?.setAttribute("aria-expanded", on ? "true" : "false");
+    };
+    openBtn?.addEventListener("click", () => setOpen(true));
+    closeBtn?.addEventListener("click", () => setOpen(false));
+    bg?.addEventListener("click", () => setOpen(false));
+
+    const state = parseModelosState();
+    const paint = (next, fromSearch = false) => {
+      const data = MDATA();
+      const per = data.pagina || 12;
+      const list = filterModelos(next);
+      const box = pageItems(list, next.page, per);
+      next.page = box.page;
+      writeModelosHash(next, true);
+      const brands = $("#mod-brands");
+      if (brands) brands.innerHTML = brandsHtml(next);
+      const bd = $("#mod-filter-bd");
+      if (bd) bd.innerHTML = filterHtml(next);
+      const body = $("#mod-catalog-body");
+      if (body) body.innerHTML = catalogHtml(next);
+      const top = $("#mod-count-top");
+      if (top) top.textContent = `${box.total} modelo${box.total === 1 ? "" : "s"}`;
+      if (!fromSearch) {
+        const input = $("#mod-search input");
+        if (input && input.value !== next.search) input.value = next.search;
+        setupBrandCarousel();
+      }
+    };
+
+    $("#mod-brands")?.addEventListener("click", e => {
+      const a = e.target.closest("[data-brand]");
+      if (!a) return;
+      e.preventDefault();
+      const id = a.getAttribute("data-brand");
+      const fams = (a.getAttribute("data-fams") || "").split("|").filter(Boolean);
+      const label = (a.querySelector(".mod-brand-name")?.textContent || "").replace(/\s+/g, " ").trim();
+      const cur = parseModelosState();
+      const onlyThis = a.classList.contains("is-on");
+      cur.marcas = onlyThis ? [] : [id];
+      cur.familias = onlyThis ? [] : fams;
+      cur.page = 1;
+      /* El nombre en el buscador es visual (con espacio final). El filtro de marca ya aplica;
+         no se mete el nombre en el hash hasta que el usuario escriba más. Si se deselecciona
+         y el buscador solo tenía el nombre de la marca, se limpia. */
+      if (onlyThis) {
+        const s = (cur.search || "").trim();
+        if (!s || s.toLowerCase() === label.toLowerCase()) cur.search = "";
+      } else {
+        cur.search = "";
+      }
+      paint(cur);
+      brandCarousel?.revealSelected?.();
+      const input = $("#mod-search input");
+      if (!input) return;
+      if (!onlyThis && label) {
+        input.value = label + " ";
+        const end = input.value.length;
+        try { input.setSelectionRange(end, end); } catch (err) {}
+        const mobile = window.matchMedia("(max-width: 860px)").matches;
+        input.focus({ preventScroll: true });
+        if (mobile) {
+          requestAnimationFrame(() => {
+            input.closest("#mod-search")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          });
+        }
+        hideSuggest();
+      } else {
+        input.value = cur.search || "";
+      }
+    });
+
+    $("#mod-filter")?.addEventListener("change", e => {
+      const t = e.target;
+      if (!(t instanceof HTMLInputElement) || t.type !== "checkbox") return;
+      const cur = parseModelosState();
+      if (t.name === "marca") {
+        cur.marcas = $$("#mod-filter input[name=marca]:checked").map(i => i.value);
+        cur.familias = cur.familias.filter(f => {
+          return cur.marcas.some(bid => ((MDATA().familias || {})[bid] || []).includes(f));
+        });
+        if (!cur.marcas.length) cur.familias = [];
+      } else if (t.name === "familia" || t.name === "serie") {
+        cur.familias = $$("#mod-filter input[name=familia]:checked, #mod-filter input[name=serie]:checked").map(i => i.value);
+      }
+      cur.page = 1;
+      paint(cur);
+    });
+
+    $("#mod-filter")?.addEventListener("click", e => {
+      if (!e.target.closest(".mod-filter-clear")) return;
+      const cur = parseModelosState();
+      paint({ marcas: [], familias: [], search: "", page: 1 });
+      const input = $("#mod-search input");
+      if (input) input.value = "";
+    });
+
+    let tId;
+    let sugIndex = -1;
+    const suggestBox = $("#mod-suggest");
+    const searchInput = $("#mod-search input");
+
+    const hideSuggest = () => {
+      if (!suggestBox) return;
+      suggestBox.hidden = true;
+      suggestBox.innerHTML = "";
+      sugIndex = -1;
+    };
+    const renderSuggest = (q) => {
+      if (!suggestBox) return;
+      const items = suggestModelos(q, 8);
+      if (!q.trim() || !items.length) {
+        if (q.trim()) {
+          suggestBox.innerHTML = `<li class="mod-suggest-empty">No encontramos coincidencias para «${esc(q.trim())}»</li>`;
+          suggestBox.hidden = false;
+        } else hideSuggest();
+        return;
+      }
+      suggestBox.innerHTML = items.map((m, i) =>
+        `<li role="none"><button type="button" class="mod-suggest-item" role="option" data-i="${i}" data-id="${esc(m.id)}" data-marca="${esc(m.marcaId)}" data-nombre="${esc(m.nombre)}"><b>${esc(m.nombre)}</b><small>${esc(m.marca)}${m.familia ? " · " + esc(m.familia) : ""}</small></button></li>`
+      ).join("");
+      suggestBox.hidden = false;
+      sugIndex = -1;
+    };
+    const pickSuggest = (btn) => {
+      if (!btn) return;
+      const cur = parseModelosState();
+      cur.marcas = [btn.getAttribute("data-marca")].filter(Boolean);
+      cur.familias = [];
+      cur.search = btn.getAttribute("data-nombre") || "";
+      cur.page = 1;
+      if (searchInput) searchInput.value = cur.search;
+      hideSuggest();
+      paint(cur, true);
+    };
+
+    $("#mod-search")?.addEventListener("submit", e => {
+      e.preventDefault();
+      const on = suggestBox?.querySelector(".mod-suggest-item.is-on") || suggestBox?.querySelector(".mod-suggest-item");
+      if (on && !suggestBox.hidden) pickSuggest(on);
+    });
+    searchInput?.addEventListener("input", e => {
+      const val = e.target.value;
+      renderSuggest(val);
+      clearTimeout(tId);
+      tId = setTimeout(() => {
+        const cur = parseModelosState();
+        cur.search = val.trim();
+        cur.page = 1;
+        paint(cur, true);
+      }, 80);
+    });
+    searchInput?.addEventListener("keydown", e => {
+      if (suggestBox?.hidden) return;
+      const items = $$(".mod-suggest-item", suggestBox);
+      if (!items.length) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        if (sugIndex < 0) sugIndex = e.key === "ArrowDown" ? 0 : items.length - 1;
+        else sugIndex = e.key === "ArrowDown" ? (sugIndex + 1) % items.length : (sugIndex - 1 + items.length) % items.length;
+        items.forEach((it, i) => it.classList.toggle("is-on", i === sugIndex));
+        items[sugIndex].scrollIntoView({ block: "nearest" });
+      } else if (e.key === "Enter" && sugIndex >= 0) {
+        e.preventDefault();
+        pickSuggest(items[sugIndex]);
+      } else if (e.key === "Escape") {
+        hideSuggest();
+      }
+    });
+    suggestBox?.addEventListener("mousedown", e => {
+      const btn = e.target.closest(".mod-suggest-item");
+      if (!btn) return;
+      e.preventDefault();
+      pickSuggest(btn);
+    });
+    searchInput?.addEventListener("blur", () => setTimeout(hideSuggest, 120));
+    document.addEventListener("click", e => {
+      if (!e.target.closest("#mod-search")) hideSuggest();
+    });
+
+    $("#mod-catalog-body")?.addEventListener("click", e => {
+      const btn = e.target.closest(".mod-pager [data-page]");
+      if (!btn || btn.disabled) return;
+      const cur = parseModelosState();
+      cur.page = parseInt(btn.getAttribute("data-page"), 10) || 1;
+      paint(cur);
+      $("#hc20")?.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
+    });
+
+    setupBrandCarousel();
+  };
+
+
+  V.notfound = () => `<section class="phd hc-sec" id="hc36" style="min-height:70vh;display:flex;align-items:flex-end">${hcl("hc36", "Página no encontrada")}<div class="wrap"><span class="kick" style="color:#fff">Error 404</span><h1 class="big">Página no<br>encontrada</h1><p>Esta página no existe o ya no forma parte de la maqueta.</p><a class="btn btn-main" href="#/" style="margin-top:20px">Regresa al inicio</a></div></section>`;
+
+  const REDIR = new Set(["acciones", "accion", "publicar", "planes", "descuentos", "alianzas", "blog"]);
+  const TITLES = {
+    home: "Reparación de Celulares en Monterrey | Hospital Celular",
+    servicios: "Cambio de Pantalla y Batería en Monterrey | Hospital Celular",
+    nosotros: "Taller de Reparación de Celulares en Mitras, Monterrey",
+    ayuda: "Preguntas Frecuentes sobre Reparación | Hospital Celular",
+    contacto: "Contacto y Ubicación en Monterrey | Hospital Celular",
+    modelos: "Modelos de Celular que Reparamos en Monterrey",
+    cotizar: "Solicita tu Cotización | Hospital Celular"
+  };
+  const DESCS = {
+    home: "Reparación de celulares en Monterrey: pantalla, batería, cámara, puerto de carga y microsoldadura. Garantía por escrito. Cotiza al (81) 1113 8300.",
+    servicios: "Cambio de pantalla, batería, cámara y puerto de carga, microsoldadura y diagnóstico en Monterrey. Garantía por escrito. Cotiza por WhatsApp.",
+    nosotros: "Hospital Celular: taller de reparación de celulares en Monterrey, especialistas en microsoldadura y reparación a nivel componente.",
+    ayuda: "Resolvemos tus dudas sobre reparación de celulares en Monterrey: diagnóstico, tiempos, garantía por escrito y cómo agendar. Escríbenos.",
+    contacto: "Visítanos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Llama al (81) 8370 7373 o escríbenos por WhatsApp para cotizar.",
+    modelos: "Reparamos iPhone, Samsung, Xiaomi, Redmi, Huawei, OPPO, Motorola y más en Monterrey. Busca tu modelo y cotiza tu reparación por WhatsApp.",
+    cotizar: "Solicita tu cotización de reparación de celular en Monterrey: déjanos tu modelo y la falla, y te respondemos por WhatsApp o correo."
+  };
+  // SEO: las páginas con URL propia (stubs con window.HC_BOOT) traen su <title> y meta description
+  // en el HTML. No se sobrescriben en la primera carga; solo cuando el usuario navega a otra sección.
+  const BOOT_TITLE = window.HC_BOOT ? document.title : null;
+  let firstRoute = true;
+  const NAV_PATHS = { servicios: "/servicios/", modelos: "/modelos/", ayuda: "/preguntas-frecuentes/", nosotros: "/nosotros/", contacto: "/contacto/" };
+  function setMetaDesc(txt) {
+    if (!txt) return;
+    const m = document.querySelector('meta[name="description"]');
+    if (m) m.setAttribute("content", txt);
+  }
+  function hcRuta(m) {
+    const r = window.HC_RUTAS || {};
+    return (r.modelos && r.modelos[m.id]) || "";
+  }
+  function hcMarcaRuta(id) {
+    const r = window.HC_RUTAS || {};
+    return (r.marcas && r.marcas[id]) || "";
+  }
+  /* v73: URL real de cada loseta de marca (para buscadores). El clic sigue filtrando y llenando el buscador. */
+  const TILE_RUTA = { ipad: "/ipad-reparacion-monterrey/", watch: "/apple-watch-reparacion-monterrey/", "samsung-tab": "" };
+  function hcTileRuta(t) {
+    if (!window.HC_RUTAS) return "";
+    if (t.k in TILE_RUTA) return TILE_RUTA[t.k];
+    return hcMarcaRuta(t.marca);
+  }
+
+
+  function applyHc06Proposal() {
+    const fromSearch = new URLSearchParams(location.search).get("hc06");
+    const fromHash = new URLSearchParams((location.hash.split("?")[1] || "")).get("hc06");
+    const raw = (fromSearch || fromHash || "").toLowerCase().trim();
+    const map = { humo: "humo", smoke: "humo", a: "humo", geo: "geo", geometrico: "geo", "geométrico": "geo", b: "geo" };
+    const v = map[raw] || "";
+    const sec = $("#hc06");
+    if (!sec) return;
+    sec.classList.remove("hc06-fondo", "hc06-fondo-humo", "hc06-fondo-geo");
+    if (v) sec.classList.add("hc06-fondo", v === "humo" ? "hc06-fondo-humo" : "hc06-fondo-geo");
+  }
+
+
+  const PATH_BOOT = {
+    "/contacto": { route: "contacto" },
+    "/preguntas-frecuentes": { route: "ayuda" },
+    "/recuperacion-de-datos": { route: "ayuda" },
+    "/iphone-reparaciones-monterrey": { route: "modelos", marcas: ["apple"] },
+    "/iphone-reparacion-en-monterrey": { route: "modelos", marcas: ["apple"] },
+    "/samsung-reparacion-monterrey": { route: "modelos", marcas: ["samsung"] },
+    "/reparacion-de-celular-samsung-monterrey": { route: "modelos", marcas: ["samsung"] },
+    "/huawei-reparaciones-moterrey": { route: "modelos", marcas: ["huawei"] },
+    "/xiaomi-reparaciones-moterrey": { route: "modelos", marcas: ["xiaomi"] },
+    "/motorola-reparaciones-moterrey": { route: "modelos", marcas: ["motorola"] },
+    "/lg-reparaciones-monterrey": { route: "modelos", marcas: ["lg"] },
+    "/alcatel-reparaciones-moterrey": { route: "modelos", marcas: ["alcatel"] },
+    "/google-pixel-reparaciones-monterrey": { route: "modelos", marcas: ["pixel"] },
+    "/oppo-reparaciones-monterrey": { route: "modelos", marcas: ["oppo"] },
+    "/one-plus-reparaciones-monterrey": { route: "modelos", marcas: ["oneplus"] },
+    "/realme-reparaciones-monterrey": { route: "modelos", marcas: ["realme"] },
+    "/lenovo-reparaciones-monterrey": { route: "modelos", marcas: ["lenovo"] },
+    "/zte-reparaciones-monterrey": { route: "modelos", marcas: ["zte"] },
+    "/apple-whatch-reparacion-monterrey": { route: "modelos", marcas: ["apple"], q: "Apple Watch" },
+    "/reparacion-ipad-monterrey": { route: "modelos", marcas: ["apple"], q: "iPad" },
+    "/readme-reparaciones-monterrey": { route: "modelos", marcas: ["redmi"] }
+  };
+
+  function pathSlug(s) {
+    return foldTxt(s || "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  }
+
+  function bootFromPath() {
+    if (window.HC_BOOT) return window.HC_BOOT;
+    const p = decodeURIComponent(location.pathname).replace(/\/+$/, "") || "/";
+    if (p === "/" || p === "/index.html" || p === "/404.html") return null;
+    if (PATH_BOOT[p]) return PATH_BOOT[p];
+    const slug = p.replace(/^\//, "");
+    const models = (window.HC_MODELOS || {}).modelos || [];
+    const hit = models.find(m =>
+      pathSlug(m.nombre) === slug ||
+      pathSlug(m.modelo) === slug ||
+      pathSlug((m.marca || "") + " " + (m.modelo || "")) === slug
+    );
+    if (hit) return { route: "modelos", marcas: [hit.marcaId], q: hit.nombre };
+    return null;
+  }
+
+  function applyPathBoot() {
+    const hashPath = (location.hash.slice(1) || "/").split("?")[0];
+    if (hashPath && hashPath !== "/") return;
+    const boot = bootFromPath();
+    if (!boot || !boot.route) return;
+    let hash = "#/" + boot.route;
+    if (boot.route === "modelos") {
+      const q = new URLSearchParams();
+      if (boot.marcas) q.set("marca", [].concat(boot.marcas).join(","));
+      if (boot.serie) q.set("serie", boot.serie);
+      if (boot.q) q.set("q", boot.q);
+      const qs = q.toString();
+      hash = "#/modelos" + (qs ? "?" + qs : "");
+    } else {
+      hash = "#/" + boot.route;
+    }
+    history.replaceState(null, "", location.pathname + location.search + hash);
+  }
+
+  function isStaticLanding() {
+    return document.body.hasAttribute("data-landing") || !!window.HC_STATIC_PAGE;
+  }
+
+  function route() {
+    if (isStaticLanding()) {
+      const raw = location.hash || "";
+      const name = (raw.slice(1) || "").split("?")[0].split("/").filter(Boolean)[0];
+      if (name && name !== "index.html") {
+        location.replace("/" + raw);
+        return;
+      }
+      document.body.dataset.route = document.body.getAttribute("data-landing") || "landing";
+      closeMenu();
+      reveal();
+      bindHome();
+      return;
+    }
+    applyPathBoot();
+    const h = location.hash.slice(1) || "/";
+    const [path] = h.split("?");
+    const parts = path.split("/").filter(Boolean);
+    let name = parts[0] || "home";
+    if (name === "preguntas-frecuentes") {
+      const rest = h.includes("?") ? "?" + h.split("?")[1] : "";
+      history.replaceState(null, "", "#/ayuda" + rest);
+      name = "ayuda";
+    }
+    if (REDIR.has(name)) {
+      history.replaceState(null, "", "#/");
+      name = "home";
+    }
+    const view = V[name] || V.notfound;
+    document.body.dataset.route = V[name] ? name : "notfound";
+    app.innerHTML = view();
+    view.after?.();
+    if (firstRoute && BOOT_TITLE && window.HC_BOOT && window.HC_BOOT.route === name) {
+      document.title = BOOT_TITLE;
+    } else {
+      document.title = TITLES[name] || "Hospital Celular";
+      setMetaDesc(DESCS[name]);
+    }
+    firstRoute = false;
+    $$(".nav a, .mnav a").forEach(a => {
+      const path = (a.getAttribute("href") || "").split("?")[0];
+      const on = name === "home"
+        ? (path === "/" || path === "#/") && !a.hasAttribute("data-scroll")
+        : path === "#/" + name || path === NAV_PATHS[name];
+      a.classList.toggle("on", on);
+    });
+    closeMenu();
+    window.scrollTo(0, 0);
+    reveal();
+    bindHome();
+    applyHc06Proposal();
+    // Analítica: vista de página virtual para GTM/GA4 (la SPA cambia de sección con #/...).
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: "virtual_page_view", page_path: location.pathname + (location.hash || ""), page_title: document.title, hc_route: name });
+  }
+
+  function bindHome() {
+    $("#cotizaForm")?.addEventListener("submit", e => {
+      e.preventDefault();
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: "form_cotiza", form_id: "cotizaForm" });
+      const detalle = e.target.detalle.value.trim();
+      const text = detalle
+        ? `Hola, quiero cotizar una reparación. ${detalle}`
+        : "Hola, quiero cotizar una reparación.";
+      window.open(wa(text), "_blank", "noopener");
+    });
+    initHero();
+    initPosters();
+  }
+
+  // Analítica: clics en WhatsApp, llamada y correo (delegación; para disparadores de GTM).
+  document.addEventListener("click", e => {
+    const l = e.target.closest && e.target.closest("a[href]");
+    if (!l) return;
+    const h = l.getAttribute("href") || "";
+    const ev = /^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(h) ? "click_whatsapp" : /^tel:/i.test(h) ? "click_llamada" : /^mailto:/i.test(h) ? "click_email" : "";
+    if (!ev) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: ev, link_url: h, link_text: (l.textContent || "").trim().slice(0, 100), page_path: location.pathname });
+  }, true);
+
+  document.addEventListener("click", e => {
+    const a = e.target.closest("[data-scroll]");
+    if (!a) return;
+    e.preventDefault();
+    closeMenu();
+    let id = a.getAttribute("data-scroll");
+    if (id === "hc08" && window.matchMedia("(max-width: 860px)").matches && document.getElementById("paso-garantia")) {
+      id = "paso-garantia";
+    }
+    const go = () => document.getElementById(id)?.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
+    const h = (location.hash.slice(1) || "/").split("?")[0];
+    const onHome = h === "/" || h === "" || h === "home";
+    if (!onHome) {
+      location.hash = "#/";
+      setTimeout(go, 80);
+    } else go();
+  });
+
+  const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let heroTimer;
+
+  function initHero() {
+    const hero = $("#hc02");
+    clearInterval(heroTimer);
+    heroTimer = null;
+    if (!hero || !hero.classList.contains("hero-v4")) return;
+    const slides = HEROS;
+    if (slides.length < 2) return; /* v67: un solo slide activo, sin rotación ni puntos. */
+    let cur = 0, busy = false;
+    const paintDots = n => {
+      $$(".hero-dot", hero).forEach((d, i) => {
+        d.classList.toggle("is-on", i === n);
+        d.setAttribute("aria-current", i === n ? "true" : "false");
+      });
+    };
+    const set = n => {
+      if (n === cur || busy) return;
+      const s = slides[(n + slides.length) % slides.length];
+      busy = true;
+      cur = (n + slides.length) % slides.length;
+      hero.dataset.slide = s.id;
+      $$(".hero-slide", hero).forEach(el => el.classList.toggle("is-on", el.getAttribute("data-id") === s.id));
+      const num = $("#hNum"), name = $("#hName");
+      if (num) num.textContent = String(cur + 1).padStart(2, "0");
+      if (name) name.textContent = s.palabra;
+      if (s.equipo) {
+        const eq = $("#hEquipo"), sv = $("#hServ"), tm = $("#hTime");
+        if (eq) eq.textContent = s.equipo;
+        if (sv) sv.textContent = s.servicio;
+        if (tm) tm.textContent = s.tiempo;
+      }
+      paintDots(cur);
+      setTimeout(() => { busy = false; }, 480);
+    };
+    const play = () => {
+      if (RM) return;
+      clearInterval(heroTimer);
+      heroTimer = setInterval(() => set(cur + 1), 4000);
+    };
+    hero.addEventListener("click", e => {
+      const btn = e.target.closest("[data-i]");
+      if (!btn) return;
+      set(+btn.getAttribute("data-i"));
+      play();
+    });
+    hero.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") clearInterval(heroTimer); });
+    hero.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") play(); });
+    let sx = null;
+    hero.addEventListener("touchstart", e => { sx = e.touches[0].clientX; }, { passive: true });
+    hero.addEventListener("touchend", e => {
+      if (sx === null) return;
+      const dx = e.changedTouches[0].clientX - sx;
+      if (Math.abs(dx) > 60) set(cur + (dx < 0 ? 1 : -1));
+      sx = null;
+    });
+    play();
+  }
+
+  function initPosters() {
+    const p = $("#posters"); if (!p) return;
+    let down = false, sx = 0, sl = 0, moved = false;
+    p.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse") return; down = true; moved = false; sx = e.clientX; sl = p.scrollLeft; p.classList.add("drag"); });
+    window.addEventListener("pointerup", () => { down = false; p.classList.remove("drag"); });
+    p.addEventListener("pointermove", e => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 5) moved = true; p.scrollLeft = sl - dx; });
+    p.addEventListener("click", e => { if (moved) { e.preventDefault(); moved = false; } }, true);
+    if (RM) return;
+    $$(".poster", p).forEach(c => {
+      c.addEventListener("pointermove", e => {
+        if (e.pointerType !== "mouse" || down) return;
+        const r = c.getBoundingClientRect();
+        c.style.setProperty("--rx", ((e.clientY - r.top) / r.height - .5) * -8 + "deg");
+        c.style.setProperty("--ry", ((e.clientX - r.left) / r.width - .5) * 10 + "deg");
+      });
+      c.addEventListener("pointerleave", () => { c.style.setProperty("--rx", "0deg"); c.style.setProperty("--ry", "0deg"); });
+    });
+  }
+
+  let io;
+  function reveal() {
+    io?.disconnect();
+    io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+    $$(".rv").forEach(el => io.observe(el));
+    if (!RM) $$(".h2:not(.done)").forEach(h => {
+      h.classList.add("done", "split");
+      h.innerHTML = h.innerHTML.split(/(<br>)/).map(part => part === "<br>" ? part : part.split(" ").map(w => w ? `<span class="w"><span>${w}</span></span>` : "").join(" ")).join("");
+      io.observe(h);
+    });
+  }
+
+  const bar = document.createElement("div"); bar.className = "progress"; document.body.appendChild(bar);
+  /* v60: la barra empieza llena arriba y se vacía al llegar al final */
+  const updBar = () => {
+    const h = document.documentElement;
+    const max = h.scrollHeight - innerHeight;
+    const r = max > 0 ? Math.min(1, Math.max(0, h.scrollTop / max)) : 0;
+    bar.style.transform = `scaleX(${1 - r})`;
+  };
+  window.addEventListener("scroll", updBar, { passive: true });
+  window.addEventListener("resize", updBar);
+  window.addEventListener("hashchange", () => setTimeout(updBar, 60));
+  window.addEventListener("load", updBar);
+  updBar();
+
+  if (!RM && matchMedia("(pointer:fine)").matches) document.addEventListener("pointermove", e => {
+    const b = e.target.closest(".btn-main");
+    $$(".btn-main.mag").forEach(x => { if (x !== b) { x.classList.remove("mag"); x.style.translate = ""; } });
+    if (!b) return;
+    const r = b.getBoundingClientRect();
+    b.classList.add("mag");
+    b.style.translate = `${(e.clientX - r.left - r.width / 2) * .18}px ${(e.clientY - r.top - r.height / 2) * .3}px`;
+  });
+
+  const hd = $("#hc01");
+  window.addEventListener("scroll", () => { hd.classList.toggle("solid", scrollY > 40); }, { passive: true });
+
+  const mnav = $("#mnav"), burger = $("#burger");
+  const closeMenu = () => { mnav.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); };
+  burger.addEventListener("click", () => { mnav.classList.add("open"); burger.setAttribute("aria-expanded", "true"); $("#mclose").focus(); });
+  $("#mclose").addEventListener("click", closeMenu);
+
+
+  (function initThemeToggle() {
+    const KEY = "hc-theme";
+    const root = document.documentElement;
+    const btn = document.getElementById("themeToggle");
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const current = () => root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    const apply = (theme, persist) => {
+      const next = theme === "dark" ? "dark" : "light";
+      root.setAttribute("data-theme", next);
+      root.style.colorScheme = next;
+      if (persist) {
+        try { localStorage.setItem(KEY, next); } catch (e) {}
+      }
+      if (btn) {
+        const dark = next === "dark";
+        btn.setAttribute("aria-pressed", dark ? "true" : "false");
+        btn.setAttribute("aria-label", dark ? "Activar modo claro" : "Activar modo oscuro");
+      }
+      if (meta) meta.setAttribute("content", next === "dark" ? "#14151a" : "#ffffff");
+    };
+    apply(current(), false);
+    btn?.addEventListener("click", () => apply(current() === "dark" ? "light" : "dark", true));
+  })();
+
+  window.addEventListener("hashchange", route);
+  route();
+})();

@@ -1,0 +1,74 @@
+# Método B · Hospital Celular (hospitalcelular.net)
+# Sube la carpeta ./site/ a public_html de Hostinger por FTPS cada vez que hay push a main.
+# NO borra archivos del servidor (dangerous-clean-slate: false). Si faltan los secretos FTP, el job se salta.
+# Secretos requeridos (GitHub → Settings → Secrets and variables → Actions):
+#   FTP_SERVER    (host FTP de hPanel, p. ej. ftp.hospitalcelular.net)
+#   FTP_USERNAME  (cuenta FTP creada en hPanel)
+#   FTP_PASSWORD
+#   FTP_SERVER_DIR (opcional; por defecto ./ — la raíz de la cuenta FTP debe apuntar a public_html)
+name: Deploy a Hostinger (hospitalcelular.net)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/deploy-hostinger.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-hostinger
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Revisar secretos FTP
+        id: guard
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          if [ -z "$FTP_SERVER" ] || [ -z "$FTP_USERNAME" ] || [ -z "$FTP_PASSWORD" ]; then
+            echo "Faltan secretos FTP (FTP_SERVER / FTP_USERNAME / FTP_PASSWORD). No se sube nada."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout
+        if: steps.guard.outputs.ok == 'true'
+        uses: actions/checkout@v4
+
+      - name: Revisar carpeta site/
+        if: steps.guard.outputs.ok == 'true'
+        run: |
+          test -f site/index.html || { echo "No existe site/index.html"; exit 1; }
+          test -f site/.htaccess  || { echo "No existe site/.htaccess"; exit 1; }
+          if grep -q 'name="robots" content="noindex' site/index.html; then echo "site/ trae noindex: es la vista previa, no producción"; exit 1; fi
+          grep -q 'GTM-WXGPKQRD' site/index.html || { echo "site/index.html no trae GTM-WXGPKQRD"; exit 1; }
+          test ! -f site/vercel.json || { echo "site/ no debe llevar vercel.json"; exit 1; }
+          echo "site/: $(find site -type f | wc -l) archivos"
+
+      - name: Subir por FTPS (sin borrar)
+        if: steps.guard.outputs.ok == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./site/
+          server-dir: ${{ secrets.FTP_SERVER_DIR || './' }}
+          dangerous-clean-slate: false
+          exclude: |
+            **/.git*
+            **/.git*/**
+            vercel.json
+            README*
+            wp-anterior/**
+          log-level: standard
