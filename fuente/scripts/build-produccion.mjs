@@ -427,13 +427,13 @@ const GTM_BODY = `<!-- Google Tag Manager (noscript) -->
 <!-- End Google Tag Manager (noscript) -->`;
 const CLARITY_SNIPPET = `<!-- Microsoft Clarity (directo; quitar al instalar GTM para no duplicar) -->
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "${CLARITY_ID}");</script>`;
-// WL ChatBot (ANFETA / WebLab), mismo esquema que mhad.com.mx. El ID es por sitio: se crea en
+// WL ChatBot (ANFETA / WebLab), chatbot propio «Hospital Celular» (mismo esquema que mhad.com.mx). El ID es por sitio, del panel
 // https://wl-chatbot.vercel.app (Instalación -> dominio hospitalcelular.net) y se pega aquí (o env HC_CHATBOT_PID).
 // En el panel: posición "bottom-left" (el WhatsApp propio .wa-float va abajo a la derecha), color #d60000,
 // Google Ads "direct" DESACTIVADO (analítica solo por GTM-WXGPKQRD; el script ya empuja chatbot_lead a dataLayer),
 // y NO instalar el "whatsapp-widget" del panel (ya tenemos el botón propio).
 const CHATBOT_BASE = "https://weblab-chatbot-backend-dxxn.onrender.com";
-const CHATBOT_PID = process.env.HC_CHATBOT_PID ?? "c78cc703-abfc-45e2-a5cc-cfcd3f7feab1"; // ID por defecto (mhad, una sola línea); HC_CHATBOT_PID="" desactiva
+const CHATBOT_PID = process.env.HC_CHATBOT_PID ?? "72107219-368f-45cb-8b68-ce8ac569e717"; // ID por defecto: chatbot propio «Hospital Celular» (una sola línea); HC_CHATBOT_PID="" desactiva
 const CHATBOT_SNIPPET = CHATBOT_PID ? `<!-- WL ChatBot (solo hospitalcelular.net; carga diferida) -->
 <script>(function(w,d){var h=(location.hostname||"").toLowerCase();if(h!=="hospitalcelular.net"&&h!=="www.hospitalcelular.net"){try{if(localStorage.getItem("hc_chatbot")!=="prueba")return;}catch(e){return;}}
 // GTM-only: el install.js carga gtag directo si el chatbot trae Google Ads "direct"; esto lo bloquea (marca todo ID como ya cargado).
