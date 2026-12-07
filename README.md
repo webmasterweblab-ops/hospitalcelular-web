@@ -1,4 +1,4 @@
-# Hospital Celular · hospitalcelular.net (Método B: GitHub + FTP automático)
+# Hospital Celular · hospitalcelular.net (Método B: GitHub → Hostinger por SSH)
 
 Sitio estático de Hospital Celular (reparación de celulares y pantallas, Monterrey) con la capa SEO de producción integrada. Versión **v73** (7 dic 2026).
 
@@ -13,7 +13,10 @@ Sitio estático de Hospital Celular (reparación de celulares y pantallas, Monte
 │   ├── despliegue-vercel/ # vercel.json de la vista previa (noindex)
 │   └── SECCIONES.md       # Documentación de secciones hc01–hc36 y versiones
 ├── docs/
-│   └── deploy-hostinger.yml.txt  # Workflow de GitHub Actions para pegar a mano
+│   └── deploy-hostinger.yml.txt  # Copia del workflow FTP anterior (inactivo)
+├── .github/workflows/
+│   ├── deploy-produccion.yml     # PUBLICA en hospitalcelular.net (manual, escribir PUBLICAR)
+│   └── deploy-hostinger.yml      # FTP anterior: inactivo (no hay secretos FTP)
 ├── .gitignore
 └── README.md
 ```
@@ -33,15 +36,18 @@ Las rutas de modelo ya indexadas están fijadas en `fuente/scripts/rutas-producc
 
 ## Publicación (Método B)
 
-1. Copiar el contenido de `docs/deploy-hostinger.yml.txt` en GitHub: **Add file → Create new file → `.github/workflows/deploy-hostinger.yml`** → Commit.
-2. Crear en hPanel una cuenta FTP que apunte a `public_html` de hospitalcelular.net.
-3. En **Settings → Secrets and variables → Actions** crear `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD` (y opcional `FTP_SERVER_DIR`).
-4. Cada push a `main` que cambie `site/` sube por FTPS (`SamKirkland/FTP-Deploy-Action@v4.4.0`, puerto 21, `dangerous-clean-slate: false`: **no borra nada** del servidor). Si faltan los secretos, el job se salta.
-5. Después de la primera subida: borrar caché en hPanel y revisar en incógnito (inicio, `/modelos/`, `/reparacion-de-celular-honor-en-monterrey/`, un modelo, `/robots.txt`, `/sitemap.xml`; 412 y 1440 px; claro y oscuro). Reenviar el sitemap en Search Console.
+1. **Verificar antes de publicar:** regenerar `site/` y revisarlo en local (`npx serve site` o similar) o en la vista previa de Vercel (noindex). Ya no existe subdominio de prueba (`prueba.hospitalcelular.net` se retiró el 7 dic 2026).
+2. Hacer commit y push a `main`. **El push no publica nada.**
+3. Solo con la aprobación del comandante: en GitHub → **Actions → «Deploy PRODUCCIÓN (hospitalcelular.net)» → Run workflow**, escribir `PUBLICAR`.
+4. El workflow revisa `site/` (sin noindex, con GTM-WXGPKQRD, sin `vercel.json`) y que el destino sea `.../hospitalcelular.net/public_html`, y sube por **rsync/SSH sin `--delete`**: **no borra nada** del servidor (WordPress viejo, `wp-viejo-*.zip` y respaldos quedan intactos).
+5. Secretos usados (GitHub → Settings → Secrets → Actions): `SSH_PRIVATE_KEY`, `SSH_HOST`, `SSH_PORT`, `SSH_USER`, `PROD_DIR`. La llave pública está en hPanel → Acceso SSH (`github-actions-hospitalcelular-prueba`); no quitarla.
+6. Después de publicar: revisar en incógnito (inicio, `/modelos/`, un modelo, `/robots.txt`, `/sitemap.xml`; móvil y escritorio).
+
+El workflow FTP anterior (`deploy-hostinger.yml`) queda inactivo: no se crean secretos FTP.
 
 ## Reglas
 
-- **Nunca** subir contraseñas, tokens ni archivos `.env` a este repositorio. Las credenciales FTP van solo en *GitHub Secrets*.
-- Antes de la primera subida: respaldo completo de `public_html`.
+- **Nunca** subir contraseñas, tokens ni archivos `.env` a este repositorio. Las credenciales (llave SSH) van solo en *GitHub Secrets*.
+- Antes de cada publicación importante: respaldo de `public_html` fuera de esa carpeta (p. ej. `~/respaldos-hospitalcelular/`).
 - No tocar DNS, correo (MX), otros sitios del hosting ni `wp-viejo-2026-11-25.zip`.
 - Un solo camino de publicación: si otro flujo publica su propio build sobre `public_html`, pisa esta versión.
