@@ -2829,9 +2829,3 @@ html[data-theme="dark"] .cot-intro { border-bottom-color: rgba(255,255,255,.16);
 .cot-form .inp { border-radius: 14px; font-size: 14px; }
 .cot-form textarea.inp { min-height: 130px; }
 .cot-foot { text-transform: uppercase; font-size: 11px; letter-spacing: .08em; font-weight: 600; opacity: .75; }
-
-/* WL ChatBot (iframe id="chatbot_<ID>", lo inyecta el script del panel con z-index máximo).
-   Va abajo a la IZQUIERDA (posición del panel) para no encimarse con .wa-float (abajo a la derecha).
-   Se oculta mientras están abiertos el menú móvil o el filtro de modelos (también a la izquierda). */
-body.mod-filter-lock iframe[id^="chatbot_"],
-body:has(#mnav.open) iframe[id^="chatbot_"] { visibility: hidden !important; }
