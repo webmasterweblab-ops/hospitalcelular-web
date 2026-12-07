@@ -2797,6 +2797,9 @@ html[data-theme="dark"] .band-marcas .band-txt { color: #1a1a1a; }
 .cot-status.is-err { background: #fff1f1; color: #b00000; border: 1px solid #ffd0d0; }
 .cot-status a { color: inherit; text-decoration: underline; }
 .cot-mail[disabled] { opacity: .65; cursor: progress; }
+/* v75: hover de botones contorno legible en claro y oscuro */
+.mnav .m-row .btn-line:hover, html[data-theme="dark"] .mnav .m-row .btn-line:hover { background: #fff; color: var(--blue); border-color: #fff; }
+html[data-theme="dark"] .cot-actions .btn-line:hover { background: #d60000; color: #fff; border-color: #d60000; }
 .cot-foot { margin: 4px 0 0; padding-top: 12px; border-top: 1px solid rgba(0,0,0,.12); font-size: 13px; font-weight: 700; letter-spacing: .02em; text-align: center; }
 html[data-theme="dark"] .cot-foot { border-top-color: rgba(255,255,255,.16); }
 html[data-theme="dark"] .cot-err { color: #ff6b6b; }

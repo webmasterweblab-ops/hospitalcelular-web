@@ -1,6 +1,6 @@
 # Hospital Celular · hospitalcelular.net (Método B: GitHub → Hostinger por SSH)
 
-Sitio estático de Hospital Celular (reparación de celulares y pantallas, Monterrey) con la capa SEO de producción integrada. Versión **v74** (7 dic 2026): v73 + envío del formulario por correo (`send.php`).
+Sitio estático de Hospital Celular (reparación de celulares y pantallas, Monterrey) con la capa SEO de producción integrada. Versión **v75** (7 dic 2026): v73 + envío del formulario por correo (`send.php`, v74) + hover legible de botones contorno (v75).
 
 ## Estructura
 
