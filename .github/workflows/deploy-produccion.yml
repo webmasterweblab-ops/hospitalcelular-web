@@ -1,0 +1,79 @@
+# PRODUCCIÓN · Hospital Celular → https://hospitalcelular.net
+# Solo se ejecuta A MANO (workflow_dispatch) escribiendo PUBLICAR. Nunca corre con push.
+# Sube ./site/ por rsync/SSH a public_html SIN --delete: no borra nada del servidor
+# (WordPress viejo, wp-viejo-*.zip, prueba/ y respaldos quedan intactos).
+# Secretos: SSH_PRIVATE_KEY, SSH_HOST, SSH_PORT, SSH_USER, PROD_DIR
+name: Deploy PRODUCCIÓN (hospitalcelular.net)
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirmar:
+        description: 'Escribe PUBLICAR para subir site/ a hospitalcelular.net'
+        required: true
+        default: ''
+
+concurrency:
+  group: deploy-produccion
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  produccion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Confirmación
+        run: |
+          [ "${{ github.event.inputs.confirmar }}" = "PUBLICAR" ] || { echo "No se escribió PUBLICAR. No se sube nada."; exit 1; }
+          [ "${{ github.ref }}" = "refs/heads/main" ] || { echo "Solo desde main"; exit 1; }
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Revisar site/ (guardas de producción)
+        run: |
+          set -e
+          test -f site/index.html || { echo "No existe site/index.html"; exit 1; }
+          test -f site/.htaccess  || { echo "No existe site/.htaccess"; exit 1; }
+          if grep -rlq 'name="robots" content="noindex' site --include='*.html'; then echo "site/ trae noindex: no es producción"; exit 1; fi
+          if grep -qi 'X-Robots-Tag' site/.htaccess; then echo ".htaccess trae X-Robots-Tag: no es producción"; exit 1; fi
+          grep -q 'Disallow: /$' site/robots.txt && { echo "robots.txt bloquea todo"; exit 1; } || true
+          grep -q 'GTM-WXGPKQRD' site/index.html || { echo "site/index.html no trae GTM-WXGPKQRD"; exit 1; }
+          test -z "$(find site -name vercel.json)" || { echo "site/ no debe llevar vercel.json"; exit 1; }
+          echo "site/: $(find site -type f | wc -l) archivos OK"
+
+      - name: Revisar destino
+        env:
+          PROD_DIR: ${{ secrets.PROD_DIR }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+        run: |
+          [ -n "$PROD_DIR" ] && [ -n "$SSH_HOST" ] && [ -n "$SSH_USER" ] && [ -n "$SSH_PRIVATE_KEY" ] || { echo "Faltan secretos"; exit 1; }
+          case "${PROD_DIR%/}" in
+            */hospitalcelular.net/public_html) echo "Destino permitido";;
+            *) echo "DESTINO RECHAZADO: PROD_DIR debe terminar en /hospitalcelular.net/public_html"; exit 1;;
+          esac
+
+      - name: Subir por rsync/SSH (sin --delete)
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT || '65002' }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          PROD_DIR: ${{ secrets.PROD_DIR }}
+        run: |
+          set -euo pipefail
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p "$SSH_PORT" "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          rsync -rlptz --itemize-changes --stats \
+            --exclude '/prueba/' --exclude '.git' --exclude '.git/' --exclude 'wp-viejo*' \
+            --exclude 'respaldos*' --exclude 'vercel.json' \
+            -e "ssh -i ~/.ssh/deploy_key -p $SSH_PORT" \
+            site/ "$SSH_USER@$SSH_HOST:${PROD_DIR%/}/" | tee rsync.log | grep -E '^(Number|Total|sent)' || true
+          echo "Creados: $(grep -c '^<f+++++++' rsync.log || true) · Actualizados: $(grep -E '^<f' rsync.log | grep -vc '^<f+++++++' || true)"
+          rm -f ~/.ssh/deploy_key
