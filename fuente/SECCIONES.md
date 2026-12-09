@@ -387,7 +387,7 @@ Orden del comandante (t103u): «ajustaremos la maqueta para que contenga todo pa
 
 ## v78 · Modelos por marca (9 dic 2026)
 
-- **/modelos/**: solo cabecera + losetas de marca. Sin filtro, búsqueda ni cuadrícula. En móvil las losetas salen todas en rejilla de 3 columnas (se quitó el carrusel con giro automático). La loseta «Samsung Tab» usa el logo `assets/hc/marcas/v78t-samsung-tab.webp`.
+- **/modelos/**: solo cabecera + losetas de marca. Sin filtro, búsqueda ni cuadrícula. En móvil las losetas salen todas en rejilla de 3 columnas (se quitó el carrusel con giro automático). La loseta «Samsung Tab» usa el logo nuevo con fondo según el tema: claro = tarjeta blanca y logo negro (`v78t-samsung-tab.webp`); oscuro = tarjeta oscura y logo blanco (`v78t-samsung-tab-blanco.webp`). El hero de la página Tab hace lo mismo (`v78-samsung-tab*.webp`).
 - **Cada loseta con modelos lleva a la página de su marca** (hero + servicios, como antes) y ahora también: filtro con **solo las series de esa marca** (sin grupo «Marca»), búsqueda dentro de la marca y cuadrícula de sus modelos (12 por página; en móvil 2 columnas, todas visibles). El HTML trae la primera página y una lista completa de enlaces a modelos (`<details class="land-all">`); `app.js` (`initBrandShop`) filtra y pagina.
 - **Página nueva**: `/samsung-galaxy-tab-reparacion-monterrey/` (series Tab Serie A y Tab Serie S). La página de Samsung ya no incluye las Tab (210 modelos; Tab: 47).
 - iPhone incluye la serie «Otros» (2 modelos que antes no salían en ninguna página de marca).
