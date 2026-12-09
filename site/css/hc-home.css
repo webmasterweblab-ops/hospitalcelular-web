@@ -2205,68 +2205,21 @@ body[data-route="modelos"] { background: #f3f3f3; }
   .mod-hero-slash { width: min(28vw, 120px); }
 }
 
-/* v54: carrusel de marcas en #/modelos, solo ≤900px. El escritorio sigue en rejilla. */
+/* v78: en móvil/tableta las losetas de marca se ven todas, en rejilla de 3 columnas (sin carrusel ni giro automático). */
 @media (max-width: 900px) {
-  .mod-brands .wrap {
-    position: relative;
-    padding-right: 0;
-  }
-  .mod-brands-viewport {
-    display: block;
-    overflow: hidden;
-    -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 40px), transparent 100%);
-    mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 40px), transparent 100%);
-  }
   .mod-brands-row {
-    justify-content: flex-start;
-    align-items: flex-start;
-    flex-wrap: nowrap;
-    overflow: visible;
-    width: max-content;
-    gap: 12px;
-    padding: 4px 48px 12px 0;
-    will-change: transform;
-    touch-action: pan-y;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px 10px;
+    padding: 4px 0 12px;
   }
   .mod-brand {
-    flex: 0 0 128px;
-    width: 128px;
-    min-width: 128px;
-    max-width: 128px;
-    scroll-snap-align: start;
+    flex: 0 0 calc((100% - 20px) / 3);
+    width: calc((100% - 20px) / 3);
+    min-width: 0;
+    max-width: none;
   }
-  .mod-brand-tile { width: 128px; height: 100px; }
-  .mod-brands-next {
-    display: grid;
-    place-items: center;
-    position: absolute;
-    top: 4px;
-    right: 8px;
-    width: 32px;
-    height: 100px;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: #fff;
-    cursor: pointer;
-    z-index: 3;
-  }
-  .mod-brands-next span {
-    display: grid;
-    place-items: center;
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    background: #d60000;
-    box-shadow: 0 4px 12px rgba(10,12,16,.28);
-  }
-  .mod-brands-next:focus-visible span {
-    outline: 2px solid #fff;
-    outline-offset: 2px;
-  }
-  .mod-brands-next.is-pulse span {
-    animation: hc-arrow-pulse 1.4s ease-in-out 3;
-  }
+  .mod-brand-tile { width: 100%; height: 84px; }
 }
 @keyframes hc-arrow-pulse {
   0%, 100% { transform: scale(1); }

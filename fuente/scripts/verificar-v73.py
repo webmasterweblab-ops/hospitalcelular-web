@@ -29,23 +29,24 @@ with sync_playwright() as p:
             res[k]["tile_hrefs"] = pg.eval_on_selector_all("#mod-brands .mod-brand[data-brand]", "els=>els.slice(0,9).map(e=>e.getAttribute('href'))")
             if OUT:
                 pg.screenshot(path=f"{OUT}/{k}-modelos.png")
-            # clic en LG: debe filtrar y llenar el buscador con "LG " sin salir de #/modelos
-            lg = pg.locator('#mod-brands .mod-brand[data-brand="lg"]:not([data-clone])').first
+            # v78: la loseta LG lleva a la página real de la marca (con filtro de series + cuadrícula)
+            lg = pg.locator('#mod-brands .mod-brand[data-brand="lg"]').first
+            res[k]["clic_lg"] = {"href": lg.get_attribute("href")}
             lg.evaluate("e=>{e.scrollIntoView({block:'center',inline:'center'});e.click()}")
+            pg.wait_for_url("**/reparacion-de-celular-lg-en-monterrey/", timeout=8000)
             pg.wait_for_timeout(800)
-            res[k]["clic_lg"] = {"url": pg.url.replace(BASE, ""), "buscador": pg.input_value("#mod-search input"),
-                                 "lg_on": pg.locator('#mod-brands .mod-brand[data-brand="lg"].is-on').count() > 0,
-                                 "tarjetas": pg.locator(".mod-card").count(),
-                                 "marcas_tarjetas": sorted(set(pg.eval_on_selector_all(".mod-card .mod-card-k", "e=>e.map(x=>x.textContent.trim())")))}
+            res[k]["clic_lg"].update({"url": pg.url.replace(BASE, ""), "tarjetas": pg.locator("#mod-grid .mod-card").count(),
+                                      "series": pg.eval_on_selector_all("#mod-filter input[name=familia]", "e=>e.map(x=>x.value)"),
+                                      "grupo_marca": pg.locator("#mod-filter input[name=marca]").count()})
             if OUT:
-                pg.screenshot(path=f"{OUT}/{k}-modelos-clic-LG.png")
+                pg.screenshot(path=f"{OUT}/{k}-marca-LG.png")
             # Honor landing
             pg.goto(BASE + "/reparacion-de-celular-honor-en-monterrey/", wait_until="networkidle")
             res[k]["honor"] = {"title": pg.title(), "cards": pg.locator(".mod-card").count(), "h1": pg.locator("h1").first.inner_text()}
             if OUT and w == 1440 and theme == "light":
                 pg.screenshot(path=f"{OUT}/{k}-honor.png")
             pg.goto(BASE + "/modelos/", wait_until="networkidle"); pg.wait_for_timeout(800)
-            res[k]["stub_modelos"] = {"title": pg.title(), "tiles": pg.locator("#mod-brands .mod-brand").count()}
+            res[k]["stub_modelos"] = {"title": pg.title(), "tiles": pg.locator("#mod-brands .mod-brand").count(), "tarjetas": pg.locator(".mod-card").count(), "filtro": pg.locator("#mod-filter").count()}
             res[k]["errores_js"] = errs
             ctx.close()
     b.close()

@@ -384,3 +384,12 @@ Orden del comandante (t103u): «ajustaremos la maqueta para que contenga todo pa
 - **Comparativo con producción:** `/workspace/hospitalcelular/respaldos/v73-comparativo-produccion.md` (`scripts/comparar-produccion.mjs`).
 - **Método B (borrador, no publicado):** `/workspace/hospitalcelular/metodo-b/`.
 - Las carpetas `sitio/reparacion-de-celular-{motorola,honor}-en-monterrey/` (landings v72 hechas con Python) quedan como referencia. El build las reemplaza con las landings generadas.
+
+## v78 · Modelos por marca (9 dic 2026)
+
+- **/modelos/**: solo cabecera + losetas de marca. Sin filtro, búsqueda ni cuadrícula. En móvil las losetas salen todas en rejilla de 3 columnas (se quitó el carrusel con giro automático). La loseta «Samsung Tab» usa el logo nuevo en negro sobre tarjeta blanca en ambos temas, igual que las demás marcas (`v78t-samsung-tab.webp`); el hero de la página Tab usa `v78-samsung-tab.webp`.
+- **Cada loseta con modelos lleva a la página de su marca** (hero + servicios, como antes) y ahora también: filtro con **solo las series de esa marca** (sin grupo «Marca»), búsqueda dentro de la marca y cuadrícula de sus modelos (12 por página; en móvil 2 columnas, todas visibles). El HTML trae la primera página y una lista completa de enlaces a modelos (`<details class="land-all">`); `app.js` (`initBrandShop`) filtra y pagina.
+- **Página nueva**: `/samsung-galaxy-tab-reparacion-monterrey/` (series Tab Serie A y Tab Serie S). La página de Samsung ya no incluye las Tab (210 modelos; Tab: 47).
+- iPhone incluye la serie «Otros» (2 modelos que antes no salían en ninguna página de marca).
+- **Páginas de modelo** (`/a20s-a207-2019/`…): hero + servicios del modelo + filtro con solo su serie + su tarjeta. Los enlaces viejos `#/modelos?marca=…` redirigen a la página de la marca.
+- Avisos «modelos de ejemplo» (ZTE, LG, Alcatel) solo en sus páginas. Assets `?v=78`.
