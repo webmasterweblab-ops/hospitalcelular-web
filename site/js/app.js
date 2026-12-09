@@ -714,7 +714,7 @@
     { k: "ipad", n: "iPad", marca: "apple", img: "assets/hc/marcas/v69t-ipad.webp", dark: true },
     { k: "watch", n: "Apple Watch", marca: "apple", img: "assets/hc/marcas/v69t-apple-watch.webp", dark: true },
     { k: "samsung", n: "Samsung", marca: "samsung", img: "assets/hc/marcas/v69t-samsung.webp", dark: true },
-    { k: "samsung-tab", n: "Samsung Tab", marca: "samsung", img: "assets/hc/marcas/v78t-samsung-tab.webp", imgOscuro: "assets/hc/marcas/v78t-samsung-tab-blanco.webp", dark: true },
+    { k: "samsung-tab", n: "Samsung Tab", marca: "samsung", img: "assets/hc/marcas/v78t-samsung-tab.webp", dark: true },
     { k: "motorola", n: "Motorola", marca: "motorola", img: "assets/hc/marcas/v69t-motorola.webp", dark: true },
     { k: "pixel", n: "Google Pixel", marca: "pixel", img: "assets/hc/marcas/v69t-google-pixel.webp", dark: true },
     { k: "honor", n: "Honor", marca: "honor", img: "assets/hc/marcas/v69t-honor.webp", dark: true },
@@ -753,10 +753,7 @@
       const on = real && state.marcas.length === 1 && state.marcas[0] === t.marca &&
         (fams.length ? curKey === fams.slice().sort().join("|") : !state.familias.length);
       const tile = t.img
-        ? (t.imgOscuro
-          /* v78: logo con versión clara y oscura; la tarjeta cambia de fondo según el tema (ver .mod-brand-tile.is-tema) */
-          ? `<span class="mod-brand-tile is-logo is-fit is-tema"><img class="tema-claro" src="${esc(t.img)}" alt="" loading="lazy"><img class="tema-oscuro" src="${esc(t.imgOscuro)}" alt="" loading="lazy"></span>`
-          : `<span class="mod-brand-tile is-logo${t.dark ? " is-fit" : ""}"><img src="${esc(t.img)}" alt="" loading="lazy"></span>`)
+        ? `<span class="mod-brand-tile is-logo${t.dark ? " is-fit" : ""}"><img src="${esc(t.img)}" alt="" loading="lazy"></span>`
         : `<span class="mod-brand-tile is-text"><span>Otras<br>marcas</span></span>`;
       if (!real) {
         const txt = t.k === "otras" ? "Hola, quiero cotizar la reparación de un celular de otra marca." : `Hola, quiero cotizar la reparación de mi ${t.n}.`;

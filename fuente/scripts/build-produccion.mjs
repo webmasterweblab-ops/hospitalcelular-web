@@ -49,7 +49,7 @@ const byBrand = id => m => m.marcaId === id;
 const BRANDS = [
   M("samsung", "/reparacion-de-celular-samsung-monterrey/", "Samsung", m => m.marcaId === "samsung" && !/^Tab /.test(m.familia || ""), "Reparación de Celulares Samsung en Monterrey", "Reparamos Samsung Galaxy en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Busca tu modelo y cotiza por WhatsApp.", { marcaId: "samsung" }),
   // v78: la loseta «Samsung Tab» de Modelos tiene página propia (series Tab Serie A y Tab Serie S).
-  M("samsungtab", "/samsung-galaxy-tab-reparacion-monterrey/", "Samsung Galaxy Tab", m => m.marcaId === "samsung" && /^Tab /.test(m.familia || ""), "Reparación de Samsung Galaxy Tab en Monterrey | Hospital Celular", "Reparamos Samsung Galaxy Tab en Monterrey: pantalla, batería y puerto de carga. Garantía por escrito. Elige tu modelo y cotiza por WhatsApp.", { marcaId: "samsung", sustantivo: "tableta", logo: "assets/hc/marcas/v78-samsung-tab.webp", logoOscuro: "assets/hc/marcas/v78-samsung-tab-blanco.webp" }),
+  M("samsungtab", "/samsung-galaxy-tab-reparacion-monterrey/", "Samsung Galaxy Tab", m => m.marcaId === "samsung" && /^Tab /.test(m.familia || ""), "Reparación de Samsung Galaxy Tab en Monterrey | Hospital Celular", "Reparamos Samsung Galaxy Tab en Monterrey: pantalla, batería y puerto de carga. Garantía por escrito. Elige tu modelo y cotiza por WhatsApp.", { marcaId: "samsung", sustantivo: "tableta", logo: "assets/hc/marcas/v78-samsung-tab.webp" }),
   M("motorola", "/reparacion-de-celular-motorola-en-monterrey/", "Motorola", byBrand("motorola"), tMarca("Motorola"), descMarca("Motorola"), { marcaId: "motorola", completa: true, logo: "assets/hc/marcas/v69-motorola.webp", series: "Moto G, Edge o Razr" }),
   M("iphone", "/iphone-reparacion-en-monterrey/", "iPhone", m => m.marcaId === "apple" && (m.familia === "iPhone" || m.familia === "Otros"), "Reparación de iPhone en Monterrey | Hospital Celular", descMarca("iPhone"), { marcaId: "apple", catalogo: "#/modelos?marca=apple&serie=iPhone" }),
   M("xiaomi", "/reparacion-de-celular-xiaomi-en-monterrey/", "Xiaomi", byBrand("xiaomi"), tMarca("Xiaomi"), descMarca("Xiaomi"), { marcaId: "xiaomi" }),
@@ -398,9 +398,7 @@ function brandMain(b) {
   return `
 <section class="phd hc-sec land-hero" id="land-${esc(b.key)}-hero">
   <div class="wrap">
-    ${b.logo ? (b.logoOscuro
-      ? `<img class="land-logo tema-claro" src="/${esc(b.logo)}" alt="Logo ${esc(b.nombre)}" height="64"><img class="land-logo tema-oscuro" src="/${esc(b.logoOscuro)}" alt="" aria-hidden="true" height="64">\n    `
-      : `<img class="land-logo" src="/${esc(b.logo)}" alt="Logo ${esc(b.nombre)}" height="64">\n    `) : ""}<span class="big ghost" aria-hidden="true">${esc(b.nombre)}</span>
+    ${b.logo ? `<img class="land-logo" src="/${esc(b.logo)}" alt="Logo ${esc(b.nombre)}" height="64">\n    ` : ""}<span class="big ghost" aria-hidden="true">${esc(b.nombre)}</span>
     <span class="kick" style="color:#fff">Hospital Celular · Monterrey</span>
     <h1 class="big">Reparación de ${["iPhone", "iPad", "Apple Watch", "Samsung Galaxy Tab"].includes(b.nombre) ? esc(b.nombre) : "celulares " + esc(b.nombre)} en Monterrey</h1>
     <p>Reparamos ${esc(b.nombre)}: cambio de pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito. Estamos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Cotiza por WhatsApp al (81) 1113 8300 o llámanos al (81) 8370 7373.</p>

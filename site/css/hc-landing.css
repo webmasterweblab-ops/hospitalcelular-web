@@ -103,9 +103,3 @@ a.mod-filter-clear { display: block; text-align: center; text-decoration: none; 
   .land-shop .mod-grid.mod-grid-uno { grid-template-columns: minmax(0, calc(50% - 5px)); }
 }
 
-/* v78: logo Samsung Galaxy Tab con fondo según el tema (claro: tarjeta blanca + logo negro; oscuro: tarjeta oscura + logo blanco) */
-.tema-oscuro { display: none !important; }
-html[data-theme="dark"] .tema-claro { display: none !important; }
-html[data-theme="dark"] .tema-oscuro { display: block !important; }
-html[data-theme="dark"] .mod-brand-tile.is-tema { background: #111; box-shadow: 0 8px 24px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.14); }
-html[data-theme="dark"] .land-logo.tema-oscuro { background: #111; }
