@@ -79,3 +79,26 @@ html[data-theme="dark"] .land-svc {
   box-shadow: 0 8px 28px rgba(0,0,0,.28);
 }
 html[data-theme="dark"] .land-svc h3 { color: var(--hc-link, #ff6b6b); }
+
+/* v78: catálogo dentro de las páginas de marca (filtro de series + cuadrícula) y página de modelo */
+.land-shop { padding-top: 40px; padding-bottom: 24px; }
+.land-shop .mod-shop-grid { margin-top: 8px; }
+.land-shop #hc20.mod-catalog { padding-top: 0; }
+.land-all { margin: 36px 0 0; }
+.land-all summary { cursor: pointer; font-weight: 700; color: #d60000; }
+.land-all h4 { margin: 18px 0 6px; font-family: var(--f-cond); font-size: 15px; letter-spacing: .04em; text-transform: uppercase; }
+.land-all ul { list-style: none; margin: 0; padding: 0; columns: 3 220px; column-gap: 24px; font-size: 14px; line-height: 1.7; }
+.land-all a { color: inherit; text-decoration: none; }
+.land-all a:hover { text-decoration: underline; }
+.mod-grid.mod-grid-uno { grid-template-columns: minmax(0, 300px); }
+a.mod-filter-clear { display: block; text-align: center; text-decoration: none; margin: 10px auto 0; }
+@media (max-width: 560px) {
+  .land-shop .mod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .land-shop .mod-card { padding: 10px; }
+  .land-shop .mod-card-media { height: 120px; overflow: hidden; }
+  .land-shop .mod-card-media img { max-height: 112px; width: auto; height: auto; object-fit: contain; }
+  .land-shop .mod-card-name { font-size: 15px; }
+  .land-shop .mod-card-btn .btn { font-size: 12px; padding: 10px 6px; gap: 4px; min-height: 40px; }
+  .land-shop .mod-card-btn .btn svg { width: 14px; height: 14px; }
+  .land-shop .mod-grid.mod-grid-uno { grid-template-columns: minmax(0, calc(50% - 5px)); }
+}

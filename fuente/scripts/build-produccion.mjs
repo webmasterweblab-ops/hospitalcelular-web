@@ -47,9 +47,11 @@ const descSinCat = n => `Reparación de celulares ${n} en Monterrey: pantalla, b
 const tMarca = n => { const a = `Reparación de Celulares ${n} en Monterrey | Hospital Celular`; return a.length <= 60 ? a : `Reparación de Celulares ${n} en Monterrey`; };
 const byBrand = id => m => m.marcaId === id;
 const BRANDS = [
-  M("samsung", "/reparacion-de-celular-samsung-monterrey/", "Samsung", byBrand("samsung"), "Reparación de Celulares Samsung en Monterrey", "Reparamos Samsung Galaxy en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Busca tu modelo y cotiza por WhatsApp.", { marcaId: "samsung" }),
+  M("samsung", "/reparacion-de-celular-samsung-monterrey/", "Samsung", m => m.marcaId === "samsung" && !/^Tab /.test(m.familia || ""), "Reparación de Celulares Samsung en Monterrey", "Reparamos Samsung Galaxy en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Busca tu modelo y cotiza por WhatsApp.", { marcaId: "samsung" }),
+  // v78: la loseta «Samsung Tab» de Modelos tiene página propia (series Tab Serie A y Tab Serie S).
+  M("samsungtab", "/samsung-galaxy-tab-reparacion-monterrey/", "Samsung Galaxy Tab", m => m.marcaId === "samsung" && /^Tab /.test(m.familia || ""), "Reparación de Samsung Galaxy Tab en Monterrey | Hospital Celular", "Reparamos Samsung Galaxy Tab en Monterrey: pantalla, batería y puerto de carga. Garantía por escrito. Elige tu modelo y cotiza por WhatsApp.", { marcaId: "samsung", sustantivo: "tableta", logo: "assets/hc/marcas/v78t-samsung-tab.webp" }),
   M("motorola", "/reparacion-de-celular-motorola-en-monterrey/", "Motorola", byBrand("motorola"), tMarca("Motorola"), descMarca("Motorola"), { marcaId: "motorola", completa: true, logo: "assets/hc/marcas/v69-motorola.webp", series: "Moto G, Edge o Razr" }),
-  M("iphone", "/iphone-reparacion-en-monterrey/", "iPhone", m => m.marcaId === "apple" && m.familia === "iPhone", "Reparación de iPhone en Monterrey | Hospital Celular", descMarca("iPhone"), { marcaId: "apple", catalogo: "#/modelos?marca=apple&serie=iPhone" }),
+  M("iphone", "/iphone-reparacion-en-monterrey/", "iPhone", m => m.marcaId === "apple" && (m.familia === "iPhone" || m.familia === "Otros"), "Reparación de iPhone en Monterrey | Hospital Celular", descMarca("iPhone"), { marcaId: "apple", catalogo: "#/modelos?marca=apple&serie=iPhone" }),
   M("xiaomi", "/reparacion-de-celular-xiaomi-en-monterrey/", "Xiaomi", byBrand("xiaomi"), tMarca("Xiaomi"), descMarca("Xiaomi"), { marcaId: "xiaomi" }),
   M("redmi", "/reparacion-de-celular-redmi-en-monterrey/", "Redmi", byBrand("redmi"), tMarca("Redmi"), descMarca("Redmi"), { marcaId: "redmi" }),
   M("poco", "/reparacion-de-celular-poco-en-monterrey/", "POCO", byBrand("poco"), tMarca("POCO"), descMarca("POCO"), { marcaId: "poco" }),
@@ -68,6 +70,7 @@ const BRANDS = [
 ];
 const BRAND_BY_MARCA = { samsung: "samsung", motorola: "motorola", honor: "honor", xiaomi: "xiaomi", redmi: "redmi", poco: "poco", pixel: "pixel", oppo: "oppo", oneplus: "oneplus", realme: "realme", huawei: "huawei", lenovo: "lenovo", zte: "zte", lg: "lg", alcatel: "alcatel" };
 const brandForModel = m => {
+  if (m.marcaId === "samsung" && /^Tab /.test(m.familia || "")) return BRANDS.find(b => b.key === "samsungtab");
   if (m.marcaId === "apple") {
     if (m.familia === "iPhone") return BRANDS.find(b => b.key === "iphone");
     if (/^iPad/.test(m.familia || "")) return BRANDS.find(b => b.key === "ipad");
@@ -211,12 +214,12 @@ function setHead(t, { title, desc, p }) {
   return t;
 }
 const withLd = (t, objs) => t.replace("<!--SEO_JSONLD-->", objs.length ? ld(objs) : "");
-const bootScript = (route, marcas, q) => { const o = { route }; if (marcas) o.marcas = marcas; if (q) o.q = q; return `<script>window.HC_BOOT=${JSON.stringify(o)};</script>\n`; };
+const bootScript = (route, marcas, q, id) => { const o = { route }; if (marcas) o.marcas = marcas; if (q) o.q = q; if (id) o.id = id; return `<script>window.HC_BOOT=${JSON.stringify(o)};</script>\n`; };
 
-function stub({ title, desc, p, route, marcas, q, pre, objs }) {
+function stub({ title, desc, p, route, marcas, q, id, pre, objs }) {
   let t = setHead(TEMPLATE, { title, desc, p });
   t = withLd(t, objs || []);
-  t = t.replace('<script src="js/data.js', bootScript(route, marcas, q) + '<script src="js/data.js');
+  t = t.replace('<script src="js/data.js', bootScript(route, marcas, q, id) + '<script src="js/data.js');
   if (pre) t = t.replace('<main id="app" tabindex="-1"></main>', `<main id="app" tabindex="-1">${pre}</main>`);
   return t;
 }
@@ -296,39 +299,92 @@ for (const s of SECUNDARIAS) {
 
 // 4) páginas de marca (contenido estático real)
 const WA_ICO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1z"/></svg>';
+// v78: catálogo dentro de cada página de marca (filtro solo con las series de la marca + cuadrícula de sus modelos).
+// El HTML trae la primera página (12 modelos) y la lista completa de enlaces; app.js (initBrandShop) filtra, busca y pagina.
+const PER_PAGE = DATA.pagina || 12;
+function cardStatic(m) {
+  const r = RUTA_MODELO[m.id];
+  const sub = [m.familia, m.ejemplo ? "Ejemplo" : ""].filter(Boolean).join(" · ");
+  return `<article class="mod-card">
+      <div class="mod-card-media"><img src="${esc(m.imagen || "")}" alt="${esc(m.nombre)}" width="160" height="200" loading="lazy"></div>
+      ${m.imagenPrueba ? '<span class="mod-card-imgflag">Imagen de prueba</span>' : ""}
+      <span class="mod-card-k">${esc(m.marca)}</span>
+      <h3 class="mod-card-name"><a href="${esc(r)}">${esc(m.nombre)}</a></h3>
+      <p class="mod-card-sub">${esc(sub)}</p>
+      <div class="mod-card-btn"><a class="btn btn-main" href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${fullName(m)}.`))}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a></div>
+    </article>`;
+}
+function pagerStatic(pages) {
+  if (pages <= 1) return "";
+  const btn = (n, label, dis, on) => `<button type="button" data-page="${n}" ${dis ? "disabled" : ""} ${on ? 'class="is-on" aria-current="page"' : ""} aria-label="${label}">${label}</button>`;
+  const nums = [];
+  if (pages <= 7) for (let i = 1; i <= pages; i++) nums.push(i);
+  else nums.push(1, 2, "…", pages);
+  const mid = nums.map(n => n === "…" ? '<span class="mod-ellipsis" aria-hidden="true">…</span>' : btn(n, String(n), false, n === 1));
+  return `<nav class="mod-pager" aria-label="Paginación de modelos">${btn(1, "‹", true, false)}${mid.join("")}${btn(2, "›", false, false)}</nav>`;
+}
+const FUNNEL_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.5 8v5l-3 1.5v-6.5L4 5z"/></svg>';
+const SEARCH_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>';
+function shopSection(b, mods) {
+  const marcaId = mods[0].marcaId;
+  const orden = (DATA.familias && DATA.familias[marcaId]) || [];
+  const fams = orden.filter(f => mods.some(m => m.familia === f));
+  const checks = fams.map(f => `<label class="mod-check"><input type="checkbox" name="familia" value="${esc(f)}"><span>${esc(f)}</span><span class="mod-check-count">${mods.filter(m => m.familia === f).length}</span></label>`).join("");
+  const pages = Math.max(1, Math.ceil(mods.length / PER_PAGE));
+  const first = mods.slice(0, PER_PAGE).map(cardStatic).join("\n    ");
+  const ejemplo = mods.some(m => m.ejemplo);
+  const note = ejemplo ? `<p class="mod-note">Los modelos de ${esc(b.nombre)} son de ejemplo. Se sustituirán cuando lleguen los CSV de la marca.</p>` : "";
+  const lista = fams.map(f => `<h4>${esc(f)}</h4><ul>${mods.filter(m => m.familia === f).map(m => `<li><a href="${esc(RUTA_MODELO[m.id])}">${esc(fullName(m))}</a></li>`).join("")}</ul>`).join("\n");
+  return `
+<section class="sec mod-shop land-shop hc-sec" id="land-shop" data-marca="${esc(marcaId)}" data-fams="${esc(fams.join("|"))}">
+  <div class="wrap">
+    <h2 class="h2 land-h2">Modelos ${esc(b.nombre)} que reparamos</h2>
+    <p class="lead land-lead">${mods.length} ${mods.length === 1 ? "modelo" : "modelos"} en el catálogo. Elige la serie o busca tu modelo y cotiza la reparación por WhatsApp.</p>
+  </div>
+  <div class="wrap mod-shop-grid">
+    <div class="mod-filter-bg" id="mod-filter-bg" hidden></div>
+    <aside class="mod-filter" id="mod-filter" aria-label="Filtro">
+      <div class="mod-filter-hd">${FUNNEL_ICO} Filtro
+        <button type="button" class="mod-filter-close" id="mod-filter-close" aria-label="Cerrar filtro">✕</button>
+      </div>
+      <div class="mod-filter-bd" id="mod-filter-bd"><div class="mod-filter-group"><span class="mod-filter-k">Serie · ${esc(b.nombre)}</span>${checks}</div>
+      <button type="button" class="mod-filter-clear" hidden>Quitar filtros</button></div>
+    </aside>
+    <div class="mod-catalog" id="hc20">
+      <div class="mod-toolbar">
+        <button type="button" class="mod-filter-open" id="mod-filter-open">${FUNNEL_ICO} Filtro</button>
+        <p class="mod-count" id="mod-count-top">${mods.length} modelo${mods.length === 1 ? "" : "s"}</p>
+        <form class="mod-search" id="mod-search" role="search" autocomplete="off">
+          ${SEARCH_ICO}
+          <input type="search" name="q" value="" placeholder="Buscar modelo" aria-label="Buscar modelo" autocomplete="off">
+        </form>
+      </div>
+      <div id="mod-catalog-body">${note}
+        <div class="mod-grid" id="mod-grid">
+    ${first}
+        </div>
+        ${pagerStatic(pages)}
+        <p class="mod-count" style="text-align:center;margin-top:12px">Mostrando <b>1–${Math.min(PER_PAGE, mods.length)}</b> de <b>${mods.length}</b></p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <details class="land-all"><summary>Ver la lista completa de modelos ${esc(b.nombre)}</summary>
+${lista}
+    </details>
+    <div class="land-cta land-cta-bottom"><a class="btn btn-line" href="/modelos/">Ver otras marcas</a><a class="btn btn-line" href="/contacto/">Ir a contacto</a></div>
+  </div>
+</section>`;
+}
+
 function brandMain(b) {
   const mods = MODELOS.filter(b.filtro);
   const sust = b.sustantivo || "celular";
   const svcs = SERVICIOS.map(([n, t]) => `        <article class="land-svc"><h3>${esc(n)}</h3><p>${esc(t)}</p></article>`).join("\n");
-  const catalogo = b.catalogo || (b.marcaId ? `#/modelos?marca=${b.marcaId}` : `#/modelos?q=${encodeURIComponent(b.nombre)}`);
-  const waTxt = `Hola, quiero cotizar la reparación de mi ${b.nombre === "iPhone" || b.nombre === "iPad" || b.nombre === "Apple Watch" ? b.nombre : sust + " " + b.nombre}.`;
+  const waTxt = `Hola, quiero cotizar la reparación de mi ${["iPhone", "iPad", "Apple Watch", "Samsung Galaxy Tab"].includes(b.nombre) ? b.nombre : sust + " " + b.nombre}.`;
   let modelos = "";
   if (mods.length) {
-    const shown = b.completa ? mods : mods.slice(0, 24);
-    const cards = shown.map(m => {
-      const r = RUTA_MODELO[m.id];
-      const sub = [m.familia, m.ejemplo ? "Ejemplo" : ""].filter(Boolean).join(" · ");
-      return `      <article class="mod-card">
-        <div class="mod-card-media"><img src="${esc(m.imagen || "")}" alt="${esc(m.nombre)}" width="160" height="200" loading="lazy"></div>
-        ${m.imagenPrueba ? '<span class="mod-card-imgflag">Imagen de prueba</span>' : ""}
-        <span class="mod-card-k">${esc(m.marca)}</span>
-        <h3 class="mod-card-name"><a href="${esc(r)}">${esc(m.nombre)}</a></h3>
-        <p class="mod-card-sub">${esc(sub)}</p>
-        <div class="mod-card-btn"><a class="btn btn-main" href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${fullName(m)}.`))}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a></div>
-      </article>`;
-    }).join("\n");
-    const note = mods.some(m => m.ejemplo) ? `<p class="mod-note">Algunos modelos de ${esc(b.nombre)} son de ejemplo y se actualizarán con el catálogo real.</p>\n` : "";
-    modelos = `
-<section class="sec land-sec land-models">
-  <div class="wrap">
-    <h2 class="h2 land-h2">Modelos ${esc(b.nombre)} que reparamos</h2>
-    <p class="lead land-lead">${mods.length} ${mods.length === 1 ? "modelo" : "modelos"} en el catálogo${mods.length > shown.length ? `; aquí ves ${shown.length}` : ""}. Elige el tuyo y cotiza la reparación por WhatsApp.</p>
-    ${note}<div class="land-grid">
-${cards}
-    </div>
-    <div class="land-cta land-cta-bottom"><a class="btn btn-main" href="/${catalogo}">Ver todos los modelos ${esc(b.nombre)}</a><a class="btn btn-line" href="/contacto/">Ir a contacto</a></div>
-  </div>
-</section>`;
+    modelos = shopSection(b, mods);
   } else {
     modelos = `
 <section class="sec land-sec land-models">
@@ -344,7 +400,7 @@ ${cards}
   <div class="wrap">
     ${b.logo ? `<img class="land-logo" src="/${esc(b.logo)}" alt="Logo ${esc(b.nombre)}" height="64">\n    ` : ""}<span class="big ghost" aria-hidden="true">${esc(b.nombre)}</span>
     <span class="kick" style="color:#fff">Hospital Celular · Monterrey</span>
-    <h1 class="big">Reparación de ${b.nombre === "iPhone" || b.nombre === "iPad" || b.nombre === "Apple Watch" ? esc(b.nombre) : "celulares " + esc(b.nombre)} en Monterrey</h1>
+    <h1 class="big">Reparación de ${["iPhone", "iPad", "Apple Watch", "Samsung Galaxy Tab"].includes(b.nombre) ? esc(b.nombre) : "celulares " + esc(b.nombre)} en Monterrey</h1>
     <p>Reparamos ${esc(b.nombre)}: cambio de pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito. Estamos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Cotiza por WhatsApp al (81) 1113 8300 o llámanos al (81) 8370 7373.</p>
   </div>
 </section>
@@ -399,7 +455,7 @@ for (const m of MODELOS) {
   const pre = `<section class="sec seo-pre"><div class="wrap"><h1>Reparación de ${esc(f)} en Monterrey</h1><p>Cambio de pantalla, batería, cámara, puerto de carga y microsoldadura para tu ${esc(f)}, con garantía por escrito. Hospital Celular, Jaumave #4269, Col. Jardín de las Mitras, Monterrey.</p><p><a href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${f}.`))}">Cotizar por WhatsApp</a> · <a href="${TEL}">(81) 8370 7373</a>${b ? ` · <a href="${b.path}">Reparación ${esc(b.nombre)}</a>` : ""}</p></div></section>`;
   const cr = [["Inicio", "/"]]; if (b) cr.push([`Reparación ${b.nombre}`, b.path]); cr.push([`Reparación ${f}`, p]);
   const title = modelTitle(m), desc = modelDesc(m);
-  writePage(p, stub({ title, desc, p, route: "modelos", marcas: m.marcaId ? [m.marcaId] : null, q: m.nombre, pre, objs: [crumbs(cr)] }), "modelo");
+  writePage(p, stub({ title, desc, p, route: "modelos", marcas: m.marcaId ? [m.marcaId] : null, q: m.nombre, id: m.id, pre, objs: [crumbs(cr)] }), "modelo");
   modelRows.push([m.marcaId, m.nombre, p, title, desc]);
 }
 fs.mkdirSync(path.join(PROJ, "reportes"), { recursive: true });
