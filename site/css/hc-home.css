@@ -2843,3 +2843,25 @@ body:has(#mnav.open) [id^="chatbot_"] { visibility: hidden !important; }
 html[data-theme="dark"] .mnav > a:not(.logo) { color: var(--hc-fg, #fff); }
 .mnav .m-row { flex: 0 0 auto; }
 html.mnav-lock, html.mnav-lock body { overflow: hidden !important; }
+/* v79: el menú hamburguesa muestra los mismos 7 enlaces del menú de escritorio, con el mismo texto
+   (Servicios, Modelos, ¿Cómo funciona?, Garantía, Preguntas, Nosotros, Contacto), sin mayúsculas forzadas,
+   en lista con separadores; caben completos a 320px y en horizontal (si no, se desplazan dentro del panel). */
+.mnav > a:not(.logo) {
+  text-transform: none !important;
+  font-family: var(--f-cond) !important; font-weight: 700 !important; letter-spacing: -.01em !important;
+  font-size: clamp(24px, 7vw, 34px) !important; line-height: 1.15 !important;
+  padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.22);
+}
+.mnav > a:not(.logo).on { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+html[data-theme="dark"] .mnav > a:not(.logo) { border-bottom-color: rgba(255,255,255,.14); }
+@media (max-height: 500px) and (orientation: landscape) {
+  .mnav > a:not(.logo) { font-size: clamp(18px, 5.6vh, 26px) !important; padding: 5px 0; }
+}
+/* v79: pantallas bajas (p. ej. 320×568): lista más compacta para que Llamar / Diagnóstico / Correo
+   no queden bajo el botón flotante de WhatsApp. */
+@media (max-height: 700px) and (orientation: portrait) {
+  .mnav { padding-top: 84px; }
+  .mnav > a:not(.logo) { font-size: 22px !important; padding: 8px 0; }
+  .mnav .m-row { margin-top: 14px; }
+}
+.mnav { padding-bottom: 90px; }
