@@ -399,4 +399,7 @@ Orden del comandante (t103u): «ajustaremos la maqueta para que contenga todo pa
 - «¿Cómo funciona?» y «Garantía» (menú móvil y de escritorio) ya funcionan desde cualquier página: desde /modelos/, /servicios/, páginas por marca, Galaxy Tab, preguntas, etc. llevan al inicio y bajan a la sección (en móvil, Garantía baja al 4.º paso). Antes solo cerraban el menú y te dejaban en la misma página.
 - Botones del menú móvil Llamar / Diagnóstico / Correo: una sola fila de 3, mismo tamaño, sin sombra. En modo claro «Correo» va en contorno blanco (rojo sobre rojo no se veía); en oscuro sigue rojo.
 - Con el menú abierto se oculta todo el chatbot (también el globo y el contador), no solo su iframe.
+- **Encabezado fijo al hacer scroll (la falla principal):** el menú (fila de escritorio y hamburguesa en celular) se iba con la página al bajar, en todas las páginas. Dos causas: `.hd { top: 0; inset: auto }` dejaba `top` en `auto` (sticky sin top no pega) y `html, body { overflow-x: hidden }` (v56) rompía el sticky. Ahora `#hc01.hd { position: sticky; top: 0 }` y `overflow-x: clip` en html/body (recorta igual, sin romper el sticky). Las anclas siguen con su `scroll-margin-top`.
+- Celulares de 320px (iPhone SE 1.ª gen., Galaxy S9+): el logo se encoge para que la hamburguesa no quede cortada en el borde.
+- Celular en horizontal: el menú abierto usa letra más chica para que los 7 enlaces y los 3 botones quepan sin desplazar.
 - Assets v=79.
