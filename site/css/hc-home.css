@@ -2788,3 +2788,15 @@ html[data-theme="dark"] .cot-intro { border-bottom-color: rgba(255,255,255,.16);
    Se oculta mientras están abiertos el menú móvil o el filtro de modelos (también a la izquierda). */
 body.mod-filter-lock iframe[id^="chatbot_"],
 body:has(#mnav.open) iframe[id^="chatbot_"] { visibility: hidden !important; }
+
+/* v79: menú móvil — botones Llamar / Diagnóstico / Correo en una sola fila, mismo tamaño y sin sombra.
+   En modo claro «Correo» va en contorno blanco (rojo sobre rojo no se veía, solo la sombra). */
+.mnav .m-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 22px; width: 100%; max-width: 460px; }
+.mnav .m-row .btn { min-width: 0; min-height: 52px; padding: 0 8px; justify-content: center; text-align: center; white-space: nowrap; box-shadow: none !important; transform: none !important; translate: none !important; font-size: 17px; }
+.mnav .m-row .btn-main { background: transparent; color: #fff; border: 2px solid currentColor; }
+.mnav .m-row .btn-main:hover { background: #fff; color: var(--blue); border-color: #fff; }
+html[data-theme="dark"] .mnav .m-row .btn-main { background: #d60000; color: #fff; border-color: #d60000; }
+html[data-theme="dark"] .mnav .m-row .btn-main:hover { background: #b00000; border-color: #b00000; }
+@media (max-width: 380px) { .mnav .m-row { gap: 8px; } .mnav .m-row .btn { font-size: 15px; padding: 0 4px; } }
+/* v79: con el menú abierto se oculta todo el chatbot (iframe, globo y contador), no solo el iframe */
+body:has(#mnav.open) [id^="chatbot_"] { visibility: hidden !important; }

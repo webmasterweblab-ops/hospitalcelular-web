@@ -1181,6 +1181,20 @@
     window.dataLayer.push({ event: ev, link_url: h, link_text: (l.textContent || "").trim().slice(0, 100), page_path: location.pathname });
   }, true);
 
+  const PENDING_SCROLL = "hc-pending-scroll";
+  function runPendingScroll() {
+    let id = null;
+    try { id = sessionStorage.getItem(PENDING_SCROLL); } catch (err) {}
+    if (!id) return;
+    const h = (location.hash.slice(1) || "/").split("?")[0];
+    if (!(h === "/" || h === "" || h === "home")) return;
+    try { sessionStorage.removeItem(PENDING_SCROLL); } catch (err) {}
+    if (id === "hc08" && window.matchMedia("(max-width: 860px)").matches && document.getElementById("paso-garantia")) id = "paso-garantia";
+    const el = document.getElementById(id);
+    if (!el) return;
+    requestAnimationFrame(() => setTimeout(() => el.scrollIntoView({ behavior: "auto", block: "start" }), 60));
+  }
+
   document.addEventListener("click", e => {
     const a = e.target.closest("[data-scroll]");
     if (!a) return;
@@ -1193,10 +1207,17 @@
     const go = () => document.getElementById(id)?.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
     const h = (location.hash.slice(1) || "/").split("?")[0];
     const onHome = h === "/" || h === "" || h === "home";
-    if (!onHome) {
+    const atRoot = location.pathname === "/" || location.pathname === "/index.html";
+    if (onHome && atRoot && document.getElementById(id)) { go(); return; }
+    /* v79: «¿Cómo funciona?» y «Garantía» viven en el inicio. Desde /modelos/, /servicios/, las páginas
+       por marca, etc. se va al inicio y ahí se baja a la sección (antes solo se cerraba el menú). */
+    try { sessionStorage.setItem(PENDING_SCROLL, id); } catch (err) {}
+    if (atRoot && !isStaticLanding()) {
       location.hash = "#/";
-      setTimeout(go, 80);
-    } else go();
+      setTimeout(runPendingScroll, 120);
+    } else {
+      location.assign("/#/");
+    }
   });
 
   const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1348,4 +1369,5 @@
 
   window.addEventListener("hashchange", route);
   route();
+  runPendingScroll();
 })();

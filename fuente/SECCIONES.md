@@ -393,3 +393,10 @@ Orden del comandante (t103u): «ajustaremos la maqueta para que contenga todo pa
 - iPhone incluye la serie «Otros» (2 modelos que antes no salían en ninguna página de marca).
 - **Páginas de modelo** (`/a20s-a207-2019/`…): hero + servicios del modelo + filtro con solo su serie + su tarjeta. Los enlaces viejos `#/modelos?marca=…` redirigen a la página de la marca.
 - Avisos «modelos de ejemplo» (ZTE, LG, Alcatel) solo en sus páginas. Assets `?v=78`.
+
+## v79 · menú (fix/menu-movil)
+
+- «¿Cómo funciona?» y «Garantía» (menú móvil y de escritorio) ya funcionan desde cualquier página: desde /modelos/, /servicios/, páginas por marca, Galaxy Tab, preguntas, etc. llevan al inicio y bajan a la sección (en móvil, Garantía baja al 4.º paso). Antes solo cerraban el menú y te dejaban en la misma página.
+- Botones del menú móvil Llamar / Diagnóstico / Correo: una sola fila de 3, mismo tamaño, sin sombra. En modo claro «Correo» va en contorno blanco (rojo sobre rojo no se veía); en oscuro sigue rojo.
+- Con el menú abierto se oculta todo el chatbot (también el globo y el contador), no solo su iframe.
+- Assets v=79.
