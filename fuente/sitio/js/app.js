@@ -1181,6 +1181,20 @@
     window.dataLayer.push({ event: ev, link_url: h, link_text: (l.textContent || "").trim().slice(0, 100), page_path: location.pathname });
   }, true);
 
+  const PENDING_SCROLL = "hc-pending-scroll";
+  function runPendingScroll() {
+    let id = null;
+    try { id = sessionStorage.getItem(PENDING_SCROLL); } catch (err) {}
+    if (!id) return;
+    const h = (location.hash.slice(1) || "/").split("?")[0];
+    if (!(h === "/" || h === "" || h === "home")) return;
+    try { sessionStorage.removeItem(PENDING_SCROLL); } catch (err) {}
+    if (id === "hc08" && window.matchMedia("(max-width: 860px)").matches && document.getElementById("paso-garantia")) id = "paso-garantia";
+    const el = document.getElementById(id);
+    if (!el) return;
+    requestAnimationFrame(() => setTimeout(() => el.scrollIntoView({ behavior: "auto", block: "start" }), 60));
+  }
+
   document.addEventListener("click", e => {
     const a = e.target.closest("[data-scroll]");
     if (!a) return;
@@ -1193,10 +1207,17 @@
     const go = () => document.getElementById(id)?.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
     const h = (location.hash.slice(1) || "/").split("?")[0];
     const onHome = h === "/" || h === "" || h === "home";
-    if (!onHome) {
+    const atRoot = location.pathname === "/" || location.pathname === "/index.html";
+    if (onHome && atRoot && document.getElementById(id)) { go(); return; }
+    /* v79: «¿Cómo funciona?» y «Garantía» viven en el inicio. Desde /modelos/, /servicios/, las páginas
+       por marca, etc. se va al inicio y ahí se baja a la sección (antes solo se cerraba el menú). */
+    try { sessionStorage.setItem(PENDING_SCROLL, id); } catch (err) {}
+    if (atRoot && !isStaticLanding()) {
       location.hash = "#/";
-      setTimeout(go, 80);
-    } else go();
+      setTimeout(runPendingScroll, 120);
+    } else {
+      location.assign("/#/");
+    }
   });
 
   const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1317,8 +1338,22 @@
   window.addEventListener("scroll", () => { hd.classList.toggle("solid", scrollY > 40); }, { passive: true });
 
   const mnav = $("#mnav"), burger = $("#burger");
-  const closeMenu = () => { mnav.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); };
-  burger.addEventListener("click", () => { mnav.classList.add("open"); burger.setAttribute("aria-expanded", "true"); $("#mclose").focus(); });
+  const closeMenu = () => { mnav.classList.remove("open"); document.documentElement.classList.remove("mnav-lock"); burger.setAttribute("aria-expanded", "false"); };
+  /* v79: el panel siempre muestra sus enlaces, sin importar el scroll de la página: se rellena si viniera vacío,
+     arranca arriba (scrollTop 0), el foco no desplaza nada (preventScroll) y la página de atrás no se mueve. */
+  const fillMenu = () => {
+    if (mnav.querySelector(":scope > a:not(.logo)")) return;
+    const row = mnav.querySelector(".m-row");
+    $$(".hd .nav > a").forEach(a => mnav.insertBefore(a.cloneNode(true), row));
+  };
+  burger.addEventListener("click", () => {
+    fillMenu();
+    mnav.scrollTop = 0;
+    mnav.classList.add("open");
+    document.documentElement.classList.add("mnav-lock");
+    burger.setAttribute("aria-expanded", "true");
+    try { $("#mclose").focus({ preventScroll: true }); } catch (err) {}
+  });
   $("#mclose").addEventListener("click", closeMenu);
 
 
@@ -1348,4 +1383,5 @@
 
   window.addEventListener("hashchange", route);
   route();
+  runPendingScroll();
 })();

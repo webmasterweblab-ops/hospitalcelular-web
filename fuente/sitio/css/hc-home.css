@@ -2788,3 +2788,80 @@ html[data-theme="dark"] .cot-intro { border-bottom-color: rgba(255,255,255,.16);
    Se oculta mientras están abiertos el menú móvil o el filtro de modelos (también a la izquierda). */
 body.mod-filter-lock iframe[id^="chatbot_"],
 body:has(#mnav.open) iframe[id^="chatbot_"] { visibility: hidden !important; }
+
+/* v79: menú móvil — botones Llamar / Diagnóstico / Correo en una sola fila, mismo tamaño y sin sombra.
+   En modo claro «Correo» va en contorno blanco (rojo sobre rojo no se veía, solo la sombra). */
+.mnav .m-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 22px; width: 100%; max-width: 460px; }
+.mnav .m-row .btn { min-width: 0; min-height: 52px; padding: 0 8px; justify-content: center; text-align: center; white-space: nowrap; box-shadow: none !important; transform: none !important; translate: none !important; font-size: 17px; }
+.mnav .m-row .btn-main { background: transparent; color: #fff; border: 2px solid currentColor; }
+.mnav .m-row .btn-main:hover { background: #fff; color: var(--blue); border-color: #fff; }
+html[data-theme="dark"] .mnav .m-row .btn-main { background: #d60000; color: #fff; border-color: #d60000; }
+html[data-theme="dark"] .mnav .m-row .btn-main:hover { background: #b00000; border-color: #b00000; }
+@media (max-width: 380px) { .mnav .m-row { gap: 8px; } .mnav .m-row .btn { font-size: 15px; padding: 0 4px; } }
+/* v79: con el menú abierto se oculta todo el chatbot (iframe, globo y contador), no solo el iframe */
+body:has(#mnav.open) [id^="chatbot_"] { visibility: hidden !important; }
+/* v79: celulares angostos (≤400px, p. ej. iPhone SE 1.ª gen. / Galaxy S9+ a 320px): el logo empujaba
+   la hamburguesa fuera de la pantalla. El logo se encoge para que el modo y la hamburguesa siempre quepan. */
+@media (max-width: 400px) {
+  .hd .wrap { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .hd .logo { min-width: 0; max-width: 100%; }
+  #hc01.hd .logo img, .hd .logo img { width: 100% !important; height: auto !important; max-width: 220px; max-height: 50px; }
+  .hd-cta { gap: 6px; }
+}
+/* v79: celular en horizontal (poca altura): los 7 enlaces y los botones caben sin desplazar */
+@media (max-height: 500px) and (orientation: landscape) {
+  .mnav { padding-top: 78px; padding-bottom: 16px; }
+  .mnav > a:not(.logo) { font-size: clamp(22px, 7.4vh, 40px); line-height: 1.08; }
+  .mnav .m-row { margin-top: 12px; }
+  .mnav .m-row .btn { min-height: 44px; }
+}
+/* v79: el encabezado (logo + menú / hamburguesa) es sticky, pero «html, body { overflow-x: hidden }» (v56)
+   convertía a html/body en contenedores de scroll y el sticky dejaba de funcionar: al bajar, el menú se iba
+   con la página en todas las páginas, en celular y en escritorio. «clip» recorta igual sin romper el sticky. */
+@supports (overflow: clip) {
+  html, body { overflow-x: clip !important; }
+}
+/* v79: además, «.hd { top: 0; inset: auto }» dejaba top en auto (inset va después y lo pisa): sin top, sticky no pega. */
+#hc01.hd { position: sticky; top: 0; z-index: 50; }
+/* v79: panel del menú móvil a prueba de scroll. Siempre fijo a la ventana (top/right/bottom/left explícitos,
+   no solo «inset»), sin transform en el contenedor que se desplaza (algunos Safari/Android no pintan su
+   contenido tras la animación y el panel salía rojo y vacío): ahora aparece con opacidad. Los enlaces
+   se desplazan dentro del panel si no caben. */
+.mnav {
+  position: fixed !important;
+  top: 0 !important; right: 0 !important; bottom: 0 !important; left: 0 !important;
+  width: 100%; height: 100%; height: 100dvh; max-height: 100%;
+  z-index: 150;
+  transform: none !important;
+  opacity: 0; visibility: hidden;
+  transition: opacity .25s ease, visibility 0s linear .25s;
+  overflow-x: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+  box-sizing: border-box;
+}
+.mnav.open { opacity: 1; visibility: visible; transition: opacity .25s ease, visibility 0s; }
+.mnav > a:not(.logo) { position: relative; display: block; flex: 0 0 auto; color: #fff; opacity: 1; visibility: inherit; }
+html[data-theme="dark"] .mnav > a:not(.logo) { color: var(--hc-fg, #fff); }
+.mnav .m-row { flex: 0 0 auto; }
+html.mnav-lock, html.mnav-lock body { overflow: hidden !important; }
+/* v79: el menú hamburguesa muestra los mismos 7 enlaces del menú de escritorio, con el mismo texto
+   (Servicios, Modelos, ¿Cómo funciona?, Garantía, Preguntas, Nosotros, Contacto), sin mayúsculas forzadas,
+   en lista con separadores; caben completos a 320px y en horizontal (si no, se desplazan dentro del panel). */
+.mnav > a:not(.logo) {
+  text-transform: none !important;
+  font-family: var(--f-cond) !important; font-weight: 700 !important; letter-spacing: -.01em !important;
+  font-size: clamp(24px, 7vw, 34px) !important; line-height: 1.15 !important;
+  padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.22);
+}
+.mnav > a:not(.logo).on { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+html[data-theme="dark"] .mnav > a:not(.logo) { border-bottom-color: rgba(255,255,255,.14); }
+@media (max-height: 500px) and (orientation: landscape) {
+  .mnav > a:not(.logo) { font-size: clamp(18px, 5.6vh, 26px) !important; padding: 5px 0; }
+}
+/* v79: pantallas bajas (p. ej. 320×568): lista más compacta para que Llamar / Diagnóstico / Correo
+   no queden bajo el botón flotante de WhatsApp. */
+@media (max-height: 700px) and (orientation: portrait) {
+  .mnav { padding-top: 84px; }
+  .mnav > a:not(.logo) { font-size: 22px !important; padding: 8px 0; }
+  .mnav .m-row { margin-top: 14px; }
+}
+.mnav { padding-bottom: 90px; }

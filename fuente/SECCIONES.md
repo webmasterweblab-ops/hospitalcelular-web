@@ -393,3 +393,15 @@ Orden del comandante (t103u): «ajustaremos la maqueta para que contenga todo pa
 - iPhone incluye la serie «Otros» (2 modelos que antes no salían en ninguna página de marca).
 - **Páginas de modelo** (`/a20s-a207-2019/`…): hero + servicios del modelo + filtro con solo su serie + su tarjeta. Los enlaces viejos `#/modelos?marca=…` redirigen a la página de la marca.
 - Avisos «modelos de ejemplo» (ZTE, LG, Alcatel) solo en sus páginas. Assets `?v=78`.
+
+## v79 · menú (fix/menu-movil)
+
+- «¿Cómo funciona?» y «Garantía» (menú móvil y de escritorio) ya funcionan desde cualquier página: desde /modelos/, /servicios/, páginas por marca, Galaxy Tab, preguntas, etc. llevan al inicio y bajan a la sección (en móvil, Garantía baja al 4.º paso). Antes solo cerraban el menú y te dejaban en la misma página.
+- Botones del menú móvil Llamar / Diagnóstico / Correo: una sola fila de 3, mismo tamaño, sin sombra. En modo claro «Correo» va en contorno blanco (rojo sobre rojo no se veía); en oscuro sigue rojo.
+- Con el menú abierto se oculta todo el chatbot (también el globo y el contador), no solo su iframe.
+- **Encabezado fijo al hacer scroll (la falla principal):** el menú (fila de escritorio y hamburguesa en celular) se iba con la página al bajar, en todas las páginas. Dos causas: `.hd { top: 0; inset: auto }` dejaba `top` en `auto` (sticky sin top no pega) y `html, body { overflow-x: hidden }` (v56) rompía el sticky. Ahora `#hc01.hd { position: sticky; top: 0 }` y `overflow-x: clip` en html/body (recorta igual, sin romper el sticky). Las anclas siguen con su `scroll-margin-top`.
+- Celulares de 320px (iPhone SE 1.ª gen., Galaxy S9+): el logo se encoge para que la hamburguesa no quede cortada en el borde.
+- Celular en horizontal: el menú abierto usa letra más chica para que los 7 enlaces y los 3 botones quepan sin desplazar.
+- Panel del menú móvil reforzado: fijo a la ventana con top/right/bottom/left explícitos, sin transform en el contenedor (aparece con opacidad), los enlaces se desplazan dentro si no caben, arranca en scrollTop 0, el foco no desplaza (preventScroll), la página de atrás queda bloqueada mientras está abierto y, si el panel llegara vacío, se rellena con los enlaces del menú principal.
+- **Menú hamburguesa = menú de escritorio:** muestra los mismos 7 enlaces, en el mismo orden, con el mismo texto y destino (Servicios, Modelos, ¿Cómo funciona?, Garantía, Preguntas, Nosotros, Contacto), ya sin mayúsculas forzadas ni letra gigante: lista con separadores, más Llamar / Diagnóstico / Correo. «¿Cómo funciona?» y «Garantía» ahora tienen `href="/"` (si el JS fallara, igual llevan al inicio). En pantallas bajas (320×568) la lista se compacta para que los botones no queden bajo el botón de WhatsApp; en horizontal cabe completa.
+- Assets v=79.
