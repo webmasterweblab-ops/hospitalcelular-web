@@ -1338,8 +1338,22 @@
   window.addEventListener("scroll", () => { hd.classList.toggle("solid", scrollY > 40); }, { passive: true });
 
   const mnav = $("#mnav"), burger = $("#burger");
-  const closeMenu = () => { mnav.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); };
-  burger.addEventListener("click", () => { mnav.classList.add("open"); burger.setAttribute("aria-expanded", "true"); $("#mclose").focus(); });
+  const closeMenu = () => { mnav.classList.remove("open"); document.documentElement.classList.remove("mnav-lock"); burger.setAttribute("aria-expanded", "false"); };
+  /* v79: el panel siempre muestra sus enlaces, sin importar el scroll de la página: se rellena si viniera vacío,
+     arranca arriba (scrollTop 0), el foco no desplaza nada (preventScroll) y la página de atrás no se mueve. */
+  const fillMenu = () => {
+    if (mnav.querySelector(":scope > a:not(.logo)")) return;
+    const row = mnav.querySelector(".m-row");
+    $$(".hd .nav > a").forEach(a => mnav.insertBefore(a.cloneNode(true), row));
+  };
+  burger.addEventListener("click", () => {
+    fillMenu();
+    mnav.scrollTop = 0;
+    mnav.classList.add("open");
+    document.documentElement.classList.add("mnav-lock");
+    burger.setAttribute("aria-expanded", "true");
+    try { $("#mclose").focus({ preventScroll: true }); } catch (err) {}
+  });
   $("#mclose").addEventListener("click", closeMenu);
 
 

@@ -2823,3 +2823,23 @@ body:has(#mnav.open) [id^="chatbot_"] { visibility: hidden !important; }
 }
 /* v79: además, «.hd { top: 0; inset: auto }» dejaba top en auto (inset va después y lo pisa): sin top, sticky no pega. */
 #hc01.hd { position: sticky; top: 0; z-index: 50; }
+/* v79: panel del menú móvil a prueba de scroll. Siempre fijo a la ventana (top/right/bottom/left explícitos,
+   no solo «inset»), sin transform en el contenedor que se desplaza (algunos Safari/Android no pintan su
+   contenido tras la animación y el panel salía rojo y vacío): ahora aparece con opacidad. Los enlaces
+   se desplazan dentro del panel si no caben. */
+.mnav {
+  position: fixed !important;
+  top: 0 !important; right: 0 !important; bottom: 0 !important; left: 0 !important;
+  width: 100%; height: 100%; height: 100dvh; max-height: 100%;
+  z-index: 150;
+  transform: none !important;
+  opacity: 0; visibility: hidden;
+  transition: opacity .25s ease, visibility 0s linear .25s;
+  overflow-x: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+  box-sizing: border-box;
+}
+.mnav.open { opacity: 1; visibility: visible; transition: opacity .25s ease, visibility 0s; }
+.mnav > a:not(.logo) { position: relative; display: block; flex: 0 0 auto; color: #fff; opacity: 1; visibility: inherit; }
+html[data-theme="dark"] .mnav > a:not(.logo) { color: var(--hc-fg, #fff); }
+.mnav .m-row { flex: 0 0 auto; }
+html.mnav-lock, html.mnav-lock body { overflow: hidden !important; }
