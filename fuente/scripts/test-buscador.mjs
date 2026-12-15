@@ -74,9 +74,9 @@ test("el armado del índice rechaza textos y rutas inválidas", () => {
 test("el sitio generado incluye el buscador y conserva GTM", () => {
   const html = fs.readFileSync(path.join(ROOT, "site/index.html"), "utf8");
   const visible = html.replace(/<!--[\s\S]*?-->/g, "");
-  assert.match(html, /css\/buscador\.css\?v=1/);
+  assert.match(html, /css\/buscador\.css\?v=2/);
   assert.match(html, /js\/buscador-core\.js\?v=1/);
-  assert.match(html, /js\/buscador\.js\?v=1/);
+  assert.match(html, /js\/buscador\.js\?v=2/);
   assert.match(html, /class="ico-btn bq-btn"/);
   assert.match(html, /class="mnav-buscar bq-btn"/);
   assert.match(visible, /GTM-WXGPKQRD/);
@@ -93,7 +93,11 @@ test("el sitio generado incluye el buscador y conserva GTM", () => {
   const app = fs.readFileSync(path.join(ROOT, "site/js/app.js"), "utf8");
   assert.match(app, /Cotizar reparación/);
   const modelo = fs.readFileSync(path.join(ROOT, "site/iphone-15/index.html"), "utf8");
-  assert.match(modelo, /js\/buscador\.js\?v=1/);
+  assert.match(modelo, /js\/buscador\.js\?v=2/);
+  const ui = fs.readFileSync(path.join(ROOT, "site/js/buscador.js"), "utf8");
+  assert.match(ui, /aria-label="Cerrar búsqueda"/);
+  assert.match(ui, /class="bq__x-esc">Esc</);
+  assert.match(ui, /class="bq__x-ico" aria-hidden="true">×</);
   assert.match(modelo, /GTM-WXGPKQRD/);
   assert.match(modelo, /Cotizar por WhatsApp/);
 });

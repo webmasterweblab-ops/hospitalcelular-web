@@ -73,7 +73,7 @@
       '<form class="bq__form" role="search" action="/modelos/">' +
       '<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' +
       '<input type="search" class="bq__inp" placeholder="Buscar marca, modelo o pantalla…" aria-label="Buscar en el sitio" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="true" aria-controls="bq-lista" aria-autocomplete="list">' +
-      '<button type="button" class="bq__x" data-cerrar aria-label="Cerrar búsqueda">Esc</button></form>' +
+      '<button type="button" class="bq__x" data-cerrar aria-label="Cerrar búsqueda"><span class="bq__x-esc">Esc</span><span class="bq__x-ico" aria-hidden="true">×</span></button></form>' +
       '<ul class="bq__lista" id="bq-lista" role="listbox" aria-label="Resultados"></ul><p class="bq__estado" role="status" aria-live="polite"></p></div>';
     document.body.appendChild(box);
     inp = box.querySelector(".bq__inp");

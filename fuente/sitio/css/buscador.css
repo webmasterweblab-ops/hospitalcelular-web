@@ -88,6 +88,7 @@ html[data-theme="dark"] .bq__bg { background: rgba(8, 9, 10, .62); }
   cursor: pointer;
 }
 .bq__x:hover { color: var(--bq-text); }
+.bq__x-ico { display: none; }
 .bq__form:focus-within { box-shadow: inset 0 -2px 0 var(--bq-red); }
 .bq__lista { list-style: none; margin: 0; padding: 8px; overflow: auto; overscroll-behavior: contain; flex: 1; }
 .bq__it {
@@ -191,6 +192,19 @@ html.bq-lock [id^="chatbot_"] { visibility: hidden !important; }
   }
   .bq__tp { display: none; }
   .bq__inp { font-size: 1rem; }
+  .bq__x-esc { display: none; }
+  .bq__x-ico { display: block; font-size: 28px; font-weight: 400; line-height: 1; }
+  .bq__x {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: var(--bq-text);
+  }
 }
 @media (max-height: 700px) and (orientation: portrait) {
   .mnav-buscar { min-height: 40px; margin-bottom: 4px; font-size: 16px; }
