@@ -1,0 +1,221 @@
+/* Hospital Celular — buscador del encabezado. Acento #d60000.
+   Claro por defecto; html[data-theme="dark"] = oscuro.
+   El botón de WhatsApp (#hc13) queda por encima del panel. */
+.bq {
+  --bq-bg: #fff;
+  --bq-line: #E6E8EB;
+  --bq-text: #161616;
+  --bq-muted: #5E636A;
+  --bq-hover: #F4F5F6;
+  --bq-sel: #FDECEC;
+  --bq-input: #F4F5F6;
+  --bq-red: #d60000;
+  --bq-tile: #fff;
+  --bq-shadow: 0 30px 70px -24px rgba(20, 22, 25, .45);
+  position: fixed;
+  inset: 0;
+  z-index: 230;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: max(8vh, 56px) 16px 96px;
+  font-family: var(--f-body, "Inter Tight", system-ui, sans-serif);
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+html[data-theme="dark"] .bq {
+  --bq-bg: #1c1d24;
+  --bq-line: rgba(255, 255, 255, .14);
+  --bq-text: #f2f3f5;
+  --bq-muted: #b8bcc6;
+  --bq-hover: rgba(255, 255, 255, .07);
+  --bq-sel: rgba(214, 0, 0, .18);
+  --bq-input: #14151a;
+  --bq-red: #ff6b6b;
+  --bq-shadow: 0 30px 70px -20px rgba(0, 0, 0, .8);
+}
+.bq[hidden] { display: none; }
+.bq.is-open { opacity: 1; }
+.bq__bg { position: absolute; inset: 0; background: rgba(20, 22, 25, .38); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+html[data-theme="dark"] .bq__bg { background: rgba(8, 9, 10, .62); }
+.bq__panel {
+  position: relative;
+  width: min(680px, 100%);
+  max-height: min(76vh, 640px);
+  display: flex;
+  flex-direction: column;
+  background: var(--bq-bg);
+  color: var(--bq-text);
+  border: 1px solid var(--bq-line);
+  border-radius: 16px;
+  box-shadow: var(--bq-shadow);
+  overflow: hidden;
+  transform: translate3d(0, -14px, 0);
+  transition: transform .3s cubic-bezier(.22, 1, .36, 1);
+}
+.bq.is-open .bq__panel { transform: none; }
+.bq__form { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--bq-line); margin: 0; }
+.bq__form svg { flex: none; width: 20px; height: 20px; fill: none; stroke: var(--bq-muted); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.bq__inp {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--bq-text);
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 1.05rem;
+  line-height: 1.2;
+  outline: none;
+  padding: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.bq__inp::placeholder { color: var(--bq-muted); }
+.bq__inp::-webkit-search-cancel-button { display: none; }
+.bq__x {
+  flex: none;
+  border: 1px solid var(--bq-line);
+  background: var(--bq-input);
+  color: var(--bq-muted);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: .75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.bq__x:hover { color: var(--bq-text); }
+.bq__x-ico { display: none; }
+.bq__form:focus-within { box-shadow: inset 0 -2px 0 var(--bq-red); }
+.bq__lista { list-style: none; margin: 0; padding: 8px; overflow: auto; overscroll-behavior: contain; flex: 1; }
+.bq__it {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px;
+  border-radius: 12px;
+  color: var(--bq-text);
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background .15s;
+}
+.bq__it:hover { background: var(--bq-hover); }
+.bq__it.is-sel { background: var(--bq-sel); border-color: var(--bq-line); }
+.bq__img { flex: none; width: 52px; height: 52px; border-radius: 10px; background: var(--bq-tile); display: grid; place-items: center; overflow: hidden; }
+.bq__img img { width: 100%; height: 100%; object-fit: contain; }
+.bq__img--t { background: var(--bq-input); color: var(--bq-red); font-weight: 800; font-size: 1.2rem; border: 1px solid var(--bq-line); }
+.bq__tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.bq__t { font-weight: 700; font-size: .97rem; line-height: 1.3; }
+.bq__d {
+  font-size: .82rem;
+  line-height: 1.4;
+  color: var(--bq-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.bq__tp {
+  flex: none;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--bq-muted);
+  border: 1px solid var(--bq-line);
+  border-radius: 999px;
+  padding: 3px 9px;
+}
+.bq mark { background: none; color: var(--bq-red); font-weight: 800; }
+.bq__hint, .bq__vacio, .bq__mas { padding: 10px 12px; font-size: .88rem; color: var(--bq-muted); }
+.bq__lista > li:has(.bq__chip) { display: inline-block; margin: 0 6px 6px 0; }
+.bq__chip {
+  border: 1px solid var(--bq-line);
+  background: var(--bq-input);
+  color: var(--bq-text);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: .85rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.bq__chip:hover { border-color: var(--bq-red); background: var(--bq-hover); }
+.bq__estado { margin: 0; padding: 8px 16px; border-top: 1px solid var(--bq-line); font-size: .75rem; color: var(--bq-muted); min-height: 34px; }
+.bq :focus-visible { outline: 2px solid var(--bq-red); outline-offset: 2px; }
+html.bq-lock, html.bq-lock body { overflow: hidden; }
+.hd .bq-btn[aria-expanded="true"] { background: rgba(214, 0, 0, .1); color: #d60000; }
+.bq-btn svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.mnav-buscar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 460px;
+  min-height: 48px;
+  margin: 0 0 8px;
+  padding: 0 16px;
+  border: 1.5px solid rgba(255, 255, 255, .55);
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(0, 0, 0, .15);
+  font-family: var(--f-cond, "Inter Tight", system-ui, sans-serif);
+  font-weight: 700;
+  font-size: 18px;
+  flex: 0 0 auto;
+  text-transform: none;
+}
+.mnav-buscar svg { width: 20px; height: 20px; }
+html[data-theme="dark"] .mnav-buscar {
+  color: var(--hc-fg, #f2f3f5);
+  border-color: rgba(255, 255, 255, .35);
+  background: rgba(255, 255, 255, .06);
+}
+html.bq-lock #hc13.wa-float,
+html.bq-lock .wa-float { z-index: 240; }
+html.bq-lock [id^="chatbot_"] { visibility: hidden !important; }
+@media (max-width: 600px) {
+  .bq { padding: 0; }
+  .bq__panel {
+    width: 100%;
+    max-height: 100dvh;
+    height: 100dvh;
+    border-radius: 0;
+    border: 0;
+    padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+    box-sizing: border-box;
+  }
+  .bq__tp { display: none; }
+  .bq__inp { font-size: 1rem; }
+  .bq__x-esc { display: none; }
+  .bq__x-ico { display: block; font-size: 28px; font-weight: 400; line-height: 1; }
+  .bq__x {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: var(--bq-text);
+  }
+}
+@media (max-height: 700px) and (orientation: portrait) {
+  .mnav-buscar { min-height: 40px; margin-bottom: 4px; font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bq, .bq__panel { transition: none; }
+}
+.bq .bq__inp, .bq .bq__inp:focus, .bq .bq__inp:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
