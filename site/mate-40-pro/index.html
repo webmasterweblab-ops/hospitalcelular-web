@@ -31,6 +31,7 @@
 <style>.hc-label{display:none!important}</style>
 <link rel="stylesheet" href="css/hc-home.css?v=79">
 <link rel="stylesheet" href="css/hc-landing.css?v=79">
+<link rel="stylesheet" href="css/buscador.css?v=1">
 <style>.mod-card-name a{color:inherit;text-decoration:none}.mod-card-name a:hover{text-decoration:underline}.seo-pre{padding:120px 0 40px}.seo-pre h1{font-size:clamp(28px,5vw,48px);line-height:1.1;margin:0 0 12px}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://hospitalcelular.net/"},{"@type":"ListItem","position":2,"name":"Reparación Huawei","item":"https://hospitalcelular.net/reparacion-de-celular-huawei-monterrey/"},{"@type":"ListItem","position":3,"name":"Reparación Huawei Mate 40 Pro","item":"https://hospitalcelular.net/mate-40-pro/"}]}</script>
 <!-- WL ChatBot (solo hospitalcelular.net; carga diferida) -->
@@ -68,6 +69,7 @@ ev.forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});se
     <div class="hd-cta">
       <a href="tel:+528183707373" class="btn btn-line hd-call">Llamar</a>
       <a href="#/cotizar" class="btn btn-main hd-cotizar">Diagnóstico <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button type="button" class="ico-btn bq-btn" aria-label="Buscar"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <button type="button" class="ico-btn theme-toggle" id="themeToggle" aria-label="Activar modo oscuro" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
@@ -82,6 +84,7 @@ ev.forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});se
     <img src="assets/hc/logo-v3-400.png?v=79" srcset="assets/hc/logo-v3-400.png 1x, assets/hc/logo-v3-800.png 2x" width="450" height="97" alt="Hospital Celular">
   </a>
   <button type="button" class="ico-btn close" id="mclose" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" class="mnav-buscar bq-btn" aria-label="Buscar"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Buscar</span></button>
   <a href="/servicios/">Servicios</a>
   <a href="/modelos/">Modelos</a>
   <a href="/" data-scroll="hc07">¿Cómo funciona?</a>
@@ -181,5 +184,7 @@ ev.forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});se
 <script src="js/modelos.js?v=79" defer></script>
 <script src="js/rutas.js?v=79" defer></script>
 <script src="js/app.js?v=79" defer></script>
+<script src="js/buscador-core.js?v=1" defer></script>
+<script src="js/buscador.js?v=1" defer></script>
 </body>
 </html>

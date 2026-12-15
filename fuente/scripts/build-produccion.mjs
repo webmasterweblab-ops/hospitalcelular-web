@@ -10,6 +10,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { crearIndice } from "./buscador-indice.mjs";
 
 const PROJ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ROOT = path.join(PROJ, "sitio");
@@ -461,6 +462,57 @@ for (const m of MODELOS) {
 fs.mkdirSync(path.join(PROJ, "reportes"), { recursive: true });
 fs.writeFileSync(path.join(PROJ, "reportes", `modelos-${MODE}.tsv`), modelRows.map(r => r.join("\t")).join("\n"));
 
+// 6b) índice del buscador (marcas, modelos y página de pantalla). No entra al sitemap.
+const FOTO_MARCA = {
+  samsung: "assets/hc/marcas/v69t-samsung.webp",
+  samsungtab: "assets/hc/marcas/v78t-samsung-tab.webp",
+  motorola: "assets/hc/marcas/v69t-motorola.webp",
+  iphone: "assets/hc/marcas/v69t-iphone.webp",
+  xiaomi: "assets/hc/marcas/v69t-xiaomi.webp",
+  redmi: "assets/hc/marcas/v69t-redmi.webp",
+  poco: "assets/hc/marcas/v69t-poco.webp",
+  honor: "assets/hc/marcas/v69t-honor.webp",
+  pixel: "assets/hc/marcas/v69t-google-pixel.webp",
+  oppo: "assets/hc/marcas/v69t-oppo.webp",
+  oneplus: "assets/hc/marcas/v69t-oneplus.webp",
+  realme: "assets/hc/marcas/v69t-realme.webp",
+  huawei: "assets/hc/marcas/v69t-huawei.webp",
+  lenovo: "assets/hc/marcas/v69t-lenovo.webp",
+  zte: "assets/hc/marcas/v69t-zte.webp",
+  applewatch: "assets/hc/marcas/v69t-apple-watch.webp",
+  ipad: "assets/hc/marcas/v69t-ipad.webp",
+};
+const fotoCatalogo = Object.fromEntries((DATA.marcas || []).map(m => [m.id, m.imagen || ""]));
+const indice = crearIndice({
+  pantallas: [{
+    n: "Cambio de pantalla",
+    d: "Reparación de pantalla de celulares en Monterrey",
+    k: "pantalla cristal display tactil lcd oled cambio",
+    u: "/servicios/",
+    i: "assets/hc/servicio-pantallas.webp",
+  }],
+  marcas: BRANDS.map(b => ({
+    n: b.nombre,
+    d: `Reparación de ${b.nombre} en Monterrey`,
+    k: [b.nombre, b.key === "samsung" || b.key === "samsungtab" ? "galaxy" : "", b.key === "samsungtab" ? "tab tablet" : "", b.key === "iphone" || b.key === "ipad" || b.key === "applewatch" ? "apple" : "", "pantalla"].filter(Boolean).join(" "),
+    u: b.path,
+    i: FOTO_MARCA[b.key] || b.logo || fotoCatalogo[b.marcaId] || "",
+  })),
+  modelos: MODELOS.flatMap(m => {
+    const p = RUTA_MODELO[m.id];
+    if (!p || REDIRECT_SOURCES.has(p.replace(/\/$/, ""))) return [];
+    const f = fullName(m);
+    return [{
+      n: f,
+      d: [m.marca, m.familia, "Reparación de pantalla"].filter(Boolean).join(" · "),
+      k: [m.marca, m.familia, m.modelo, m.nombre, m.anio, m.categoria].filter(Boolean).join(" "),
+      u: p,
+      i: m.imagen || "",
+    }];
+  }),
+});
+fs.writeFileSync(path.join(OUT, "buscador-indice.json"), JSON.stringify(indice));
+
 // 7) sitemap + robots
 const urlset = list => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.map(u => `  <url><loc>${DOMAIN}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join("\n")}\n</urlset>\n`;
 const paginas = written.filter(w => w.kind !== "modelo").map(w => w.p);
@@ -573,4 +625,4 @@ if (MODE !== "produccion") {
     redirects: REDIRECTS.filter(([s]) => s !== "/index.html").flatMap(([s, d]) => { const x = s.replace(/\/$/, ""); return [{ source: x, destination: d, permanent: true }, { source: x + "/", destination: d, permanent: true }]; }),
   }, null, 2) + "\n");
 }
-console.log(`[${MODE}] ${written.length} páginas (${paginas.length} principales, ${modelos.length} modelos) -> ${OUT}`);
+console.log(`[${MODE}] ${written.length} páginas (${paginas.length} principales, ${modelos.length} modelos, índice ${indice.length}) -> ${OUT}`);
