@@ -150,6 +150,7 @@ const EQUIVALENTE = { "/moto-g84/": "/g84-xt2347-2023/", "/moto-g54/": "/g54-xt2
   const vivos = new Set(Object.entries(PINNED).filter(([id]) => ids.has(id)).map(([, p]) => p));
   for (const [id, p] of Object.entries(PINNED)) {
     if (ids.has(id) || vivos.has(p)) continue;
+    if (REDIRECTS.some(([src]) => src.replace(/\/$/, "") === p.replace(/\/$/, ""))) continue; // 17-dic-2026: ya tiene 301 explícito (p. ej. /redmi-redmi-10/ -> /redmi-10/)
     const marca = id.split("-")[0];
     const b = BRANDS.find(x => x.marcaId === marca);
     REDIRECTS.push([p.replace(/\/$/, ""), EQUIVALENTE[p] || (b ? b.path : "/modelos/")]);

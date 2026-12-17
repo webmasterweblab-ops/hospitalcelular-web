@@ -16572,20 +16572,6 @@ window.HC_MODELOS = {
       "ejemplo": false
     },
     {
-      "id": "redmi-redmi-series-redmi-10-2",
-      "marcaId": "redmi",
-      "marca": "Redmi",
-      "familia": "Redmi Series",
-      "categoria": "Reparación de celulares",
-      "modelo": "Redmi 10",
-      "nombre": "Redmi 10",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/redmi.webp",
-      "imagenPrueba": true,
-      "imagenClave": "redmi",
-      "ejemplo": false
-    },
-    {
       "id": "redmi-redmi-series-redmi-9-power",
       "marcaId": "redmi",
       "marca": "Redmi",
