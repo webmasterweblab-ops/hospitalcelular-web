@@ -220,8 +220,10 @@ function setHead(t, { title, desc, p }) {
 const withLd = (t, objs) => t.replace("<!--SEO_JSONLD-->", objs.length ? ld(objs) : "");
 const bootScript = (route, marcas, q, id) => { const o = { route }; if (marcas) o.marcas = marcas; if (q) o.q = q; if (id) o.id = id; return `<script>window.HC_BOOT=${JSON.stringify(o)};</script>\n`; };
 
+// v80 · el preload de la imagen del hero solo sirve en la portada; en el resto de páginas no se usa.
+const sinPreloadHero = t => t.replace(/<link rel="preload" as="image" href="assets\/hc\/hero-v4-bg\.webp[^"]*">\n?/, "");
 function stub({ title, desc, p, route, marcas, q, id, pre, objs }) {
-  let t = setHead(TEMPLATE, { title, desc, p });
+  let t = sinPreloadHero(setHead(TEMPLATE, { title, desc, p }));
   t = withLd(t, objs || []);
   t = t.replace('<script src="js/data.js', bootScript(route, marcas, q, id) + '<script src="js/data.js');
   if (pre) t = t.replace('<main id="app" tabindex="-1"></main>', `<main id="app" tabindex="-1">${pre}</main>`);
@@ -231,7 +233,7 @@ function rootify(t) {
   return t.replace(/href="(#[^"]*)"/g, (m, h) => (h.startsWith("#/") ? `href="/${h}"` : m));
 }
 function landingPage({ title, desc, p, main, objs, key }) {
-  let t = setHead(TEMPLATE, { title, desc, p });
+  let t = sinPreloadHero(setHead(TEMPLATE, { title, desc, p }));
   t = withLd(t, objs || []);
   t = rootify(t);
   if (!t.includes("css/hc-landing.css")) t = t.replace(/(<link rel="stylesheet" href="css\/hc-home\.css\?v=[^"]*">)/, `$1\n<link rel="stylesheet" href="css/hc-landing.css?v=${VER}">`);
