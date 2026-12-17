@@ -155,7 +155,7 @@
           ].map(([id, label, href]) => `
           <a class="cats-dest-card" href="${href}">
             <span class="cats-dest-name">${label}</span>
-            <img src="assets/hc/categorias/${id}.webp" alt="${label}" loading="lazy" decoding="async">
+            <img src="assets/hc/categorias/${id === "pixel" ? "pixel" : id + "-2x"}.webp" srcset="assets/hc/categorias/${id}-1x.webp 1x, assets/hc/categorias/${id === "pixel" ? "pixel" : id + "-2x"}.webp 2x" alt="${label}" loading="lazy" decoding="async">
           </a>`).join("")}
         </div>
       </div>
