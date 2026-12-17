@@ -38,6 +38,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^readme-reparaciones-monterrey/?$ /reparacion-de-celular-redmi-en-monterrey/ [R=301,L]
   RewriteRule ^reparacion-de-celular-htc-en-monterrey/?$ /modelos/ [R=301,L]
   RewriteRule ^responde/?$ / [R=301,L]
+  RewriteRule ^redmi-redmi-10/?$ /redmi-10/ [R=301,L]
   RewriteRule ^honor-reparaciones-moterrey/?$ /reparacion-de-celular-honor-en-monterrey/ [R=301,L]
   RewriteRule ^cubot-reparaciones-monterrey/?$ / [R=301,L]
   RewriteRule ^reparacion-de-celular-cubot-en-monterrey/?$ / [R=301,L]
