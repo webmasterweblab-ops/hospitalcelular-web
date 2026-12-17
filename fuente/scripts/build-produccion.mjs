@@ -113,6 +113,8 @@ const REDIRECTS = [
   ["/readme-reparaciones-monterrey", "/reparacion-de-celular-redmi-en-monterrey/"],
   ["/reparacion-de-celular-htc-en-monterrey", "/modelos/"],
   ["/responde", "/"],
+  // 17-dic-2026 (aprobado por John): modelo duplicado. /redmi-redmi-10/ era una copia de /redmi-10/ -> 301 a la canonica.
+  ["/redmi-redmi-10", "/redmi-10/"],
   // Marcas sin modelos en el catálogo, retiradas el 1-dic-2026 (decisión de John): 301 a inicio.
   // v73: Honor vuelve (159 modelos reales). Se quitó el 301 de /reparacion-de-celular-honor-en-monterrey a inicio
   // y la URL vieja con typo apunta a la landing nueva.
@@ -290,7 +292,11 @@ for (const m of MODELOS) {
 }
 const RUTA_MARCA = {};
 for (const b of BRANDS) if (b.marcaId && !RUTA_MARCA[b.marcaId]) RUTA_MARCA[b.marcaId] = b.path;
-fs.writeFileSync(path.join(OUT, "js/rutas.js"), `/* Generado por scripts/build.mjs — rutas reales de modelos y marcas (SEO). */\nwindow.HC_RUTAS=${JSON.stringify({ modelos: RUTA_MODELO, marcas: RUTA_MARCA })};\n`);
+// 17-dic-2026: un modelo cuya ruta es un 301 hacia otra ruta de modelo (duplicado) enlaza directo a la canonica.
+const RUTAS_VIVAS = new Set(Object.values(RUTA_MODELO).filter(p => !REDIRECT_SOURCES.has(p.replace(/\/$/, ""))));
+const REDIRECT_DEST = Object.fromEntries(REDIRECTS.map(([src, d]) => [src.replace(/\/$/, ""), d]));
+const RUTA_MODELO_JS = Object.fromEntries(Object.entries(RUTA_MODELO).map(([id, p]) => { const d = REDIRECT_DEST[p.replace(/\/$/, "")]; return [id, d && RUTAS_VIVAS.has(d) ? d : p]; }));
+fs.writeFileSync(path.join(OUT, "js/rutas.js"), `/* Generado por scripts/build.mjs — rutas reales de modelos y marcas (SEO). */\nwindow.HC_RUTAS=${JSON.stringify({ modelos: RUTA_MODELO_JS, marcas: RUTA_MARCA })};\n`);
 
 // 3) secundarias
 for (const s of SECUNDARIAS) {
@@ -306,7 +312,7 @@ const WA_ICO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3
 // El HTML trae la primera página (12 modelos) y la lista completa de enlaces; app.js (initBrandShop) filtra, busca y pagina.
 const PER_PAGE = DATA.pagina || 12;
 function cardStatic(m) {
-  const r = RUTA_MODELO[m.id];
+  const r = RUTA_MODELO_JS[m.id];
   const sub = [m.familia, m.ejemplo ? "Ejemplo" : ""].filter(Boolean).join(" · ");
   return `<article class="mod-card">
       <div class="mod-card-media"><img src="${esc(m.imagen || "")}" alt="${esc(m.nombre)}" width="160" height="200" loading="lazy"></div>
@@ -337,7 +343,8 @@ function shopSection(b, mods) {
   const first = mods.slice(0, PER_PAGE).map(cardStatic).join("\n    ");
   const ejemplo = mods.some(m => m.ejemplo);
   const note = ejemplo ? `<p class="mod-note">Los modelos de ${esc(b.nombre)} son de ejemplo. Se sustituirán cuando lleguen los CSV de la marca.</p>` : "";
-  const lista = fams.map(f => `<h4>${esc(f)}</h4><ul>${mods.filter(m => m.familia === f).map(m => `<li><a href="${esc(RUTA_MODELO[m.id])}">${esc(fullName(m))}</a></li>`).join("")}</ul>`).join("\n");
+  // 17-dic-2026: los modelos duplicados (ruta con 301) no se repiten en la lista de enlaces.
+  const lista = fams.map(f => `<h4>${esc(f)}</h4><ul>${mods.filter(m => m.familia === f && !REDIRECT_SOURCES.has(RUTA_MODELO[m.id].replace(/\/$/, ""))).map(m => `<li><a href="${esc(RUTA_MODELO[m.id])}">${esc(fullName(m))}</a></li>`).join("")}</ul>`).join("\n");
   return `
 <section class="sec mod-shop land-shop hc-sec" id="land-shop" data-marca="${esc(marcaId)}" data-fams="${esc(fams.join("|"))}">
   <div class="wrap">
