@@ -262,7 +262,9 @@ function writePage(p, html, kind) {
 }
 
 // 1) inicio
-fs.writeFileSync(path.join(OUT, "index.html"), withLd(TEMPLATE, [NEGOCIO]));
+// SEO 17-dic-2026: H1 y texto estáticos en la portada (mismo bloque seo-pre que /servicios/); app.js lo reemplaza al cargar.
+const PRE_INICIO = `<section class="sec seo-pre"><div class="wrap"><h1>Reparación de celulares en Monterrey</h1><p>En Hospital Celular reparamos tu celular de cualquier marca: cambio de pantalla, batería, centro de carga y fallas de software. Trae tu equipo a nuestro taller en Monterrey o cotiza por WhatsApp.</p></div></section>`;
+fs.writeFileSync(path.join(OUT, "index.html"), withLd(TEMPLATE, [NEGOCIO]).replace('<main id="app" tabindex="-1"></main>', `<main id="app" tabindex="-1">${PRE_INICIO}</main>`));
 written.push({ p: "/", kind: "inicio" });
 
 // 2) rutas de modelo (mismos slugs que el generador original)
