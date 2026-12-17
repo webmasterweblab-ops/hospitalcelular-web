@@ -973,7 +973,7 @@
 
   const REDIR = new Set(["acciones", "accion", "publicar", "planes", "descuentos", "alianzas", "blog"]);
   const TITLES = {
-    home: "Reparación de Celulares en Monterrey | Hospital Celular",
+    home: "Reparación de Celulares en Monterrey | Garantía por Escrito",
     servicios: "Cambio de Pantalla y Batería en Monterrey | Hospital Celular",
     nosotros: "Taller de Reparación de Celulares en Mitras, Monterrey",
     ayuda: "Preguntas Frecuentes sobre Reparación | Hospital Celular",
