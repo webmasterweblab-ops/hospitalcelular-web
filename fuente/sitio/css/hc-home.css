@@ -2865,3 +2865,15 @@ html[data-theme="dark"] .mnav > a:not(.logo) { border-bottom-color: rgba(255,255
   .mnav .m-row { margin-top: 14px; }
 }
 .mnav { padding-bottom: 90px; }
+
+/* v80 · Rendimiento (CLS): la portada y las páginas de modelo traen en el HTML un bloque .seo-pre que app.js
+   reemplaza al pintar. Mientras tanto reservamos la altura de una pantalla para que el pie de página (que ya
+   viene en el HTML) no salte hacia abajo al aparecer el contenido. Solo aplica con JavaScript activo y solo
+   mientras el bloque sigue siendo lo único dentro de #app; ya pintado el contenido, la regla no aplica. */
+@media (scripting: enabled) {
+  main#app > .seo-pre:only-child { min-height: 100vh; box-sizing: border-box; }
+}
+
+/* v80 · cta-robot ahora se sirve en varios anchos (srcset); se fija la proporción original 1577×1024
+   para que la altura del bloque sea exactamente la de antes (sin variación de subpíxel). */
+.ft-cta-art img { aspect-ratio: 1577 / 1024; }
