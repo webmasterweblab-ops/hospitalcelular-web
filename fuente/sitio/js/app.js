@@ -155,7 +155,7 @@
           ].map(([id, label, href]) => `
           <a class="cats-dest-card" href="${href}">
             <span class="cats-dest-name">${label}</span>
-            <img src="assets/hc/categorias/${id}.webp" alt="${label}">
+            <img src="assets/hc/categorias/${id}.webp" alt="${label}" loading="lazy" decoding="async">
           </a>`).join("")}
         </div>
       </div>
@@ -247,7 +247,7 @@
             </article>`).join("")}
           </div>
           <div class="svc-tipos-art" aria-hidden="true">
-            <img src="assets/hc/svc-phone.webp" width="982" height="1260" alt="">
+            <img src="assets/hc/svc-phone.webp" width="982" height="1260" alt="" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
@@ -275,7 +275,7 @@
       <div class="wrap">
         <div class="faq">
           <div class="faq-copy rv"><span class="kick">Preguntas frecuentes</span><h2 class="h2">Resolvemos tus dudas antes de que las preguntes.</h2></div>
-          <img class="faq-robot" src="assets/hc/faq-robot-v56.webp" width="382" height="441" alt="">
+          <img class="faq-robot" src="assets/hc/faq-robot-v56.webp" width="382" height="441" alt="" loading="lazy" decoding="async">
           <div class="faq-qs">
             <div class="qs rv">${faqList(D.faqHome.map(i => D.faq[i]))}</div>
             <p class="faq-more rv"><a href="/preguntas-frecuentes/">Ver todas las preguntas frecuentes</a></p>
@@ -325,7 +325,7 @@
       <div class="wrap">
         <div class="faq">
           <div class="faq-copy rv"><span class="kick">Preguntas frecuentes</span><h2 class="h2">Lo que más nos preguntan.</h2></div>
-          <img class="faq-robot" src="assets/hc/faq-robot-v56.webp" width="382" height="441" alt="">
+          <img class="faq-robot" src="assets/hc/faq-robot-v56.webp" width="382" height="441" alt="" loading="lazy" decoding="async">
           <div class="faq-qs">
             <div class="qs rv">${faqList(D.faq)}</div>
             <p class="faq-more rv">¿No encuentras tu respuesta? Escríbenos a <a href="mailto:info@hospitalcelular.net">info@hospitalcelular.net</a> o por <a href="${wa("Hola, tengo una pregunta sobre una reparación.")}" target="_blank" rel="noopener">WhatsApp</a>.</p>
