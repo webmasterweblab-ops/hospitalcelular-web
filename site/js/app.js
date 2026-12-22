@@ -298,6 +298,7 @@
             <a class="btn btn-ink" href="${wa(s.wa)}" target="_blank" rel="noopener">Cotiza este servicio</a>
           </article>`).join("")}
         </div>
+        <p class="faq-more rv">¿Necesitas recuperar fotos, contactos o mensajes de tu celular? Conoce la <a href="/recuperacion-de-datos/">recuperación de datos de celular en Monterrey.</a></p>
       </div>
     </section>`;
 
@@ -328,9 +329,38 @@
           <img class="faq-robot" src="assets/hc/faq-robot-v56.webp" width="382" height="441" alt="" loading="lazy" decoding="async">
           <div class="faq-qs">
             <div class="qs rv">${faqList(D.faq)}</div>
+            <p class="faq-more rv">¿Buscas recuperar la información de tu celular? Conoce la <a href="/recuperacion-de-datos/">recuperación de datos de celular en Monterrey.</a></p>
             <p class="faq-more rv">¿No encuentras tu respuesta? Escríbenos a <a href="mailto:info@hospitalcelular.net">info@hospitalcelular.net</a> o por <a href="${wa("Hola, tengo una pregunta sobre una reparación.")}" target="_blank" rel="noopener">WhatsApp</a>.</p>
           </div>
         </div>
+      </div>
+    </section>`;
+
+  /* 22-dic-2026 (auditoría SEO, punto 2): /recuperacion-de-datos/ tenía su propia URL pero route() pintaba la vista
+     de Preguntas frecuentes (HC_BOOT route "ayuda"). Ahora tiene vista propia con el texto de recuperación de
+     información que ya está publicado en las preguntas frecuentes (data.js). El H1 conserva el texto estático. */
+  const RECUP_FAQ = (D.faq.find(([q]) => /^Recuperación de información/.test(q)) || [])[1] || "";
+  const RECUP_PARRAFOS = RECUP_FAQ.split(/<br\s*\/?>\s*<br\s*\/?>/).map(t => t.trim()).filter(Boolean);
+  V.recuperacion = () => phd("Datos", "Recuperación de datos", "Recuperación de<br>datos", "Recuperación de información de celulares en Monterrey en Hospital Celular. Cotiza tu caso por WhatsApp al (81) 1113 8300.", "hc37", "Portada recuperación de datos") + `
+    <section class="sec hc-sec" id="hc38" style="padding-top:0">
+      ${hcl("hc38", "Recuperación de información")}
+      <div class="wrap about">
+        <div class="rv">
+          <span class="kick" style="color:var(--blue)">Recuperación de información</span>
+          <h2 class="h2">Recuperación de información (datos) de la memoria.</h2>
+          ${RECUP_PARRAFOS.map((t, i) => `<p${i === 0 ? ' class="lead"' : ""}>${t}</p>`).join("\n          ")}
+          <div class="hero-cta" style="margin-top:24px">
+            <a class="btn btn-main" href="${wa("Hola, quiero cotizar una recuperación de información de mi celular.")}" target="_blank" rel="noopener">Cotiza tu caso por WhatsApp</a>
+            <a class="link" href="/contacto/">Ver contacto ${ARROW}</a>
+          </div>
+        </div>
+        <img class="rv about-taller" src="assets/hc/nosotros-taller-v62.webp" width="1437" height="1095" alt="Técnico de Hospital Celular reparando la placa de un celular con lupa y desarmador de precisión" loading="lazy">
+      </div>
+    </section>
+    <section class="sec hc-sec" id="hc39" style="padding-top:0">
+      ${hcl("hc39", "Más servicios y preguntas")}
+      <div class="wrap rv">
+        <p class="faq-more" style="margin-top:0">Conoce <a href="/servicios/" style="display:inline">todos nuestros servicios de reparación</a> o revisa las <a href="/preguntas-frecuentes/" style="display:inline">preguntas frecuentes</a>.</p>
       </div>
     </section>`;
 
@@ -979,7 +1009,8 @@
     ayuda: "Preguntas Frecuentes sobre Reparación | Hospital Celular",
     contacto: "Contacto y Ubicación en Monterrey | Hospital Celular",
     modelos: "Modelos de Celular que Reparamos en Monterrey",
-    cotizar: "Solicita tu Cotización | Hospital Celular"
+    cotizar: "Solicita tu Cotización | Hospital Celular",
+    recuperacion: "Recuperación de Datos de Celular en Monterrey"
   };
   const DESCS = {
     home: "Reparación de celulares en Monterrey: pantalla, batería, cámara, puerto de carga y microsoldadura. Garantía por escrito. Cotiza al (81) 1113 8300.",
@@ -988,7 +1019,8 @@
     ayuda: "Resolvemos tus dudas sobre reparación de celulares en Monterrey: diagnóstico, tiempos, garantía por escrito y cómo agendar. Escríbenos.",
     contacto: "Visítanos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Llama al (81) 8370 7373 o escríbenos por WhatsApp para cotizar.",
     modelos: "Reparamos iPhone, Samsung, Xiaomi, Redmi, Huawei, OPPO, Motorola y más en Monterrey. Busca tu modelo y cotiza tu reparación por WhatsApp.",
-    cotizar: "Solicita tu cotización de reparación de celular en Monterrey: déjanos tu modelo y la falla, y te respondemos por WhatsApp o correo."
+    cotizar: "Solicita tu cotización de reparación de celular en Monterrey: déjanos tu modelo y la falla, y te respondemos por WhatsApp o correo.",
+    recuperacion: "Recuperación de información de celulares en Monterrey en Hospital Celular. Cotiza tu caso por WhatsApp al (81) 1113 8300."
   };
   // SEO: las páginas con URL propia (stubs con window.HC_BOOT) traen su <title> y meta description
   // en el HTML. No se sobrescriben en la primera carga; solo cuando el usuario navega a otra sección.
@@ -1033,7 +1065,7 @@
   const PATH_BOOT = {
     "/contacto": { route: "contacto" },
     "/preguntas-frecuentes": { route: "ayuda" },
-    "/recuperacion-de-datos": { route: "ayuda" },
+    "/recuperacion-de-datos": { route: "recuperacion" },
     "/iphone-reparaciones-monterrey": { route: "modelos", marcas: ["apple"] },
     "/iphone-reparacion-en-monterrey": { route: "modelos", marcas: ["apple"] },
     "/samsung-reparacion-monterrey": { route: "modelos", marcas: ["samsung"] },
@@ -1111,7 +1143,7 @@
     "/preguntas-frecuentes": "ayuda",
     "/nosotros": "nosotros",
     "/contacto": "contacto",
-    "/recuperacion-de-datos": "ayuda"
+    "/recuperacion-de-datos": "recuperacion"
   };
   const SEO_H1_PATH = decodeURIComponent(location.pathname).replace(/\/+$/, "") || "/";
   const SEO_H1_TEXT = (() => {

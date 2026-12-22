@@ -88,7 +88,7 @@ const SECUNDARIAS = [
   { path: "/preguntas-frecuentes/", route: "ayuda", nombre: "Preguntas frecuentes", h1: "Preguntas frecuentes sobre reparación de celulares", title: "Preguntas Frecuentes sobre Reparación | Hospital Celular", desc: "Resolvemos tus dudas sobre reparación de celulares en Monterrey: diagnóstico, tiempos, garantía por escrito y cómo agendar. Escríbenos." },
   { path: "/nosotros/", route: "nosotros", nombre: "Nosotros", h1: "Taller de reparación de celulares en Monterrey", title: "Taller de Reparación de Celulares en Mitras, Monterrey", desc: "Hospital Celular: taller de reparación de celulares en Monterrey, especialistas en microsoldadura y reparación a nivel componente." },
   { path: "/contacto/", route: "contacto", nombre: "Contacto", h1: "Contacto y ubicación en Monterrey", title: "Contacto y Ubicación en Monterrey | Hospital Celular", desc: "Visítanos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Llama al (81) 8370 7373 o escríbenos por WhatsApp para cotizar.", local: true },
-  { path: "/recuperacion-de-datos/", route: "ayuda", nombre: "Recuperación de datos", h1: "Recuperación de datos de celular en Monterrey", title: "Recuperación de Datos de Celular en Monterrey", desc: "Recuperación de información de celulares en Monterrey en Hospital Celular. Cotiza tu caso por WhatsApp al (81) 1113 8300." },
+  { path: "/recuperacion-de-datos/", route: "recuperacion", nombre: "Recuperación de datos", h1: "Recuperación de datos de celular en Monterrey", title: "Recuperación de Datos de Celular en Monterrey", desc: "Recuperación de información de celulares en Monterrey en Hospital Celular. Cotiza tu caso por WhatsApp al (81) 1113 8300." },
 ];
 
 // Redirecciones 301: URLs con typo / duplicadas -> URL histórica
@@ -303,7 +303,15 @@ fs.writeFileSync(path.join(OUT, "js/rutas.js"), `/* Generado por scripts/build.m
 
 // 3) secundarias
 for (const s of SECUNDARIAS) {
-  const pre = `<section class="sec seo-pre"><div class="wrap"><h1>${esc(s.h1)}</h1><p>${esc(s.desc)}</p></div></section>`;
+  /* 22-dic-2026 (auditoría SEO, punto 2): /recuperacion-de-datos/ trae en el HTML estático el mismo texto de
+     recuperación de información de las preguntas frecuentes (js/data.js), que app.js pinta en su vista propia. */
+  const rawHC = fs.readFileSync(path.join(ROOT, "js/data.js"), "utf8");
+  const FAQ_HC = (new Function("window", rawHC + "\nreturn window.HC;")({}) || {}).faq || [];
+  const RECUP_FAQ = ((FAQ_HC.find(([q]) => /^Recuperación de información/.test(q)) || [])[1] || "");
+  const RECUP_HTML = RECUP_FAQ.split(/<br\s*\/?>\s*<br\s*\/?>/).map(t => t.trim()).filter(Boolean).map(t => `<p>${t}</p>`).join("");
+  const pre = s.path === "/recuperacion-de-datos/"
+    ? `<section class="sec seo-pre"><div class="wrap"><h1>${esc(s.h1)}</h1><p>${esc(s.desc)}</p>${RECUP_HTML}</div></section>`
+    : `<section class="sec seo-pre"><div class="wrap"><h1>${esc(s.h1)}</h1><p>${esc(s.desc)}</p></div></section>`;
   const objs = [crumbs([["Inicio", "/"], [s.nombre, s.path]])];
   if (s.local) objs.unshift(NEGOCIO);
   writePage(s.path, stub({ title: s.title, desc: s.desc, p: s.path, route: s.route, pre, objs }), "secundaria");
