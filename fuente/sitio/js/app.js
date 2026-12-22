@@ -1098,6 +1098,44 @@
     return document.body.hasAttribute("data-landing") || !!window.HC_STATIC_PAGE;
   }
 
+  /* 22-dic-2026 (auditoría SEO, punto 1): en las 7 páginas SPA (portada, servicios, modelos, preguntas frecuentes,
+     nosotros, contacto y recuperación de datos) el HTML trae un H1 estático con palabra clave dentro de .seo-pre,
+     pero route() reemplaza #app y la vista pintaba otro H1. Guardamos ese H1 antes de pintar y, cuando la vista
+     corresponde a la propia página, su H1 muestra el texto estático. Solo cambia el texto: se conserva la misma
+     etiqueta <h1>, sus clases y estilos. Las páginas de modelo y de marca no se tocan. */
+  const SEO_H1_ROUTES = {
+    "/": "home",
+    "/index.html": "home",
+    "/servicios": "servicios",
+    "/modelos": "modelos",
+    "/preguntas-frecuentes": "ayuda",
+    "/nosotros": "nosotros",
+    "/contacto": "contacto",
+    "/recuperacion-de-datos": "ayuda"
+  };
+  const SEO_H1_PATH = decodeURIComponent(location.pathname).replace(/\/+$/, "") || "/";
+  const SEO_H1_TEXT = (() => {
+    if (!(SEO_H1_PATH in SEO_H1_ROUTES) || isStaticLanding()) return "";
+    const h = app && app.querySelector(":scope > .seo-pre h1");
+    return h ? h.textContent.replace(/\s+/g, " ").trim() : "";
+  })();
+  function keepStaticSeoH1(name) {
+    if (!SEO_H1_TEXT || SEO_H1_ROUTES[SEO_H1_PATH] !== name) return;
+    const hs = app.querySelectorAll("h1");
+    if (hs.length !== 1) return;
+    const h1 = hs[0];
+    if (h1.textContent.replace(/\s+/g, " ").trim() !== SEO_H1_TEXT) h1.textContent = SEO_H1_TEXT;
+    /* Las cabeceras internas (.phd h1.big) usan letra de hasta 220 px pensada para títulos cortos; con el texto
+       SEO, más largo, se salía de la pantalla en escritorio. Se ajusta solo el tamaño (misma etiqueta y clases). */
+    if (h1.matches(".phd h1.big") && !document.getElementById("seo-h1-fit")) {
+      const st = document.createElement("style");
+      st.id = "seo-h1-fit";
+      st.textContent = "@media (min-width: 721px) { .phd h1.big.seo-h1-static { font-size: clamp(56px, 7.2vw, 104px); line-height: .98; } }";
+      document.head.appendChild(st);
+    }
+    if (h1.matches(".phd h1.big")) h1.classList.add("seo-h1-static");
+  }
+
   function route() {
     if (isStaticLanding()) {
       const raw = location.hash || "";
@@ -1130,6 +1168,7 @@
     const view = V[name] || V.notfound;
     document.body.dataset.route = V[name] ? name : "notfound";
     app.innerHTML = view();
+    keepStaticSeoH1(name);
     view.after?.();
     if (firstRoute && BOOT_TITLE && window.HC_BOOT && window.HC_BOOT.route === name) {
       document.title = BOOT_TITLE;
