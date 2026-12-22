@@ -50,7 +50,7 @@ const byBrand = id => m => m.marcaId === id;
 const BRANDS = [
   M("samsung", "/reparacion-de-celular-samsung-monterrey/", "Samsung", m => m.marcaId === "samsung" && !/^Tab /.test(m.familia || ""), "Reparación de Samsung en Monterrey, con Garantía por Escrito", "Reparamos Samsung Galaxy en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Busca tu modelo y cotiza por WhatsApp.", { marcaId: "samsung" }),
   // v78: la loseta «Samsung Tab» de Modelos tiene página propia (series Tab Serie A y Tab Serie S).
-  M("samsungtab", "/samsung-galaxy-tab-reparacion-monterrey/", "Samsung Galaxy Tab", m => m.marcaId === "samsung" && /^Tab /.test(m.familia || ""), "Reparación de Samsung Galaxy Tab en Monterrey | Hospital Celular", "Reparamos Samsung Galaxy Tab en Monterrey: pantalla, batería y puerto de carga. Garantía por escrito. Elige tu modelo y cotiza por WhatsApp.", { marcaId: "samsung", sustantivo: "tableta", logo: "assets/hc/marcas/v78-samsung-tab.webp" }),
+  M("samsungtab", "/samsung-galaxy-tab-reparacion-monterrey/", "Samsung Galaxy Tab", m => m.marcaId === "samsung" && /^Tab /.test(m.familia || ""), "Reparación Samsung Galaxy Tab Monterrey | Hospital Celular", "Reparamos Samsung Galaxy Tab en Monterrey: pantalla, batería y puerto de carga. Garantía por escrito. Elige tu modelo y cotiza por WhatsApp.", { marcaId: "samsung", sustantivo: "tableta", logo: "assets/hc/marcas/v78-samsung-tab.webp" }),
   M("motorola", "/reparacion-de-celular-motorola-en-monterrey/", "Motorola", byBrand("motorola"), tMarca("Motorola"), descMarca("Motorola"), { marcaId: "motorola", completa: true, logo: "assets/hc/marcas/v69-motorola.webp", series: "Moto G, Edge o Razr" }),
   M("iphone", "/iphone-reparacion-en-monterrey/", "iPhone", m => m.marcaId === "apple" && (m.familia === "iPhone" || m.familia === "Otros"), "Reparación de iPhone en Monterrey, con Garantía por Escrito", descMarca("iPhone"), { marcaId: "apple", catalogo: "#/modelos?marca=apple&serie=iPhone" }),
   M("xiaomi", "/reparacion-de-celular-xiaomi-en-monterrey/", "Xiaomi", byBrand("xiaomi"), "Reparación de Xiaomi en Monterrey, con Garantía por Escrito", descMarca("Xiaomi"), { marcaId: "xiaomi" }),
@@ -269,7 +269,9 @@ function writePage(p, html, kind) {
 // 1) inicio
 // SEO 17-dic-2026: H1 y texto estáticos en la portada (mismo bloque seo-pre que /servicios/); app.js lo reemplaza al cargar.
 const PRE_INICIO = `<section class="sec seo-pre"><div class="wrap"><h1>Reparación de celulares en Monterrey</h1><p>En Hospital Celular reparamos tu celular de cualquier marca: cambio de pantalla, batería, centro de carga y fallas de software. Trae tu equipo a nuestro taller en Monterrey o cotiza por WhatsApp.</p></div></section>`;
-fs.writeFileSync(path.join(OUT, "index.html"), withLd(TEMPLATE, [NEGOCIO]).replace('<main id="app" tabindex="-1"></main>', `<main id="app" tabindex="-1">${PRE_INICIO}</main>`));
+// SEO 22-dic-2026 (auditoría, punto 5): la portada no pasa por setHead(), así que se le agrega og:url aquí (las internas ya lo traen).
+const HOME_HTML = withLd(TEMPLATE, [NEGOCIO]).replace('<main id="app" tabindex="-1"></main>', `<main id="app" tabindex="-1">${PRE_INICIO}</main>`);
+fs.writeFileSync(path.join(OUT, "index.html"), HOME_HTML.includes('property="og:url"') ? HOME_HTML : HOME_HTML.replace('<meta property="og:type" content="website">', `<meta property="og:type" content="website">\n<meta property="og:url" content="${DOMAIN}/">`));
 written.push({ p: "/", kind: "inicio" });
 
 // 2) rutas de modelo (mismos slugs que el generador original)
@@ -599,6 +601,11 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # www + /index.html -> portada sin www, en 1 solo salto (22-dic-2026, auditoría SEO punto 2)
+  RewriteCond %{HTTP_HOST} ^www\\.hospitalcelular\\.net$ [NC]
+  RewriteCond %{THE_REQUEST} \\s/+index\\.html[\\s?] [NC]
+  RewriteRule ^index\\.html$ https://hospitalcelular.net/ [R=301,L]
 
   # www -> sin www (siempre https)
   RewriteCond %{HTTP_HOST} ^www\\.hospitalcelular\\.net$ [NC]

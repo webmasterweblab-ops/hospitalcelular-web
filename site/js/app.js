@@ -538,8 +538,12 @@
   };
   const aliasBrand = s => BRAND_ALIAS[String(s || "").trim().toLowerCase()] || String(s || "").trim().toLowerCase();
   const foldTxt = s => String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  /* 22-dic-2026 (auditoría SEO, punto 4): algunos nombres traen pulgadas con comilla recta y una comilla extra al final,
+     p. ej. 'Tab S9 FE 10.9" (2023)"'. El HTML estático ya los limpia (cleanName del build); aquí se aplica la misma
+     limpieza para que el H1 renderizado y el texto de WhatsApp coincidan: 10.9″ (2023). */
+  const cleanNombre = n => String(n || "").replace(/\s*\(NEW\)/i, "").replace(/"/g, "″").replace(/\)″$/, ")").replace(/\s+/g, " ").trim();
   const waModelo = m => {
-    const n = m.nombre || m.modelo;
+    const n = cleanNombre(m.nombre || m.modelo);
     const marca = m.marca || "";
     if (marca && new RegExp("^" + marca.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i").test(n)) return n;
     if (/^(iPhone|iPad|Apple Watch)\b/.test(n)) return n;

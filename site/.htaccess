@@ -5,6 +5,11 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # www + /index.html -> portada sin www, en 1 solo salto (22-dic-2026, auditoría SEO punto 2)
+  RewriteCond %{HTTP_HOST} ^www\.hospitalcelular\.net$ [NC]
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ https://hospitalcelular.net/ [R=301,L]
+
   # www -> sin www (siempre https)
   RewriteCond %{HTTP_HOST} ^www\.hospitalcelular\.net$ [NC]
   RewriteRule ^(.*)$ https://hospitalcelular.net/$1 [R=301,L]
