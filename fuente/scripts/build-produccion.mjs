@@ -48,12 +48,12 @@ const descSinCat = n => `Reparación de celulares ${n} en Monterrey: pantalla, b
 const tMarca = n => { const a = `Reparación de Celulares ${n} en Monterrey | Hospital Celular`; return a.length <= 60 ? a : `Reparación de Celulares ${n} en Monterrey`; };
 const byBrand = id => m => m.marcaId === id;
 const BRANDS = [
-  M("samsung", "/reparacion-de-celular-samsung-monterrey/", "Samsung", m => m.marcaId === "samsung" && !/^Tab /.test(m.familia || ""), "Reparación de Samsung en Monterrey, con Garantía por Escrito", "Reparamos Samsung Galaxy en Monterrey: pantalla, batería, cámara y puerto de carga. Garantía por escrito. Busca tu modelo y cotiza por WhatsApp.", { marcaId: "samsung" }),
+  M("samsung", "/reparacion-de-celular-samsung-monterrey/", "Samsung", m => m.marcaId === "samsung" && !/^Tab /.test(m.familia || ""), "Reparación de Samsung en Monterrey, con Garantía por Escrito", "Reparación de celulares Samsung en Monterrey: pantalla, batería, cámara, puerto de carga y microsoldadura. Garantía por escrito. Cotiza por WhatsApp.", { marcaId: "samsung" }),
   // v78: la loseta «Samsung Tab» de Modelos tiene página propia (series Tab Serie A y Tab Serie S).
   M("samsungtab", "/samsung-galaxy-tab-reparacion-monterrey/", "Samsung Galaxy Tab", m => m.marcaId === "samsung" && /^Tab /.test(m.familia || ""), "Reparación Samsung Galaxy Tab Monterrey | Hospital Celular", "Reparamos Samsung Galaxy Tab en Monterrey: pantalla, batería y puerto de carga. Garantía por escrito. Elige tu modelo y cotiza por WhatsApp.", { marcaId: "samsung", sustantivo: "tableta", logo: "assets/hc/marcas/v78-samsung-tab.webp" }),
   M("motorola", "/reparacion-de-celular-motorola-en-monterrey/", "Motorola", byBrand("motorola"), tMarca("Motorola"), descMarca("Motorola"), { marcaId: "motorola", completa: true, logo: "assets/hc/marcas/v69-motorola.webp", series: "Moto G, Edge o Razr" }),
-  M("iphone", "/iphone-reparacion-en-monterrey/", "iPhone", m => m.marcaId === "apple" && (m.familia === "iPhone" || m.familia === "Otros"), "Reparación de iPhone en Monterrey, con Garantía por Escrito", descMarca("iPhone"), { marcaId: "apple", catalogo: "#/modelos?marca=apple&serie=iPhone" }),
-  M("xiaomi", "/reparacion-de-celular-xiaomi-en-monterrey/", "Xiaomi", byBrand("xiaomi"), "Reparación de Xiaomi en Monterrey, con Garantía por Escrito", descMarca("Xiaomi"), { marcaId: "xiaomi" }),
+  M("iphone", "/iphone-reparacion-en-monterrey/", "iPhone", m => m.marcaId === "apple" && (m.familia === "iPhone" || m.familia === "Otros"), "Reparación de iPhone en Monterrey, con Garantía por Escrito", "Reparación de iPhone en Monterrey: pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito. Cotiza por WhatsApp.", { marcaId: "apple", catalogo: "#/modelos?marca=apple&serie=iPhone" }),
+  M("xiaomi", "/reparacion-de-celular-xiaomi-en-monterrey/", "Xiaomi", byBrand("xiaomi"), "Reparación de Xiaomi en Monterrey, con Garantía por Escrito", "Reparación de celulares Xiaomi en Monterrey: pantalla, batería, cámara, puerto de carga y microsoldadura. Garantía por escrito. Cotiza por WhatsApp.", { marcaId: "xiaomi" }),
   M("redmi", "/reparacion-de-celular-redmi-en-monterrey/", "Redmi", byBrand("redmi"), tMarca("Redmi"), descMarca("Redmi"), { marcaId: "redmi" }),
   M("poco", "/reparacion-de-celular-poco-en-monterrey/", "POCO", byBrand("poco"), tMarca("POCO"), descMarca("POCO"), { marcaId: "poco" }),
   M("honor", "/reparacion-de-celular-honor-en-monterrey/", "Honor", byBrand("honor"), tMarca("Honor"), descMarca("Honor"), { marcaId: "honor", completa: true, logo: "assets/hc/marcas/v69-honor.webp", series: "Honor, Honor X, Magic o Play" }),
@@ -88,7 +88,7 @@ const SECUNDARIAS = [
   { path: "/preguntas-frecuentes/", route: "ayuda", nombre: "Preguntas frecuentes", h1: "Preguntas frecuentes sobre reparación de celulares", title: "Preguntas Frecuentes sobre Reparación | Hospital Celular", desc: "Resolvemos tus dudas sobre reparación de celulares en Monterrey: diagnóstico, tiempos, garantía por escrito y cómo agendar. Escríbenos." },
   { path: "/nosotros/", route: "nosotros", nombre: "Nosotros", h1: "Taller de reparación de celulares en Monterrey", title: "Taller de Reparación de Celulares en Mitras, Monterrey", desc: "Hospital Celular: taller de reparación de celulares en Monterrey, especialistas en microsoldadura y reparación a nivel componente." },
   { path: "/contacto/", route: "contacto", nombre: "Contacto", h1: "Contacto y ubicación en Monterrey", title: "Contacto y Ubicación en Monterrey | Hospital Celular", desc: "Visítanos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Llama al (81) 8370 7373 o escríbenos por WhatsApp para cotizar.", local: true },
-  { path: "/recuperacion-de-datos/", route: "recuperacion", nombre: "Recuperación de datos", h1: "Recuperación de datos de celular en Monterrey", title: "Recuperación de Datos de Celular en Monterrey", desc: "Recuperación de información de celulares en Monterrey en Hospital Celular. Cotiza tu caso por WhatsApp al (81) 1113 8300." },
+  { path: "/recuperacion-de-datos/", route: "recuperacion", nombre: "Recuperación de datos", h1: "Recuperación de datos de celular en Monterrey", title: "Recuperación de Datos de Celular en Monterrey", desc: "Recuperación de información de celulares en Monterrey en Hospital Celular. Cotiza tu caso por WhatsApp al (81) 1113 8300.", metaDesc: "Recuperación de datos de celulares en Monterrey: información de iPhone o Android mojados o con cortocircuito, fotos, contactos y mensajes. Cotiza por WhatsApp." },
 ];
 
 // Redirecciones 301: URLs con typo / duplicadas -> URL histórica
@@ -181,6 +181,26 @@ function modelDesc(m) {
   return `Reparación de ${f} en Monterrey. Cotiza por WhatsApp.`;
 }
 
+// 23-dic-2026 (fase 2, puntos 3 y 4; orden de John: sin añadir ni quitar información visible):
+// solo <title>, meta description, og:* y JSON-LD. Marcas excluidas por la tarjeta: Motorola, ZTE, LG y Alcatel.
+const SEO_EXCLUIDAS = new Set(["motorola", "zte", "lg", "alcatel"]);
+// Título: «Reparación X» -> «Reparación de X» (como el H1 «Reparación de X en Monterrey» y las consultas reales),
+// solo si cabe en 60 caracteres sin perder «| Hospital Celular» ni «en Monterrey».
+function seoModelTitle(m, t) {
+  if (SEO_EXCLUIDAS.has(m.marcaId)) return t;
+  if (!t.startsWith("Reparación ") || t.startsWith("Reparación de ") || !t.includes("en Monterrey")) return t;
+  const c = "Reparación de " + t.slice("Reparación ".length);
+  return c.length <= 60 ? c : t;
+}
+// Descripción: se agregan servicios/datos que ya aparecen en la ficha (microsoldadura; WhatsApp (81) 1113 8300), máx. 160.
+function seoModelDesc(m, d) {
+  if (SEO_EXCLUIDAS.has(m.marcaId)) return d;
+  let c = d;
+  if (c.includes("puerto de carga. Garantía por escrito.")) c = c.replace("puerto de carga. Garantía por escrito.", "puerto de carga y microsoldadura. Garantía por escrito.");
+  else if (c.endsWith("cámara y carga. Garantía por escrito. Cotiza por WhatsApp.")) c = c.replace("cámara y carga. Garantía por escrito. Cotiza por WhatsApp.", "cámara, puerto de carga y microsoldadura, con garantía por escrito. Cotiza por WhatsApp.");
+  return c.length <= 160 ? c : d;
+}
+
 // ---------- JSON-LD ----------
 const NEGOCIO = {
   "@context": "https://schema.org", "@type": "LocalBusiness", "@id": `${DOMAIN}/#negocio`,
@@ -204,6 +224,16 @@ const NEGOCIO = {
 const crumbs = list => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: list.map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: DOMAIN + p })) });
 const servicio = (nombre, p) => ({ "@context": "https://schema.org", "@type": "Service", serviceType: `Reparación de ${nombre}`, name: `Reparación de ${nombre} en Monterrey`, url: DOMAIN + p, provider: { "@id": `${DOMAIN}/#negocio` }, areaServed: { "@type": "City", name: "Monterrey" } });
 const ld = objs => objs.map(o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n");
+// 23-dic-2026: Service con los servicios que la landing ya muestra (tarjetas «Servicios para tu …») y la dirección del taller.
+const OFERTAS_SERVICIOS = { "@type": "OfferCatalog", name: "Servicios de reparación", itemListElement: SERVICIOS.map(([n]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })) };
+const SEO_LANDINGS = new Set(["samsung", "iphone", "xiaomi"]);
+const servicioLanding = (b) => ({ ...servicio(b.nombre, b.path), description: `Reparamos ${b.nombre}: cambio de pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito.`, hasOfferCatalog: OFERTAS_SERVICIOS });
+const servicioModelo = (f, p) => ({ "@context": "https://schema.org", "@type": "Service", serviceType: `Reparación de ${f}`, name: `Reparación de ${f} en Monterrey`, description: `Cambio de pantalla, batería, cámara, puerto de carga y microsoldadura para tu ${f}, con garantía por escrito.`, url: DOMAIN + p, provider: { "@id": `${DOMAIN}/#negocio` }, areaServed: { "@type": "City", name: "Monterrey" } });
+const servicioRecuperacion = (p) => ({
+  "@context": "https://schema.org", "@type": "Service", serviceType: "Recuperación de datos de celular", name: "Recuperación de datos de celular en Monterrey",
+  description: "Recuperación de información de celulares en Monterrey en Hospital Celular.", url: DOMAIN + p,
+  provider: { "@id": `${DOMAIN}/#negocio` }, areaServed: { "@type": "City", name: "Monterrey" },
+});
 
 // ---------- plantilla ----------
 let TEMPLATE = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
@@ -316,7 +346,8 @@ for (const s of SECUNDARIAS) {
     : `<section class="sec seo-pre"><div class="wrap"><h1>${esc(s.h1)}</h1><p>${esc(s.desc)}</p></div></section>`;
   const objs = [crumbs([["Inicio", "/"], [s.nombre, s.path]])];
   if (s.local) objs.unshift(NEGOCIO);
-  writePage(s.path, stub({ title: s.title, desc: s.desc, p: s.path, route: s.route, pre, objs }), "secundaria");
+  if (s.path === "/recuperacion-de-datos/") objs.unshift(servicioRecuperacion(s.path));
+  writePage(s.path, stub({ title: s.title, desc: s.metaDesc || s.desc, p: s.path, route: s.route, pre, objs }), "secundaria");
 }
 
 // 4) páginas de marca (contenido estático real)
@@ -447,7 +478,7 @@ ${modelos}
 `;
 }
 for (const b of BRANDS) {
-  const objs = [servicio(b.nombre, b.path), crumbs([["Inicio", "/"], ["Modelos", "/modelos/"], [`Reparación ${b.nombre}`, b.path]])];
+  const objs = [SEO_LANDINGS.has(b.key) ? servicioLanding(b) : servicio(b.nombre, b.path), crumbs([["Inicio", "/"], ["Modelos", "/modelos/"], [`Reparación ${b.nombre}`, b.path]])];
   writePage(b.path, landingPage({ title: b.title, desc: b.desc, p: b.path, main: brandMain(b), objs, key: b.key }), "marca");
 }
 
@@ -477,8 +508,8 @@ for (const m of MODELOS) {
   const f = fullName(m), b = brandForModel(m);
   const pre = `<section class="sec seo-pre"><div class="wrap"><h1>Reparación de ${esc(f)} en Monterrey</h1><p>Cambio de pantalla, batería, cámara, puerto de carga y microsoldadura para tu ${esc(f)}, con garantía por escrito. Hospital Celular, Jaumave #4269, Col. Jardín de las Mitras, Monterrey.</p><p><a href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${f}.`))}">Cotizar por WhatsApp</a> · <a href="${TEL}">(81) 8370 7373</a>${b ? ` · <a href="${b.path}">Reparación ${esc(b.nombre)}</a>` : ""}</p></div></section>`;
   const cr = [["Inicio", "/"]]; if (b) cr.push([`Reparación ${b.nombre}`, b.path]); cr.push([`Reparación ${f}`, p]);
-  const title = modelTitle(m), desc = modelDesc(m);
-  writePage(p, stub({ title, desc, p, route: "modelos", marcas: m.marcaId ? [m.marcaId] : null, q: m.nombre, id: m.id, pre, objs: [crumbs(cr)] }), "modelo");
+  const title = seoModelTitle(m, modelTitle(m)), desc = seoModelDesc(m, modelDesc(m));
+  writePage(p, stub({ title, desc, p, route: "modelos", marcas: m.marcaId ? [m.marcaId] : null, q: m.nombre, id: m.id, pre, objs: SEO_EXCLUIDAS.has(m.marcaId) ? [crumbs(cr)] : [servicioModelo(f, p), crumbs(cr)] }), "modelo");
   modelRows.push([m.marcaId, m.nombre, p, title, desc]);
 }
 fs.mkdirSync(path.join(PROJ, "reportes"), { recursive: true });
