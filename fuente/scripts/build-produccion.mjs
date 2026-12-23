@@ -287,6 +287,9 @@ copyTree(ROOT, OUT);
 // quitar stubs/landing antiguos copiados desde la fuente
 fs.rmSync(path.join(OUT, "reparacion-de-celular-motorola-en-monterrey"), { recursive: true, force: true });
 fs.rmSync(path.join(OUT, "reparacion-de-celular-honor-en-monterrey"), { recursive: true, force: true });
+// 23-dic-2026 (SEO fase 2, punto 5): /favicon.ico en la raíz. Los navegadores y rastreadores lo piden en /favicon.ico
+// aunque las páginas declaren <link rel="icon"> a /assets/hc/; antes respondía 404. Se publica el mismo icono (32x32).
+fs.copyFileSync(path.join(ROOT, "assets", "hc", "favicon.ico"), path.join(OUT, "favicon.ico"));
 
 const written = []; // {p, kind, prioridad}
 function writePage(p, html, kind) {
@@ -701,5 +704,39 @@ if (MODE !== "produccion") {
     else sinModelos++;
   }
   console.log(`[${MODE}] modelos.js en HTML: ${conModelos} páginas que lo usan al arrancar; bajo demanda en ${sinModelos} páginas`);
+}
+// 23-dic-2026 (SEO fase 2, punto 5): Twitter Cards en el <head> de todas las páginas. Espejan exactamente los og:*
+// existentes (og:title, og:description, og:image); twitter:card = summary_large_image si la página tiene og:image.
+// La 404 no tiene og:*: usa su <title>, su meta description y summary. No se duplica ninguna etiqueta que ya exista.
+// Solo toca el <head>; el texto visible no cambia.
+{
+  const walkT = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walkT(path.join(d, e.name)) : [path.join(d, e.name)]);
+  const meta = (h, attr, key) => { const m = h.match(new RegExp(`<meta ${attr}="${key}" content="([^"]*)">`)); return m ? m[1] : null; };
+  let twN = 0;
+  for (const f of walkT(OUT).filter(f => f.endsWith(".html"))) {
+    const t = fs.readFileSync(f, "utf8");
+    const corte = t.indexOf("</head>");
+    if (corte < 0) continue;
+    const head = t.slice(0, corte), resto = t.slice(corte);
+    const ogTitle = meta(head, "property", "og:title"), ogDesc = meta(head, "property", "og:description"), ogImage = meta(head, "property", "og:image");
+    const tt = (head.match(/<title>([\s\S]*?)<\/title>/) || [])[1] ?? null;
+    const title = ogTitle ?? tt, desc = ogDesc ?? meta(head, "name", "description");
+    const nuevas = [];
+    if (!/<meta\s+name="twitter:card"/.test(head)) nuevas.push(`<meta name="twitter:card" content="${ogImage ? "summary_large_image" : "summary"}">`);
+    if (title !== null && !/<meta\s+name="twitter:title"/.test(head)) nuevas.push(`<meta name="twitter:title" content="${title}">`);
+    if (desc !== null && !/<meta\s+name="twitter:description"/.test(head)) nuevas.push(`<meta name="twitter:description" content="${desc}">`);
+    // Sin og:image (solo la 404): se usa la misma imagen og:image del resto del sitio para que todas las páginas tengan twitter:image.
+    const twImage = ogImage ?? `${DOMAIN}/assets/hc/hero-tecnico.webp`;
+    if (!/<meta\s+name="twitter:image"/.test(head)) nuevas.push(`<meta name="twitter:image" content="${twImage}">`);
+    if (!nuevas.length) continue;
+    const bloque = nuevas.join("\n") + "\n";
+    const ancla = head.match(/<meta property="og:site_name" content="[^"]*">\n/);
+    let nuevoHead;
+    if (ancla) { const i = ancla.index + ancla[0].length; nuevoHead = head.slice(0, i) + bloque + head.slice(i); }
+    else nuevoHead = head + bloque;
+    fs.writeFileSync(f, nuevoHead + resto);
+    twN++;
+  }
+  console.log(`[${MODE}] Twitter Cards agregadas en ${twN} páginas`);
 }
 console.log(`[${MODE}] ${written.length} páginas (${paginas.length} principales, ${modelos.length} modelos, índice ${indice.length}) -> ${OUT}`);
