@@ -1456,7 +1456,76 @@
     btn?.addEventListener("click", () => apply(current() === "dark" ? "light" : "dark", true));
   })();
 
-  window.addEventListener("hashchange", route);
-  route();
-  runPendingScroll();
+  /* 23-dic-2026 (velocidad móvil, punto 2): modelos.js (catálogo, ~732 KB sin comprimir) ya no viene en el HTML.
+     app.js lo descarga bajo demanda:
+     - al arrancar, solo si la vista inicial lo necesita: /modelos/, fichas de modelo (HC_BOOT con route "modelos"),
+       catálogos de marca (#land-shop), un #/modelos en la URL o una ruta sin HC_BOOT que bootFromPath tendría que
+       resolver buscando el modelo por su slug;
+     - en portada y páginas informativas, la primera vez que se interactúa con el buscador del sitio (lupa, campo,
+       «/» o Ctrl/Cmd+K) o al navegar por hash a una vista de modelos.
+     Mientras carga, route() espera y vuelve a pintar cuando llega, así ninguna vista se pinta sin catálogo. */
+  const MODELOS_SRC = (() => {
+    const s = document.querySelector('script[src*="js/app.js"]');
+    const src = s ? s.getAttribute("src") || "" : "";
+    return (src ? src.replace(/js\/app\.js.*$/, "js/modelos.js") : "js/modelos.js") + "?v=81";
+  })();
+  let modelosPromesa = null;
+  function cargarModelos() {
+    if (window.HC_MODELOS) return Promise.resolve(true);
+    if (modelosPromesa) return modelosPromesa;
+    modelosPromesa = new Promise(resolve => {
+      const s = document.createElement("script");
+      s.src = MODELOS_SRC;
+      s.async = true;
+      s.onload = () => resolve(!!window.HC_MODELOS);
+      s.onerror = () => { modelosPromesa = null; s.remove(); resolve(false); };
+      document.head.appendChild(s);
+    });
+    return modelosPromesa;
+  }
+  const esHashModelos = () => /^#\/?modelos([\/?]|$)/.test(location.hash || "");
+  function vistaNecesitaModelos() {
+    if (window.HC_MODELOS) return false;
+    if (document.getElementById("land-shop")) return true;
+    if (window.HC_BOOT) return window.HC_BOOT.route === "modelos" || esHashModelos();
+    if (esHashModelos()) return true;
+    if (isStaticLanding()) return false;
+    const p = decodeURIComponent(location.pathname).replace(/\/+$/, "") || "/";
+    if (p === "/" || p === "/index.html" || p === "/404.html") return false;
+    const boot = PATH_BOOT[p];
+    if (boot) return boot.route === "modelos";
+    return true;
+  }
+  let esperandoModelos = false;
+  function routeTrasModelos() {
+    if (vistaNecesitaModelos()) {
+      if (esperandoModelos) return;
+      esperandoModelos = true;
+      cargarModelos().then(() => { esperandoModelos = false; route(); });
+      return;
+    }
+    route();
+  }
+  function prepararModelosBuscador() {
+    const pedir = () => { cargarModelos(); };
+    const esBuscador = t => !!(t && t.closest && t.closest(".bq-btn, .bq"));
+    document.addEventListener("pointerdown", e => { if (esBuscador(e.target)) pedir(); }, { capture: true, passive: true });
+    document.addEventListener("click", e => { if (esBuscador(e.target)) pedir(); }, { capture: true, passive: true });
+    document.addEventListener("focusin", e => { if (esBuscador(e.target)) pedir(); }, true);
+    document.addEventListener("keydown", e => {
+      const t = e.target, tag = t && t.tagName;
+      const escribiendo = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (t && t.isContentEditable);
+      if ((e.key === "/" && !escribiendo && !e.ctrlKey && !e.metaKey && !e.altKey) || ((e.ctrlKey || e.metaKey) && (e.key === "k" || e.key === "K"))) pedir();
+    }, true);
+    if (/[?&]buscar=/.test(location.search)) pedir();
+  }
+
+  window.addEventListener("hashchange", routeTrasModelos);
+  prepararModelosBuscador();
+  if (vistaNecesitaModelos()) {
+    cargarModelos().then(() => { route(); runPendingScroll(); });
+  } else {
+    route();
+    runPendingScroll();
+  }
 })();

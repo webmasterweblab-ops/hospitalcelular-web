@@ -652,4 +652,23 @@ if (MODE !== "produccion") {
     redirects: REDIRECTS.filter(([s]) => s !== "/index.html").flatMap(([s, d]) => { const x = s.replace(/\/$/, ""); return [{ source: x, destination: d, permanent: true }, { source: x + "/", destination: d, permanent: true }]; }),
   }, null, 2) + "\n");
 }
+// 23-dic-2026 (velocidad móvil, punto 2): modelos.js (catálogo) ya no viene en la plantilla. Se vuelve a incluir,
+// igual que antes (defer, antes de rutas.js), solo en las páginas que lo necesitan al arrancar: /modelos/, las fichas
+// de modelo (HC_BOOT con route "modelos") y los catálogos de marca (#land-shop). En portada y páginas informativas
+// app.js lo carga bajo demanda (buscador o navegación a modelos). Así esas vistas se pintan igual que antes, sin CLS extra.
+{
+  const MARCA_MODELOS = "<!-- modelos.js (catálogo) ya no se descarga al inicio: app.js lo carga bajo demanda (23-dic-2026, velocidad móvil). -->";
+  const walkM = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walkM(path.join(d, e.name)) : [path.join(d, e.name)]);
+  let conModelos = 0, sinModelos = 0;
+  for (const f of walkM(OUT).filter(f => f.endsWith(".html"))) {
+    const t = fs.readFileSync(f, "utf8");
+    if (!t.includes(MARCA_MODELOS)) continue;
+    const boot = t.match(/window\.HC_BOOT=(\{.*?\});/);
+    let necesita = t.includes('id="land-shop"');
+    if (boot) { try { necesita = necesita || JSON.parse(boot[1]).route === "modelos"; } catch (e) {} }
+    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=81" defer></script>')); conModelos++; }
+    else sinModelos++;
+  }
+  console.log(`[${MODE}] modelos.js en HTML: ${conModelos} páginas que lo usan al arrancar; bajo demanda en ${sinModelos} páginas`);
+}
 console.log(`[${MODE}] ${written.length} páginas (${paginas.length} principales, ${modelos.length} modelos, índice ${indice.length}) -> ${OUT}`);
