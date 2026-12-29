@@ -1,0 +1,960 @@
+{
+  "fuente": "iphone_feb6.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "all-iphone-lcds",
+      "clean": "All iPhone LCDs",
+      "year": "",
+      "serie": "Otros",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Entrada genérica no corresponde a un modelo comercial real (revisar/retirar del catálogo)"
+      ],
+      "imagen": "assets/hc/modelos/iphone/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "iphone-duo",
+      "clean": "iPhone Duo",
+      "year": "2026",
+      "serie": "Otros",
+      "codes": "A3447, A3719, A3721, A3720",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-duo/iphone-duo-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera / colores oficiales Apple",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-duo.webp",
+      "fotoReal": true,
+      "download": "200 image/png 933274",
+      "webp": {
+        "bytes": 11436
+      }
+    },
+    {
+      "slug": "iphone-18-pro-max",
+      "clean": "iPhone 18 Pro Max",
+      "year": "2026",
+      "serie": "iPhone",
+      "codes": "A3473, A3716, A3718, A3717",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-18-pro-max-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera / colores oficiales Apple",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-18-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/png 908051",
+      "webp": {
+        "bytes": 11814
+      }
+    },
+    {
+      "slug": "iphone-18-pro",
+      "clean": "iPhone 18 Pro",
+      "year": "2026",
+      "serie": "iPhone",
+      "codes": "A3472, A3713, A3715, A3714",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-18-pro-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera / colores oficiales Apple",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-18-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/png 844095",
+      "webp": {
+        "bytes": 12120
+      }
+    },
+    {
+      "slug": "iphone-air",
+      "clean": "iPhone Air",
+      "year": "2025",
+      "serie": "iPhone",
+      "codes": "A3260, A3516, A3518, A3517",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-air-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-air.webp",
+      "fotoReal": true,
+      "download": "200 image/png 240443",
+      "webp": {
+        "bytes": 8730
+      }
+    },
+    {
+      "slug": "iphone-17e",
+      "clean": "iPhone 17e",
+      "year": "2026",
+      "serie": "iPhone",
+      "codes": "A3575, A3635, A3634",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17e/iphone-17e-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-17e.webp",
+      "fotoReal": true,
+      "download": "200 image/png 258571",
+      "webp": {
+        "bytes": 11370
+      }
+    },
+    {
+      "slug": "iphone-17-pro-max",
+      "clean": "iPhone 17 Pro Max",
+      "year": "2025",
+      "serie": "iPhone",
+      "codes": "A3257, A3525, A3527, A3526",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-pro-max-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-17-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/png 453536",
+      "webp": {
+        "bytes": 13490
+      }
+    },
+    {
+      "slug": "iphone-17-pro",
+      "clean": "iPhone 17 Pro",
+      "year": "2025",
+      "serie": "iPhone",
+      "codes": "A3256, A3522, A3524, A3523",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-pro-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-17-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/png 383699",
+      "webp": {
+        "bytes": 13038
+      }
+    },
+    {
+      "slug": "iphone-17",
+      "clean": "iPhone 17",
+      "year": "2025",
+      "serie": "iPhone",
+      "codes": "A3258, A3519, A3521, A3520",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-17.webp",
+      "fotoReal": true,
+      "download": "200 image/png 388371",
+      "webp": {
+        "bytes": 11698
+      }
+    },
+    {
+      "slug": "iphone-16e",
+      "clean": "iPhone 16e",
+      "year": "2025",
+      "serie": "iPhone",
+      "codes": "A3212, A3408, A3410, A3409",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16e/iphone-16e-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-16e.webp",
+      "fotoReal": true,
+      "download": "200 image/png 239721",
+      "webp": {
+        "bytes": 11006
+      }
+    },
+    {
+      "slug": "iphone-16-pro-max",
+      "clean": "iPhone 16 Pro Max",
+      "year": "2024",
+      "serie": "iPhone",
+      "codes": "A3084, A3295, A3297, A3296",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-pro-max-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-16-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/png 633980",
+      "webp": {
+        "bytes": 13686
+      }
+    },
+    {
+      "slug": "iphone-16-pro",
+      "clean": "iPhone 16 Pro",
+      "year": "2024",
+      "serie": "iPhone",
+      "codes": "A3083, A3292, A3294, A3293",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-pro-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-16-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/png 615465",
+      "webp": {
+        "bytes": 13686
+      }
+    },
+    {
+      "slug": "iphone-16-plus",
+      "clean": "iPhone 16 Plus",
+      "year": "2024",
+      "serie": "iPhone",
+      "codes": "A3082, A3289, A3291, A3290",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-plus-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-16-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/png 819956",
+      "webp": {
+        "bytes": 12924
+      }
+    },
+    {
+      "slug": "iphone-16",
+      "clean": "iPhone 16",
+      "year": "2024",
+      "serie": "iPhone",
+      "codes": "A3081, A3286, A3288, A3287",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-16.webp",
+      "fotoReal": true,
+      "download": "200 image/png 775647",
+      "webp": {
+        "bytes": 13284
+      }
+    },
+    {
+      "slug": "iphone-15-pro-max",
+      "clean": "iPhone 15 Pro Max",
+      "year": "2023",
+      "serie": "iPhone",
+      "codes": "A2849, A3105, A3108, A3106",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-pro-max.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-15-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/png 403237",
+      "webp": {
+        "bytes": 18406
+      }
+    },
+    {
+      "slug": "iphone-15-pro",
+      "clean": "iPhone 15 Pro",
+      "year": "2023",
+      "serie": "iPhone",
+      "codes": "A2848, A3101, A3104, A3102",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-pro.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-15-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/png 377423",
+      "webp": {
+        "bytes": 18620
+      }
+    },
+    {
+      "slug": "iphone-15-plus",
+      "clean": "iPhone 15 Plus",
+      "year": "2023",
+      "serie": "iPhone",
+      "codes": "A2847, A3093, A3096, A3094",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-plus.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-15-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/png 367580",
+      "webp": {
+        "bytes": 10696
+      }
+    },
+    {
+      "slug": "iphone-15",
+      "clean": "iPhone 15",
+      "year": "2023",
+      "serie": "iPhone",
+      "codes": "A2846, A3089, A3092, A3090",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-15.webp",
+      "fotoReal": true,
+      "download": "200 image/png 338934",
+      "webp": {
+        "bytes": 10794
+      }
+    },
+    {
+      "slug": "iphone-14-pro-max",
+      "clean": "iPhone 14 Pro Max",
+      "year": "2022",
+      "serie": "iPhone",
+      "codes": "A2651, A2893, A2896, A2895, A2894",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-pro-max-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-14-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/png 629984",
+      "webp": {
+        "bytes": 11804
+      }
+    },
+    {
+      "slug": "iphone-14-pro",
+      "clean": "iPhone 14 Pro",
+      "year": "2022",
+      "serie": "iPhone",
+      "codes": "A2650, A2889, A2892, A2891, A2890",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-pro-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-14-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/png 603628",
+      "webp": {
+        "bytes": 11828
+      }
+    },
+    {
+      "slug": "iphone-14-plus",
+      "clean": "iPhone 14 Plus",
+      "year": "2022",
+      "serie": "iPhone",
+      "codes": "A2632, A2885, A2888, A2887, A2886",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-plus-colors-spring-2023.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-14-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/png 692361",
+      "webp": {
+        "bytes": 10992
+      }
+    },
+    {
+      "slug": "iphone-14",
+      "clean": "iPhone 14",
+      "year": "2022",
+      "serie": "iPhone",
+      "codes": "A2649, A2881, A2884, A2883, A2882",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-colors-spring-2023.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-14.webp",
+      "fotoReal": true,
+      "download": "200 image/png 342597",
+      "webp": {
+        "bytes": 11174
+      }
+    },
+    {
+      "slug": "iphone-13-pro-max",
+      "clean": "iPhone 13 Pro Max",
+      "year": "2021",
+      "serie": "iPhone",
+      "codes": "A2484, A2641, A2644, A2645, A2643",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-pro-max-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-13-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/png 323842",
+      "webp": {
+        "bytes": 11446
+      }
+    },
+    {
+      "slug": "iphone-13-pro",
+      "clean": "iPhone 13 Pro",
+      "year": "2021",
+      "serie": "iPhone",
+      "codes": "A2483, A2636, A2639, A2640, A2638",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-pro-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-13-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/png 304329",
+      "webp": {
+        "bytes": 11886
+      }
+    },
+    {
+      "slug": "iphone-13",
+      "clean": "iPhone 13",
+      "year": "2021",
+      "serie": "iPhone",
+      "codes": "A2482, A2631, A2634, A2635, A2633",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-13.webp",
+      "fotoReal": true,
+      "download": "200 image/png 238778",
+      "webp": {
+        "bytes": 10084
+      }
+    },
+    {
+      "slug": "iphone-13-mini",
+      "clean": "iPhone 13 Mini",
+      "year": "2021",
+      "serie": "iPhone",
+      "codes": "A2481, A2626, A2629, A2630, A2628",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-iphone13-mini-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-13-mini.webp",
+      "fotoReal": true,
+      "download": "200 image/png 230751",
+      "webp": {
+        "bytes": 10018
+      }
+    },
+    {
+      "slug": "iphone-se-2022",
+      "clean": "iPhone SE (2022)",
+      "year": "2022",
+      "serie": "iPhone",
+      "codes": "A2595, A2782, A2784, A2785, A2783",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se-3rd-gen-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-se-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/png 175734",
+      "webp": {
+        "bytes": 9884
+      }
+    },
+    {
+      "slug": "iphone-12-pro-max",
+      "clean": "iPhone 12 Pro Max",
+      "year": "2020",
+      "serie": "iPhone",
+      "codes": "A2342, A2410, A2412, A2411",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-12-pro-max/iphone12-pro-max-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-12-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 158433",
+      "webp": {
+        "bytes": 14730
+      }
+    },
+    {
+      "slug": "iphone-12-pro",
+      "clean": "iPhone 12 Pro",
+      "year": "2020",
+      "serie": "iPhone",
+      "codes": "A2341, A2406, A2408, A2407",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-12-pro/iphone12-pro-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-12-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 158652",
+      "webp": {
+        "bytes": 14822
+      }
+    },
+    {
+      "slug": "iphone-12",
+      "clean": "iPhone 12",
+      "year": "2020",
+      "serie": "iPhone",
+      "codes": "A2172, A2402, A2404, A2403",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2021-iphone12-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-12.webp",
+      "fotoReal": true,
+      "download": "200 image/png 258693",
+      "webp": {
+        "bytes": 11814
+      }
+    },
+    {
+      "slug": "iphone-12-mini",
+      "clean": "iPhone 12 Mini",
+      "year": "2020",
+      "serie": "iPhone",
+      "codes": "A2176, A2398, A2400, A2399",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2021-iphone12-mini-colors.png",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-12-mini.webp",
+      "fotoReal": true,
+      "download": "200 image/png 231221",
+      "webp": {
+        "bytes": 12290
+      }
+    },
+    {
+      "slug": "iphone-11-pro-max",
+      "clean": "iPhone 11 Pro Max",
+      "year": "2019",
+      "serie": "iPhone",
+      "codes": "A2161, A2220, A2218",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11pro-max.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-11-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 141038",
+      "webp": {
+        "bytes": 18898
+      }
+    },
+    {
+      "slug": "iphone-11-pro",
+      "clean": "iPhone 11 Pro",
+      "year": "2019",
+      "serie": "iPhone",
+      "codes": "A2160, A2217, A2215",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11pro.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-11-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 146655",
+      "webp": {
+        "bytes": 19206
+      }
+    },
+    {
+      "slug": "iphone-11",
+      "clean": "iPhone 11",
+      "year": "2019",
+      "serie": "iPhone",
+      "codes": "A2111, A2223, A2221",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-11.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 80213",
+      "webp": {
+        "bytes": 14308
+      }
+    },
+    {
+      "slug": "iphone-xs-max",
+      "clean": "iPhone XS Max",
+      "year": "2018",
+      "serie": "iPhone",
+      "codes": "A1921, A2101, A2102, A2103, A2104",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-xs-max-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-xs-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 338503",
+      "webp": {
+        "bytes": 31700
+      }
+    },
+    {
+      "slug": "iphone-xs",
+      "clean": "iPhone XS",
+      "year": "2018",
+      "serie": "iPhone",
+      "codes": "A1920, A2097, A2098, A2099, A2100",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-xs-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-xs.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 324860",
+      "webp": {
+        "bytes": 30744
+      }
+    },
+    {
+      "slug": "iphone-xr",
+      "clean": "iPhone XR",
+      "year": "2018",
+      "serie": "iPhone",
+      "codes": "A1984, A2105, A2106, A2107, A2108",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-xr/identify-iphone-xr-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-xr.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 100945",
+      "webp": {
+        "bytes": 11842
+      }
+    },
+    {
+      "slug": "iphone-x",
+      "clean": "iPhone X",
+      "year": "2017",
+      "serie": "iPhone",
+      "codes": "A1865, A1901, A1902",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-x-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 131143",
+      "webp": {
+        "bytes": 9816
+      }
+    },
+    {
+      "slug": "iphone-se-2020",
+      "clean": "iPhone SE (2020)",
+      "year": "2020",
+      "serie": "iPhone",
+      "codes": "A2275, A2298, A2296",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se/iphone-se-2nd-gen-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-se-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 76301",
+      "webp": {
+        "bytes": 10648
+      }
+    },
+    {
+      "slug": "iphone-8-plus",
+      "clean": "iPhone 8 Plus",
+      "year": "2017",
+      "serie": "iPhone",
+      "codes": "A1864, A1897, A1898",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-8-plus/iphone-8plus-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-8-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 72062",
+      "webp": {
+        "bytes": 11434
+      }
+    },
+    {
+      "slug": "iphone-8",
+      "clean": "iPhone 8",
+      "year": "2017",
+      "serie": "iPhone",
+      "codes": "A1863, A1905, A1906",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-8/iphone-8-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 70269",
+      "webp": {
+        "bytes": 11366
+      }
+    },
+    {
+      "slug": "iphone-7-plus",
+      "clean": "iPhone 7 Plus",
+      "year": "2016",
+      "serie": "iPhone",
+      "codes": "A1661, A1784, A1785",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-7-plus/iphone7plus-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-7-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 144807",
+      "webp": {
+        "bytes": 17314
+      }
+    },
+    {
+      "slug": "iphone-7",
+      "clean": "iPhone 7",
+      "year": "2016",
+      "serie": "iPhone",
+      "codes": "A1660, A1778, A1779",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-7/iphone7-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 143835",
+      "webp": {
+        "bytes": 17482
+      }
+    },
+    {
+      "slug": "iphone-6s-plus",
+      "clean": "iPhone 6S Plus",
+      "year": "2015",
+      "serie": "iPhone",
+      "codes": "A1634, A1687, A1699",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-6splus-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-6s-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 146417",
+      "webp": {
+        "bytes": 16724
+      }
+    },
+    {
+      "slug": "iphone-6s",
+      "clean": "iPhone 6S",
+      "year": "2015",
+      "serie": "iPhone",
+      "codes": "A1633, A1688, A1700",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-6s-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-6s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 138863",
+      "webp": {
+        "bytes": 16208
+      }
+    },
+    {
+      "slug": "iphone-6-plus",
+      "clean": "iPhone 6 Plus",
+      "year": "2014",
+      "serie": "iPhone",
+      "codes": "A1522, A1524, A1593",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone6plus-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-6-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 191944",
+      "webp": {
+        "bytes": 22050
+      }
+    },
+    {
+      "slug": "iphone-6",
+      "clean": "iPhone 6",
+      "year": "2014",
+      "serie": "iPhone",
+      "codes": "A1549, A1586, A1589",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone6-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 177142",
+      "webp": {
+        "bytes": 21398
+      }
+    },
+    {
+      "slug": "iphone-se-2016",
+      "clean": "iPhone SE (2016)",
+      "year": "2016",
+      "serie": "iPhone",
+      "codes": "A1723, A1662, A1724",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se/iphone-se-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-se-2016.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 128552",
+      "webp": {
+        "bytes": 18144
+      }
+    },
+    {
+      "slug": "iphone-5s",
+      "clean": "iPhone 5S",
+      "year": "2013",
+      "serie": "iPhone",
+      "codes": "A1453, A1457, A1518, A1528, A1530, A1533",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone5s-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-5s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 173268",
+      "webp": {
+        "bytes": 22016
+      }
+    },
+    {
+      "slug": "iphone-5c",
+      "clean": "iPhone 5C",
+      "year": "2013",
+      "serie": "iPhone",
+      "codes": "A1456, A1507, A1516, A1529, A1532",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone5c-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-5c.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 172694",
+      "webp": {
+        "bytes": 24106
+      }
+    },
+    {
+      "slug": "iphone-5",
+      "clean": "iPhone 5",
+      "year": "2012",
+      "serie": "iPhone",
+      "codes": "A1428, A1429, A1442",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone5-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 140312",
+      "webp": {
+        "bytes": 23754
+      }
+    },
+    {
+      "slug": "iphone-4s",
+      "clean": "iPhone 4S",
+      "year": "2011",
+      "serie": "iPhone",
+      "codes": "A1431, A1387",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone4s-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-4s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 105432",
+      "webp": {
+        "bytes": 23886
+      }
+    },
+    {
+      "slug": "iphone-4",
+      "clean": "iPhone 4",
+      "year": "2010",
+      "serie": "iPhone",
+      "codes": "A1349, A1332",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone4-colors.jpg",
+      "pics": "https://support.apple.com/en-us/108044",
+      "spec": "https://support.apple.com/en-us/108044",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/iphone/iphone-4.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 132908",
+      "webp": {
+        "bytes": 21704
+      }
+    }
+  ]
+}

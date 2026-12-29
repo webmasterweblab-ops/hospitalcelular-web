@@ -78,6 +78,8 @@ test("el sitio generado incluye el buscador y conserva GTM", () => {
   assert.match(html, /js\/buscador-core\.js\?v=1/);
   assert.match(html, /js\/buscador\.js\?v=2/);
   assert.match(html, /class="ico-btn bq-btn"/);
+  assert.match(html, /class="btn btn-main btn-cotiza" href="\/modelos\/">Cotiza tu reparación<\/a>/);
+  assert.doesNotMatch(html, /btn-cotiza" href="https:\/\/wa\.me/);
   assert.match(html, /class="mnav-buscar bq-btn"/);
   assert.match(visible, /GTM-WXGPKQRD/);
   assert.doesNotMatch(visible, /clarity\.ms\/tag/);
@@ -99,7 +101,7 @@ test("el sitio generado incluye el buscador y conserva GTM", () => {
   assert.match(ui, /class="bq__x-esc">Esc</);
   assert.match(ui, /class="bq__x-ico" aria-hidden="true">×</);
   assert.match(modelo, /GTM-WXGPKQRD/);
-  assert.match(modelo, /Cotizar por WhatsApp/);
+  assert.match(modelo, /Cotizar reparación/);
 });
 
 test("el índice real busca marcas, modelos y pantalla", () => {
@@ -134,6 +136,8 @@ test("el índice real busca marcas, modelos y pantalla", () => {
   assert.equal(lcd.items[0].u, "/all-iphone-lcds/");
   const tabCode = B.preparar(idx, "SM-X230");
   assert.equal(tabCode.items[0].u, "/tab-a11-plus-11-0-2025/");
+  const phoneCode = B.preparar(idx, "XT2625-1");
+  assert.equal(phoneCode.items[0].u, "/g47-xt2625-2026/");
   assert.equal(fs.existsSync(path.join(ROOT, "site/servicios/index.html")), true);
   assert.equal(fs.existsSync(path.join(ROOT, "site/css/buscador.css")), true);
   assert.equal(fs.existsSync(path.join(ROOT, "site/js/buscador.js")), true);
