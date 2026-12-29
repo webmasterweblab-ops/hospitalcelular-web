@@ -1,0 +1,3868 @@
+{
+  "fuente": "motorola_1a32.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "g47-xt2625-2026",
+      "clean": "G47 (XT2625 / 2026)",
+      "year": "2026",
+      "serie": "Moto G Series",
+      "codes": "XT2625-1, XT2625-2, XT2625-5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-g47.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g47-pictures-14645.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g47-14645.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g47-xt2625-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11374",
+      "webp": {
+        "bytes": 3504
+      }
+    },
+    {
+      "slug": "g37-power-xt2625-2026",
+      "clean": "G37 Power (XT2625 / 2026)",
+      "year": "2026",
+      "serie": "Moto G Series",
+      "codes": "XT2625-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g37-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g37_power-pictures-14647.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g37_power-14647.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g37-power-xt2625-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11723",
+      "webp": {
+        "bytes": 3296
+      }
+    },
+    {
+      "slug": "g37-xt2625-2026",
+      "clean": "G37 (XT2625 / 2026)",
+      "year": "2026",
+      "serie": "Moto G Series",
+      "codes": "XT2625-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g37.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g37-pictures-14646.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g37-14646.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g37-xt2625-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13547",
+      "webp": {
+        "bytes": 3860
+      }
+    },
+    {
+      "slug": "g17-power-xt2623-2026",
+      "clean": "G17 Power (XT2623 / 2026)",
+      "year": "2026",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g17-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g17_power-pictures-14452.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g17_power-14452.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g17-power-xt2623-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10868",
+      "webp": {
+        "bytes": 4658
+      }
+    },
+    {
+      "slug": "g17-xt2623-2026",
+      "clean": "G17 (XT2623 / 2026)",
+      "year": "2026",
+      "serie": "Moto G Series",
+      "codes": "XT2623-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g17.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g17-pictures-14455.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g17-14455.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g17-xt2623-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10497",
+      "webp": {
+        "bytes": 4498
+      }
+    },
+    {
+      "slug": "g87-xt2621-6-2026",
+      "clean": "G87 (XT2621-6 / 2026)",
+      "year": "2026",
+      "serie": "Moto G Series",
+      "codes": "XT2621-6",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-g87.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g87_5g-pictures-14644.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g87_5g-14644.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g87-xt2621-6-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14790",
+      "webp": {
+        "bytes": 4374
+      }
+    },
+    {
+      "slug": "g77-xt2621-4-2026",
+      "clean": "G77 (XT2621-4 / 2026)",
+      "year": "2026",
+      "serie": "Moto G Series",
+      "codes": "XT2621-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g77.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g77_5g-pictures-14433.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g77_5g-14433.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g77-xt2621-4-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9987",
+      "webp": {
+        "bytes": 4336
+      }
+    },
+    {
+      "slug": "g67-xt2621-2-2026",
+      "clean": "G67 (XT2621-2 / 2026)",
+      "year": "2026",
+      "serie": "Moto G Series",
+      "codes": "XT2621-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g67.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g67_5g-pictures-14434.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g67_5g-14434.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g67-xt2621-2-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9527",
+      "webp": {
+        "bytes": 4226
+      }
+    },
+    {
+      "slug": "g-power-xt2617-2026",
+      "clean": "G Power (XT2617 / 2026)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g power, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-play-xt2615-2026",
+      "clean": "G Play (XT2615 / 2026)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g15-xt2521-2025",
+      "clean": "G15 (XT2521 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2521-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/mototola-moto-g15.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g15-pictures-13507.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g15-13507.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g15-xt2521-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9232",
+      "webp": {
+        "bytes": 5680
+      }
+    },
+    {
+      "slug": "g-stylus-5g-xt2517-2025",
+      "clean": "G Stylus 5G (XT2517 / 2025)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g stylus 5g, 2021)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-power-xt2515-2025",
+      "clean": "G Power (XT2515 / 2025)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g power, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-5g-xt2513-2025",
+      "clean": "G 5G (XT2513 / 2025)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g 5g, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g75-5g-xt2437-2024",
+      "clean": "G75 5G (XT2437 / 2024)",
+      "year": "2024",
+      "serie": "Moto G Series",
+      "codes": "XT2437-2, XT2437-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g75.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g75-pictures-13372.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g75-13372.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g75-5g-xt2437-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9314",
+      "webp": {
+        "bytes": 6080
+      }
+    },
+    {
+      "slug": "g55-5g-xt2435-2024",
+      "clean": "G55 5G (XT2435 / 2024)",
+      "year": "2024",
+      "serie": "Moto G Series",
+      "codes": "XT2435-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g55-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g55-pictures-13278.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g55-13278.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g55-5g-xt2435-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9477",
+      "webp": {
+        "bytes": 6486
+      }
+    },
+    {
+      "slug": "g35-xt2433-2024",
+      "clean": "G35 (XT2433 / 2024)",
+      "year": "2024",
+      "serie": "Moto G Series",
+      "codes": "XT2433-5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g35-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g35-pictures-13288.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g35-13288.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g35-xt2433-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9991",
+      "webp": {
+        "bytes": 6874
+      }
+    },
+    {
+      "slug": "g64-5g-xt2431-2024",
+      "clean": "G64 5G (XT2431 / 2024)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g85-xt2427-2024",
+      "clean": "G85 (XT2427 / 2024)",
+      "year": "2024",
+      "serie": "Moto G Series",
+      "codes": "XT2427-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g85.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g85-pictures-13144.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g85-13144.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g85-xt2427-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7481",
+      "webp": {
+        "bytes": 4476
+      }
+    },
+    {
+      "slug": "g24-power-xt2425-2024",
+      "clean": "G24 Power (XT2425 / 2024)",
+      "year": "2024",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g24-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g24_power-pictures-12813.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g24_power-12813.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g24-power-xt2425-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8351",
+      "webp": {
+        "bytes": 5442
+      }
+    },
+    {
+      "slug": "g-stylus-4g-xt2317-2023",
+      "clean": "G Stylus 4G (XT2317 / 2023)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g stylus, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-stylus-5g-xt2315-2023",
+      "clean": "G Stylus 5G (XT2315 / 2023)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g stylus 5g, 2021)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-5g-xt2313-2023",
+      "clean": "G 5G (XT2313 / 2023)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g 5g, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-power-5g-xt2311-2023",
+      "clean": "G Power 5G (XT2311 / 2023)",
+      "year": "2023",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-power-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g_power_5g-pictures-12219.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g_power_5g-12219.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g-power-5g-xt2311-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11824",
+      "webp": {
+        "bytes": 9060
+      }
+    },
+    {
+      "slug": "g-play-xt2271-2023",
+      "clean": "G Play (XT2271 / 2023)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g73-xt2237-2022",
+      "clean": "G73 (XT2237 / 2022)",
+      "year": "2023",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g73.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g73-pictures-12079.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g73-12079.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g73-xt2237-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7133",
+      "webp": {
+        "bytes": 4456
+      }
+    },
+    {
+      "slug": "g32-xt2235-2022",
+      "clean": "G32 (XT2235 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "‎XT2235-2, XT2235-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g32.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g32-pictures-11733.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g32-11733.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g32-xt2235-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20134",
+      "webp": {
+        "bytes": 4138
+      }
+    },
+    {
+      "slug": "g42-xt2233-2022",
+      "clean": "G42 (XT2233 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "XT2233-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g42-r.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g42-pictures-11608.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g42-11608.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g42-xt2233-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10938",
+      "webp": {
+        "bytes": 5586
+      }
+    },
+    {
+      "slug": "g22-xt2231-2022",
+      "clean": "G22 (XT2231 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "XT2231-1, XT2231-2, XT2231-5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g22.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g22-pictures-11365.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g22-11365.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g22-xt2231-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10186",
+      "webp": {
+        "bytes": 6520
+      }
+    },
+    {
+      "slug": "g72-xt2255-1-2022",
+      "clean": "G72 (XT2255-1 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "XT2255-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g72-5g-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g72-pictures-11910.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g72-11910.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g72-xt2255-1-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9728",
+      "webp": {
+        "bytes": 4236
+      }
+    },
+    {
+      "slug": "g82-5g-xt2225-1-2022",
+      "clean": "G82 5G (XT2225-1 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "XT2225-1, XT2225-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g82.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g82-pictures-11508.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g82-11508.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g82-5g-xt2225-1-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16486",
+      "webp": {
+        "bytes": 8370
+      }
+    },
+    {
+      "slug": "g50-5g-xt2149-2021",
+      "clean": "G50 5G (XT2149 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2149-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g50-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g50_5g-pictures-11070.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g50_5g-11070.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g50-5g-xt2149-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7755",
+      "webp": {
+        "bytes": 4638
+      }
+    },
+    {
+      "slug": "g40-fusion-xt2147-2021",
+      "clean": "G40 Fusion (XT2147 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "PANV0001IN, PANV0005IN, PANV0009IN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g60.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g40_fusion-pictures-10862.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g40_fusion-10862.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g40-fusion-xt2147-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8090",
+      "webp": {
+        "bytes": 5446
+      }
+    },
+    {
+      "slug": "g50-xt2137-2021",
+      "clean": "G50 (XT2137 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2137-1, XT2137-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g50-r.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g50-pictures-10789.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g50-10789.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g50-xt2137-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6731",
+      "webp": {
+        "bytes": 3870
+      }
+    },
+    {
+      "slug": "g60-xt2135-2021",
+      "clean": "G60 (XT2135 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "PANB0001IN, PANB0013IN, PANB0015IN",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/motorola_moto_g60-pictures-10861.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g60-10861.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con G40 Fusion (XT2147 / 2021); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g60s-xt2133-2021",
+      "clean": "G60S (XT2133 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2133-2, XT2133-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g60s.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g60s-pictures-11047.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g60s-11047.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g60s-xt2133-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 17246",
+      "webp": {
+        "bytes": 3980
+      }
+    },
+    {
+      "slug": "g-stylus-5g-xt2131-2021",
+      "clean": "G Stylus 5G (XT2131 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2131, XT2131DL, XT2131-1, XT2131-3, XT2131-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-stylus-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g_stylus_5g-pictures-10947.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g_stylus_5g-10947.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g-stylus-5g-xt2131-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7805",
+      "webp": {
+        "bytes": 4904
+      }
+    },
+    {
+      "slug": "g30-xt2129-2021",
+      "clean": "G30 (XT2129 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2129-1, XT2129-2, PAML0000IN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g30.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g30-pictures-10724.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g30-10724.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g30-xt2129-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8452",
+      "webp": {
+        "bytes": 5168
+      }
+    },
+    {
+      "slug": "g20-xt2128-2021",
+      "clean": "G20 (XT2128 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2128-1, XT2128-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g20-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g20-pictures-10828.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g20-10828.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g20-xt2128-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6900",
+      "webp": {
+        "bytes": 4130
+      }
+    },
+    {
+      "slug": "g10-power-xt2127-4-2021",
+      "clean": "G10 Power (XT2127-4 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "PAMR0002IN, PAMR0008IN, PAMR0010IN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g10-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g10_power-pictures-10778.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g10_power-10778.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g10-power-xt2127-4-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8558",
+      "webp": {
+        "bytes": 4942
+      }
+    },
+    {
+      "slug": "g10-xt2127-2-2021",
+      "clean": "G10 (XT2127-2 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2127-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g10.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g10-pictures-10723.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g10-10723.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g10-xt2127-2-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8787",
+      "webp": {
+        "bytes": 5438
+      }
+    },
+    {
+      "slug": "g100-xt2125-2021",
+      "clean": "G100 (XT2125 / 2021)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g100, 2025)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-power-xt2041-4-2020",
+      "clean": "G Power (XT2041-4 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2041DL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g_power-pictures-10076.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g_power-10076.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g-power-xt2041-4-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11129",
+      "webp": {
+        "bytes": 5348
+      }
+    },
+    {
+      "slug": "g8-power-xt2041-1-2020",
+      "clean": "G8 Power (XT2041-1 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2041-1, XT2041-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-power-r.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g8_power-pictures-10052.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g8_power-10052.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g8-power-xt2041-1-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14538",
+      "webp": {
+        "bytes": 7056
+      }
+    },
+    {
+      "slug": "g8-plus-xt2019-2019",
+      "clean": "G8 Plus (XT2019 / 2019)",
+      "year": "2019",
+      "serie": "Moto G Series",
+      "codes": "XT2019, XT2019-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g8-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g8_plus-pictures-9916.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g8_plus-9916.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g8-plus-xt2019-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7542",
+      "webp": {
+        "bytes": 5006
+      }
+    },
+    {
+      "slug": "g8-play-xt2015-2019",
+      "clean": "G8 Play (XT2015 / 2019)",
+      "year": "2019",
+      "serie": "Moto G Series",
+      "codes": "XT2015, XT2015-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g8-play-r.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g8_play-pictures-9918.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g8_play-9918.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g8-play-xt2015-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6983",
+      "webp": {
+        "bytes": 4318
+      }
+    },
+    {
+      "slug": "g7-plus-xt1965-2019",
+      "clean": "G7 Plus (XT1965 / 2019)",
+      "year": "2019",
+      "serie": "Moto G Series",
+      "codes": "XT1965",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g7-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g7_plus-pictures-9533.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g7_plus-9533.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g7-plus-xt1965-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9501",
+      "webp": {
+        "bytes": 5062
+      }
+    },
+    {
+      "slug": "g7-xt1962-2019",
+      "clean": "G7 (XT1962 / 2019)",
+      "year": "2019",
+      "serie": "Moto G Series",
+      "codes": "XT1962, XT1962-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g7.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g7-pictures-9357.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g7-9357.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g7-xt1962-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8995",
+      "webp": {
+        "bytes": 4458
+      }
+    },
+    {
+      "slug": "g7-supra-xt1955-5-2019",
+      "clean": "G7 Supra (XT1955-5 / 2019)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g7-power-xt1955-2019",
+      "clean": "G7 Power (XT1955 / 2019)",
+      "year": "2019",
+      "serie": "Moto G Series",
+      "codes": "XT1955, XT1955-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g7-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g7_power-pictures-9527.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g7_power-9527.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g7-power-xt1955-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9350",
+      "webp": {
+        "bytes": 4652
+      }
+    },
+    {
+      "slug": "g7-play-xt1952-2019",
+      "clean": "G7 Play (XT1952 / 2019)",
+      "year": "2019",
+      "serie": "Moto G Series",
+      "codes": "XT1952-4, XT1952-5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g7-play.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g7_play-pictures-9532.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g7_play-9532.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g7-play-xt1952-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9189",
+      "webp": {
+        "bytes": 4822
+      }
+    },
+    {
+      "slug": "g-5g-xt2613-2026",
+      "clean": "G 5G (XT2613 / 2026)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g 5g, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-stylus-5g-xt2619-2026",
+      "clean": "G Stylus 5G (XT2619 / 2026)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g stylus 5g, 2021)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g06-power-xt2535-10-2025",
+      "clean": "G06 Power (XT2535-10 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2535-13",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g06-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g06_power-pictures-14125.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g06_power-14125.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g06-power-xt2535-10-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9916",
+      "webp": {
+        "bytes": 4236
+      }
+    },
+    {
+      "slug": "g06-xt2535-2025",
+      "clean": "G06 (XT2535 / 2025)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g57-power-xt2537-5-2025",
+      "clean": "G57 Power (XT2537-5 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2537-5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g57-power-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g57_power_5g-pictures-14282.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g57_power_5g-14282.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g57-power-xt2537-5-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10612",
+      "webp": {
+        "bytes": 4382
+      }
+    },
+    {
+      "slug": "g57-xt2537-2025",
+      "clean": "G57 (XT2537 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2537-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g57.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g57_5g-pictures-14284.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g57_5g-14284.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g57-xt2537-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10839",
+      "webp": {
+        "bytes": 4782
+      }
+    },
+    {
+      "slug": "g100-xt2533-4-2025",
+      "clean": "G100 (XT2533-4 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2533-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g100-cn.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g100-pictures-14228.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g100-14228.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g100-xt2533-4-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9989",
+      "webp": {
+        "bytes": 4082
+      }
+    },
+    {
+      "slug": "g67-power-5g-xt2533-2025",
+      "clean": "G67 Power 5G (XT2533 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2533-3",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/motorola_moto_g67_power_5g-pictures-14266.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g67_power_5g-14266.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con G100 (XT2125 / 2021); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g96-xt2531-2025",
+      "clean": "G96 (XT2531 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2521-1, XT2521-2, XT2521-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-g96.jpg",
+      "pics": "https://www.gsmarena.com/motorola_g96_5g-pictures-13989.php",
+      "spec": "https://www.gsmarena.com/motorola_g96_5g-13989.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g96-xt2531-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10169",
+      "webp": {
+        "bytes": 4320
+      }
+    },
+    {
+      "slug": "g66-5g-xt2529-2025",
+      "clean": "G66 5G (XT2529 / 2025)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g24-xt2423-2024",
+      "clean": "G24 (XT2423 / 2024)",
+      "year": "2024",
+      "serie": "Moto G Series",
+      "codes": "XT2423-1, XT2423-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g24.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g24-pictures-12802.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g24-12802.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g24-xt2423-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7038",
+      "webp": {
+        "bytes": 4382
+      }
+    },
+    {
+      "slug": "g04-g04s-xt2421-2024",
+      "clean": "G04 / G04s (XT2421 / 2024)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-stylus-5g-xt2419-2024",
+      "clean": "G Stylus 5G (XT2419 / 2024)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g stylus 5g, 2021)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-5g-xt2417-2024",
+      "clean": "G 5G (XT2417 / 2024)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g 5g, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-power-5g-xt2415-2024",
+      "clean": "G Power 5G (XT2415 / 2024)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g power 5g, 2023)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-play-xt2413-2024",
+      "clean": "G Play (XT2413 / 2024)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g45-5g-xt2369-2024",
+      "clean": "G45 5G (XT2369 / 2024)",
+      "year": "2024",
+      "serie": "Moto G Series",
+      "codes": "XT2363-8",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g45-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g45-pictures-13267.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g45-13267.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g45-5g-xt2369-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10811",
+      "webp": {
+        "bytes": 6852
+      }
+    },
+    {
+      "slug": "g34-xt2363-2023",
+      "clean": "G34 (XT2363 / 2023)",
+      "year": "2023",
+      "serie": "Moto G Series",
+      "codes": "XT2363-2, XT2363-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g34-china.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g34-pictures-12759.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g34-12759.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g34-xt2363-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8727",
+      "webp": {
+        "bytes": 5558
+      }
+    },
+    {
+      "slug": "g84-xt2347-2023",
+      "clean": "G84 (XT2347 / 2023)",
+      "year": "2023",
+      "serie": "Moto G Series",
+      "codes": "XT2347, XT2347-1, XT2347-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g84.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g84-pictures-12526.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g84-12526.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g84-xt2347-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8899",
+      "webp": {
+        "bytes": 5304
+      }
+    },
+    {
+      "slug": "g14-xt2341-2023",
+      "clean": "G14 (XT2341 / 2023)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g54-xt2343-2023",
+      "clean": "G54 (XT2343 / 2023)",
+      "year": "2023",
+      "serie": "Moto G Series",
+      "codes": "XT2343-1, XT2343-2, XT2343-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g54.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g54-pictures-12543.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g54-12543.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g54-xt2343-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8903",
+      "webp": {
+        "bytes": 5444
+      }
+    },
+    {
+      "slug": "g71s-xt2225-2-2022",
+      "clean": "G71S (XT2225-2 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g71s.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g71s-pictures-11531.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g71s-11531.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g71s-xt2225-2-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6612",
+      "webp": {
+        "bytes": 3726
+      }
+    },
+    {
+      "slug": "g62-5g-xt2223-2022",
+      "clean": "G62 5G (XT2223 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g62.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g62_5g-pictures-11602.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g62_5g-11602.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g62-5g-xt2223-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10635",
+      "webp": {
+        "bytes": 5940
+      }
+    },
+    {
+      "slug": "g52-xt2221-2022",
+      "clean": "G52 (XT2221 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "XT2221-1, XT2221-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g52.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g52-pictures-11457.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g52-11457.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g52-xt2221-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12651",
+      "webp": {
+        "bytes": 6548
+      }
+    },
+    {
+      "slug": "g-stylus-5g-xt2215-2022",
+      "clean": "G Stylus 5G (XT2215 / 2022)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g stylus 5g, 2021)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-5g-xt2213-2022",
+      "clean": "G 5G (XT2213 / 2022)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g 5g, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-stylus-4g-xt2211-2022",
+      "clean": "G Stylus 4G (XT2211 / 2022)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g stylus, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g200-5g-xt2175-2022",
+      "clean": "G200 5G (XT2175 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g200-5g-glacier-green.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g200_5g-pictures-11222.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g200_5g-11222.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g200-5g-xt2175-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8326",
+      "webp": {
+        "bytes": 5262
+      }
+    },
+    {
+      "slug": "g31-xt2173-2021",
+      "clean": "G31 (XT2173 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2173-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g31-baby-blue.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g31-pictures-11225.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g31-11225.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g31-xt2173-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8160",
+      "webp": {
+        "bytes": 4820
+      }
+    },
+    {
+      "slug": "g51-5g-xt2171-2021",
+      "clean": "G51 5G (XT2171 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT2171-2, XT2171-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g51-5g-bright-silver.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g51_5g-pictures-11194.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g51_5g-11194.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g51-5g-xt2171-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6762",
+      "webp": {
+        "bytes": 4072
+      }
+    },
+    {
+      "slug": "g71-5g-xt2169-2022",
+      "clean": "G71 5G (XT2169 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "XT2169-1, XT2169-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g71-5g-neptune-green.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g71_5g-pictures-11223.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g71_5g-11223.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g71-5g-xt2169-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7850",
+      "webp": {
+        "bytes": 4646
+      }
+    },
+    {
+      "slug": "g-power-xt2165-2022",
+      "clean": "G Power (XT2165 / 2022)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g power, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g41-xt2167-2022",
+      "clean": "G41 (XT2167 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "XT2167-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g41-pearl-gold.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g41-pictures-11224.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g41-11224.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g41-xt2167-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7617",
+      "webp": {
+        "bytes": 4518
+      }
+    },
+    {
+      "slug": "g-pure-xt2163-2021",
+      "clean": "G Pure (XT2163 / 2021)",
+      "year": "2021",
+      "serie": "Moto G Series",
+      "codes": "XT-2163-4, XT2163-4, XT2163-6, XT2163-1, XT2163-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-pure.jpg",
+      "pics": "https://www.gsmarena.com/motorola_g_pure-pictures-11145.php",
+      "spec": "https://www.gsmarena.com/motorola_g_pure-11145.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g-pure-xt2163-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7604",
+      "webp": {
+        "bytes": 4610
+      }
+    },
+    {
+      "slug": "g-power-xt2117-2021",
+      "clean": "G Power (XT2117 / 2021)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto g power, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-stylus-6-8-xt2115-2021",
+      "clean": "G Stylus 6.8 (XT2115 / 2021)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-5g-xt2113-2020",
+      "clean": "G 5G (XT2113 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g_5g-pictures-10577.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g_5g-10577.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g-5g-xt2113-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8032",
+      "webp": {
+        "bytes": 4908
+      }
+    },
+    {
+      "slug": "g-play-xt2093-2021",
+      "clean": "G Play (XT2093 / 2021)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g9-power-xt2091-2020",
+      "clean": "G9 Power (XT2091 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2091-3, XT2091-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g9-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g9_power-pictures-10574.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g9_power-10574.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g9-power-xt2091-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7356",
+      "webp": {
+        "bytes": 4860
+      }
+    },
+    {
+      "slug": "g9-plus-xt2087-2020",
+      "clean": "G9 Plus (XT2087 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2087-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g9-plus-new.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g9_plus-pictures-10432.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g9_plus-10432.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g9-plus-xt2087-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13498",
+      "webp": {
+        "bytes": 6272
+      }
+    },
+    {
+      "slug": "g9-play-xt2083-2020",
+      "clean": "G9 Play (XT2083 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2083, XT2083-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g9-play.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g9_play-pictures-10387.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g9_play-10387.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g9-play-xt2083-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11065",
+      "webp": {
+        "bytes": 5192
+      }
+    },
+    {
+      "slug": "g9-xt2083-2020",
+      "clean": "G9 (XT2083 / 2020)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-5g-plus-xt2075-2020",
+      "clean": "G 5G Plus (XT2075 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2075, XT2075-2, XT2075-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-5g-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g_5g_plus-pictures-10307.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g_5g_plus-10307.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g-5g-plus-xt2075-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10095",
+      "webp": {
+        "bytes": 4434
+      }
+    },
+    {
+      "slug": "g8-power-lite-xt2055-2020",
+      "clean": "G8 Power Lite (XT2055 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2055-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g8-power-lite.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g8_power_lite-pictures-10154.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g8_power_lite-10154.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g8-power-lite-xt2055-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13165",
+      "webp": {
+        "bytes": 6348
+      }
+    },
+    {
+      "slug": "g8-xt2045-1-2020",
+      "clean": "G8 (XT2045-1 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2045-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g8.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g8-pictures-10051.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g8-10051.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g8-xt2045-1-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10868",
+      "webp": {
+        "bytes": 6910
+      }
+    },
+    {
+      "slug": "g-fast-xt2045-3-2020",
+      "clean": "G Fast (XT2045-3 / 2020)",
+      "year": "2020",
+      "serie": "Moto G Series",
+      "codes": "XT2045-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-fast.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g_fast-pictures-10286.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g_fast-10286.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g-fast-xt2045-3-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14740",
+      "webp": {
+        "bytes": 7084
+      }
+    },
+    {
+      "slug": "g-stylus-6-4-xt2043-2020",
+      "clean": "G Stylus 6.4 (XT2043 / 2020)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g6-plus-xt1926-2018",
+      "clean": "G6 Plus (XT1926 / 2018)",
+      "year": "2018",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g6-plus-r1.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g6_plus-pictures-9001.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g6_plus-9001.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g6-plus-xt1926-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11230",
+      "webp": {
+        "bytes": 5998
+      }
+    },
+    {
+      "slug": "g6-xt1925-2018",
+      "clean": "G6 (XT1925 / 2018)",
+      "year": "2018",
+      "serie": "Moto G Series",
+      "codes": "XT1925, XT1925-10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g6-r1.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g6-pictures-9000.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g6-9000.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g6-xt1925-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10720",
+      "webp": {
+        "bytes": 5948
+      }
+    },
+    {
+      "slug": "g6-play-xt1922-2018",
+      "clean": "G6 Play (XT1922 / 2018)",
+      "year": "2018",
+      "serie": "Moto G Series",
+      "codes": "XT1922-1, XT1922-2, XT1922-3, XT1922-4, XT1922-5, XT1922-10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g6-play-r1.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g6_play-pictures-9002.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g6_play-9002.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g6-play-xt1922-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11232",
+      "webp": {
+        "bytes": 6120
+      }
+    },
+    {
+      "slug": "g5s-plus-xt1806-2017",
+      "clean": "G5S Plus (XT1806 / 2017)",
+      "year": "2017",
+      "serie": "Moto G Series",
+      "codes": "XT1803, XT1805, XT1806, XT1804, Moto G5S Plus (XT1804)",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g5s.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g5s_plus-pictures-8699.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g5s_plus-8699.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g5s-plus-xt1806-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8984",
+      "webp": {
+        "bytes": 4900
+      }
+    },
+    {
+      "slug": "g5s-xt1793-2017",
+      "clean": "G5S (XT1793 / 2017)",
+      "year": "2017",
+      "serie": "Moto G Series",
+      "codes": "XT1793, XT1794, XT1792, XT1799-2, XT1790",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g5s-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g5s-pictures-8698.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g5s-8698.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g5s-xt1793-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9642",
+      "webp": {
+        "bytes": 5112
+      }
+    },
+    {
+      "slug": "g5-plus-xt1687-2017",
+      "clean": "G5 Plus (XT1687 / 2017)",
+      "year": "2017",
+      "serie": "Moto G Series",
+      "codes": "XT1685, XT1687, XT1684, XT1686",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g5-plus1.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g5_plus-pictures-8453.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g5_plus-8453.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g5-plus-xt1687-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11048",
+      "webp": {
+        "bytes": 8764
+      }
+    },
+    {
+      "slug": "g5-xt1670-2017",
+      "clean": "G5 (XT1670 / 2017)",
+      "year": "2017",
+      "serie": "Moto G Series",
+      "codes": "XT1672, XT1676",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g5-r1.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g5-pictures-8454.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g5-8454.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g5-xt1670-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8246",
+      "webp": {
+        "bytes": 5548
+      }
+    },
+    {
+      "slug": "g4-plus-xt1644-2016",
+      "clean": "G4 Plus (XT1644 / 2016)",
+      "year": "2016",
+      "serie": "Moto G Series",
+      "codes": "XT1644",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g4-plus-r.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g4_plus-pictures-8050.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g4_plus-8050.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g4-plus-xt1644-2016.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12561",
+      "webp": {
+        "bytes": 6178
+      }
+    },
+    {
+      "slug": "g4-xt1625-2016",
+      "clean": "G4 (XT1625 / 2016)",
+      "year": "2016",
+      "serie": "Moto G Series",
+      "codes": "XT1625, XT1622, XT1624",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g4-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g4-pictures-8103.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g4-8103.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g4-xt1625-2016.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9036",
+      "webp": {
+        "bytes": 4306
+      }
+    },
+    {
+      "slug": "g4-play-xt1607-2016",
+      "clean": "G4 Play (XT1607 / 2016)",
+      "year": "2016",
+      "serie": "Moto G Series",
+      "codes": "XT1609, XT1604, XT1602, XT1607, XT1603",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g4-play.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g4_play-pictures-8104.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g4_play-8104.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g4-play-xt1607-2016.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9144",
+      "webp": {
+        "bytes": 4310
+      }
+    },
+    {
+      "slug": "g3-xt1540-2015",
+      "clean": "G3 (XT1540 / 2015)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g56-5g-xt2529-2025",
+      "clean": "G56 5G (XT2529 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2529-2, XT2529-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g56.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g56_5g-pictures-13841.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g56_5g-13841.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g56-5g-xt2529-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10157",
+      "webp": {
+        "bytes": 4296
+      }
+    },
+    {
+      "slug": "g86-xt2527-2025",
+      "clean": "G86 (XT2527 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2527-2, XT2527-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g86.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g86_5g-pictures-13917.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g86_5g-13917.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g86-xt2527-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10680",
+      "webp": {
+        "bytes": 4540
+      }
+    },
+    {
+      "slug": "g05-xt2523-2025",
+      "clean": "G05 (XT2523 / 2025)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g15-power-xt2521-5-2025",
+      "clean": "G15 Power (XT2521-5 / 2025)",
+      "year": "2025",
+      "serie": "Moto G Series",
+      "codes": "XT2521-5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/mototola-g15-r.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g15_power-pictures-13572.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g15_power-13572.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g15-power-xt2521-5-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 22066",
+      "webp": {
+        "bytes": 5260
+      }
+    },
+    {
+      "slug": "g53-xt2335-2022",
+      "clean": "G53 (XT2335 / 2022)",
+      "year": "2022",
+      "serie": "Moto G Series",
+      "codes": "XT2335-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g53.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g53-pictures-12028.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g53-12028.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g53-xt2335-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7153",
+      "webp": {
+        "bytes": 4400
+      }
+    },
+    {
+      "slug": "g23-xt2333-2023",
+      "clean": "G23 (XT2333 / 2023)",
+      "year": "2023",
+      "serie": "Moto G Series",
+      "codes": "XT2333-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g23-r.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g23-pictures-12088.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g23-12088.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g23-xt2333-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7507",
+      "webp": {
+        "bytes": 4562
+      }
+    },
+    {
+      "slug": "g13-xt2331-2023",
+      "clean": "G13 (XT2331 / 2023)",
+      "year": "2023",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g13.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g13-pictures-12091.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g13-12091.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/g13-xt2331-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8227",
+      "webp": {
+        "bytes": 5586
+      }
+    },
+    {
+      "slug": "g2-xt1068-2014",
+      "clean": "G2 (XT1068 / 2014)",
+      "year": "",
+      "serie": "Moto G Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "g-xt1032-2013",
+      "clean": "G (XT1032 / 2013)",
+      "year": "2013",
+      "serie": "Moto G Series",
+      "codes": "X1032, XT1032, XT1034, XT1028",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-ofic.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_g-pictures-5831.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_g-5831.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/g-xt1032-2013.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10310",
+      "webp": {
+        "bytes": 4284
+      }
+    },
+    {
+      "slug": "e15-xt2523-6-2025",
+      "clean": "E15 (XT2523-6 / 2025)",
+      "year": "",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e14-xt2421-14-2024",
+      "clean": "E14 (XT2421-14 / 2024)",
+      "year": "",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e13-xt2345-2023",
+      "clean": "E13 (XT2345 / 2023)",
+      "year": "2023",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e13-new.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e13-pictures-12090.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e13-12090.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/e13-xt2345-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7306",
+      "webp": {
+        "bytes": 4386
+      }
+    },
+    {
+      "slug": "e22i-xt2239-2022",
+      "clean": "E22i (XT2239 / 2022)",
+      "year": "2022",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e22i.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e22i-pictures-11884.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e22i-11884.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/e22i-xt2239-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6473",
+      "webp": {
+        "bytes": 3970
+      }
+    },
+    {
+      "slug": "e22-xt2239-2022",
+      "clean": "E22 (XT2239 / 2022)",
+      "year": "2022",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e22.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e22-pictures-11883.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e22-11883.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/e22-xt2239-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9148",
+      "webp": {
+        "bytes": 5698
+      }
+    },
+    {
+      "slug": "e32s-xt2229-2022",
+      "clean": "E32S (XT2229 / 2022)",
+      "year": "2022",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e32.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e32s-pictures-11555.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e32s-11555.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/e32s-xt2229-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14519",
+      "webp": {
+        "bytes": 7204
+      }
+    },
+    {
+      "slug": "e32-xt2227-2022",
+      "clean": "E32 (XT2227 / 2022)",
+      "year": "2022",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/motorola_moto_e32-pictures-11485.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e32-11485.php",
+      "fotonota": "",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena",
+        "Foto repetida con E32S (XT2229 / 2022); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e40-xt2159-2021",
+      "clean": "E40 (XT2159 / 2021)",
+      "year": "2021",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e40-r.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e40-pictures-11112.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e40-11112.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/e40-xt2159-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8597",
+      "webp": {
+        "bytes": 5454
+      }
+    },
+    {
+      "slug": "e30-xt2158-2021",
+      "clean": "E30 (XT2158 / 2021)",
+      "year": "2021",
+      "serie": "Moto E Series",
+      "codes": "XT2158-6",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e30.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e30-pictures-11199.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e30-11199.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e30-xt2158-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7849",
+      "webp": {
+        "bytes": 4590
+      }
+    },
+    {
+      "slug": "e20-xt2155-2021",
+      "clean": "E20 (XT2155 / 2021)",
+      "year": "2021",
+      "serie": "Moto E Series",
+      "codes": "XT2155, XT2155-1, XT2155-3, XT2155-6",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e20.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e20-pictures-11072.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e20-11072.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e20-xt2155-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7978",
+      "webp": {
+        "bytes": 4698
+      }
+    },
+    {
+      "slug": "e7-xt2095-2020",
+      "clean": "E7 (XT2095 / 2020)",
+      "year": "2020",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e7-r1.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e7-pictures-10511.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e7-10511.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/e7-xt2095-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8943",
+      "webp": {
+        "bytes": 5324
+      }
+    },
+    {
+      "slug": "e7-plus-xt2081-2020",
+      "clean": "E7 Plus (XT2081 / 2020)",
+      "year": "2020",
+      "serie": "Moto E Series",
+      "codes": "XT2081-1, XT2081-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e7-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e7_plus-pictures-10436.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e7_plus-10436.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e7-plus-xt2081-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11947",
+      "webp": {
+        "bytes": 5374
+      }
+    },
+    {
+      "slug": "e6i-xt2053-5-2021",
+      "clean": "E6i (XT2053-5 / 2021)",
+      "year": "2021",
+      "serie": "Moto E Series",
+      "codes": "XT2053-5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e6i.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e6i-pictures-10734.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e6i-10734.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e6i-xt2053-5-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7572",
+      "webp": {
+        "bytes": 4508
+      }
+    },
+    {
+      "slug": "e6s-xt2053-1-2020",
+      "clean": "E6S (XT2053-1 / 2020)",
+      "year": "",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e-xt2052-2020",
+      "clean": "E (XT2052 / 2020)",
+      "year": "",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola moto e, 2014)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e6-play-xt2029-2019",
+      "clean": "E6 Play (XT2029 / 2019)",
+      "year": "2019",
+      "serie": "Moto E Series",
+      "codes": "XT2029, XT2029-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e6-play.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e6_play-pictures-9932.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e6_play-9932.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e6-play-xt2029-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7906",
+      "webp": {
+        "bytes": 5004
+      }
+    },
+    {
+      "slug": "e6-plus-xt2025-2019",
+      "clean": "E6 Plus (XT2025 / 2019)",
+      "year": "2019",
+      "serie": "Moto E Series",
+      "codes": "PAGA0004, PAGA0004IN, PAGA0033IN, PAGA0033",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e6-plus-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e6_plus-pictures-9831.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e6_plus-9831.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e6-plus-xt2025-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11499",
+      "webp": {
+        "bytes": 5402
+      }
+    },
+    {
+      "slug": "e6-xt2005-2019",
+      "clean": "E6 (XT2005 / 2019)",
+      "year": "2019",
+      "serie": "Moto E Series",
+      "codes": "XT2005-3, XT2005-1, XT2005DL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e6-xt2005-navy-blue.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e6-pictures-9682.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e6-9682.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e6-xt2005-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13244",
+      "webp": {
+        "bytes": 6840
+      }
+    },
+    {
+      "slug": "e5-xt1920-2018",
+      "clean": "E5 (XT1920 / 2018)",
+      "year": "2018",
+      "serie": "Moto E Series",
+      "codes": "XT1920DL, XT1920-DL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e5.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e5-pictures-9008.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e5-9008.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e5-xt1920-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10941",
+      "webp": {
+        "bytes": 5380
+      }
+    },
+    {
+      "slug": "e5-play-go-xt1921-2018",
+      "clean": "E5 Play Go (XT1921 / 2018)",
+      "year": "2018",
+      "serie": "Moto E Series",
+      "codes": "XT1921, MOTXT19218PP",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e5-play-android-go-edition.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e5_play_go-pictures-9270.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e5_play_go-9270.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e5-play-go-xt1921-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8579",
+      "webp": {
+        "bytes": 4268
+      }
+    },
+    {
+      "slug": "e5-play-e5-cruise-xt1921-2018",
+      "clean": "E5 Play / E5 Cruise (XT1921 / 2018)",
+      "year": "2018",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e5-play.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e5_play-pictures-9175.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e5_play-9175.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/e5-play-e5-cruise-xt1921-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9349",
+      "webp": {
+        "bytes": 4930
+      }
+    },
+    {
+      "slug": "e4-plus-xt1774-2017",
+      "clean": "E4 Plus (XT1774 / 2017)",
+      "year": "2017",
+      "serie": "Moto E Series",
+      "codes": "XT176, XT1773, XT1770",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e4-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e4_plus-pictures-8722.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e4_plus-8722.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e4-plus-xt1774-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7308",
+      "webp": {
+        "bytes": 4322
+      }
+    },
+    {
+      "slug": "e4-xt1763-2017",
+      "clean": "E4 (XT1763 / 2017)",
+      "year": "2017",
+      "serie": "Moto E Series",
+      "codes": "XT1766, XT1763",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e4.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e4-pictures-8721.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e4-8721.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e4-xt1763-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6530",
+      "webp": {
+        "bytes": 3760
+      }
+    },
+    {
+      "slug": "e2-xt1527-2015",
+      "clean": "E2 (XT1527 / 2015)",
+      "year": "",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e-xt1022-2014",
+      "clean": "E (XT1022 / 2014)",
+      "year": "2014",
+      "serie": "Moto E Series",
+      "codes": "XT1021, XT1023",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e-pictures-6376.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e-6376.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e-xt1022-2014.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11047",
+      "webp": {
+        "bytes": 4876
+      }
+    },
+    {
+      "slug": "e7i-power-xt2097-12-2021",
+      "clean": "E7i Power (XT2097-12 / 2021)",
+      "year": "2021",
+      "serie": "Moto E Series",
+      "codes": "XT2097-13",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e7-power.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e7i_power-pictures-11000.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e7i_power-11000.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/e7i-power-xt2097-12-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7735",
+      "webp": {
+        "bytes": 4516
+      }
+    },
+    {
+      "slug": "e7-power-xt2097-2021",
+      "clean": "E7 Power (XT2097 / 2021)",
+      "year": "2021",
+      "serie": "Moto E Series",
+      "codes": "PAMH0001IN, PAMH0010IN, PAMH0019IN",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/motorola_moto_e7_power-pictures-10738.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e7_power-10738.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con E7i Power (XT2097-12 / 2021); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e5-xt1944-2018",
+      "clean": "E5 (XT1944 / 2018)",
+      "year": "2018",
+      "serie": "Moto E Series",
+      "codes": "XT1920DL, XT1920-DL",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/motorola_moto_e5-pictures-9008.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e5-9008.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con E5 (XT1920 / 2018); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e5-supra-xt1924-6-2018",
+      "clean": "E5 Supra (XT1924-6 / 2018)",
+      "year": "",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "e5-plus-xt1924-2018",
+      "clean": "E5 Plus (XT1924 / 2018)",
+      "year": "2018",
+      "serie": "Moto E Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-e5-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_moto_e5_plus-pictures-9095.php",
+      "spec": "https://www.gsmarena.com/motorola_moto_e5_plus-9095.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/e5-plus-xt1924-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12523",
+      "webp": {
+        "bytes": 6274
+      }
+    },
+    {
+      "slug": "edge-70-pro-plus-xt2607-1-2-2026",
+      "clean": "Edge 70 Pro Plus (XT2607-1/-2 / 2026)",
+      "year": "2026",
+      "serie": "Moto Edge Series",
+      "codes": "XT2607-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-70-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_70_pro+_5g-pictures-14702.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_70_pro+_5g-14702.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-70-pro-plus-xt2607-1-2-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11283",
+      "webp": {
+        "bytes": 5496
+      }
+    },
+    {
+      "slug": "edge-70-pro-xt2607-1-2-2026",
+      "clean": "Edge 70 Pro (XT2607-1/-2 / 2026)",
+      "year": "2026",
+      "serie": "Moto Edge Series",
+      "codes": "XT2607-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-70-pro-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_70_pro_5g-pictures-14620.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_70_pro_5g-14620.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-70-pro-xt2607-1-2-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10814",
+      "webp": {
+        "bytes": 4908
+      }
+    },
+    {
+      "slug": "edge-xt2609-2026",
+      "clean": "Edge (XT2609 / 2026)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola edge 70, 2025)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-70-fusion-plus-xt2605-2026",
+      "clean": "Edge 70 Fusion Plus (XT2605 / 2026)",
+      "year": "2026",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-70-fusion-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_70_fusion+_5g-pictures-14540.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_70_fusion+_5g-14540.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/edge-70-fusion-plus-xt2605-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12334",
+      "webp": {
+        "bytes": 5934
+      }
+    },
+    {
+      "slug": "edge-70-fusion-xt2605-2026",
+      "clean": "Edge 70 Fusion (XT2605 / 2026)",
+      "year": "2026",
+      "serie": "Moto Edge Series",
+      "codes": "XT2605-1, XT2605-2, XT2605-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-70-fusion.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_70_fusion_5g-pictures-14432.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_70_fusion_5g-14432.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-70-fusion-xt2605-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9934",
+      "webp": {
+        "bytes": 4382
+      }
+    },
+    {
+      "slug": "edge-70-xt2601-2025",
+      "clean": "Edge 70 (XT2601 / 2025)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-xt2519-2025",
+      "clean": "Edge (XT2519 / 2025)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a Motorola Edge 70 (XT2601-2)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-60-neo-xt2509-1-2025",
+      "clean": "Edge 60 Neo (XT2509-1 / 2025)",
+      "year": "2025",
+      "serie": "Moto Edge Series",
+      "codes": "XT2509-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-60-neo.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_60_neo_5g-pictures-14124.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_60_neo_5g-14124.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-60-neo-xt2509-1-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12679",
+      "webp": {
+        "bytes": 5896
+      }
+    },
+    {
+      "slug": "edge-60-stylus-xt2517-4-2025",
+      "clean": "Edge 60 Stylus (XT2517-4 / 2025)",
+      "year": "2025",
+      "serie": "Moto Edge Series",
+      "codes": "PB7S0000IN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-g-stylus-5g-2025.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_60_stylus_5g-pictures-13785.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_60_stylus_5g-13785.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-60-stylus-xt2517-4-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 22499",
+      "webp": {
+        "bytes": 5854
+      }
+    },
+    {
+      "slug": "edge-50-fusion-5g-xt2429-2024",
+      "clean": "Edge 50 Fusion 5G (XT2429 / 2024)",
+      "year": "2024",
+      "serie": "Moto Edge Series",
+      "codes": "XT2429-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-50-fusion.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_50_fusion-pictures-12871.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_50_fusion-12871.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-50-fusion-5g-xt2429-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7711",
+      "webp": {
+        "bytes": 4750
+      }
+    },
+    {
+      "slug": "edge-s50-xt2409-2024",
+      "clean": "Edge S50 (XT2409 / 2024)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-50-neo-xt2409-2024",
+      "clean": "Edge 50 Neo (XT2409 / 2024)",
+      "year": "2024",
+      "serie": "Moto Edge Series",
+      "codes": "XT2409-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-50-neo.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_50_neo-pictures-13224.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_50_neo-13224.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-50-neo-xt2409-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8623",
+      "webp": {
+        "bytes": 5262
+      }
+    },
+    {
+      "slug": "edge-50-xt2407-3-2024",
+      "clean": "Edge 50 (XT2407-3 / 2024)",
+      "year": "2024",
+      "serie": "Moto Edge Series",
+      "codes": "XT2407-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-50-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_50-pictures-13231.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_50-13231.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-50-xt2407-3-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8925",
+      "webp": {
+        "bytes": 5544
+      }
+    },
+    {
+      "slug": "edge-xt2405-2024",
+      "clean": "Edge (XT2405 / 2024)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola edge, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-50-pro-xt2403-2024",
+      "clean": "Edge 50 Pro (XT2403 / 2024)",
+      "year": "2024",
+      "serie": "Moto Edge Series",
+      "codes": "XT2403-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge50-pro.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_50_pro-pictures-12909.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_50_pro-12909.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-50-pro-xt2403-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7958",
+      "webp": {
+        "bytes": 5032
+      }
+    },
+    {
+      "slug": "edge-50-ultra-xt2401-2-2024",
+      "clean": "Edge 50 Ultra (XT2401-2 / 2024)",
+      "year": "2024",
+      "serie": "Moto Edge Series",
+      "codes": "XT2401-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-50-ultra.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_50_ultra-pictures-12919.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_50_ultra-12919.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-50-ultra-xt2401-2-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9704",
+      "webp": {
+        "bytes": 6324
+      }
+    },
+    {
+      "slug": "edge-40-neo-xt2307-1-2023",
+      "clean": "Edge 40 Neo (XT2307-1 / 2023)",
+      "year": "2023",
+      "serie": "Moto Edge Series",
+      "codes": "XT2307-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-40-neo.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_40_neo-pictures-12467.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_40_neo-12467.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-40-neo-xt2307-1-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9631",
+      "webp": {
+        "bytes": 6140
+      }
+    },
+    {
+      "slug": "edge-xt2305-2023",
+      "clean": "Edge (XT2305 / 2023)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola edge, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-30-fusion-xt2243-2022",
+      "clean": "Edge 30 Fusion (XT2243 / 2022)",
+      "year": "2022",
+      "serie": "Moto Edge Series",
+      "codes": "XT2243-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge30-fusion.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_30_fusion-pictures-11851.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_30_fusion-11851.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-30-fusion-xt2243-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8034",
+      "webp": {
+        "bytes": 5160
+      }
+    },
+    {
+      "slug": "edge-xt2205-1-2022",
+      "clean": "Edge (XT2205-1 / 2022)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola edge 70, 2025)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-30-xt2203-2022",
+      "clean": "Edge 30 (XT2203 / 2022)",
+      "year": "2022",
+      "serie": "Moto Edge Series",
+      "codes": "XT2203-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-30-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_30-pictures-11500.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_30-11500.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-30-xt2203-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13124",
+      "webp": {
+        "bytes": 6552
+      }
+    },
+    {
+      "slug": "edge-plus-edge-30-pro-xt2201-1-4-2022",
+      "clean": "Edge Plus / Edge 30 Pro (XT2201-1/4 / 2022)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-30-ultra-xt2201-2022",
+      "clean": "Edge 30 Ultra (XT2201 / 2022)",
+      "year": "2022",
+      "serie": "Moto Edge Series",
+      "codes": "XT-2201",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge30-ultra.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_30_ultra-pictures-11206.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_30_ultra-11206.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-30-ultra-xt2201-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7274",
+      "webp": {
+        "bytes": 4542
+      }
+    },
+    {
+      "slug": "edge-x30-5g-xt2201-2-6-2021",
+      "clean": "Edge X30 5G (XT2201-2/6 / 2021)",
+      "year": "2021",
+      "serie": "Moto Edge Series",
+      "codes": "XT2201-2, XT2201-6",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-moto-edge-x30.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_x30-pictures-11262.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_x30-11262.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-x30-5g-xt2201-2-6-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7870",
+      "webp": {
+        "bytes": 4938
+      }
+    },
+    {
+      "slug": "edge-20-pro-xt2153-1-2021",
+      "clean": "Edge 20 Pro (XT2153-1 / 2021)",
+      "year": "2021",
+      "serie": "Moto Edge Series",
+      "codes": "XT2153-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge20-pro-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_20_pro-pictures-11004.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_20_pro-11004.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-20-pro-xt2153-1-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9513",
+      "webp": {
+        "bytes": 6142
+      }
+    },
+    {
+      "slug": "edge-20-xt2143-2021",
+      "clean": "Edge 20 (XT2143 / 2021)",
+      "year": "2021",
+      "serie": "Moto Edge Series",
+      "codes": "XT2143-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-20.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_20-pictures-11034.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_20-11034.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-20-xt2143-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9406",
+      "webp": {
+        "bytes": 6212
+      }
+    },
+    {
+      "slug": "edge-5g-xt2141-2021",
+      "clean": "Edge 5G (XT2141 / 2021)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-20-fusion-xt2139-2-2021",
+      "clean": "Edge 20 Fusion (XT2139-2 / 2021)",
+      "year": "2021",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-20-fusion.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_20_fusion-pictures-11056.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_20_fusion-11056.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/edge-20-fusion-xt2139-2-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11091",
+      "webp": {
+        "bytes": 4860
+      }
+    },
+    {
+      "slug": "edge-20-lite-xt2139-1-2021",
+      "clean": "Edge 20 Lite (XT2139-1 / 2021)",
+      "year": "2021",
+      "serie": "Moto Edge Series",
+      "codes": "XT2139-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-20-lite-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_20_lite-pictures-11035.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_20_lite-11035.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-20-lite-xt2139-1-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9951",
+      "webp": {
+        "bytes": 6618
+      }
+    },
+    {
+      "slug": "edge-plus-xt2061-2020",
+      "clean": "Edge Plus (XT2061 / 2020)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-60-pro-xt2507-2025",
+      "clean": "Edge 60 Pro (XT2507 / 2025)",
+      "year": "2025",
+      "serie": "Moto Edge Series",
+      "codes": "XT2507-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-60-pro.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_60_pro-pictures-13815.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_60_pro-13815.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-60-pro-xt2507-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11283",
+      "webp": {
+        "bytes": 5254
+      }
+    },
+    {
+      "slug": "edge-60-xt2505-2025",
+      "clean": "Edge 60 (XT2505 / 2025)",
+      "year": "2025",
+      "serie": "Moto Edge Series",
+      "codes": "XT2505-1, XT2505-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-60.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_60-pictures-13779.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_60-13779.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-60-xt2505-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11261",
+      "webp": {
+        "bytes": 5138
+      }
+    },
+    {
+      "slug": "edge-60-fusion-xt2503-2025",
+      "clean": "Edge 60 Fusion (XT2503 / 2025)",
+      "year": "2025",
+      "serie": "Moto Edge Series",
+      "codes": "XT2503-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-60-fusion.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_60_fusion-pictures-13752.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_60_fusion-13752.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-60-fusion-xt2503-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8407",
+      "webp": {
+        "bytes": 5312
+      }
+    },
+    {
+      "slug": "edge-40-xt2303-2023",
+      "clean": "Edge 40 (XT2303 / 2023)",
+      "year": "2023",
+      "serie": "Moto Edge Series",
+      "codes": "XT2303-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-40.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_40-pictures-12204.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_40-12204.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-40-xt2303-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7777",
+      "webp": {
+        "bytes": 5002
+      }
+    },
+    {
+      "slug": "edge-plus-edge-40-pro-xt2301-2023",
+      "clean": "Edge Plus / Edge 40 Pro (XT2301 / 2023)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "edge-30-neo-xt2245-1-2022",
+      "clean": "Edge 30 Neo (XT2245-1 / 2022)",
+      "year": "2022",
+      "serie": "Moto Edge Series",
+      "codes": "XT2245-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-edge30-neo-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_edge_30_neo-pictures-11635.php",
+      "spec": "https://www.gsmarena.com/motorola_edge_30_neo-11635.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/edge-30-neo-xt2245-1-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8220",
+      "webp": {
+        "bytes": 5140
+      }
+    },
+    {
+      "slug": "edge-5g-xt2063-2020",
+      "clean": "Edge 5G (XT2063 / 2020)",
+      "year": "",
+      "serie": "Moto Edge Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "one-5g-ace-xt2113-2021",
+      "clean": "One 5G Ace (XT2113 / 2021)",
+      "year": "2021",
+      "serie": "Moto One Series",
+      "codes": "XT2113-2, XT2113-5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-5g-ace.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_5g_ace-pictures-10671.php",
+      "spec": "https://www.gsmarena.com/motorola_one_5g_ace-10671.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/one-5g-ace-xt2113-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7996",
+      "webp": {
+        "bytes": 3616
+      }
+    },
+    {
+      "slug": "one-5g-xt2075-1-2020",
+      "clean": "One 5G (XT2075-1 / 2020)",
+      "year": "2020",
+      "serie": "Moto One Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_5g-pictures-10407.php",
+      "spec": "https://www.gsmarena.com/motorola_one_5g-10407.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/one-5g-xt2075-1-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13897",
+      "webp": {
+        "bytes": 6818
+      }
+    },
+    {
+      "slug": "one-fusion-xt2073-2020",
+      "clean": "One Fusion (XT2073 / 2020)",
+      "year": "2020",
+      "serie": "Moto One Series",
+      "codes": "XT2073-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-fusion-1.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_fusion-pictures-10317.php",
+      "spec": "https://www.gsmarena.com/motorola_one_fusion-10317.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/one-fusion-xt2073-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13672",
+      "webp": {
+        "bytes": 3724
+      }
+    },
+    {
+      "slug": "one-fusion-plus-xt2067-2020",
+      "clean": "One Fusion Plus (XT2067 / 2020)",
+      "year": "2020",
+      "serie": "Moto One Series",
+      "codes": "PAKF0002IN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-fusion-plus.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_fusion+-pictures-10290.php",
+      "spec": "https://www.gsmarena.com/motorola_one_fusion+-10290.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/one-fusion-plus-xt2067-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12166",
+      "webp": {
+        "bytes": 5894
+      }
+    },
+    {
+      "slug": "one-hyper-xt2027-2020",
+      "clean": "One Hyper (XT2027 / 2020)",
+      "year": "2020",
+      "serie": "Moto One Series",
+      "codes": "XT2027, XT2027-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-hyper-.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_hyper-pictures-9944.php",
+      "spec": "https://www.gsmarena.com/motorola_one_hyper-9944.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/one-hyper-xt2027-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8127",
+      "webp": {
+        "bytes": 4818
+      }
+    },
+    {
+      "slug": "one-macro-xt2016-2019",
+      "clean": "One Macro (XT2016 / 2019)",
+      "year": "2019",
+      "serie": "Moto One Series",
+      "codes": "PAGS0005IN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-macro-10.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_macro-pictures-9900.php",
+      "spec": "https://www.gsmarena.com/motorola_one_macro-9900.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/one-macro-xt2016-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8431",
+      "webp": {
+        "bytes": 5642
+      }
+    },
+    {
+      "slug": "one-action-xt2013-2019",
+      "clean": "One Action (XT2013 / 2019)",
+      "year": "2019",
+      "serie": "Moto One Series",
+      "codes": "XT2013-1, XT2013-2, XT2013-4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-action-aqua-teal.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_action-pictures-9739.php",
+      "spec": "https://www.gsmarena.com/motorola_one_action-9739.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/one-action-xt2013-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12168",
+      "webp": {
+        "bytes": 6300
+      }
+    },
+    {
+      "slug": "one-zoom-xt2010-2019",
+      "clean": "One Zoom (XT2010 / 2019)",
+      "year": "2019",
+      "serie": "Moto One Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-zoom-r1.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_zoom-pictures-9745.php",
+      "spec": "https://www.gsmarena.com/motorola_one_zoom-9745.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/motorola/one-zoom-xt2010-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9905",
+      "webp": {
+        "bytes": 5020
+      }
+    },
+    {
+      "slug": "one-vision-plus-xt1970-1-2020",
+      "clean": "One Vision Plus (XT1970-1 / 2020)",
+      "year": "2020",
+      "serie": "Moto One Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/motorola_one_vision_plus-pictures-10374.php",
+      "spec": "https://www.gsmarena.com/motorola_one_vision_plus-10374.php",
+      "fotonota": "",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena",
+        "Foto repetida con G8 Plus (XT2019 / 2019); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "one-vision-xt1970-2019",
+      "clean": "One Vision (XT1970 / 2019)",
+      "year": "2019",
+      "serie": "Moto One Series",
+      "codes": "XT1970-1, XT1970-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-one-vision.jpg",
+      "pics": "https://www.gsmarena.com/motorola_one_vision-pictures-9647.php",
+      "spec": "https://www.gsmarena.com/motorola_one_vision-9647.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/one-vision-xt1970-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13079",
+      "webp": {
+        "bytes": 5768
+      }
+    },
+    {
+      "slug": "one-xt1943-2018",
+      "clean": "One (XT1943 / 2018)",
+      "year": "",
+      "serie": "Moto One Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola one 5g, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "one-power-xt1942-2018",
+      "clean": "One Power (XT1942 / 2018)",
+      "year": "",
+      "serie": "Moto One Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "one-xt1941-2018",
+      "clean": "One (XT1941 / 2018)",
+      "year": "",
+      "serie": "Moto One Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola one 5g, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "razr-70-plus-razr-plus-xt2659-2026",
+      "clean": "Razr 70 Plus / Razr Plus (XT2659 / 2026)",
+      "year": "2026",
+      "serie": "Moto Razr Series",
+      "codes": "XT2659-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-plus-2026.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_70+-pictures-14642.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_70+-14642.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-70-plus-razr-plus-xt2659-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10427",
+      "webp": {
+        "bytes": 3728
+      }
+    },
+    {
+      "slug": "razr-70-xt2657-2026",
+      "clean": "Razr 70 (XT2657 / 2026)",
+      "year": "2026",
+      "serie": "Moto Razr Series",
+      "codes": "XT2657-1, XT2657-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-2026.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_70-pictures-14643.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_70-14643.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-70-xt2657-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11246",
+      "webp": {
+        "bytes": 3924
+      }
+    },
+    {
+      "slug": "razr-70-ultra-razr-ultra-xt2655-2026",
+      "clean": "Razr 70 Ultra / Razr Ultra (XT2655 / 2026)",
+      "year": "2026",
+      "serie": "Moto Razr Series",
+      "codes": "XT2655-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-ultra-2026.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_70_ultra-pictures-14641.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_70_ultra-14641.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-70-ultra-razr-ultra-xt2655-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13685",
+      "webp": {
+        "bytes": 3896
+      }
+    },
+    {
+      "slug": "razr-fold-xt2651-2026",
+      "clean": "Razr Fold (XT2651 / 2026)",
+      "year": "2026",
+      "serie": "Moto Razr Series",
+      "codes": "XT2651, XT2651-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-fold.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_fold_5g-pictures-14402.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_fold_5g-14402.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-fold-xt2651-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6490",
+      "webp": {
+        "bytes": 4232
+      }
+    },
+    {
+      "slug": "razr-60-pro-razr-plus-xt2557-2025",
+      "clean": "Razr 60 Pro / Razr Plus (XT2557 / 2025)",
+      "year": "",
+      "serie": "Moto Razr Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "razr-60-xt2553-2025",
+      "clean": "Razr 60 (XT2553 / 2025)",
+      "year": "2025",
+      "serie": "Moto Razr Series",
+      "codes": "XT2553-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-60.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_60-pictures-13749.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_60-13749.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-60-xt2553-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 25980",
+      "webp": {
+        "bytes": 5966
+      }
+    },
+    {
+      "slug": "razr-60-ultra-razr-ultra-xt2551-2025",
+      "clean": "Razr 60 Ultra / Razr Ultra (XT2551 / 2025)",
+      "year": "2025",
+      "serie": "Moto Razr Series",
+      "codes": "XT2551-6",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-60-ultra-5g.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_60_ultra-pictures-13805.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_60_ultra-13805.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-60-ultra-razr-ultra-xt2551-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 24943",
+      "webp": {
+        "bytes": 5356
+      }
+    },
+    {
+      "slug": "razr-50-xt2453-2024",
+      "clean": "Razr 50 (XT2453 / 2024)",
+      "year": "2024",
+      "serie": "Moto Razr Series",
+      "codes": "XT2453-1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-50.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_50-pictures-13151.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_50-13151.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-50-xt2453-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11399",
+      "webp": {
+        "bytes": 7292
+      }
+    },
+    {
+      "slug": "razr-50-ultra-razr-plus-xt2451-2024",
+      "clean": "Razr 50 Ultra / Razr Plus (XT2451 / 2024)",
+      "year": "",
+      "serie": "Moto Razr Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "razr-40-xt2323-2023",
+      "clean": "Razr 40 (XT2323 / 2023)",
+      "year": "2023",
+      "serie": "Moto Razr Series",
+      "codes": "XT2323-2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-40.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_40-pictures-12311.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_40-12311.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-40-xt2323-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8012",
+      "webp": {
+        "bytes": 4814
+      }
+    },
+    {
+      "slug": "razr-40-ultra-razr-plus-xt2321-2023",
+      "clean": "Razr 40 Ultra / Razr Plus (XT2321 / 2023)",
+      "year": "",
+      "serie": "Moto Razr Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "razr-5g-xt2251-2022",
+      "clean": "Razr 5G (XT2251 / 2022)",
+      "year": "",
+      "serie": "Moto Razr Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola razr 5g, 2020)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "razr-5g-xt2071-2020",
+      "clean": "Razr 5G (XT2071 / 2020)",
+      "year": "2020",
+      "serie": "Moto Razr Series",
+      "codes": "XT2071-4, XT2071-3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-5g-brush-gold.jpg",
+      "pics": "https://www.gsmarena.com/motorola_razr_5g-pictures-10410.php",
+      "spec": "https://www.gsmarena.com/motorola_razr_5g-10410.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/motorola/razr-5g-xt2071-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12828",
+      "webp": {
+        "bytes": 6782
+      }
+    },
+    {
+      "slug": "razr-xt2000-2019",
+      "clean": "Razr (XT2000 / 2019)",
+      "year": "",
+      "serie": "Moto Razr Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Coincidencia incorrecta descartada: la ficha anterior correspondía a otra generación (motorola razr 2026, 2026)"
+      ],
+      "imagen": "assets/hc/modelos/motorola/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    }
+  ]
+}

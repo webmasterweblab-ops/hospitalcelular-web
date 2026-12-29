@@ -831,7 +831,7 @@
   }
   function cardHtml(m) {
     const label = waModelo(m);
-    if (esTab(m)) {
+    if (esTab(m) || m.catalogoReal) {
       const nombre = cleanNombre(m.nombre);
       const codes = String(m.codigos || "").trim();
       const href = hcRuta(m);
@@ -1006,12 +1006,12 @@
       <div class="wrap tab-ficha-grid">
         <div class="tab-ficha-photo"><img src="/${esc(m.imagen)}" alt="${esc(m.imagenAlt || ("Parte trasera de " + label))}" width="600" height="600"></div>
         <div>
-          <nav class="tab-crumb" aria-label="Migas de pan"><a href="/">Inicio</a><span>›</span><a href="/modelos/">Marcas</a><span>›</span><a href="/samsung-galaxy-tab-reparacion-monterrey/">Samsung Galaxy Tab</a></nav>
+          <nav class="tab-crumb" aria-label="Migas de pan"><a href="/">Inicio</a><span>›</span><a href="/modelos/">Marcas</a><span>›</span><a href="${esc(brandRouteFor(m.marcaId, m.familia) || "/modelos/")}">${esc(esTab(m) ? "Samsung Galaxy Tab" : (m.marca || "Marca"))}</a></nav>
           <h1>Reparación de ${esc(label)} en Monterrey</h1>
           <p class="tab-meta"><span>${esc(m.familia || "")}</span>${m.anio ? `<span>${esc(m.anio)}</span>` : ""}</p>
           ${codes ? `<p class="tab-codes">Modelos: ${esc(codes)}</p>` : ""}
           <p>Reparamos tu ${esc(label)}: cambio de pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito. Estamos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey.</p>
-          <div class="tab-ficha-svcs">${TAB_SVC_ICOS.map(([n, ico]) => `<div>${ico}${esc(n)}</div>`).join("")}</div>
+          <div class="tab-ficha-svcs">${TAB_SVC_ICOS.map(([n, key, ico]) => `<div>${ico}${esc(n)}</div>`).join("")}</div>
           <a class="btn btn-main" href="${esc(wtxt)}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a>
         </div>
       </div>
@@ -1025,7 +1025,7 @@
     </section>`;
   }
   function modelView(m) {
-    if (esTab(m)) return tabFicha(m);
+    if (esTab(m) || m.catalogoReal) return tabFicha(m);
     const label = waModelo(m);
     const corto = String(m.nombre || "").replace(/\s*\(.*?\)/g, "").trim() || m.nombre;
     const ruta = brandRouteFor(m.marcaId, m.familia);
@@ -1108,7 +1108,7 @@
     root.dataset.ready = "1";
     const marca = root.dataset.marca;
     const fams = (root.dataset.fams || "").split("|").filter(Boolean);
-    const tabCatalog = root.dataset.tabCatalog === "1";
+    const tabCatalog = root.dataset.tabCatalog === "1" || root.dataset.catalogo === "1";
     const per = MDATA().pagina || 12;
     const st = { familias: [], anios: [], search: "", page: 1 };
     const marcaInfo = (MDATA().marcas || []).find(b => b.id === marca) || {};
@@ -1116,7 +1116,7 @@
     const paint = () => {
       let list = filterModelos({ marcas: [marca], familias: st.familias.length ? st.familias : fams, search: st.search });
       if (tabCatalog) {
-        list = list.filter(m => esTab(m) && (!st.anios.length || st.anios.includes(grupoAnio(m))));
+        list = list.filter(m => (root.dataset.tabCatalog !== "1" || esTab(m)) && (!st.anios.length || st.anios.includes(grupoAnio(m))));
         const cards = list.length ? list.map(cardHtml).join("") : `<div class="mod-empty"><b>No encontramos modelos</b>Prueba con otra serie, año o código.</div>`;
         $("#mod-catalog-body").innerHTML = `<div class="mod-grid" id="mod-grid">${cards}</div>`;
         const top = $("#mod-count-top");

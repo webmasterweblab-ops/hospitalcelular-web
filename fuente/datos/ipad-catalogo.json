@@ -1,0 +1,816 @@
+{
+  "fuente": "ipad_1e52.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "ipad-pro-13-8th-gen-2025",
+      "clean": "iPad Pro 13″ 8th Gen (2025)",
+      "year": "2025",
+      "serie": "iPad Pro",
+      "codes": "A3360, A3361, A3362",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/fall-2025-ipad-pro-m5-13in.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-13-8th-gen-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/png 539333",
+      "webp": {
+        "bytes": 15058
+      }
+    },
+    {
+      "slug": "ipad-pro-13-7th-gen-2024",
+      "clean": "iPad Pro 13″ 7th Gen (2024)",
+      "year": "2024",
+      "serie": "iPad Pro",
+      "codes": "A2925, A2926, A3007",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2024-1.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-13-7th-gen-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/png 539333",
+      "webp": {
+        "bytes": 15058
+      }
+    },
+    {
+      "slug": "ipad-pro-12-9-6th-gen-2022",
+      "clean": "iPad Pro 12.9″ 6th Gen (2022)",
+      "year": "2022",
+      "serie": "iPad Pro",
+      "codes": "A2436, A2437, A2764, A2766",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/fall-2022-12-9-inch-6gen-ipad-pro.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-12-9-6th-gen-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/png 250123",
+      "webp": {
+        "bytes": 29626
+      }
+    },
+    {
+      "slug": "ipad-pro-12-9-5th-gen-2021",
+      "clean": "iPad Pro 12.9″ 5th Gen (2021)",
+      "year": "2021",
+      "serie": "iPad Pro",
+      "codes": "A2378, A2461, A2379, A2462",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/2021-ipad-pro-12-9-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-12-9-5th-gen-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1251138",
+      "webp": {
+        "bytes": 39208
+      }
+    },
+    {
+      "slug": "ipad-pro-12-9-4th-gen-2020",
+      "clean": "iPad Pro 12.9″ 4th Gen (2020)",
+      "year": "2020",
+      "serie": "iPad Pro",
+      "codes": "A2229, A2069, A2232, A2233",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios13-4-ipad-pro-4gen-12-9-in.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-12-9-4th-gen-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1456221",
+      "webp": {
+        "bytes": 28416
+      }
+    },
+    {
+      "slug": "ipad-pro-12-9-3rd-gen-2018",
+      "clean": "iPad Pro 12.9″ 3rd Gen (2018)",
+      "year": "2018",
+      "serie": "iPad Pro",
+      "codes": "A1876, A2014, A1895, A1983",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios12-ipad-pro-12-9-in.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-12-9-3rd-gen-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/png 699143",
+      "webp": {
+        "bytes": 17310
+      }
+    },
+    {
+      "slug": "ipad-pro-12-9-2nd-gen-2017",
+      "clean": "iPad Pro 12.9″ 2nd Gen (2017)",
+      "year": "2017",
+      "serie": "iPad Pro",
+      "codes": "A1670, A1671, A1821",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios11-ipad-pro-12-in.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-12-9-2nd-gen-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1074150",
+      "webp": {
+        "bytes": 21034
+      }
+    },
+    {
+      "slug": "ipad-pro-12-9-1st-gen-2015",
+      "clean": "iPad Pro 12.9″ 1st Gen (2015)",
+      "year": "2015",
+      "serie": "iPad Pro",
+      "codes": "A1584, A1652",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-pro.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-12-9-1st-gen-2015.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1433982",
+      "webp": {
+        "bytes": 19946
+      }
+    },
+    {
+      "slug": "ipad-pro-11-6th-gen-2025",
+      "clean": "iPad Pro 11″ 6th Gen (2025)",
+      "year": "2025",
+      "serie": "iPad Pro",
+      "codes": "A3357, A3358, A3359",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/fall-2025-ipad-pro-m5-11in.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-11-6th-gen-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/png 467775",
+      "webp": {
+        "bytes": 15320
+      }
+    },
+    {
+      "slug": "ipad-pro-11-5th-gen-2024",
+      "clean": "iPad Pro 11″ 5th Gen (2024)",
+      "year": "2024",
+      "serie": "iPad Pro",
+      "codes": "A2836, A2837, A3006",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2024-2.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-11-5th-gen-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/png 467775",
+      "webp": {
+        "bytes": 15320
+      }
+    },
+    {
+      "slug": "ipad-pro-11-4th-gen-2022",
+      "clean": "iPad Pro 11″ 4th Gen (2022)",
+      "year": "2022",
+      "serie": "iPad Pro",
+      "codes": "A2759, A2761, A2435, A2762",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/fall-2022-11-inch-4gen-ipad-pro.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-11-4th-gen-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/png 648606",
+      "webp": {
+        "bytes": 28530
+      }
+    },
+    {
+      "slug": "ipad-pro-11-3rd-gen-2021",
+      "clean": "iPad Pro 11″ 3rd Gen (2021)",
+      "year": "2021",
+      "serie": "iPad Pro",
+      "codes": "A2377, A2459, A2301, A2460",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/2021-ipad-pro-11-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-11-3rd-gen-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1120158",
+      "webp": {
+        "bytes": 35936
+      }
+    },
+    {
+      "slug": "ipad-pro-11-2nd-gen-2020",
+      "clean": "iPad Pro 11″ 2nd Gen (2020)",
+      "year": "2020",
+      "serie": "iPad Pro",
+      "codes": "A2228, A2068, A2230, A2231",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios13-4-ipad-pro-4gen-11-in.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-11-2nd-gen-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1130947",
+      "webp": {
+        "bytes": 24624
+      }
+    },
+    {
+      "slug": "ipad-pro-11-1st-gen-2018",
+      "clean": "iPad Pro 11″ 1st Gen (2018)",
+      "year": "2018",
+      "serie": "iPad Pro",
+      "codes": "A1980, A2013, A1934, A1979",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios12-ipad-pro-11-in.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-11-1st-gen-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/png 689076",
+      "webp": {
+        "bytes": 17018
+      }
+    },
+    {
+      "slug": "ipad-pro-10-5-2017",
+      "clean": "iPad Pro 10.5″ (2017)",
+      "year": "2017",
+      "serie": "iPad Pro",
+      "codes": "A1701, A1709, A1852",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios11-ipad-pro-10-in.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-10-5-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/png 848407",
+      "webp": {
+        "bytes": 20820
+      }
+    },
+    {
+      "slug": "ipad-pro-9-7-2016",
+      "clean": "iPad Pro 9.7″ (2016)",
+      "year": "2016",
+      "serie": "iPad Pro",
+      "codes": "A1673, A1674, A1675",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-pro-9-7.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-pro-9-7-2016.webp",
+      "fotoReal": true,
+      "download": "200 image/png 935470",
+      "webp": {
+        "bytes": 20652
+      }
+    },
+    {
+      "slug": "ipad-air-13-2026",
+      "clean": "iPad Air 13″ (2026)",
+      "year": "2026",
+      "serie": "iPad Air",
+      "codes": "A3461, A3462, A3464",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2026-ipad-air-13.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-13-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1181669",
+      "webp": {
+        "bytes": 22374
+      }
+    },
+    {
+      "slug": "ipad-air-11-2026",
+      "clean": "iPad Air 11″ (2026)",
+      "year": "2026",
+      "serie": "iPad Air",
+      "codes": "A3459, A3460, A3463",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2026-ipad-air-11.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-11-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/png 786581",
+      "webp": {
+        "bytes": 19146
+      }
+    },
+    {
+      "slug": "ipad-air-13-2025",
+      "clean": "iPad Air 13″ (2025)",
+      "year": "2025",
+      "serie": "iPad Air",
+      "codes": "A3268, A3269, A3271",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2025-ipad-air-13.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-13-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1181669",
+      "webp": {
+        "bytes": 22374
+      }
+    },
+    {
+      "slug": "ipad-air-11-2025",
+      "clean": "iPad Air 11″ (2025)",
+      "year": "2025",
+      "serie": "iPad Air",
+      "codes": "A3266, A3267, A3270",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2025-ipad-air-11.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-11-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/png 786581",
+      "webp": {
+        "bytes": 19146
+      }
+    },
+    {
+      "slug": "ipad-air-13-2024",
+      "clean": "iPad Air 13″ (2024)",
+      "year": "2024",
+      "serie": "iPad Air",
+      "codes": "A2898, A2899, A2900",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2024-3.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-13-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/png 1181669",
+      "webp": {
+        "bytes": 22374
+      }
+    },
+    {
+      "slug": "ipad-air-11-2024",
+      "clean": "iPad Air 11″ (2024)",
+      "year": "2024",
+      "serie": "iPad Air",
+      "codes": "A2902, A2903, A2904",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2024-4.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-11-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/png 786581",
+      "webp": {
+        "bytes": 19146
+      }
+    },
+    {
+      "slug": "ipad-air-5-2022",
+      "clean": "iPad Air 5 (2022)",
+      "year": "2022",
+      "serie": "iPad Air",
+      "codes": "A2588, A2589, A2591",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad-air-5th-gen-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-5-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/png 247736",
+      "webp": {
+        "bytes": 10786
+      }
+    },
+    {
+      "slug": "ipad-air-4-2020",
+      "clean": "iPad Air 4 (2020)",
+      "year": "2020",
+      "serie": "iPad Air",
+      "codes": "A2316, A2324, A2325, A2072",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-air-4th-gen-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-4-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/png 563323",
+      "webp": {
+        "bytes": 12590
+      }
+    },
+    {
+      "slug": "ipad-air-3-2019",
+      "clean": "iPad Air 3 (2019)",
+      "year": "2019",
+      "serie": "iPad Air",
+      "codes": "A2152, A2123, A2153, A2154",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-air-3gen.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-3-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/png 869771",
+      "webp": {
+        "bytes": 9600
+      }
+    },
+    {
+      "slug": "ipad-air-2-2014",
+      "clean": "iPad Air 2 (2014)",
+      "year": "2014",
+      "serie": "iPad Air",
+      "codes": "A1566, A1567",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-air2.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-2-2014.webp",
+      "fotoReal": true,
+      "download": "200 image/png 822158",
+      "webp": {
+        "bytes": 28258
+      }
+    },
+    {
+      "slug": "ipad-air-1-2013",
+      "clean": "iPad Air 1 (2013)",
+      "year": "2013",
+      "serie": "iPad Air",
+      "codes": "A1474, A1475, A1476",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-air.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-air-1-2013.webp",
+      "fotoReal": true,
+      "download": "200 image/png 805184",
+      "webp": {
+        "bytes": 28588
+      }
+    },
+    {
+      "slug": "ipad-11-2025",
+      "clean": "iPad 11 (2025)",
+      "year": "2025",
+      "serie": "iPad",
+      "codes": "A3354, A3355, A3356",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2025-ipad.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple, iPad A16)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-11-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/png 367996",
+      "webp": {
+        "bytes": 9450
+      }
+    },
+    {
+      "slug": "ipad-10-2022",
+      "clean": "iPad 10 (2022)",
+      "year": "2022",
+      "serie": "iPad",
+      "codes": "A2696, A2757, A2777, A3162",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/fall-2022-10-gen-ipad.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-10-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/png 368735",
+      "webp": {
+        "bytes": 9484
+      }
+    },
+    {
+      "slug": "ipad-9-2021",
+      "clean": "iPad 9 (2021)",
+      "year": "2021",
+      "serie": "iPad",
+      "codes": "A2602, A2604, A2603, A2605",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-2021-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-9-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/png 401577",
+      "webp": {
+        "bytes": 6440
+      }
+    },
+    {
+      "slug": "ipad-8-2020",
+      "clean": "iPad 8 (2020)",
+      "year": "2020",
+      "serie": "iPad",
+      "codes": "A2270, A2428, A2429, A2430",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-8th-gen-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-8-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/png 527579",
+      "webp": {
+        "bytes": 6368
+      }
+    },
+    {
+      "slug": "ipad-7-2019",
+      "clean": "iPad 7 (2019)",
+      "year": "2019",
+      "serie": "iPad",
+      "codes": "A2197, A2200, A2198",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-7th-gen.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-7-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/png 681573",
+      "webp": {
+        "bytes": 16072
+      }
+    },
+    {
+      "slug": "ipad-6-2018",
+      "clean": "iPad 6 (2018)",
+      "year": "2018",
+      "serie": "iPad",
+      "codes": "A1893, A1954",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios11-3-ipad-9-7-in-2018.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-6-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/png 820606",
+      "webp": {
+        "bytes": 24956
+      }
+    },
+    {
+      "slug": "ipad-5-2017",
+      "clean": "iPad 5 (2017)",
+      "year": "2017",
+      "serie": "iPad",
+      "codes": "A1822, A1823",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios11-ipad-5gen.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-5-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/png 755136",
+      "webp": {
+        "bytes": 16914
+      }
+    },
+    {
+      "slug": "ipad-4-2012",
+      "clean": "iPad 4 (2012)",
+      "year": "2012",
+      "serie": "iPad",
+      "codes": "A1458, A1459, A1460",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-4gen.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera / colores oficiales Apple",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-4-2012.webp",
+      "fotoReal": true,
+      "download": "200 image/png 483456",
+      "webp": {
+        "bytes": 18816
+      }
+    },
+    {
+      "slug": "ipad-3-2012",
+      "clean": "iPad 3 (2012)",
+      "year": "2012",
+      "serie": "iPad",
+      "codes": "A1416, A1430, A1403",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-3gen.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera / colores oficiales Apple",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-3-2012.webp",
+      "fotoReal": true,
+      "download": "200 image/png 539974",
+      "webp": {
+        "bytes": 17630
+      }
+    },
+    {
+      "slug": "ipad-2-2011",
+      "clean": "iPad 2 (2011)",
+      "year": "2011",
+      "serie": "iPad",
+      "codes": "A1395, A1396, A1397",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-2gen.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera / colores oficiales Apple",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-2-2011.webp",
+      "fotoReal": true,
+      "download": "200 image/png 848216",
+      "webp": {
+        "bytes": 25134
+      }
+    },
+    {
+      "slug": "ipad-mini-8-2026",
+      "clean": "iPad Mini 8 (2026)",
+      "year": "2026",
+      "serie": "iPad Mini",
+      "codes": "A3595, A3596, A3597",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad-mini/ipad-mini-2026-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-mini-8-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/png 552869",
+      "webp": {
+        "bytes": 22380
+      }
+    },
+    {
+      "slug": "ipad-mini-7-2024",
+      "clean": "iPad Mini 7 (2024)",
+      "year": "2024",
+      "serie": "iPad Mini",
+      "codes": "A2993, A2995, A2996",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad-mini/ipad-mini-2024-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-mini-7-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/png 2700319",
+      "webp": {
+        "bytes": 15016
+      }
+    },
+    {
+      "slug": "ipad-mini-6-2021",
+      "clean": "iPad Mini 6 (2021)",
+      "year": "2021",
+      "serie": "iPad Mini",
+      "codes": "A2567, A2568, A2569",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-mini-2021-colors.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-mini-6-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/png 260347",
+      "webp": {
+        "bytes": 15110
+      }
+    },
+    {
+      "slug": "ipad-mini-5-2019",
+      "clean": "iPad Mini 5 (2019)",
+      "year": "2019",
+      "serie": "iPad Mini",
+      "codes": "A2133, A2124, A2126, A2125",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-mini-5gen.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-mini-5-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/png 579304",
+      "webp": {
+        "bytes": 10284
+      }
+    },
+    {
+      "slug": "ipad-mini-4-2015",
+      "clean": "iPad Mini 4 (2015)",
+      "year": "2015",
+      "serie": "iPad Mini",
+      "codes": "A1538, A1550",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-mini4.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-mini-4-2015.webp",
+      "fotoReal": true,
+      "download": "200 image/png 593879",
+      "webp": {
+        "bytes": 20644
+      }
+    },
+    {
+      "slug": "ipad-mini-3-2014",
+      "clean": "iPad Mini 3 (2014)",
+      "year": "2014",
+      "serie": "iPad Mini",
+      "codes": "A1599, A1600",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-mini3.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-mini-3-2014.webp",
+      "fotoReal": true,
+      "download": "200 image/png 616522",
+      "webp": {
+        "bytes": 28356
+      }
+    },
+    {
+      "slug": "ipad-mini-2-2013",
+      "clean": "iPad Mini 2 (2013)",
+      "year": "2013",
+      "serie": "iPad Mini",
+      "codes": "A1489, A1490, A1491",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-mini2.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-mini-2-2013.webp",
+      "fotoReal": true,
+      "download": "200 image/png 692652",
+      "webp": {
+        "bytes": 28592
+      }
+    },
+    {
+      "slug": "ipad-mini-1-2012",
+      "clean": "iPad Mini 1 (2012)",
+      "year": "2012",
+      "serie": "iPad Mini",
+      "codes": "A1432, A1454, A1455",
+      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-mini.png",
+      "pics": "https://support.apple.com/en-us/108043",
+      "spec": "https://support.apple.com/en-us/108043",
+      "fotonota": "frente+trasera (oficial Apple)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/ipad/ipad-mini-1-2012.webp",
+      "fotoReal": true,
+      "download": "200 image/png 412817",
+      "webp": {
+        "bytes": 22452
+      }
+    }
+  ]
+}

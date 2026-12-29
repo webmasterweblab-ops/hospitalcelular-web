@@ -388,7 +388,7 @@ const grupoAnio = m => {
 };
 function cardStatic(m) {
   const r = RUTA_MODELO_JS[m.id];
-  if (esTab(m)) {
+  if (esTab(m) || m.catalogoReal) {
     const nombre = cleanName(m.nombre);
     const codes = String(m.codigos || "").trim();
     return `<article class="mod-card tab-card">
@@ -476,8 +476,79 @@ ${lista}
   </div>
 </section>`;
 }
+const FASE1 = {
+  iphone: { logo: "assets/hc/marcas/iphone.png", buscar: "Buscar modelo iPhone…", desc: "Reparación de iPhone en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  ipad: { logo: "assets/hc/marcas/ipad.png", buscar: "Buscar modelo iPad…", desc: "Reparación de iPad en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  applewatch: { logo: "assets/hc/marcas/apple-watch.png", buscar: "Buscar modelo Apple Watch…", desc: "Reparación de Apple Watch en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  samsung: { logo: "assets/hc/marcas/samsung.png", buscar: "Buscar modelo Samsung…", desc: "Reparación de celulares Samsung en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  motorola: { logo: "assets/hc/marcas/motorola.png", buscar: "Buscar modelo Motorola…", desc: "Reparación de Motorola en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+};
+function aniosCatalogo(mods) {
+  const years = [...new Set(mods.map(m => parseInt(m.anio, 10)).filter(Boolean))].sort((a, b) => b - a);
+  const recientes = years.filter(y => y >= 2022).map(String);
+  if (years.some(y => y <= 2021)) recientes.push("2021 o anterior");
+  return recientes;
+}
+function shopSectionFase1(b, mods) {
+  const meta = FASE1[b.key];
+  const orden = (DATA.familias && DATA.familias[mods[0].marcaId]) || [];
+  const fams = orden.filter(f => mods.some(m => m.familia === f));
+  const years = aniosCatalogo(mods);
+  const checks = fams.map(f => `<label class="mod-check"><input type="checkbox" name="familia" value="${esc(f)}"><span>${esc(f)}</span><span class="mod-check-count">${mods.filter(m => m.familia === f).length}</span></label>`).join("");
+  const yearChecks = years.map(y => `<label class="mod-check"><input type="checkbox" name="anio" value="${esc(y)}"><span>${esc(y)}</span><span class="mod-check-count">${mods.filter(m => grupoAnio(m) === y).length}</span></label>`).join("");
+  const cards = mods.map(cardStatic).join("\n    ");
+  const lista = fams.map(f => `<h4>${esc(f)}</h4><ul>${mods.filter(m => m.familia === f && !REDIRECT_SOURCES.has(RUTA_MODELO[m.id].replace(/\/$/, ""))).map(m => `<li><a href="${esc(RUTA_MODELO[m.id])}">${esc(fullName(m))}</a></li>`).join("")}</ul>`).join("\n");
+  return `
+<section class="sec mod-shop land-shop tab-catalog hc-sec" id="land-shop" data-marca="${esc(mods[0].marcaId)}" data-fams="${esc(fams.join("|"))}" data-catalogo="1">
+  <div class="wrap">
+    <nav class="tab-crumb" aria-label="Migas de pan"><a href="/">Inicio</a><span>›</span><a href="/modelos/">Marcas</a><span>›</span><span>${esc(b.nombre)}</span></nav>
+    <div class="tab-head">
+      <img src="/${esc(meta.logo)}" alt="${esc(b.nombre)}" width="72" height="72">
+      <div>
+        <h2>${esc(b.nombre)}</h2>
+        <p>${esc(meta.desc)}</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap mod-shop-grid">
+    <div class="mod-filter-bg" id="mod-filter-bg" hidden></div>
+    <aside class="mod-filter" id="mod-filter" aria-label="Filtros">
+      <div class="mod-filter-hd">${FUNNEL_ICO} Filtros
+        <button type="button" class="mod-filter-close" id="mod-filter-close" aria-label="Cerrar filtros">✕</button>
+      </div>
+      <div class="mod-filter-bd" id="mod-filter-bd">
+        <div class="mod-filter-group"><span class="mod-filter-k">Serie</span>${checks}</div>
+        ${yearChecks ? `<div class="mod-filter-group"><span class="mod-filter-k">Año</span>${yearChecks}</div>` : ""}
+        <button type="button" class="mod-filter-clear" hidden>Quitar filtros</button>
+      </div>
+    </aside>
+    <div class="mod-catalog" id="hc20">
+      <div class="mod-toolbar">
+        <button type="button" class="mod-filter-open" id="mod-filter-open">${FUNNEL_ICO} Filtros</button>
+        <p class="mod-count" id="mod-count-top">${mods.length} modelo${mods.length === 1 ? "" : "s"} encontrados</p>
+        <form class="mod-search" id="mod-search" role="search" autocomplete="off">
+          ${SEARCH_ICO}
+          <input type="search" name="q" value="" placeholder="${esc(meta.buscar)}" aria-label="${esc(meta.buscar)}" autocomplete="off">
+        </form>
+      </div>
+      <div id="mod-catalog-body">
+        <div class="mod-grid" id="mod-grid">
+    ${cards}
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <details class="land-all"><summary>Ver la lista completa de modelos ${esc(b.nombre)}</summary>
+${lista}
+    </details>
+    <div class="land-cta land-cta-bottom"><a class="btn btn-line" href="/modelos/">Ver otras marcas</a><a class="btn btn-line" href="/contacto/">Ir a contacto</a></div>
+  </div>
+</section>`;
+}
 function shopSection(b, mods) {
   if (b.key === "samsungtab") return shopSectionTab(b, mods);
+  if (FASE1[b.key]) return shopSectionFase1(b, mods);
   const marcaId = mods[0].marcaId;
   const orden = (DATA.familias && DATA.familias[marcaId]) || [];
   const fams = orden.filter(f => mods.some(m => m.familia === f));
@@ -605,11 +676,13 @@ for (const m of MODELOS) {
   const p = RUTA_MODELO[m.id];
   if (REDIRECT_SOURCES.has(p.replace(/\/$/, ""))) continue;
   const f = fullName(m), b = brandForModel(m);
-  const tab = esTab(m);
+  const tab = esTab(m) || !!m.catalogoReal;
   const codes = String(m.codigos || "").trim();
   const foto = tab && m.imagen && !m.fotoPendiente ? `${DOMAIN}/${m.imagen}` : null;
+  const marcaHref = b ? b.path : "/modelos/";
+  const marcaNombre = esTab(m) ? "Samsung Galaxy Tab" : (b ? b.nombre : "Marcas");
   const pre = tab
-    ? `<section class="sec tab-ficha seo-pre"><div class="wrap tab-ficha-grid"><div class="tab-ficha-photo"><img src="/${esc(m.imagen || "")}" alt="${esc(m.imagenAlt || ("Parte trasera de " + f))}" width="600" height="600"></div><div><nav class="tab-crumb" aria-label="Migas de pan"><a href="/">Inicio</a><span>›</span><a href="/modelos/">Marcas</a><span>›</span><a href="/samsung-galaxy-tab-reparacion-monterrey/">Samsung Galaxy Tab</a></nav><h1>Reparación de ${esc(f)} en Monterrey</h1><p class="tab-meta"><span>${esc(m.familia || "")}</span>${m.anio ? `<span>${esc(m.anio)}</span>` : ""}</p>${codes ? `<p class="tab-codes">Modelos: ${esc(codes)}</p>` : ""}<p>Cambio de pantalla, batería, cámara, puerto de carga y microsoldadura para tu ${esc(f)}, con garantía por escrito. Hospital Celular, Jaumave #4269, Col. Jardín de las Mitras, Monterrey.</p>${tabSvcsHtml(m.id)}<p><a class="btn btn-main" href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${f}.`))}">Cotizar reparación</a></p></div></div></section>`
+    ? `<section class="sec tab-ficha seo-pre"><div class="wrap tab-ficha-grid"><div class="tab-ficha-photo"><img src="/${esc(m.imagen || "")}" alt="${esc(m.imagenAlt || ("Foto de " + f))}" width="600" height="600"></div><div><nav class="tab-crumb" aria-label="Migas de pan"><a href="/">Inicio</a><span>›</span><a href="/modelos/">Marcas</a><span>›</span><a href="${esc(marcaHref)}">${esc(marcaNombre)}</a></nav><h1>Reparación de ${esc(f)} en Monterrey</h1><p class="tab-meta"><span>${esc(m.familia || "")}</span>${m.anio ? `<span>${esc(m.anio)}</span>` : ""}</p>${codes ? `<p class="tab-codes">Modelos: ${esc(codes)}</p>` : ""}${m.fotoPendiente ? `<p class="tab-codes">Foto pendiente</p>` : ""}<p>Cambio de pantalla, batería, cámara, puerto de carga y microsoldadura para tu ${esc(f)}, con garantía por escrito. Hospital Celular, Jaumave #4269, Col. Jardín de las Mitras, Monterrey.</p>${tabSvcsHtml(m.id)}<p><a class="btn btn-main" href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${f}.`))}">Cotizar reparación</a></p></div></div></section>`
     : `<section class="sec seo-pre"><div class="wrap"><h1>Reparación de ${esc(f)} en Monterrey</h1><p>Cambio de pantalla, batería, cámara, puerto de carga y microsoldadura para tu ${esc(f)}, con garantía por escrito. Hospital Celular, Jaumave #4269, Col. Jardín de las Mitras, Monterrey.</p><p><a href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${f}.`))}">Cotizar por WhatsApp</a> · <a href="${TEL}">(81) 8370 7373</a>${b ? ` · <a href="${b.path}">Reparación ${esc(b.nombre)}</a>` : ""}</p></div></section>`;
   const cr = [["Inicio", "/"]]; if (b) cr.push([`Reparación ${b.nombre}`, b.path]); cr.push([`Reparación ${f}`, p]);
   const title = seoModelTitle(m, modelTitle(m)), desc = seoModelDesc(m, modelDesc(m));
@@ -801,7 +874,7 @@ if (MODE !== "produccion") {
     const boot = t.match(/window\.HC_BOOT=(\{.*?\});/);
     let necesita = t.includes('id="land-shop"');
     if (boot) { try { necesita = necesita || JSON.parse(boot[1]).route === "modelos"; } catch (e) {} }
-    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=87" defer></script>')); conModelos++; }
+    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=91" defer></script>')); conModelos++; }
     else sinModelos++;
   }
   console.log(`[${MODE}] modelos.js en HTML: ${conModelos} páginas que lo usan al arrancar; bajo demanda en ${sinModelos} páginas`);
