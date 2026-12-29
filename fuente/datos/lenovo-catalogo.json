@@ -1,0 +1,759 @@
+{
+  "fuente": "lenovo_5eb7.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "tab-m11-tb-330",
+      "clean": "Tab M11 (TB-330)",
+      "year": "2024",
+      "serie": "Tab Series",
+      "codes": "TB330FU, TB330KU",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m11.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab_m11-pictures-12783.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_m11-12783.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/lenovo/tab-m11-tb-330.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8257",
+      "webp": {
+        "bytes": 4560
+      }
+    },
+    {
+      "slug": "tab-m10-plus-tb-128-3rd-gen-fhd",
+      "clean": "Tab M10 Plus (TB-128) (3rd Gen) (FHD)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-m10-tb-328-3rd-gen-hd",
+      "clean": "Tab M10 (TB-328) (3rd Gen) (HD)",
+      "year": "2023",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m10-5g-10.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab_m10-pictures-12425.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_m10-12425.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/tab-m10-tb-328-3rd-gen-hd.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9548",
+      "webp": {
+        "bytes": 6294
+      }
+    },
+    {
+      "slug": "tab-m10-tb-x606-2nd-gen-fhd-plus",
+      "clean": "Tab M10 (TB-X606) (2nd Gen) (FHD Plus)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-m10-tb-x605-fhd",
+      "clean": "Tab M10 (TB-X605) (FHD)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-m10-tb-x306-2nd-gen-hd",
+      "clean": "Tab M10 (TB-X306) (2nd Gen) (HD)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-m10-tb-x505-hd",
+      "clean": "Tab M10 (TB-X505) (HD)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-m8-tb-8506-3rd-gen",
+      "clean": "Tab M8 (TB-8506) (3rd Gen)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-m8-tb-8505-2nd-gen-hd",
+      "clean": "Tab M8 (TB-8505) (2nd Gen) (HD)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-p12-pro-tb-q706",
+      "clean": "Tab P12 Pro (TB-Q706)",
+      "year": "2021",
+      "serie": "Tab Series",
+      "codes": "TB-Q706Z, TB-Q706F",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-p12-pro-.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab_p12_pro-pictures-11090.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_p12_pro-11090.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/lenovo/tab-p12-pro-tb-q706.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7502",
+      "webp": {
+        "bytes": 5244
+      }
+    },
+    {
+      "slug": "tab-p12-tb-371",
+      "clean": "Tab P12 (TB-371)",
+      "year": "2023",
+      "serie": "Tab Series",
+      "codes": "ZACH0165US",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-p12-new.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab_p12-pictures-12443.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_p12-12443.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/tab-p12-tb-371.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7674",
+      "webp": {
+        "bytes": 4256
+      }
+    },
+    {
+      "slug": "tab-p12-tb-370-fhd-plus",
+      "clean": "Tab P12 (TB-370) (FHD Plus)",
+      "year": "2023",
+      "serie": "Tab Series",
+      "codes": "ZACH0165US",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/lenovo_tab_p12-pictures-12443.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_p12-12443.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Tab P12 (TB-371); marcada pendiente para no reutilizar",
+        "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-p11-tb-371-fhd-plus",
+      "clean": "Tab P11 (TB-371) (FHD Plus)",
+      "year": "2021",
+      "serie": "Tab Series",
+      "codes": "TB-J606F",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-p11.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab_p11-pictures-10686.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_p11-10686.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/tab-p11-tb-371-fhd-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12568",
+      "webp": {
+        "bytes": 5334
+      }
+    },
+    {
+      "slug": "tab-p11-pro-tb-132-2nd-gen",
+      "clean": "Tab P11 Pro (TB-132) (2nd Gen)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-p11-pro-tb-j706",
+      "clean": "Tab P11 Pro (TB-J706)",
+      "year": "2020",
+      "serie": "Tab Series",
+      "codes": "TB-J706F",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-p11-pro.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab_p11_pro-pictures-10405.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_p11_pro-10405.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/lenovo/tab-p11-pro-tb-j706.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10194",
+      "webp": {
+        "bytes": 4532
+      }
+    },
+    {
+      "slug": "tab-p11-plus-tb-j616-fhd-plus",
+      "clean": "Tab P11 Plus (TB-J616) (FHD Plus)",
+      "year": "2021",
+      "serie": "Tab Series",
+      "codes": "ZA940124SE",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/lenovo_tab_p11_plus-pictures-10990.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_p11_plus-10990.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Tab P11 (TB-371) (FHD Plus); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "smart-tab-p10-tb-x705-fhd",
+      "clean": "Smart Tab P10 (TB-X705) (FHD)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-p11-tb-j606",
+      "clean": "Tab P11 (TB-J606)",
+      "year": "2021",
+      "serie": "Tab Series",
+      "codes": "TB-J606F",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/lenovo_tab_p11-pictures-10686.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_p11-10686.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Tab P11 (TB-371) (FHD Plus); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-p11-tb-350-2nd-gen",
+      "clean": "Tab P11 (TB-350) (2nd Gen)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "ideapad-5-14",
+      "clean": "IdeaPad 5 14″",
+      "year": "",
+      "serie": "IdeaPad Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "ideapad-330-15-6",
+      "clean": "IdeaPad 330 15.6″",
+      "year": "",
+      "serie": "IdeaPad Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "ideapad-miix-520",
+      "clean": "IdeaPad Miix 520",
+      "year": "",
+      "serie": "IdeaPad Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "ideapad-miix-510",
+      "clean": "IdeaPad Miix 510",
+      "year": "",
+      "serie": "IdeaPad Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-4-plus-10-1-tb-x704",
+      "clean": "Tab 4 Plus 10.1 (TB-X704)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-4-10-1-tb-x304",
+      "clean": "Tab 4 10.1 (TB-X304)",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-4-plus-8-tb-8704",
+      "clean": "Tab 4 Plus 8 (TB-8704)",
+      "year": "2017",
+      "serie": "Tab Series",
+      "codes": "TB-8704X",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-4-8-.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab_4_8_plus-pictures-8603.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab_4_8_plus-8603.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/lenovo/tab-4-plus-8-tb-8704.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7343",
+      "webp": {
+        "bytes": 4242
+      }
+    },
+    {
+      "slug": "tab-4-tb-8504-hd",
+      "clean": "Tab 4 (TB-8504) HD",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-3-10-tb-x103",
+      "clean": "Tab 3 10 (TB-X103)",
+      "year": "2016",
+      "serie": "Tab Series",
+      "codes": "TB-X103F",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab3-10.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab3_10-pictures-7953.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab3_10-7953.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/lenovo/tab-3-10-tb-x103.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 18938",
+      "webp": {
+        "bytes": 7244
+      }
+    },
+    {
+      "slug": "tab-3-8-tb3-850-hd",
+      "clean": "Tab 3 8 (TB3-850) HD",
+      "year": "2016",
+      "serie": "Tab Series",
+      "codes": "TB3-850M",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab3-8.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_tab3_8-pictures-7952.php",
+      "spec": "https://www.gsmarena.com/lenovo_tab3_8-7952.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/lenovo/tab-3-8-tb3-850-hd.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14305",
+      "webp": {
+        "bytes": 5720
+      }
+    },
+    {
+      "slug": "tab-2-10-1",
+      "clean": "Tab 2 10.1″",
+      "year": "",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "yoga-smart-tab-fhd",
+      "clean": "Yoga Smart Tab (FHD)",
+      "year": "2019",
+      "serie": "Yoga Series",
+      "codes": "YT-X705X, YT-X705F, YT-X705L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-yoga-smart-tab.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_yoga_smart_tab-pictures-9959.php",
+      "spec": "https://www.gsmarena.com/lenovo_yoga_smart_tab-9959.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/lenovo/yoga-smart-tab-fhd.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10412",
+      "webp": {
+        "bytes": 7042
+      }
+    },
+    {
+      "slug": "yoga-tab-3-hd",
+      "clean": "Yoga Tab 3 (HD)",
+      "year": "2016",
+      "serie": "Yoga Series",
+      "codes": "YT3-X50M, YT3-X50F",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-yoga-tablet-3-10.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_yoga_tab_3_10-pictures-9744.php",
+      "spec": "https://www.gsmarena.com/lenovo_yoga_tab_3_10-9744.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/yoga-tab-3-hd.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 18291",
+      "webp": {
+        "bytes": 9698
+      }
+    },
+    {
+      "slug": "yoga-tab-3-pro",
+      "clean": "Yoga Tab 3 Pro",
+      "year": "2016",
+      "serie": "Yoga Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-yoga-tab-3-pro.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_yoga_tab_3_pro-pictures-8549.php",
+      "spec": "https://www.gsmarena.com/lenovo_yoga_tab_3_pro-8549.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/yoga-tab-3-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11821",
+      "webp": {
+        "bytes": 8508
+      }
+    },
+    {
+      "slug": "ideapad-duet-5-chromebook-13-3",
+      "clean": "Ideapad Duet 5 Chromebook 13.3″",
+      "year": "",
+      "serie": "IdeaPad Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "ideapad-duet-3-chromebook-11",
+      "clean": "Ideapad Duet 3 Chromebook 11″",
+      "year": "",
+      "serie": "IdeaPad Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "ideapad-duet-chromebook",
+      "clean": "Ideapad Duet Chromebook",
+      "year": "",
+      "serie": "IdeaPad Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "chromebook-300e-81h0",
+      "clean": "Chromebook 300e (81H0)",
+      "year": "",
+      "serie": "Chromebook Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "chromebook-100e",
+      "clean": "Chromebook 100e",
+      "year": "",
+      "serie": "Chromebook Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-laptop.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "tab-pro",
+      "clean": "Tab Pro",
+      "year": "2025",
+      "serie": "Tab Series",
+      "codes": "ZAE40142GR, TB373FU",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-idea-tab-pro.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_idea_tab_pro-pictures-13733.php",
+      "spec": "https://www.gsmarena.com/lenovo_idea_tab_pro-13733.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/tab-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6285",
+      "webp": {
+        "bytes": 3460
+      }
+    },
+    {
+      "slug": "lenovo-tab-e10-2018",
+      "clean": "Lenovo Tab E10 (2018)",
+      "year": "2018",
+      "serie": "Tab Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/placeholder-tablet.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "lenovo-k13-note-2021",
+      "clean": "Lenovo K13 Note (2021)",
+      "year": "2021",
+      "serie": "Lenovo K Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-k13-note.jpg",
+      "pics": "https://www.gsmarena.com/lenovo_k13_note-pictures-10970.php",
+      "spec": "https://www.gsmarena.com/lenovo_k13_note-10970.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/lenovo/lenovo-k13-note-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7537",
+      "webp": {
+        "bytes": 4350
+      }
+    }
+  ]
+}

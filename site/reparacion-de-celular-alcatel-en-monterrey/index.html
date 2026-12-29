@@ -129,58 +129,65 @@ ev.forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});se
   </div>
 </section>
 
-<section class="sec mod-shop land-shop hc-sec" id="land-shop" data-marca="alcatel" data-fams="3X|1S|3L">
+<section class="sec mod-shop land-shop tab-catalog hc-sec" id="land-shop" data-marca="alcatel" data-fams="3X|1S|3L" data-catalogo="1">
   <div class="wrap">
-    <h2 class="h2 land-h2">Modelos Alcatel que reparamos</h2>
-    <p class="lead land-lead">3 modelos en el catálogo. Elige la serie o busca tu modelo y cotiza la reparación por WhatsApp.</p>
+    <nav class="tab-crumb" aria-label="Migas de pan"><a href="/">Inicio</a><span>›</span><a href="/modelos/">Marcas</a><span>›</span><span>Alcatel</span></nav>
+    <div class="tab-head">
+      <img src="/assets/hc/marcas/alcatel.png" alt="Alcatel" width="72" height="72">
+      <div>
+        <h2>Alcatel</h2>
+        <p>Reparación de Alcatel en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp.</p>
+      </div>
+    </div>
   </div>
   <div class="wrap mod-shop-grid">
     <div class="mod-filter-bg" id="mod-filter-bg" hidden></div>
-    <aside class="mod-filter" id="mod-filter" aria-label="Filtro">
-      <div class="mod-filter-hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.5 8v5l-3 1.5v-6.5L4 5z"/></svg> Filtro
-        <button type="button" class="mod-filter-close" id="mod-filter-close" aria-label="Cerrar filtro">✕</button>
+    <aside class="mod-filter" id="mod-filter" aria-label="Filtros">
+      <div class="mod-filter-hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.5 8v5l-3 1.5v-6.5L4 5z"/></svg> Filtros
+        <button type="button" class="mod-filter-close" id="mod-filter-close" aria-label="Cerrar filtros">✕</button>
       </div>
-      <div class="mod-filter-bd" id="mod-filter-bd"><div class="mod-filter-group"><span class="mod-filter-k">Serie · Alcatel</span><label class="mod-check"><input type="checkbox" name="familia" value="3X"><span>3X</span><span class="mod-check-count">1</span></label><label class="mod-check"><input type="checkbox" name="familia" value="1S"><span>1S</span><span class="mod-check-count">1</span></label><label class="mod-check"><input type="checkbox" name="familia" value="3L"><span>3L</span><span class="mod-check-count">1</span></label></div>
-      <button type="button" class="mod-filter-clear" hidden>Quitar filtros</button></div>
+      <div class="mod-filter-bd" id="mod-filter-bd">
+        <div class="mod-filter-group"><span class="mod-filter-k">Serie</span><label class="mod-check"><input type="checkbox" name="familia" value="3X"><span>3X</span><span class="mod-check-count">1</span></label><label class="mod-check"><input type="checkbox" name="familia" value="1S"><span>1S</span><span class="mod-check-count">1</span></label><label class="mod-check"><input type="checkbox" name="familia" value="3L"><span>3L</span><span class="mod-check-count">1</span></label></div>
+        <div class="mod-filter-group"><span class="mod-filter-k">Año</span><label class="mod-check"><input type="checkbox" name="anio" value="2021 o anterior"><span>2021 o anterior</span><span class="mod-check-count">3</span></label></div>
+        <button type="button" class="mod-filter-clear" hidden>Quitar filtros</button>
+      </div>
     </aside>
     <div class="mod-catalog" id="hc20">
       <div class="mod-toolbar">
-        <button type="button" class="mod-filter-open" id="mod-filter-open"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.5 8v5l-3 1.5v-6.5L4 5z"/></svg> Filtro</button>
-        <p class="mod-count" id="mod-count-top">3 modelos</p>
+        <button type="button" class="mod-filter-open" id="mod-filter-open"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.5 8v5l-3 1.5v-6.5L4 5z"/></svg> Filtros</button>
+        <p class="mod-count" id="mod-count-top">3 modelos encontrados</p>
         <form class="mod-search" id="mod-search" role="search" autocomplete="off">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
-          <input type="search" name="q" value="" placeholder="Buscar modelo" aria-label="Buscar modelo" autocomplete="off">
+          <input type="search" name="q" value="" placeholder="Buscar modelo Alcatel…" aria-label="Buscar modelo Alcatel…" autocomplete="off">
         </form>
       </div>
-      <div id="mod-catalog-body"><p class="mod-note">Los modelos de Alcatel son de ejemplo. Se sustituirán cuando lleguen los CSV de la marca.</p>
+      <div id="mod-catalog-body">
         <div class="mod-grid" id="mod-grid">
-    <article class="mod-card">
-      <div class="mod-card-media"><img src="assets/hc/modelos/prueba/alcatel.webp" alt="3X (2020)" width="160" height="200" loading="lazy"></div>
-      <span class="mod-card-imgflag">Imagen de prueba</span>
-      <span class="mod-card-k">Alcatel</span>
+    <article class="mod-card tab-card">
+      <div class="mod-card-media"><img src="assets/hc/modelos/alcatel/placeholder.webp" alt="3X (2020): foto pendiente" width="600" height="600" loading="lazy"></div>
+      <span class="tab-chip">3X</span>
       <h3 class="mod-card-name"><a href="/3x-2020/">3X (2020)</a></h3>
-      <p class="mod-card-sub">3X · Ejemplo</p>
+      
+      <ul class="tab-svcs"><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3x-3x-2020-pantalla" aria-expanded="false" aria-label="Cambio de pantalla"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 18h4"/></svg><span>Pantalla</span></button><span class="svc-pop" id="svc-pop-alcatel-3x-3x-2020-pantalla" role="tooltip" hidden><strong>Cambio de pantalla</strong><span>Reparamos o sustituimos la pantalla de tu equipo. Te explicamos el servicio y el tiempo estimado al revisarlo.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3x-3x-2020-bateria" aria-expanded="false" aria-label="Batería"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="16" height="8" rx="1.5"/><path d="M19 11h2v2h-2"/><path d="M7 12h6"/></svg><span>Batería</span></button><span class="svc-pop" id="svc-pop-alcatel-3x-3x-2020-bateria" role="tooltip" hidden><strong>Batería</strong><span>Si la batería ya no dura o el equipo se apaga solo, la revisamos y te indicamos la reparación recomendada.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3x-3x-2020-camara" aria-expanded="false" aria-label="Cámara"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3"/></svg><span>Cámara</span></button><span class="svc-pop" id="svc-pop-alcatel-3x-3x-2020-camara" role="tooltip" hidden><strong>Cámara</strong><span>Atendemos fallas de cámara, enfoque o imagen. El diagnóstico se confirma al revisar el equipo.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3x-3x-2020-puerto" aria-expanded="false" aria-label="Puerto de carga"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M10 8h4M10 12h4"/></svg><span>Puerto</span></button><span class="svc-pop" id="svc-pop-alcatel-3x-3x-2020-puerto" role="tooltip" hidden><strong>Puerto de carga</strong><span>Si tu equipo no carga o el puerto falla, lo revisamos y te explicamos cómo proceder.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3x-3x-2020-micro" aria-expanded="false" aria-label="Microsoldadura"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg><span>Micro</span></button><span class="svc-pop" id="svc-pop-alcatel-3x-3x-2020-micro" role="tooltip" hidden><strong>Microsoldadura</strong><span>Reparación a nivel componente cuando el daño lo permite. Te informamos antes de comenzar.</span></span></li></ul>
       <div class="mod-card-btn"><a class="btn btn-main" href="https://wa.me/528111138300?text=Hola%2C%20quiero%20cotizar%20la%20reparaci%C3%B3n%20de%20mi%20Alcatel%203X%20(2020)." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1z"/></svg> Cotizar reparación</a></div>
     </article>
-    <article class="mod-card">
-      <div class="mod-card-media"><img src="assets/hc/modelos/prueba/alcatel.webp" alt="1S (2021)" width="160" height="200" loading="lazy"></div>
-      <span class="mod-card-imgflag">Imagen de prueba</span>
-      <span class="mod-card-k">Alcatel</span>
+    <article class="mod-card tab-card">
+      <div class="mod-card-media"><img src="assets/hc/modelos/alcatel/placeholder.webp" alt="1S (2021): foto pendiente" width="600" height="600" loading="lazy"></div>
+      <span class="tab-chip">1S</span>
       <h3 class="mod-card-name"><a href="/1s-2021/">1S (2021)</a></h3>
-      <p class="mod-card-sub">1S · Ejemplo</p>
+      
+      <ul class="tab-svcs"><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-1s-1s-2021-pantalla" aria-expanded="false" aria-label="Cambio de pantalla"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 18h4"/></svg><span>Pantalla</span></button><span class="svc-pop" id="svc-pop-alcatel-1s-1s-2021-pantalla" role="tooltip" hidden><strong>Cambio de pantalla</strong><span>Reparamos o sustituimos la pantalla de tu equipo. Te explicamos el servicio y el tiempo estimado al revisarlo.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-1s-1s-2021-bateria" aria-expanded="false" aria-label="Batería"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="16" height="8" rx="1.5"/><path d="M19 11h2v2h-2"/><path d="M7 12h6"/></svg><span>Batería</span></button><span class="svc-pop" id="svc-pop-alcatel-1s-1s-2021-bateria" role="tooltip" hidden><strong>Batería</strong><span>Si la batería ya no dura o el equipo se apaga solo, la revisamos y te indicamos la reparación recomendada.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-1s-1s-2021-camara" aria-expanded="false" aria-label="Cámara"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3"/></svg><span>Cámara</span></button><span class="svc-pop" id="svc-pop-alcatel-1s-1s-2021-camara" role="tooltip" hidden><strong>Cámara</strong><span>Atendemos fallas de cámara, enfoque o imagen. El diagnóstico se confirma al revisar el equipo.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-1s-1s-2021-puerto" aria-expanded="false" aria-label="Puerto de carga"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M10 8h4M10 12h4"/></svg><span>Puerto</span></button><span class="svc-pop" id="svc-pop-alcatel-1s-1s-2021-puerto" role="tooltip" hidden><strong>Puerto de carga</strong><span>Si tu equipo no carga o el puerto falla, lo revisamos y te explicamos cómo proceder.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-1s-1s-2021-micro" aria-expanded="false" aria-label="Microsoldadura"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg><span>Micro</span></button><span class="svc-pop" id="svc-pop-alcatel-1s-1s-2021-micro" role="tooltip" hidden><strong>Microsoldadura</strong><span>Reparación a nivel componente cuando el daño lo permite. Te informamos antes de comenzar.</span></span></li></ul>
       <div class="mod-card-btn"><a class="btn btn-main" href="https://wa.me/528111138300?text=Hola%2C%20quiero%20cotizar%20la%20reparaci%C3%B3n%20de%20mi%20Alcatel%201S%20(2021)." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1z"/></svg> Cotizar reparación</a></div>
     </article>
-    <article class="mod-card">
-      <div class="mod-card-media"><img src="assets/hc/modelos/prueba/alcatel.webp" alt="3L" width="160" height="200" loading="lazy"></div>
-      <span class="mod-card-imgflag">Imagen de prueba</span>
-      <span class="mod-card-k">Alcatel</span>
+    <article class="mod-card tab-card">
+      <div class="mod-card-media"><img src="assets/hc/modelos/alcatel/3l.webp" alt="Foto de 3L" width="600" height="600" loading="lazy"></div>
+      <span class="tab-chip">3L</span>
       <h3 class="mod-card-name"><a href="/3l/">3L</a></h3>
-      <p class="mod-card-sub">3L · Ejemplo</p>
+      <p class="tab-codes">Modelos: 5039U, 5039D, 5039D_EEA</p>
+      <ul class="tab-svcs"><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3l-3l-pantalla" aria-expanded="false" aria-label="Cambio de pantalla"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 18h4"/></svg><span>Pantalla</span></button><span class="svc-pop" id="svc-pop-alcatel-3l-3l-pantalla" role="tooltip" hidden><strong>Cambio de pantalla</strong><span>Reparamos o sustituimos la pantalla de tu equipo. Te explicamos el servicio y el tiempo estimado al revisarlo.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3l-3l-bateria" aria-expanded="false" aria-label="Batería"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="16" height="8" rx="1.5"/><path d="M19 11h2v2h-2"/><path d="M7 12h6"/></svg><span>Batería</span></button><span class="svc-pop" id="svc-pop-alcatel-3l-3l-bateria" role="tooltip" hidden><strong>Batería</strong><span>Si la batería ya no dura o el equipo se apaga solo, la revisamos y te indicamos la reparación recomendada.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3l-3l-camara" aria-expanded="false" aria-label="Cámara"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3"/></svg><span>Cámara</span></button><span class="svc-pop" id="svc-pop-alcatel-3l-3l-camara" role="tooltip" hidden><strong>Cámara</strong><span>Atendemos fallas de cámara, enfoque o imagen. El diagnóstico se confirma al revisar el equipo.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3l-3l-puerto" aria-expanded="false" aria-label="Puerto de carga"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M10 8h4M10 12h4"/></svg><span>Puerto</span></button><span class="svc-pop" id="svc-pop-alcatel-3l-3l-puerto" role="tooltip" hidden><strong>Puerto de carga</strong><span>Si tu equipo no carga o el puerto falla, lo revisamos y te explicamos cómo proceder.</span></span></li><li><button type="button" class="svc-ico" aria-describedby="svc-pop-alcatel-3l-3l-micro" aria-expanded="false" aria-label="Microsoldadura"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg><span>Micro</span></button><span class="svc-pop" id="svc-pop-alcatel-3l-3l-micro" role="tooltip" hidden><strong>Microsoldadura</strong><span>Reparación a nivel componente cuando el daño lo permite. Te informamos antes de comenzar.</span></span></li></ul>
       <div class="mod-card-btn"><a class="btn btn-main" href="https://wa.me/528111138300?text=Hola%2C%20quiero%20cotizar%20la%20reparaci%C3%B3n%20de%20mi%20Alcatel%203L." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1z"/></svg> Cotizar reparación</a></div>
     </article>
         </div>
-        
-        <p class="mod-count" style="text-align:center;margin-top:12px">Mostrando <b>1–3</b> de <b>3</b></p>
       </div>
     </div>
   </div>
@@ -280,7 +287,7 @@ ev.forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});se
 
 <script>window.HC_STATIC_PAGE=true;</script>
 <script src="js/data.js?v=81" defer></script>
-<script src="js/modelos.js?v=92" defer></script>
+<script src="js/modelos.js?v=93" defer></script>
 <script src="js/rutas.js?v=81" defer></script>
 <script src="js/app.js?v=91" defer></script>
 <script src="js/buscador-core.js?v=1" defer></script>

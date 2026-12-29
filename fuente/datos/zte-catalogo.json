@@ -1,0 +1,62 @@
+{
+  "fuente": "zte_be42.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "blade-v50",
+      "clean": "Blade V50",
+      "year": "2023",
+      "serie": "Blade",
+      "codes": "7060",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v50-5g.jpg",
+      "pics": "https://www.gsmarena.com/zte_blade_v50-pictures-12613.php",
+      "spec": "https://www.gsmarena.com/zte_blade_v50-12613.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/zte/blade-v50.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10790",
+      "webp": {
+        "bytes": 5210
+      }
+    },
+    {
+      "slug": "blade-a54",
+      "clean": "Blade A54",
+      "year": "2023",
+      "serie": "Blade",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a54.jpg",
+      "pics": "https://www.gsmarena.com/zte_blade_a54-pictures-12769.php",
+      "spec": "https://www.gsmarena.com/zte_blade_a54-12769.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/zte/blade-a54.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6445",
+      "webp": {
+        "bytes": 3534
+      }
+    },
+    {
+      "slug": "axon-50",
+      "clean": "Axon 50",
+      "year": "",
+      "serie": "Axon",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (modelo no lanzado, nombre distinto o sin coincidencia exacta)"
+      ],
+      "imagen": "assets/hc/modelos/zte/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    }
+  ]
+}

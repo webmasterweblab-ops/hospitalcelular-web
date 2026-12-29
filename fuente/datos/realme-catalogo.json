@@ -1,0 +1,2137 @@
+{
+  "fuente": "realme_6769.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "realme-16-pro-plus",
+      "clean": "Realme 16 Pro Plus",
+      "year": "2026",
+      "serie": "Realme Series",
+      "codes": "RMX5131",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-16-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/realme_16_pro+_5g-pictures-14363.php",
+      "spec": "https://www.gsmarena.com/realme_16_pro+_5g-14363.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-16-pro-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9485",
+      "webp": {
+        "bytes": 3684
+      }
+    },
+    {
+      "slug": "realme-15-pro",
+      "clean": "Realme 15 Pro",
+      "year": "2025",
+      "serie": "Realme Series",
+      "codes": "RMX5101",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-15-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_15_pro_5g-pictures-14017.php",
+      "spec": "https://www.gsmarena.com/realme_15_pro_5g-14017.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-15-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9803",
+      "webp": {
+        "bytes": 4160
+      }
+    },
+    {
+      "slug": "realme-neo7-5g",
+      "clean": "Realme Neo7 5G",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX5060",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-neo7.jpg",
+      "pics": "https://www.gsmarena.com/realme_neo7-pictures-13540.php",
+      "spec": "https://www.gsmarena.com/realme_neo7-13540.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-neo7-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7596",
+      "webp": {
+        "bytes": 4824
+      }
+    },
+    {
+      "slug": "realme-14-pro-plus",
+      "clean": "Realme 14 Pro Plus",
+      "year": "2025",
+      "serie": "Realme Series",
+      "codes": "RMX5051",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-14pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/realme_14_pro+-pictures-13585.php",
+      "spec": "https://www.gsmarena.com/realme_14_pro+-13585.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-14-pro-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7308",
+      "webp": {
+        "bytes": 4720
+      }
+    },
+    {
+      "slug": "realme-14-pro",
+      "clean": "Realme 14 Pro",
+      "year": "2025",
+      "serie": "Realme Series",
+      "codes": "RMX5056",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-14pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_14_pro-pictures-13586.php",
+      "spec": "https://www.gsmarena.com/realme_14_pro-13586.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-14-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6773",
+      "webp": {
+        "bytes": 4314
+      }
+    },
+    {
+      "slug": "realme-14t",
+      "clean": "Realme 14T",
+      "year": "2025",
+      "serie": "Realme Series",
+      "codes": "RMX5078",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-14t.jpg",
+      "pics": "https://www.gsmarena.com/realme_14t-pictures-13748.php",
+      "spec": "https://www.gsmarena.com/realme_14t-13748.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-14t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11502",
+      "webp": {
+        "bytes": 4942
+      }
+    },
+    {
+      "slug": "realme-14x",
+      "clean": "Realme 14x",
+      "year": "2025",
+      "serie": "Realme Series",
+      "codes": "RMX5020, RMX3943, RMX3940",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-14x-5g-glo.jpg",
+      "pics": "https://www.gsmarena.com/realme_14x-pictures-13646.php",
+      "spec": "https://www.gsmarena.com/realme_14x-13646.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-14x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6868",
+      "webp": {
+        "bytes": 4394
+      }
+    },
+    {
+      "slug": "realme-14",
+      "clean": "Realme 14",
+      "year": "2025",
+      "serie": "Realme Series",
+      "codes": "RMX5070",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-14-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_14-pictures-13729.php",
+      "spec": "https://www.gsmarena.com/realme_14-13729.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-14.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7597",
+      "webp": {
+        "bytes": 4718
+      }
+    },
+    {
+      "slug": "realme-13-plus",
+      "clean": "Realme 13 Plus",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX5002, RMX5000",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-13-plus-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_13+-pictures-13255.php",
+      "spec": "https://www.gsmarena.com/realme_13+-13255.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-13-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9478",
+      "webp": {
+        "bytes": 6484
+      }
+    },
+    {
+      "slug": "realme-13-5g",
+      "clean": "Realme 13 5G",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX3951",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-13-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_13-pictures-13289.php",
+      "spec": "https://www.gsmarena.com/realme_13-13289.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-13-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9067",
+      "webp": {
+        "bytes": 6092
+      }
+    },
+    {
+      "slug": "realme-12-pro-plus-5g",
+      "clean": "Realme 12 Pro Plus 5G",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX3840, RMX3841",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-12-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/realme_12_pro+-pictures-12804.php",
+      "spec": "https://www.gsmarena.com/realme_12_pro+-12804.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-12-pro-plus-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9134",
+      "webp": {
+        "bytes": 5422
+      }
+    },
+    {
+      "slug": "realme-12-pro-plus",
+      "clean": "Realme 12 Pro Plus",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX3840, RMX3841",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/realme_12_pro+-pictures-12804.php",
+      "spec": "https://www.gsmarena.com/realme_12_pro+-12804.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con realme: Realme 12 Pro Plus 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/realme/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "realme-12-plus-5g",
+      "clean": "Realme 12 Plus 5G",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX3867",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-12-plus.jpg",
+      "pics": "https://www.gsmarena.com/realme_12+-pictures-12821.php",
+      "spec": "https://www.gsmarena.com/realme_12+-12821.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-12-plus-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7631",
+      "webp": {
+        "bytes": 4442
+      }
+    },
+    {
+      "slug": "realme-12-plus",
+      "clean": "Realme 12 Plus",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX3867",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/realme_12+-pictures-12821.php",
+      "spec": "https://www.gsmarena.com/realme_12+-12821.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con realme: Realme 12 Plus 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/realme/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "realme-12-pro",
+      "clean": "Realme 12 Pro",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX3842",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-12-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_12_pro-pictures-12810.php",
+      "spec": "https://www.gsmarena.com/realme_12_pro-12810.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-12-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9139",
+      "webp": {
+        "bytes": 5326
+      }
+    },
+    {
+      "slug": "realme-12",
+      "clean": "Realme 12",
+      "year": "2024",
+      "serie": "Realme Series",
+      "codes": "RMX3999",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-12-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_12-pictures-12861.php",
+      "spec": "https://www.gsmarena.com/realme_12-12861.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-12.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7804",
+      "webp": {
+        "bytes": 4864
+      }
+    },
+    {
+      "slug": "realme-11-pro-plus",
+      "clean": "Realme 11 Pro Plus",
+      "year": "2023",
+      "serie": "Realme Series",
+      "codes": "RMX3740, RMX3741",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-11-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/realme_11_pro+-pictures-12246.php",
+      "spec": "https://www.gsmarena.com/realme_11_pro+-12246.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-11-pro-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10426",
+      "webp": {
+        "bytes": 6494
+      }
+    },
+    {
+      "slug": "realme-11-pro",
+      "clean": "Realme 11 Pro",
+      "year": "2023",
+      "serie": "Realme Series",
+      "codes": "RMX3771, RMX3770",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-11-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_11_pro-pictures-12261.php",
+      "spec": "https://www.gsmarena.com/realme_11_pro-12261.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-11-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10792",
+      "webp": {
+        "bytes": 6916
+      }
+    },
+    {
+      "slug": "realme-11x",
+      "clean": "Realme 11x",
+      "year": "2023",
+      "serie": "Realme Series",
+      "codes": "RMX3785",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-11x-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_11x-pictures-12519.php",
+      "spec": "https://www.gsmarena.com/realme_11x-12519.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-11x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8571",
+      "webp": {
+        "bytes": 5310
+      }
+    },
+    {
+      "slug": "realme-11-5g",
+      "clean": "Realme 11 5G",
+      "year": "2023",
+      "serie": "Realme Series",
+      "codes": "RMX3780",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-11-5g-tw.jpg",
+      "pics": "https://www.gsmarena.com/realme_11-pictures-12444.php",
+      "spec": "https://www.gsmarena.com/realme_11-12444.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-11-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8920",
+      "webp": {
+        "bytes": 5630
+      }
+    },
+    {
+      "slug": "realme-10-pro-plus",
+      "clean": "Realme 10 Pro Plus",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3687, RMX3686",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-10-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/realme_10_pro+-pictures-11952.php",
+      "spec": "https://www.gsmarena.com/realme_10_pro+-11952.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-10-pro-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8598",
+      "webp": {
+        "bytes": 5302
+      }
+    },
+    {
+      "slug": "realme-10-pro",
+      "clean": "Realme 10 Pro",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3663, RMX3660, RMX3661",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-10-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_10_pro-pictures-11978.php",
+      "spec": "https://www.gsmarena.com/realme_10_pro-11978.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-10-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7415",
+      "webp": {
+        "bytes": 4714
+      }
+    },
+    {
+      "slug": "realme-10-5g",
+      "clean": "Realme 10 5G",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3663, RMX3615",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-10-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_10_5g-pictures-11951.php",
+      "spec": "https://www.gsmarena.com/realme_10_5g-11951.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-10-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6625",
+      "webp": {
+        "bytes": 3924
+      }
+    },
+    {
+      "slug": "realme-10",
+      "clean": "Realme 10",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3630",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-10.jpg",
+      "pics": "https://www.gsmarena.com/realme_10-pictures-11950.php",
+      "spec": "https://www.gsmarena.com/realme_10-11950.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-10.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7015",
+      "webp": {
+        "bytes": 4042
+      }
+    },
+    {
+      "slug": "realme-9-pro-plus",
+      "clean": "Realme 9 Pro Plus",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3392, RMX3393",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-9-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/realme_9_pro+-pictures-11327.php",
+      "spec": "https://www.gsmarena.com/realme_9_pro+-11327.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-9-pro-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11060",
+      "webp": {
+        "bytes": 7150
+      }
+    },
+    {
+      "slug": "realme-9-pro",
+      "clean": "Realme 9 Pro",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3471, RMX3472",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-9-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_9_pro-pictures-11317.php",
+      "spec": "https://www.gsmarena.com/realme_9_pro-11317.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-9-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10039",
+      "webp": {
+        "bytes": 6308
+      }
+    },
+    {
+      "slug": "realme-9i",
+      "clean": "Realme 9i",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3491, RMX3492",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-9i-r1.jpg",
+      "pics": "https://www.gsmarena.com/realme_9i-pictures-11259.php",
+      "spec": "https://www.gsmarena.com/realme_9i-11259.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-9i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14728",
+      "webp": {
+        "bytes": 4820
+      }
+    },
+    {
+      "slug": "realme-9-5g",
+      "clean": "Realme 9 5G",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3474",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-9-5g-global-.jpg",
+      "pics": "https://www.gsmarena.com/realme_9_5g-pictures-11514.php",
+      "spec": "https://www.gsmarena.com/realme_9_5g-11514.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-9-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12089",
+      "webp": {
+        "bytes": 6700
+      }
+    },
+    {
+      "slug": "realme-9",
+      "clean": "Realme 9",
+      "year": "2022",
+      "serie": "Realme Series",
+      "codes": "RMX3521",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-9-4g.jpg",
+      "pics": "https://www.gsmarena.com/realme_9-pictures-11465.php",
+      "spec": "https://www.gsmarena.com/realme_9-11465.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14250",
+      "webp": {
+        "bytes": 6934
+      }
+    },
+    {
+      "slug": "realme-8-5g",
+      "clean": "Realme 8 5G",
+      "year": "2021",
+      "serie": "Realme Series",
+      "codes": "RMX3241",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-8-5g-.jpg",
+      "pics": "https://www.gsmarena.com/realme_8_5g-pictures-10846.php",
+      "spec": "https://www.gsmarena.com/realme_8_5g-10846.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-8-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11638",
+      "webp": {
+        "bytes": 8092
+      }
+    },
+    {
+      "slug": "realme-8-pro",
+      "clean": "Realme 8 Pro",
+      "year": "2021",
+      "serie": "Realme Series",
+      "codes": "RMX3081",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-8-pro-ofic.jpg",
+      "pics": "https://www.gsmarena.com/realme_8_pro-pictures-10809.php",
+      "spec": "https://www.gsmarena.com/realme_8_pro-10809.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-8-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10576",
+      "webp": {
+        "bytes": 6990
+      }
+    },
+    {
+      "slug": "realme-8s-5g",
+      "clean": "Realme 8s 5G",
+      "year": "2021",
+      "serie": "Realme Series",
+      "codes": "RMX3381",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-8s-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_8s_5g-pictures-11078.php",
+      "spec": "https://www.gsmarena.com/realme_8s_5g-11078.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-8s-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10968",
+      "webp": {
+        "bytes": 7678
+      }
+    },
+    {
+      "slug": "realme-8i",
+      "clean": "Realme 8i",
+      "year": "2021",
+      "serie": "Realme Series",
+      "codes": "RMX3151",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-8i.jpg",
+      "pics": "https://www.gsmarena.com/realme_8i-pictures-11069.php",
+      "spec": "https://www.gsmarena.com/realme_8i-11069.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-8i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12232",
+      "webp": {
+        "bytes": 8810
+      }
+    },
+    {
+      "slug": "realme-8-4g",
+      "clean": "Realme 8 4G",
+      "year": "2021",
+      "serie": "Realme Series",
+      "codes": "RMX3085",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-8.jpg",
+      "pics": "https://www.gsmarena.com/realme_8-pictures-10810.php",
+      "spec": "https://www.gsmarena.com/realme_8-10810.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-8-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12390",
+      "webp": {
+        "bytes": 8666
+      }
+    },
+    {
+      "slug": "realme-7-5g",
+      "clean": "Realme 7 5G",
+      "year": "2020",
+      "serie": "Realme Series",
+      "codes": "RMX2111",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-7-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_7_5g-pictures-10590.php",
+      "spec": "https://www.gsmarena.com/realme_7_5g-10590.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-7-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9647",
+      "webp": {
+        "bytes": 6506
+      }
+    },
+    {
+      "slug": "realme-7-pro",
+      "clean": "Realme 7 Pro",
+      "year": "2020",
+      "serie": "Realme Series",
+      "codes": "RMX2170",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-7-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_7_pro-pictures-10400.php",
+      "spec": "https://www.gsmarena.com/realme_7_pro-10400.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16277",
+      "webp": {
+        "bytes": 8252
+      }
+    },
+    {
+      "slug": "realme-7i",
+      "clean": "Realme 7i",
+      "year": "2020",
+      "serie": "Realme Series",
+      "codes": "RMX2103",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-7i.jpg",
+      "pics": "https://www.gsmarena.com/realme_7i-pictures-10430.php",
+      "spec": "https://www.gsmarena.com/realme_7i-10430.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-7i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8825",
+      "webp": {
+        "bytes": 3990
+      }
+    },
+    {
+      "slug": "realme-7",
+      "clean": "Realme 7",
+      "year": "2020",
+      "serie": "Realme Series",
+      "codes": "RMX2155",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-7.jpg",
+      "pics": "https://www.gsmarena.com/realme_7-pictures-10495.php",
+      "spec": "https://www.gsmarena.com/realme_7-10495.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11907",
+      "webp": {
+        "bytes": 5858
+      }
+    },
+    {
+      "slug": "realme-6-pro",
+      "clean": "Realme 6 Pro",
+      "year": "2020",
+      "serie": "Realme Series",
+      "codes": "RMX2061, RMX2063",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-6-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_6_pro-pictures-10114.php",
+      "spec": "https://www.gsmarena.com/realme_6_pro-10114.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-6-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10227",
+      "webp": {
+        "bytes": 6698
+      }
+    },
+    {
+      "slug": "realme-6s",
+      "clean": "Realme 6s",
+      "year": "2020",
+      "serie": "Realme Series",
+      "codes": "RMX2002",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-6s.jpg",
+      "pics": "https://www.gsmarena.com/realme_6s-pictures-10268.php",
+      "spec": "https://www.gsmarena.com/realme_6s-10268.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-6s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11661",
+      "webp": {
+        "bytes": 5690
+      }
+    },
+    {
+      "slug": "realme-6i",
+      "clean": "Realme 6i",
+      "year": "2020",
+      "serie": "Realme Series",
+      "codes": "RMX2040, RMX2042",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-6i.jpg",
+      "pics": "https://www.gsmarena.com/realme_6i-pictures-10130.php",
+      "spec": "https://www.gsmarena.com/realme_6i-10130.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-6i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16407",
+      "webp": {
+        "bytes": 8408
+      }
+    },
+    {
+      "slug": "realme-6",
+      "clean": "Realme 6",
+      "year": "2020",
+      "serie": "Realme Series",
+      "codes": "RMX2001",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-6.jpg",
+      "pics": "https://www.gsmarena.com/realme_6-pictures-10113.php",
+      "spec": "https://www.gsmarena.com/realme_6-10113.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10082",
+      "webp": {
+        "bytes": 6614
+      }
+    },
+    {
+      "slug": "note-70t",
+      "clean": "Note 70T",
+      "year": "2025",
+      "serie": "Note Series",
+      "codes": "RMX5313",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-note-70t.jpg",
+      "pics": "https://www.gsmarena.com/realme_note_70t-pictures-14007.php",
+      "spec": "https://www.gsmarena.com/realme_note_70t-14007.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/note-70t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10042",
+      "webp": {
+        "bytes": 4192
+      }
+    },
+    {
+      "slug": "note-70",
+      "clean": "Note 70",
+      "year": "2025",
+      "serie": "Note Series",
+      "codes": "RMX5313",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/realme_note_70-pictures-14436.php",
+      "spec": "https://www.gsmarena.com/realme_note_70-14436.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con realme: Note 70T; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/realme/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "realme-c75",
+      "clean": "Realme C75",
+      "year": "2025",
+      "serie": "C Series",
+      "codes": "RMX3943",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c75-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_c75_5g-pictures-13837.php",
+      "spec": "https://www.gsmarena.com/realme_c75_5g-13837.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c75.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11427",
+      "webp": {
+        "bytes": 5432
+      }
+    },
+    {
+      "slug": "realme-c67-5g",
+      "clean": "Realme C67 5G",
+      "year": "2023",
+      "serie": "C Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c67-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_c67-pictures-12728.php",
+      "spec": "https://www.gsmarena.com/realme_c67-12728.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/realme-c67-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7787",
+      "webp": {
+        "bytes": 4802
+      }
+    },
+    {
+      "slug": "realme-c65-5g",
+      "clean": "Realme C65 5G",
+      "year": "2024",
+      "serie": "C Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/realme_c65_5g-pictures-12963.php",
+      "spec": "https://www.gsmarena.com/realme_c65_5g-12963.php",
+      "fotonota": "",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena",
+        "Sin foto trasera clara: GSMArena no tiene bigpic; la imagen de lanzamiento muestra el frente con una persona y la galería muestra un archivo de Realme 12x"
+      ],
+      "imagen": "assets/hc/modelos/realme/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "realme-c63-5g",
+      "clean": "Realme C63 5G",
+      "year": "2024",
+      "serie": "C Series",
+      "codes": "RMX3950",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-v60.jpg",
+      "pics": "https://www.gsmarena.com/realme_c63_5g-pictures-13260.php",
+      "spec": "https://www.gsmarena.com/realme_c63_5g-13260.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c63-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7532",
+      "webp": {
+        "bytes": 4698
+      }
+    },
+    {
+      "slug": "realme-c63",
+      "clean": "Realme C63",
+      "year": "2024",
+      "serie": "C Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c63.jpg",
+      "pics": "https://www.gsmarena.com/realme_c63-pictures-13090.php",
+      "spec": "https://www.gsmarena.com/realme_c63-13090.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/realme-c63.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8798",
+      "webp": {
+        "bytes": 5900
+      }
+    },
+    {
+      "slug": "realme-c61",
+      "clean": "Realme C61",
+      "year": "2024",
+      "serie": "C Series",
+      "codes": "RMX3939, RMX3930",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c61-int.jpg",
+      "pics": "https://www.gsmarena.com/realme_c61-pictures-13236.php",
+      "spec": "https://www.gsmarena.com/realme_c61-13236.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c61.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7224",
+      "webp": {
+        "bytes": 4376
+      }
+    },
+    {
+      "slug": "realme-c55",
+      "clean": "Realme C55",
+      "year": "2023",
+      "serie": "C Series",
+      "codes": "RMX3710",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c55.jpg",
+      "pics": "https://www.gsmarena.com/realme_c55-pictures-12159.php",
+      "spec": "https://www.gsmarena.com/realme_c55-12159.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c55.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11661",
+      "webp": {
+        "bytes": 7832
+      }
+    },
+    {
+      "slug": "realme-c35",
+      "clean": "Realme C35",
+      "year": "2022",
+      "serie": "C Series",
+      "codes": "RMX3511",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c35.jpg",
+      "pics": "https://www.gsmarena.com/realme_c35-pictures-11353.php",
+      "spec": "https://www.gsmarena.com/realme_c35-11353.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c35.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7325",
+      "webp": {
+        "bytes": 4362
+      }
+    },
+    {
+      "slug": "realme-c33",
+      "clean": "Realme C33",
+      "year": "2022",
+      "serie": "C Series",
+      "codes": "RMX3624",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c33.jpg",
+      "pics": "https://www.gsmarena.com/realme_c33-pictures-11849.php",
+      "spec": "https://www.gsmarena.com/realme_c33-11849.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c33.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8338",
+      "webp": {
+        "bytes": 4882
+      }
+    },
+    {
+      "slug": "realme-c31",
+      "clean": "Realme C31",
+      "year": "2022",
+      "serie": "C Series",
+      "codes": "RMX3501",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c31.jpg",
+      "pics": "https://www.gsmarena.com/realme_c31-pictures-11437.php",
+      "spec": "https://www.gsmarena.com/realme_c31-11437.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c31.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10733",
+      "webp": {
+        "bytes": 5200
+      }
+    },
+    {
+      "slug": "realme-c30",
+      "clean": "Realme C30",
+      "year": "2022",
+      "serie": "C Series",
+      "codes": "RMX3581, RMX3623",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c30--.jpg",
+      "pics": "https://www.gsmarena.com/realme_c30-pictures-11621.php",
+      "spec": "https://www.gsmarena.com/realme_c30-11621.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c30.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11664",
+      "webp": {
+        "bytes": 5046
+      }
+    },
+    {
+      "slug": "realme-c3i",
+      "clean": "Realme C3i",
+      "year": "2020",
+      "serie": "C Series",
+      "codes": "RMX2027, RMX2020",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/realme_c3i-pictures-10310.php",
+      "spec": "https://www.gsmarena.com/realme_c3i-10310.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Realme C3; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/realme/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "realme-c3",
+      "clean": "Realme C3",
+      "year": "2020",
+      "serie": "C Series",
+      "codes": "RMX2027, RMX2020, RMX2021",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c3-2020.jpg",
+      "pics": "https://www.gsmarena.com/realme_c3-pictures-10056.php",
+      "spec": "https://www.gsmarena.com/realme_c3-10056.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11846",
+      "webp": {
+        "bytes": 7200
+      }
+    },
+    {
+      "slug": "realme-c25y",
+      "clean": "Realme C25Y",
+      "year": "2021",
+      "serie": "C Series",
+      "codes": "RMX3265, RMX3268, RMX3269",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c25y.jpg",
+      "pics": "https://www.gsmarena.com/realme_c25y-pictures-11109.php",
+      "spec": "https://www.gsmarena.com/realme_c25y-11109.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c25y.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12398",
+      "webp": {
+        "bytes": 8680
+      }
+    },
+    {
+      "slug": "realme-c21y",
+      "clean": "Realme C21Y",
+      "year": "2021",
+      "serie": "C Series",
+      "codes": "RMX3261, RMX3263",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c21y.jpg",
+      "pics": "https://www.gsmarena.com/realme_c21y-pictures-10999.php",
+      "spec": "https://www.gsmarena.com/realme_c21y-10999.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c21y.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7210",
+      "webp": {
+        "bytes": 3920
+      }
+    },
+    {
+      "slug": "realme-c21",
+      "clean": "Realme C21",
+      "year": "2021",
+      "serie": "C Series",
+      "codes": "RMX3201",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c21.jpg",
+      "pics": "https://www.gsmarena.com/realme_c21-pictures-10759.php",
+      "spec": "https://www.gsmarena.com/realme_c21-10759.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c21.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7848",
+      "webp": {
+        "bytes": 4434
+      }
+    },
+    {
+      "slug": "realme-c20",
+      "clean": "Realme C20",
+      "year": "2021",
+      "serie": "C Series",
+      "codes": "RMX3063, RMX3061",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c20-r1.jpg",
+      "pics": "https://www.gsmarena.com/realme_c20-pictures-10690.php",
+      "spec": "https://www.gsmarena.com/realme_c20-10690.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c20.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10188",
+      "webp": {
+        "bytes": 4634
+      }
+    },
+    {
+      "slug": "realme-c17",
+      "clean": "Realme C17",
+      "year": "2020",
+      "serie": "C Series",
+      "codes": "RMX2101",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c17.jpg",
+      "pics": "https://www.gsmarena.com/realme_c17-pictures-10439.php",
+      "spec": "https://www.gsmarena.com/realme_c17-10439.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c17.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20195",
+      "webp": {
+        "bytes": 9812
+      }
+    },
+    {
+      "slug": "realme-c15",
+      "clean": "Realme C15",
+      "year": "2020",
+      "serie": "C Series",
+      "codes": "RMX2180",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c15-r1.jpg",
+      "pics": "https://www.gsmarena.com/realme_c15-pictures-10326.php",
+      "spec": "https://www.gsmarena.com/realme_c15-10326.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c15.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10888",
+      "webp": {
+        "bytes": 4818
+      }
+    },
+    {
+      "slug": "realme-c12",
+      "clean": "Realme C12",
+      "year": "2020",
+      "serie": "C Series",
+      "codes": "RMX2189",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c12.jpg",
+      "pics": "https://www.gsmarena.com/realme_c12-pictures-10369.php",
+      "spec": "https://www.gsmarena.com/realme_c12-10369.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c12.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12001",
+      "webp": {
+        "bytes": 5428
+      }
+    },
+    {
+      "slug": "realme-c11",
+      "clean": "Realme C11",
+      "year": "2020",
+      "serie": "C Series",
+      "codes": "RMX2185",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-c11.jpg",
+      "pics": "https://www.gsmarena.com/realme_c11-pictures-10308.php",
+      "spec": "https://www.gsmarena.com/realme_c11-10308.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-c11.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9894",
+      "webp": {
+        "bytes": 4296
+      }
+    },
+    {
+      "slug": "x7-pro",
+      "clean": "X7 Pro",
+      "year": "2020",
+      "serie": "X Series",
+      "codes": "RMX2121, RMX2111",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-x7-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_x7_pro-pictures-10380.php",
+      "spec": "https://www.gsmarena.com/realme_x7_pro-10380.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/x7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15460",
+      "webp": {
+        "bytes": 7906
+      }
+    },
+    {
+      "slug": "x7-max-5g",
+      "clean": "X7 Max 5G",
+      "year": "2021",
+      "serie": "X Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-x7-max-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_x7_max_5g-pictures-10883.php",
+      "spec": "https://www.gsmarena.com/realme_x7_max_5g-10883.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/x7-max-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11240",
+      "webp": {
+        "bytes": 7532
+      }
+    },
+    {
+      "slug": "x7",
+      "clean": "X7",
+      "year": "2020",
+      "serie": "X Series",
+      "codes": "RMX2176",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-x7-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_x7-pictures-10408.php",
+      "spec": "https://www.gsmarena.com/realme_x7-10408.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/x7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 17186",
+      "webp": {
+        "bytes": 8992
+      }
+    },
+    {
+      "slug": "x50-5g",
+      "clean": "X50 5G",
+      "year": "2020",
+      "serie": "X Series",
+      "codes": "RMX2144",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-x50-5g-eu.jpg",
+      "pics": "https://www.gsmarena.com/realme_x50_5g-pictures-10319.php",
+      "spec": "https://www.gsmarena.com/realme_x50_5g-10319.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/x50-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10256",
+      "webp": {
+        "bytes": 4032
+      }
+    },
+    {
+      "slug": "x3-superzoom",
+      "clean": "X3 SuperZoom",
+      "year": "2020",
+      "serie": "X Series",
+      "codes": "RMX2086",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-x3-superzoom.jpg",
+      "pics": "https://www.gsmarena.com/realme_x3_superzoom-pictures-10250.php",
+      "spec": "https://www.gsmarena.com/realme_x3_superzoom-10250.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/x3-superzoom.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16973",
+      "webp": {
+        "bytes": 8510
+      }
+    },
+    {
+      "slug": "x3",
+      "clean": "X3",
+      "year": "2020",
+      "serie": "X Series",
+      "codes": "RMX2142, RMX2081, RMX2085, RMX2083",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-x3.jpg",
+      "pics": "https://www.gsmarena.com/realme_x3-pictures-10198.php",
+      "spec": "https://www.gsmarena.com/realme_x3-10198.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/x3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 17561",
+      "webp": {
+        "bytes": 8426
+      }
+    },
+    {
+      "slug": "x2-pro",
+      "clean": "X2 Pro",
+      "year": "2019",
+      "serie": "X Series",
+      "codes": "RMX1931",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-x2-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_x2_pro-pictures-9904.php",
+      "spec": "https://www.gsmarena.com/realme_x2_pro-9904.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/x2-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7750",
+      "webp": {
+        "bytes": 4666
+      }
+    },
+    {
+      "slug": "narzo-60x",
+      "clean": "Narzo 60X",
+      "year": "2023",
+      "serie": "Narzo Series",
+      "codes": "RMX3782, RMX3710",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-60x-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_60x-pictures-12542.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_60x-12542.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-60x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8715",
+      "webp": {
+        "bytes": 5254
+      }
+    },
+    {
+      "slug": "narzo-n55",
+      "clean": "Narzo N55",
+      "year": "2023",
+      "serie": "Narzo Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-n55.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_n55-pictures-12227.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_n55-12227.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/narzo-n55.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11660",
+      "webp": {
+        "bytes": 7342
+      }
+    },
+    {
+      "slug": "narzo-50a-prime",
+      "clean": "Narzo 50A Prime",
+      "year": "2022",
+      "serie": "Narzo Series",
+      "codes": "RMX3516, RMX3517",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-50a-prime.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_50a_prime-pictures-11435.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_50a_prime-11435.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-50a-prime.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16008",
+      "webp": {
+        "bytes": 7706
+      }
+    },
+    {
+      "slug": "narzo-50-pro",
+      "clean": "Narzo 50 Pro",
+      "year": "2022",
+      "serie": "Narzo Series",
+      "codes": "RMX3395, RMX3396",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-50-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_50_pro-pictures-11532.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_50_pro-11532.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-50-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16303",
+      "webp": {
+        "bytes": 7842
+      }
+    },
+    {
+      "slug": "narzo-50i-prime",
+      "clean": "Narzo 50i Prime",
+      "year": "2022",
+      "serie": "Narzo Series",
+      "codes": "RMX3506",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-50i-prime.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_50i_prime-pictures-11630.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_50i_prime-11630.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-50i-prime.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10759",
+      "webp": {
+        "bytes": 6872
+      }
+    },
+    {
+      "slug": "narzo-50i",
+      "clean": "Narzo 50i",
+      "year": "2021",
+      "serie": "Narzo Series",
+      "codes": "RMX3235",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-50i.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_50i-pictures-11123.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_50i-11123.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-50i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11135",
+      "webp": {
+        "bytes": 7636
+      }
+    },
+    {
+      "slug": "narzo-50",
+      "clean": "Narzo 50",
+      "year": "2022",
+      "serie": "Narzo Series",
+      "codes": "RMX3286",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-50.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_50-pictures-11377.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_50-11377.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-50.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12418",
+      "webp": {
+        "bytes": 9224
+      }
+    },
+    {
+      "slug": "narzo-30-pro",
+      "clean": "Narzo 30 Pro",
+      "year": "2021",
+      "serie": "Narzo Series",
+      "codes": "RMX2117",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-30-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_30_pro_5g-pictures-10736.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_30_pro_5g-10736.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-30-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11428",
+      "webp": {
+        "bytes": 7608
+      }
+    },
+    {
+      "slug": "narzo-30-5g",
+      "clean": "Narzo 30 5G",
+      "year": "2021",
+      "serie": "Narzo Series",
+      "codes": "RMX3242",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-30-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_30_5g-pictures-10928.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_30_5g-10928.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-30-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12245",
+      "webp": {
+        "bytes": 7848
+      }
+    },
+    {
+      "slug": "narzo-20a",
+      "clean": "Narzo 20A",
+      "year": "2020",
+      "serie": "Narzo Series",
+      "codes": "RMX2050",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-20a.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_20a-pictures-10457.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_20a-10457.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/narzo-20a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11539",
+      "webp": {
+        "bytes": 5548
+      }
+    },
+    {
+      "slug": "narzo",
+      "clean": "Narzo",
+      "year": "2020",
+      "serie": "Narzo Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-indonesia.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo-pictures-10309.php",
+      "spec": "https://www.gsmarena.com/realme_narzo-10309.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/narzo.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14377",
+      "webp": {
+        "bytes": 7544
+      }
+    },
+    {
+      "slug": "narzo-80-lite",
+      "clean": "Narzo 80 Lite",
+      "year": "2025",
+      "serie": "Narzo Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-80-lite-4g-.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_80_lite-pictures-14023.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_80_lite-14023.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/narzo-80-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8783",
+      "webp": {
+        "bytes": 3692
+      }
+    },
+    {
+      "slug": "narzo-n63",
+      "clean": "Narzo N63",
+      "year": "2024",
+      "serie": "Narzo Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-n63.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_n63-pictures-13120.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_n63-13120.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/narzo-n63.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7154",
+      "webp": {
+        "bytes": 4530
+      }
+    },
+    {
+      "slug": "narzo-n61",
+      "clean": "Narzo N61",
+      "year": "2024",
+      "serie": "Narzo Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-narzo-n61.jpg",
+      "pics": "https://www.gsmarena.com/realme_narzo_n61-pictures-13232.php",
+      "spec": "https://www.gsmarena.com/realme_narzo_n61-13232.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/narzo-n61.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7439",
+      "webp": {
+        "bytes": 4628
+      }
+    },
+    {
+      "slug": "gt-7-pro",
+      "clean": "GT 7 Pro",
+      "year": "2024",
+      "serie": "GT Series",
+      "codes": "RMX5010, RMX5011",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt7-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_7_pro-pictures-13470.php",
+      "spec": "https://www.gsmarena.com/realme_gt_7_pro-13470.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7371",
+      "webp": {
+        "bytes": 4472
+      }
+    },
+    {
+      "slug": "gt2-pro",
+      "clean": "GT2 Pro",
+      "year": "2022",
+      "serie": "GT Series",
+      "codes": "RMX3301, RMX3300",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt2-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt2_pro-pictures-11228.php",
+      "spec": "https://www.gsmarena.com/realme_gt2_pro-11228.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt2-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12205",
+      "webp": {
+        "bytes": 4210
+      }
+    },
+    {
+      "slug": "gt-master",
+      "clean": "GT Master",
+      "year": "2021",
+      "serie": "GT Series",
+      "codes": "RMX3363, RMX3360, RMX3361",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-master.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_master-pictures-11001.php",
+      "spec": "https://www.gsmarena.com/realme_gt_master-11001.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-master.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6811",
+      "webp": {
+        "bytes": 4082
+      }
+    },
+    {
+      "slug": "gt-neo6",
+      "clean": "GT Neo6",
+      "year": "2024",
+      "serie": "GT Series",
+      "codes": "RMX3852",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-neo6.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_neo6-pictures-12991.php",
+      "spec": "https://www.gsmarena.com/realme_gt_neo6-12991.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-neo6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6824",
+      "webp": {
+        "bytes": 4096
+      }
+    },
+    {
+      "slug": "gt-6t",
+      "clean": "GT 6T",
+      "year": "2024",
+      "serie": "GT Series",
+      "codes": "RMX3853",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/realme_gt_6t-pictures-13010.php",
+      "spec": "https://www.gsmarena.com/realme_gt_6t-13010.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con GT Neo6 SE; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/realme/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "gt-6",
+      "clean": "GT 6",
+      "year": "2024",
+      "serie": "GT Series",
+      "codes": "RMX3851, RMX3800",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt6.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_6-pictures-13103.php",
+      "spec": "https://www.gsmarena.com/realme_gt_6-13103.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 19773",
+      "webp": {
+        "bytes": 3902
+      }
+    },
+    {
+      "slug": "gt5-pro",
+      "clean": "GT5 Pro",
+      "year": "2023",
+      "serie": "GT Series",
+      "codes": "RMX3888",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt5-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt5_pro-pictures-12646.php",
+      "spec": "https://www.gsmarena.com/realme_gt5_pro-12646.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt5-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7397",
+      "webp": {
+        "bytes": 4256
+      }
+    },
+    {
+      "slug": "gt3",
+      "clean": "GT3",
+      "year": "2023",
+      "serie": "GT Series",
+      "codes": "RMX3709",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-neo5.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt3-pictures-12120.php",
+      "spec": "https://www.gsmarena.com/realme_gt3-12120.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5633",
+      "webp": {
+        "bytes": 3194
+      }
+    },
+    {
+      "slug": "gt2",
+      "clean": "GT2",
+      "year": "2022",
+      "serie": "GT Series",
+      "codes": "RMX3310, RMX3312, RMX3311",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt2.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt2-pictures-11307.php",
+      "spec": "https://www.gsmarena.com/realme_gt2-11307.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14132",
+      "webp": {
+        "bytes": 4786
+      }
+    },
+    {
+      "slug": "gt-neo6-se",
+      "clean": "GT Neo6 SE",
+      "year": "2024",
+      "serie": "GT Series",
+      "codes": "RMX3850",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-neo6-se.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_neo6_se-pictures-12898.php",
+      "spec": "https://www.gsmarena.com/realme_gt_neo6_se-12898.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-neo6-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6280",
+      "webp": {
+        "bytes": 3912
+      }
+    },
+    {
+      "slug": "gt-neo-3t",
+      "clean": "GT Neo 3T",
+      "year": "2022",
+      "serie": "GT Series",
+      "codes": "RMX3372, RMX3371",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-neo-3-gt.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_neo_3t-pictures-11609.php",
+      "spec": "https://www.gsmarena.com/realme_gt_neo_3t-11609.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-neo-3t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 23553",
+      "webp": {
+        "bytes": 5002
+      }
+    },
+    {
+      "slug": "gt-neo-3-150w",
+      "clean": "GT Neo 3 150W",
+      "year": "2022",
+      "serie": "GT Series",
+      "codes": "RMX3563, RMX3562",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/realme_gt_neo_3_150w-pictures-11597.php",
+      "spec": "https://www.gsmarena.com/realme_gt_neo_3_150w-11597.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con GT Neo 3; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/realme/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "gt-neo-3",
+      "clean": "GT Neo 3",
+      "year": "2022",
+      "serie": "GT Series",
+      "codes": "RMX3561, RMX3560",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-neo3-new.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_neo_3-pictures-11436.php",
+      "spec": "https://www.gsmarena.com/realme_gt_neo_3-11436.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-neo-3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15599",
+      "webp": {
+        "bytes": 7758
+      }
+    },
+    {
+      "slug": "gt-neo2t",
+      "clean": "GT Neo2T",
+      "year": "2021",
+      "serie": "GT Series",
+      "codes": "RMX3357",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-neo2t.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_neo2t-pictures-11163.php",
+      "spec": "https://www.gsmarena.com/realme_gt_neo2t-11163.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-neo2t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8306",
+      "webp": {
+        "bytes": 5324
+      }
+    },
+    {
+      "slug": "gt-neo-2",
+      "clean": "GT Neo 2",
+      "year": "2021",
+      "serie": "GT Series",
+      "codes": "RMX3370",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-neo2.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_neo2-pictures-11074.php",
+      "spec": "https://www.gsmarena.com/realme_gt_neo2-11074.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-neo-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9879",
+      "webp": {
+        "bytes": 6016
+      }
+    },
+    {
+      "slug": "gt-neo",
+      "clean": "GT Neo",
+      "year": "2021",
+      "serie": "GT Series",
+      "codes": "RMX3031",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-neo.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_neo-pictures-10812.php",
+      "spec": "https://www.gsmarena.com/realme_gt_neo-10812.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-neo.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12782",
+      "webp": {
+        "bytes": 8404
+      }
+    },
+    {
+      "slug": "gt-5g",
+      "clean": "GT 5G",
+      "year": "2021",
+      "serie": "GT Series",
+      "codes": "RMX2202",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_gt_5g-pictures-10689.php",
+      "spec": "https://www.gsmarena.com/realme_gt_5g-10689.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/gt-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13076",
+      "webp": {
+        "bytes": 8500
+      }
+    },
+    {
+      "slug": "q5-pro",
+      "clean": "Q5 Pro",
+      "year": "2022",
+      "serie": "Q Series",
+      "codes": "RMX3372",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-q5-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_q5_pro-pictures-11475.php",
+      "spec": "https://www.gsmarena.com/realme_q5_pro-11475.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/q5-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14740",
+      "webp": {
+        "bytes": 5818
+      }
+    },
+    {
+      "slug": "q3-pro-carnival",
+      "clean": "Q3 Pro Carnival",
+      "year": "2021",
+      "serie": "Q Series",
+      "codes": "RMX3142",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-q3-pro-carnival-edition.jpg",
+      "pics": "https://www.gsmarena.com/realme_q3_pro_carnival-pictures-10923.php",
+      "spec": "https://www.gsmarena.com/realme_q3_pro_carnival-10923.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/q3-pro-carnival.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10916",
+      "webp": {
+        "bytes": 7112
+      }
+    },
+    {
+      "slug": "q3-pro-5g",
+      "clean": "Q3 Pro 5G",
+      "year": "2021",
+      "serie": "Q Series",
+      "codes": "RMX2205",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-q3-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_q3_pro_5g-pictures-10871.php",
+      "spec": "https://www.gsmarena.com/realme_q3_pro_5g-10871.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/q3-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9507",
+      "webp": {
+        "bytes": 5798
+      }
+    },
+    {
+      "slug": "q3i-5g",
+      "clean": "Q3i 5G",
+      "year": "2021",
+      "serie": "Q Series",
+      "codes": "RMX3042",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-q3i.jpg",
+      "pics": "https://www.gsmarena.com/realme_q3i_5g-pictures-10872.php",
+      "spec": "https://www.gsmarena.com/realme_q3i_5g-10872.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/q3i-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11426",
+      "webp": {
+        "bytes": 7220
+      }
+    },
+    {
+      "slug": "q2-pro",
+      "clean": "Q2 Pro",
+      "year": "2020",
+      "serie": "Q Series",
+      "codes": "RMX2173",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-q2-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_q2_pro-pictures-10505.php",
+      "spec": "https://www.gsmarena.com/realme_q2_pro-10505.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/q2-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12537",
+      "webp": {
+        "bytes": 5946
+      }
+    },
+    {
+      "slug": "q2",
+      "clean": "Q2",
+      "year": "2020",
+      "serie": "Q Series",
+      "codes": "RMX2117",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-q2.jpg",
+      "pics": "https://www.gsmarena.com/realme_q2-pictures-10506.php",
+      "spec": "https://www.gsmarena.com/realme_q2-10506.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/q2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15915",
+      "webp": {
+        "bytes": 7888
+      }
+    },
+    {
+      "slug": "v50s",
+      "clean": "V50s",
+      "year": "2023",
+      "serie": "V Series",
+      "codes": "RMX3781, RMX3783",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-v50s.jpg",
+      "pics": "https://www.gsmarena.com/realme_v50s-pictures-12703.php",
+      "spec": "https://www.gsmarena.com/realme_v50s-12703.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/v50s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7715",
+      "webp": {
+        "bytes": 4886
+      }
+    },
+    {
+      "slug": "v50",
+      "clean": "V50",
+      "year": "",
+      "serie": "V Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado); no se confirmó una ficha específica de Realme V50"
+      ],
+      "imagen": "assets/hc/modelos/realme/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "v25",
+      "clean": "V25",
+      "year": "2022",
+      "serie": "V Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-v25.jpg",
+      "pics": "https://www.gsmarena.com/realme_v25-pictures-11400.php",
+      "spec": "https://www.gsmarena.com/realme_v25-11400.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/v25.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13977",
+      "webp": {
+        "bytes": 10130
+      }
+    },
+    {
+      "slug": "v15-5g",
+      "clean": "V15 5G",
+      "year": "2021",
+      "serie": "V Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-v15-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_v15_5g-pictures-10664.php",
+      "spec": "https://www.gsmarena.com/realme_v15_5g-10664.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/v15-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 19713",
+      "webp": {
+        "bytes": 9644
+      }
+    },
+    {
+      "slug": "v13-5g",
+      "clean": "V13 5G",
+      "year": "2021",
+      "serie": "V Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-v13-5g.jpg",
+      "pics": "https://www.gsmarena.com/realme_v13_5g-pictures-10822.php",
+      "spec": "https://www.gsmarena.com/realme_v13_5g-10822.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/v13-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9286",
+      "webp": {
+        "bytes": 5630
+      }
+    },
+    {
+      "slug": "v5-5g",
+      "clean": "V5 5G",
+      "year": "2020",
+      "serie": "V Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-v5.jpg",
+      "pics": "https://www.gsmarena.com/realme_v5_5g-pictures-10352.php",
+      "spec": "https://www.gsmarena.com/realme_v5_5g-10352.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/realme/v5-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12651",
+      "webp": {
+        "bytes": 6496
+      }
+    },
+    {
+      "slug": "realme-p4-pro",
+      "clean": "Realme P4 Pro",
+      "year": "2025",
+      "serie": "P Series",
+      "codes": "RMX5116",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-p4-pro.jpg",
+      "pics": "https://www.gsmarena.com/realme_p4_pro_5g-pictures-14086.php",
+      "spec": "https://www.gsmarena.com/realme_p4_pro_5g-14086.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-p4-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7745",
+      "webp": {
+        "bytes": 3180
+      }
+    },
+    {
+      "slug": "realme-p3x",
+      "clean": "Realme P3x",
+      "year": "2025",
+      "serie": "P Series",
+      "codes": "RMX3944",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/realme-p3x.jpg",
+      "pics": "https://www.gsmarena.com/realme_p3x-pictures-13665.php",
+      "spec": "https://www.gsmarena.com/realme_p3x-13665.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/realme/realme-p3x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7825",
+      "webp": {
+        "bytes": 4802
+      }
+    }
+  ]
+}

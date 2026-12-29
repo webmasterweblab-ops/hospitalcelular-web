@@ -487,6 +487,14 @@ const FASE1 = {
   poco: { logo: "assets/hc/marcas/poco.png", buscar: "Buscar modelo POCO…", desc: "Reparación de POCO en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
   huawei: { logo: "assets/hc/marcas/huawei.png", buscar: "Buscar modelo Huawei…", desc: "Reparación de Huawei en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
   honor: { logo: "assets/hc/marcas/honor.png", buscar: "Buscar modelo Honor…", desc: "Reparación de Honor en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  oppo: { logo: "assets/hc/marcas/oppo.png", buscar: "Buscar modelo OPPO…", desc: "Reparación de OPPO en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  realme: { logo: "assets/hc/marcas/realme.png", buscar: "Buscar modelo Realme…", desc: "Reparación de Realme en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  oneplus: { logo: "assets/hc/marcas/oneplus.png", buscar: "Buscar modelo OnePlus…", desc: "Reparación de OnePlus en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  pixel: { logo: "assets/hc/marcas/google-pixel.png", buscar: "Buscar modelo Google Pixel…", desc: "Reparación de Google Pixel en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  lenovo: { logo: "assets/hc/marcas/lenovo.png", buscar: "Buscar modelo Lenovo…", desc: "Reparación de Lenovo en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  zte: { logo: "assets/hc/marcas/zte.png", buscar: "Buscar modelo ZTE…", desc: "Reparación de ZTE en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  lg: { logo: "assets/hc/marcas/lg.png", buscar: "Buscar modelo LG…", desc: "Reparación de LG en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  alcatel: { logo: "assets/hc/marcas/alcatel.png", buscar: "Buscar modelo Alcatel…", desc: "Reparación de Alcatel en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
 };
 function aniosCatalogo(mods) {
   const years = [...new Set(mods.map(m => parseInt(m.anio, 10)).filter(Boolean))].sort((a, b) => b - a);
@@ -879,7 +887,7 @@ if (MODE !== "produccion") {
     const boot = t.match(/window\.HC_BOOT=(\{.*?\});/);
     let necesita = t.includes('id="land-shop"');
     if (boot) { try { necesita = necesita || JSON.parse(boot[1]).route === "modelos"; } catch (e) {} }
-    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=92" defer></script>')); conModelos++; }
+    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=93" defer></script>')); conModelos++; }
     else sinModelos++;
   }
   console.log(`[${MODE}] modelos.js en HTML: ${conModelos} páginas que lo usan al arrancar; bajo demanda en ${sinModelos} páginas`);

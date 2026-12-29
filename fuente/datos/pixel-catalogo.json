@@ -1,0 +1,700 @@
+{
+  "fuente": "pixel_3d06.json",
+  "nota": "Fotos oficiales GSMArena (bigpic o galería del modelo). Sin foto propia verificada se usa placeholder. No reutilizar fotos ni fotos de Samsung.",
+  "modelos": [
+    {
+      "slug": "pixel-11-pro-fold",
+      "clean": "Pixel 11 Pro Fold",
+      "year": "2026",
+      "serie": "Pixel Fold Series",
+      "codes": "GZDQ6",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-11-pro-fold.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_11_pro_fold-pictures-14874.php",
+      "spec": "https://www.gsmarena.com/google_pixel_11_pro_fold-14874.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [
+        "Sin foto propia verificada: la imagen mostrada por GSMArena corresponde a Samsung Galaxy Z Fold"
+      ],
+      "imagen": "assets/hc/modelos/pixel/pixel-11-pro-fold.webp",
+      "fotoReal": true,
+      "download": "200 official 10400",
+      "webp": {
+        "bytes": 4112
+      }
+    },
+    {
+      "slug": "pixel-11-pro-xl",
+      "clean": "Pixel 11 Pro XL",
+      "year": "2026",
+      "serie": "Pixel Series",
+      "codes": "G4HCD, GBC0H",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-11-pro-xl.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_11_pro_xl_5g-pictures-14800.php",
+      "spec": "https://www.gsmarena.com/google_pixel_11_pro_xl_5g-14800.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-11-pro-xl.webp",
+      "fotoReal": true,
+      "download": "200 official 10713",
+      "webp": {
+        "bytes": 4836
+      }
+    },
+    {
+      "slug": "pixel-11-pro",
+      "clean": "Pixel 11 Pro",
+      "year": "2026",
+      "serie": "Pixel Series",
+      "codes": "GM45K, G7SWN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-11-pro.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_11_pro_5g-pictures-14801.php",
+      "spec": "https://www.gsmarena.com/google_pixel_11_pro_5g-14801.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-11-pro.webp",
+      "fotoReal": true,
+      "download": "200 official 10332",
+      "webp": {
+        "bytes": 4890
+      }
+    },
+    {
+      "slug": "pixel-11",
+      "clean": "Pixel 11",
+      "year": "2026",
+      "serie": "Pixel Series",
+      "codes": "GUJ0N, GPQQ7",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-11.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_11_5g-pictures-14799.php",
+      "spec": "https://www.gsmarena.com/google_pixel_11_5g-14799.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-11.webp",
+      "fotoReal": true,
+      "download": "200 official 9267",
+      "webp": {
+        "bytes": 3410
+      }
+    },
+    {
+      "slug": "pixel-10a",
+      "clean": "Pixel 10a",
+      "year": "2026",
+      "serie": "Pixel a Series",
+      "codes": "GE1GQ, GV0BP, G4H7L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10a.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_10a_5g-pictures-14474.php",
+      "spec": "https://www.gsmarena.com/google_pixel_10a_5g-14474.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-10a.webp",
+      "fotoReal": true,
+      "download": "200 official 9044",
+      "webp": {
+        "bytes": 3320
+      }
+    },
+    {
+      "slug": "pixel-10-pro-fold",
+      "clean": "Pixel 10 Pro Fold",
+      "year": "",
+      "serie": "Pixel Fold Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "fotoReal": false,
+      "download": "sin ficha verificada",
+      "webp": null
+    },
+    {
+      "slug": "pixel-10-pro-xl",
+      "clean": "Pixel 10 Pro XL",
+      "year": "",
+      "serie": "Pixel Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "fotoReal": false,
+      "download": "sin ficha verificada",
+      "webp": null
+    },
+    {
+      "slug": "pixel-10-pro",
+      "clean": "Pixel 10 Pro",
+      "year": "",
+      "serie": "Pixel Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "fotoReal": false,
+      "download": "sin ficha verificada",
+      "webp": null
+    },
+    {
+      "slug": "pixel-10",
+      "clean": "Pixel 10",
+      "year": "2025",
+      "serie": "Pixel Series",
+      "codes": "GK2MP, GLBW0, GL066",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-10-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_10-ampp-pictures-13979.php",
+      "spec": "https://www.gsmarena.com/google_pixel_10-ampp-13979.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-10.webp",
+      "fotoReal": true,
+      "download": "200 official 8801",
+      "webp": {
+        "bytes": 3352
+      }
+    },
+    {
+      "slug": "pixel-9a",
+      "clean": "Pixel 9a",
+      "year": "2025",
+      "serie": "Pixel a Series",
+      "codes": "GXQ96, GTF7P, G3Y12",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9a.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_9a-pictures-13478.php",
+      "spec": "https://www.gsmarena.com/google_pixel_9a-13478.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-9a.webp",
+      "fotoReal": true,
+      "download": "200 official 8338",
+      "webp": {
+        "bytes": 4762
+      }
+    },
+    {
+      "slug": "pixel-9-pro-xl",
+      "clean": "Pixel 9 Pro XL",
+      "year": "2024",
+      "serie": "Pixel Series",
+      "codes": "GGX8B, GZC4K, GQ57S",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-pro-xl-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_9_pro_xl-pictures-13217.php",
+      "spec": "https://www.gsmarena.com/google_pixel_9_pro_xl-13217.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-9-pro-xl.webp",
+      "fotoReal": true,
+      "download": "200 official 8442",
+      "webp": {
+        "bytes": 5404
+      }
+    },
+    {
+      "slug": "pixel-9-pro-fold",
+      "clean": "Pixel 9 Pro Fold",
+      "year": "2024",
+      "serie": "Pixel Fold Series",
+      "codes": "GGH2X, GC15S",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-pro-fold-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_9_pro_fold-pictures-13220.php",
+      "spec": "https://www.gsmarena.com/google_pixel_9_pro_fold-13220.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-9-pro-fold.webp",
+      "fotoReal": true,
+      "download": "200 official 8321",
+      "webp": {
+        "bytes": 5198
+      }
+    },
+    {
+      "slug": "pixel-9-pro",
+      "clean": "Pixel 9 Pro",
+      "year": "2024",
+      "serie": "Pixel Series",
+      "codes": "GR83Y, GEC77, GWVK6",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-pro-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_9_pro-pictures-13218.php",
+      "spec": "https://www.gsmarena.com/google_pixel_9_pro-13218.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-9-pro.webp",
+      "fotoReal": true,
+      "download": "200 official 8178",
+      "webp": {
+        "bytes": 5094
+      }
+    },
+    {
+      "slug": "pixel-9",
+      "clean": "Pixel 9",
+      "year": "2024",
+      "serie": "Pixel Series",
+      "codes": "G2YBB, GUR25, G1B60",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-9-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_9-pictures-13219.php",
+      "spec": "https://www.gsmarena.com/google_pixel_9-13219.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-9.webp",
+      "fotoReal": true,
+      "download": "200 official 7985",
+      "webp": {
+        "bytes": 4962
+      }
+    },
+    {
+      "slug": "pixel-8a",
+      "clean": "Pixel 8a",
+      "year": "2024",
+      "serie": "Pixel a Series",
+      "codes": "GKV4X, G6GPR, G8HHN, G576D",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-8a.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_8a-pictures-12937.php",
+      "spec": "https://www.gsmarena.com/google_pixel_8a-12937.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-8a.webp",
+      "fotoReal": true,
+      "download": "200 official 9291",
+      "webp": {
+        "bytes": 6312
+      }
+    },
+    {
+      "slug": "pixel-8-pro",
+      "clean": "Pixel 8 Pro",
+      "year": "",
+      "serie": "Pixel Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "fotoReal": false,
+      "download": "sin ficha verificada",
+      "webp": null
+    },
+    {
+      "slug": "pixel-8",
+      "clean": "Pixel 8",
+      "year": "2023",
+      "serie": "Pixel Series",
+      "codes": "GKWS6, G9BQD, GA04851-US, GZPFO, GPJ41",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-8.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_8-pictures-12546.php",
+      "spec": "https://www.gsmarena.com/google_pixel_8-12546.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-8.webp",
+      "fotoReal": true,
+      "download": "200 official 13740",
+      "webp": {
+        "bytes": 7196
+      }
+    },
+    {
+      "slug": "pixel-fold",
+      "clean": "Pixel Fold",
+      "year": "2023",
+      "serie": "Pixel Fold Series",
+      "codes": "G9FPL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-fold.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_fold-pictures-12265.php",
+      "spec": "https://www.gsmarena.com/google_pixel_fold-12265.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [
+        "Sin foto propia verificada: la imagen mostrada por GSMArena corresponde a Samsung Galaxy Z Fold"
+      ],
+      "imagen": "assets/hc/modelos/pixel/pixel-fold.webp",
+      "fotoReal": true,
+      "download": "200 official 9999",
+      "webp": {
+        "bytes": 6650
+      }
+    },
+    {
+      "slug": "pixel-7a",
+      "clean": "Pixel 7a",
+      "year": "2023",
+      "serie": "Pixel a Series",
+      "codes": "GWKK3, GHL1X, G0DZQ, G82U8",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-7a.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_7a-pictures-12170.php",
+      "spec": "https://www.gsmarena.com/google_pixel_7a-12170.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-7a.webp",
+      "fotoReal": true,
+      "download": "200 official 8314",
+      "webp": {
+        "bytes": 5200
+      }
+    },
+    {
+      "slug": "pixel-7-pro",
+      "clean": "Pixel 7 Pro",
+      "year": "2022",
+      "serie": "Pixel Series",
+      "codes": "GP4BC, GE2AE, GFE4J",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel7-pro-new.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_7_pro-pictures-11908.php",
+      "spec": "https://www.gsmarena.com/google_pixel_7_pro-11908.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-7-pro.webp",
+      "fotoReal": true,
+      "download": "200 official 9622",
+      "webp": {
+        "bytes": 6126
+      }
+    },
+    {
+      "slug": "pixel-7",
+      "clean": "Pixel 7",
+      "year": "2022",
+      "serie": "Pixel Series",
+      "codes": "GVU6C, GQML3, GO3Z5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel7-new.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_7-pictures-11903.php",
+      "spec": "https://www.gsmarena.com/google_pixel_7-11903.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-7.webp",
+      "fotoReal": true,
+      "download": "200 official 9200",
+      "webp": {
+        "bytes": 5748
+      }
+    },
+    {
+      "slug": "pixel-6a",
+      "clean": "Pixel 6a",
+      "year": "2022",
+      "serie": "Pixel a Series",
+      "codes": "GX7AS, GB62Z, G1AZG, GB17L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-6a.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_6a-pictures-11229.php",
+      "spec": "https://www.gsmarena.com/google_pixel_6a-11229.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-6a.webp",
+      "fotoReal": true,
+      "download": "200 official 10394",
+      "webp": {
+        "bytes": 5124
+      }
+    },
+    {
+      "slug": "pixel-6-pro",
+      "clean": "Pixel 6 Pro",
+      "year": "2021",
+      "serie": "Pixel Series",
+      "codes": "GLUOG, G8VOU, GF5KQ",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-6-pro.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_6_pro-pictures-10918.php",
+      "spec": "https://www.gsmarena.com/google_pixel_6_pro-10918.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-6-pro.webp",
+      "fotoReal": true,
+      "download": "200 official 8533",
+      "webp": {
+        "bytes": 5180
+      }
+    },
+    {
+      "slug": "pixel-6",
+      "clean": "Pixel 6",
+      "year": "2021",
+      "serie": "Pixel Series",
+      "codes": "GB7N6, G9S9B16, G9S9B, GR1YH",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-6.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_6-pictures-11037.php",
+      "spec": "https://www.gsmarena.com/google_pixel_6-11037.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-6.webp",
+      "fotoReal": true,
+      "download": "200 official 10170",
+      "webp": {
+        "bytes": 6360
+      }
+    },
+    {
+      "slug": "pixel-5a-5g",
+      "clean": "Pixel 5a 5G",
+      "year": "2021",
+      "serie": "Pixel a Series",
+      "codes": "G1F8F, G4S1M",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-5a-5g.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_5a_5g-pictures-11059.php",
+      "spec": "https://www.gsmarena.com/google_pixel_5a_5g-11059.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-5a-5g.webp",
+      "fotoReal": true,
+      "download": "200 official 10587",
+      "webp": {
+        "bytes": 4354
+      }
+    },
+    {
+      "slug": "pixel-5",
+      "clean": "Pixel 5",
+      "year": "2020",
+      "serie": "Pixel Series",
+      "codes": "GD1YQ, GTT9Q, G5NZ6",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-5-5g.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_5-pictures-10386.php",
+      "spec": "https://www.gsmarena.com/google_pixel_5-10386.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-5.webp",
+      "fotoReal": true,
+      "download": "200 official 12451",
+      "webp": {
+        "bytes": 5616
+      }
+    },
+    {
+      "slug": "pixel-4a-5g",
+      "clean": "Pixel 4a 5G",
+      "year": "2020",
+      "serie": "Pixel a Series",
+      "codes": "GD1YQ, G025I, G025E, G025H, G6QU3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-4a-5g.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_4a_5g-pictures-10385.php",
+      "spec": "https://www.gsmarena.com/google_pixel_4a_5g-10385.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [
+        "La imagen anterior era una miniatura de una noticia; falta confirmar una foto trasera propia del modelo"
+      ],
+      "imagen": "assets/hc/modelos/pixel/pixel-4a-5g.webp",
+      "fotoReal": true,
+      "download": "200 official 11720",
+      "webp": {
+        "bytes": 5524
+      }
+    },
+    {
+      "slug": "pixel-4a",
+      "clean": "Pixel 4a",
+      "year": "2020",
+      "serie": "Pixel a Series",
+      "codes": "G025J, GA02099, G025N",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-4a.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_4a-pictures-10123.php",
+      "spec": "https://www.gsmarena.com/google_pixel_4a-10123.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-4a.webp",
+      "fotoReal": true,
+      "download": "200 official 10823",
+      "webp": {
+        "bytes": 5080
+      }
+    },
+    {
+      "slug": "pixel-4-xl",
+      "clean": "Pixel 4 XL",
+      "year": "2019",
+      "serie": "Pixel Series",
+      "codes": "G020P, G020, GA01181-US, GA01182-US, GA01180-US",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/pics/google/google-pixel-4-xl-1.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_4_xl-pictures-9895.php",
+      "spec": "https://www.gsmarena.com/google_pixel_4_xl-9895.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-4-xl.webp",
+      "fotoReal": true,
+      "download": "200 official 38265",
+      "webp": {
+        "bytes": 10714
+      }
+    },
+    {
+      "slug": "pixel-4",
+      "clean": "Pixel 4",
+      "year": "2019",
+      "serie": "Pixel Series",
+      "codes": "G020M, G020I, GA01188-US, GA01187-US, GA01189-US, GA01191-US, GA01189-US",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/pics/google/google-pixel-4-2.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_4-pictures-9896.php",
+      "spec": "https://www.gsmarena.com/google_pixel_4-9896.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-4.webp",
+      "fotoReal": true,
+      "download": "200 official 38057",
+      "webp": {
+        "bytes": 11324
+      }
+    },
+    {
+      "slug": "pixel-3a-xl",
+      "clean": "Pixel 3a XL",
+      "year": "2019",
+      "serie": "Pixel a Series",
+      "codes": "G020C, G020G, G020F, G020A, G020B, G020D",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3a-xl-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_3a_xl-pictures-9690.php",
+      "spec": "https://www.gsmarena.com/google_pixel_3a_xl-9690.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-3a-xl.webp",
+      "fotoReal": true,
+      "download": "200 official 11361",
+      "webp": {
+        "bytes": 6272
+      }
+    },
+    {
+      "slug": "pixel-3a",
+      "clean": "Pixel 3a",
+      "year": "2019",
+      "serie": "Pixel a Series",
+      "codes": "G020A, G020E, G020B, G020G, G020H",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3a.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_3a-pictures-9408.php",
+      "spec": "https://www.gsmarena.com/google_pixel_3a-9408.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [
+        "La imagen anterior era una miniatura de una noticia; falta confirmar una foto trasera propia del modelo"
+      ],
+      "imagen": "assets/hc/modelos/pixel/pixel-3a.webp",
+      "fotoReal": true,
+      "download": "200 official 11580",
+      "webp": {
+        "bytes": 5836
+      }
+    },
+    {
+      "slug": "pixel-3-xl",
+      "clean": "Pixel 3 XL",
+      "year": "2018",
+      "serie": "Pixel Series",
+      "codes": "G013C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3xl-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_3_xl-pictures-9257.php",
+      "spec": "https://www.gsmarena.com/google_pixel_3_xl-9257.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-3-xl.webp",
+      "fotoReal": true,
+      "download": "200 official 6374",
+      "webp": {
+        "bytes": 3232
+      }
+    },
+    {
+      "slug": "pixel-3",
+      "clean": "Pixel 3",
+      "year": "2018",
+      "serie": "Pixel Series",
+      "codes": "G013A",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-3-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_3-pictures-9256.php",
+      "spec": "https://www.gsmarena.com/google_pixel_3-9256.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-3.webp",
+      "fotoReal": true,
+      "download": "200 official 6462",
+      "webp": {
+        "bytes": 3202
+      }
+    },
+    {
+      "slug": "pixel-2-xl",
+      "clean": "Pixel 2 XL",
+      "year": "2017",
+      "serie": "Pixel Series",
+      "codes": "G011C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-xl2-.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_2_xl-pictures-8720.php",
+      "spec": "https://www.gsmarena.com/google_pixel_2_xl-8720.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-2-xl.webp",
+      "fotoReal": true,
+      "download": "200 official 12625",
+      "webp": {
+        "bytes": 7012
+      }
+    },
+    {
+      "slug": "pixel-2",
+      "clean": "Pixel 2",
+      "year": "2017",
+      "serie": "Pixel Series",
+      "codes": "G011A",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-2.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_2-pictures-8733.php",
+      "spec": "https://www.gsmarena.com/google_pixel_2-8733.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [],
+      "imagen": "assets/hc/modelos/pixel/pixel-2.webp",
+      "fotoReal": true,
+      "download": "200 official 12039",
+      "webp": {
+        "bytes": 6776
+      }
+    },
+    {
+      "slug": "pixel-xl",
+      "clean": "Pixel XL",
+      "year": "2016",
+      "serie": "Pixel Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-xl.jpg",
+      "pics": "https://www.gsmarena.com/google_pixel_xl-pictures-8345.php",
+      "spec": "https://www.gsmarena.com/google_pixel_xl-8345.php",
+      "fotonota": "foto oficial GSMArena bigpic/galería",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/pixel/pixel-xl.webp",
+      "fotoReal": true,
+      "download": "200 official 7732",
+      "webp": {
+        "bytes": 4644
+      }
+    },
+    {
+      "slug": "pixel",
+      "clean": "Pixel",
+      "year": "",
+      "serie": "Pixel Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "fotoReal": false,
+      "download": "sin ficha verificada",
+      "webp": null
+    }
+  ]
+}

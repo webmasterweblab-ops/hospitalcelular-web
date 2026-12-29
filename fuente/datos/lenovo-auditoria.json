@@ -1,0 +1,686 @@
+[
+  {
+    "slug": "tab-m11-tb-330",
+    "name": "Tab M11 (TB-330)",
+    "clean": "Tab M11 (TB-330)",
+    "year": "2024",
+    "serie": "Tab Series",
+    "codes": "TB330FU, TB330KU",
+    "page": "https://hospitalcelular.net/tab-m11-tb-330/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m11.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab_m11-pictures-12783.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_m11-12783.php",
+    "pend": []
+  },
+  {
+    "slug": "tab-m10-plus-tb-128-3rd-gen-fhd",
+    "name": "Tab M10 Plus (TB-128) (3rd Gen) (FHD)",
+    "clean": "Tab M10 Plus (TB-128) (3rd Gen) (FHD)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-m10-plus-tb-128-3rd-gen-fhd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+    ]
+  },
+  {
+    "slug": "tab-m10-tb-328-3rd-gen-hd",
+    "name": "Tab M10 (TB-328) (3rd Gen) (HD)",
+    "clean": "Tab M10 (TB-328) (3rd Gen) (HD)",
+    "year": "2023",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-m10-tb-328-3rd-gen-hd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m10-5g-10.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab_m10-pictures-12425.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_m10-12425.php",
+    "pend": [
+      "Sin códigos técnicos listados en ficha GSMArena"
+    ]
+  },
+  {
+    "slug": "tab-m10-tb-x606-2nd-gen-fhd-plus",
+    "name": "Tab M10 (TB-X606) (2nd Gen) (FHD Plus)",
+    "clean": "Tab M10 (TB-X606) (2nd Gen) (FHD Plus)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-m10-tb-x606-2nd-gen-fhd-plus/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+    ]
+  },
+  {
+    "slug": "tab-m10-tb-x605-fhd",
+    "name": "Tab M10 (TB-X605) (FHD)",
+    "clean": "Tab M10 (TB-X605) (FHD)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-m10-tb-x605-fhd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+    ]
+  },
+  {
+    "slug": "tab-m10-tb-x306-2nd-gen-hd",
+    "name": "Tab M10 (TB-X306) (2nd Gen) (HD)",
+    "clean": "Tab M10 (TB-X306) (2nd Gen) (HD)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-m10-tb-x306-2nd-gen-hd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+    ]
+  },
+  {
+    "slug": "tab-m10-tb-x505-hd",
+    "name": "Tab M10 (TB-X505) (HD)",
+    "clean": "Tab M10 (TB-X505) (HD)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-m10-tb-x505-hd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+    ]
+  },
+  {
+    "slug": "tab-m8-tb-8506-3rd-gen",
+    "name": "Tab M8 (TB-8506) (3rd Gen)",
+    "clean": "Tab M8 (TB-8506) (3rd Gen)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-m8-tb-8506-3rd-gen/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "tab-m8-tb-8505-2nd-gen-hd",
+    "name": "Tab M8 (TB-8505) (2nd Gen) (HD)",
+    "clean": "Tab M8 (TB-8505) (2nd Gen) (HD)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-m8-tb-8505-2nd-gen-hd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "tab-p12-pro-tb-q706",
+    "name": "Tab P12 Pro (TB-Q706)",
+    "clean": "Tab P12 Pro (TB-Q706)",
+    "year": "2021",
+    "serie": "Tab Series",
+    "codes": "TB-Q706Z, TB-Q706F",
+    "page": "https://hospitalcelular.net/tab-p12-pro-tb-q706/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-p12-pro-.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab_p12_pro-pictures-11090.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_p12_pro-11090.php",
+    "pend": []
+  },
+  {
+    "slug": "tab-p12-tb-371",
+    "name": "Tab P12 (TB-371)",
+    "clean": "Tab P12 (TB-371)",
+    "year": "2023",
+    "serie": "Tab Series",
+    "codes": "ZACH0165US",
+    "page": "https://hospitalcelular.net/tab-p12-tb-371/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-p12-new.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab_p12-pictures-12443.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_p12-12443.php",
+    "pend": [
+      "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+    ]
+  },
+  {
+    "slug": "tab-p12-tb-370-fhd-plus",
+    "name": "Tab P12 (TB-370) (FHD Plus)",
+    "clean": "Tab P12 (TB-370) (FHD Plus)",
+    "year": "2023",
+    "serie": "Tab Series",
+    "codes": "ZACH0165US",
+    "page": "https://hospitalcelular.net/tab-p12-tb-370-fhd-plus/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "https://www.gsmarena.com/lenovo_tab_p12-pictures-12443.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_p12-12443.php",
+    "pend": [
+      "Foto repetida con Tab P12 (TB-371); marcada pendiente para no reutilizar",
+      "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+    ]
+  },
+  {
+    "slug": "tab-p11-tb-371-fhd-plus",
+    "name": "Tab P11 (TB-371) (FHD Plus)",
+    "clean": "Tab P11 (TB-371) (FHD Plus)",
+    "year": "2021",
+    "serie": "Tab Series",
+    "codes": "TB-J606F",
+    "page": "https://hospitalcelular.net/tab-p11-tb-371-fhd-plus/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-p11.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab_p11-pictures-10686.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_p11-10686.php",
+    "pend": [
+      "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+    ]
+  },
+  {
+    "slug": "tab-p11-pro-tb-132-2nd-gen",
+    "name": "Tab P11 Pro (TB-132) (2nd Gen)",
+    "clean": "Tab P11 Pro (TB-132) (2nd Gen)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-p11-pro-tb-132-2nd-gen/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+    ]
+  },
+  {
+    "slug": "tab-p11-pro-tb-j706",
+    "name": "Tab P11 Pro (TB-J706)",
+    "clean": "Tab P11 Pro (TB-J706)",
+    "year": "2020",
+    "serie": "Tab Series",
+    "codes": "TB-J706F",
+    "page": "https://hospitalcelular.net/tab-p11-pro-tb-j706/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-p11-pro.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab_p11_pro-pictures-10405.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_p11_pro-10405.php",
+    "pend": []
+  },
+  {
+    "slug": "tab-p11-plus-tb-j616-fhd-plus",
+    "name": "Tab P11 Plus (TB-J616) (FHD Plus)",
+    "clean": "Tab P11 Plus (TB-J616) (FHD Plus)",
+    "year": "2021",
+    "serie": "Tab Series",
+    "codes": "ZA940124SE",
+    "page": "https://hospitalcelular.net/tab-p11-plus-tb-j616-fhd-plus/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "https://www.gsmarena.com/lenovo_tab_p11_plus-pictures-10990.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_p11_plus-10990.php",
+    "pend": [
+      "Foto repetida con Tab P11 (TB-371) (FHD Plus); marcada pendiente para no reutilizar"
+    ]
+  },
+  {
+    "slug": "smart-tab-p10-tb-x705-fhd",
+    "name": "Smart Tab P10 (TB-X705) (FHD)",
+    "clean": "Smart Tab P10 (TB-X705) (FHD)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/smart-tab-p10-tb-x705-fhd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "tab-p11-tb-j606",
+    "name": "Tab P11 (TB-J606)",
+    "clean": "Tab P11 (TB-J606)",
+    "year": "2021",
+    "serie": "Tab Series",
+    "codes": "TB-J606F",
+    "page": "https://hospitalcelular.net/tab-p11-tb-j606/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "https://www.gsmarena.com/lenovo_tab_p11-pictures-10686.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_p11-10686.php",
+    "pend": [
+      "Foto repetida con Tab P11 (TB-371) (FHD Plus); marcada pendiente para no reutilizar"
+    ]
+  },
+  {
+    "slug": "tab-p11-tb-350-2nd-gen",
+    "name": "Tab P11 (TB-350) (2nd Gen)",
+    "clean": "Tab P11 (TB-350) (2nd Gen)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-p11-tb-350-2nd-gen/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+    ]
+  },
+  {
+    "slug": "ideapad-5-14",
+    "name": "IdeaPad 5 14\"",
+    "clean": "IdeaPad 5 14″",
+    "year": "",
+    "serie": "IdeaPad Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/ideapad-5-14/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "ideapad-330-15-6",
+    "name": "IdeaPad 330 15.6\"",
+    "clean": "IdeaPad 330 15.6″",
+    "year": "",
+    "serie": "IdeaPad Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/ideapad-330-15-6/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "ideapad-miix-520",
+    "name": "IdeaPad Miix 520",
+    "clean": "IdeaPad Miix 520",
+    "year": "",
+    "serie": "IdeaPad Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/ideapad-miix-520/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "ideapad-miix-510",
+    "name": "IdeaPad Miix 510",
+    "clean": "IdeaPad Miix 510",
+    "year": "",
+    "serie": "IdeaPad Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/ideapad-miix-510/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "tab-4-plus-10-1-tb-x704",
+    "name": "Tab 4 Plus 10.1 (TB-X704)",
+    "clean": "Tab 4 Plus 10.1 (TB-X704)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-4-plus-10-1-tb-x704/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "tab-4-10-1-tb-x304",
+    "name": "Tab 4 10.1 (TB-X304)",
+    "clean": "Tab 4 10.1 (TB-X304)",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-4-10-1-tb-x304/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "tab-4-plus-8-tb-8704",
+    "name": "Tab 4 Plus 8 (TB-8704)",
+    "clean": "Tab 4 Plus 8 (TB-8704)",
+    "year": "2017",
+    "serie": "Tab Series",
+    "codes": "TB-8704X",
+    "page": "https://hospitalcelular.net/tab-4-plus-8-tb-8704/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-4-8-.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab_4_8_plus-pictures-8603.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab_4_8_plus-8603.php",
+    "pend": []
+  },
+  {
+    "slug": "tab-4-tb-8504-hd",
+    "name": "Tab 4 (TB-8504) HD",
+    "clean": "Tab 4 (TB-8504) HD",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-4-tb-8504-hd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "La ficha anterior correspondía a otra generación, tamaño o código de Lenovo; falta verificar este modelo"
+    ]
+  },
+  {
+    "slug": "tab-3-10-tb-x103",
+    "name": "Tab 3 10 (TB-X103)",
+    "clean": "Tab 3 10 (TB-X103)",
+    "year": "2016",
+    "serie": "Tab Series",
+    "codes": "TB-X103F",
+    "page": "https://hospitalcelular.net/tab-3-10-tb-x103/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab3-10.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab3_10-pictures-7953.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab3_10-7953.php",
+    "pend": []
+  },
+  {
+    "slug": "tab-3-8-tb3-850-hd",
+    "name": "Tab 3 8 (TB3-850) HD",
+    "clean": "Tab 3 8 (TB3-850) HD",
+    "year": "2016",
+    "serie": "Tab Series",
+    "codes": "TB3-850M",
+    "page": "https://hospitalcelular.net/tab-3-8-tb3-850-hd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab3-8.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_tab3_8-pictures-7952.php",
+    "spec": "https://www.gsmarena.com/lenovo_tab3_8-7952.php",
+    "pend": []
+  },
+  {
+    "slug": "tab-2-10-1",
+    "name": "Tab 2 10.1\"",
+    "clean": "Tab 2 10.1″",
+    "year": "",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/tab-2-10-1/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "yoga-smart-tab-fhd",
+    "name": "Yoga Smart Tab (FHD)",
+    "clean": "Yoga Smart Tab (FHD)",
+    "year": "2019",
+    "serie": "Yoga Series",
+    "codes": "YT-X705X, YT-X705F, YT-X705L",
+    "page": "https://hospitalcelular.net/yoga-smart-tab-fhd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-yoga-smart-tab.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_yoga_smart_tab-pictures-9959.php",
+    "spec": "https://www.gsmarena.com/lenovo_yoga_smart_tab-9959.php",
+    "pend": []
+  },
+  {
+    "slug": "yoga-tab-3-hd",
+    "name": "Yoga Tab 3 (HD)",
+    "clean": "Yoga Tab 3 (HD)",
+    "year": "2016",
+    "serie": "Yoga Series",
+    "codes": "YT3-X50M, YT3-X50F",
+    "page": "https://hospitalcelular.net/yoga-tab-3-hd/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-yoga-tablet-3-10.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_yoga_tab_3_10-pictures-9744.php",
+    "spec": "https://www.gsmarena.com/lenovo_yoga_tab_3_10-9744.php",
+    "pend": [
+      "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+    ]
+  },
+  {
+    "slug": "yoga-tab-3-pro",
+    "name": "Yoga Tab 3 Pro",
+    "clean": "Yoga Tab 3 Pro",
+    "year": "2016",
+    "serie": "Yoga Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/yoga-tab-3-pro/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-yoga-tab-3-pro.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_yoga_tab_3_pro-pictures-8549.php",
+    "spec": "https://www.gsmarena.com/lenovo_yoga_tab_3_pro-8549.php",
+    "pend": [
+      "Sin códigos técnicos listados en ficha GSMArena"
+    ]
+  },
+  {
+    "slug": "ideapad-duet-5-chromebook-13-3",
+    "name": "Ideapad Duet 5 Chromebook 13.3\"",
+    "clean": "Ideapad Duet 5 Chromebook 13.3″",
+    "year": "",
+    "serie": "IdeaPad Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/ideapad-duet-5-chromebook-13-3/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "ideapad-duet-3-chromebook-11",
+    "name": "Ideapad Duet 3 Chromebook 11\"",
+    "clean": "Ideapad Duet 3 Chromebook 11″",
+    "year": "",
+    "serie": "IdeaPad Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/ideapad-duet-3-chromebook-11/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "ideapad-duet-chromebook",
+    "name": "Ideapad Duet Chromebook",
+    "clean": "Ideapad Duet Chromebook",
+    "year": "",
+    "serie": "IdeaPad Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/ideapad-duet-chromebook/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "chromebook-300e-81h0",
+    "name": "Chromebook 300e (81H0)",
+    "clean": "Chromebook 300e (81H0)",
+    "year": "",
+    "serie": "Chromebook Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/chromebook-300e-81h0/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "chromebook-100e",
+    "name": "Chromebook 100e",
+    "clean": "Chromebook 100e",
+    "year": "",
+    "serie": "Chromebook Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/chromebook-100e/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "tab-pro",
+    "name": "Tab Pro",
+    "clean": "Tab Pro",
+    "year": "2025",
+    "serie": "Tab Series",
+    "codes": "ZAE40142GR, TB373FU",
+    "page": "https://hospitalcelular.net/tab-pro/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-idea-tab-pro.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_idea_tab_pro-pictures-13733.php",
+    "spec": "https://www.gsmarena.com/lenovo_idea_tab_pro-13733.php",
+    "pend": [
+      "Revisar correspondencia: el nombre o código del sitio no coincide exactamente con la ficha de Lenovo"
+    ]
+  },
+  {
+    "slug": "lenovo-tab-e10-2018",
+    "name": "Lenovo Tab E10 (2018)",
+    "clean": "Lenovo Tab E10 (2018)",
+    "year": "2018",
+    "serie": "Tab Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/lenovo-tab-e10-2018/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+    ]
+  },
+  {
+    "slug": "lenovo-k13-note-2021",
+    "name": "Lenovo K13 Note (2021)",
+    "clean": "Lenovo K13 Note (2021)",
+    "year": "2021",
+    "serie": "Lenovo K Series",
+    "codes": "",
+    "page": "https://hospitalcelular.net/lenovo-k13-note-2021/",
+    "img": "assets/hc/modelos/prueba/ipad.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-k13-note.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lenovo_k13_note-pictures-10970.php",
+    "spec": "https://www.gsmarena.com/lenovo_k13_note-10970.php",
+    "pend": [
+      "Sin códigos técnicos listados en ficha GSMArena"
+    ]
+  }
+]

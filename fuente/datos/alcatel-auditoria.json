@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "3x-2020",
+    "name": "3X (2020)",
+    "clean": "3X (2020)",
+    "year": "2020",
+    "serie": "3X",
+    "codes": "",
+    "page": "https://hospitalcelular.net/3x-2020/",
+    "img": "assets/hc/modelos/prueba/alcatel.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (modelo no lanzado, nombre distinto o sin coincidencia exacta)"
+    ]
+  },
+  {
+    "slug": "1s-2021",
+    "name": "1S (2021)",
+    "clean": "1S (2021)",
+    "year": "2021",
+    "serie": "1S",
+    "codes": "",
+    "page": "https://hospitalcelular.net/1s-2021/",
+    "img": "assets/hc/modelos/prueba/alcatel.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (modelo no lanzado, nombre distinto o sin coincidencia exacta)"
+    ]
+  },
+  {
+    "slug": "3l",
+    "name": "3L",
+    "clean": "3L",
+    "year": "2019",
+    "serie": "3L",
+    "codes": "5039U, 5039D, 5039D_EEA",
+    "page": "https://hospitalcelular.net/3l/",
+    "img": "assets/hc/modelos/prueba/alcatel.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/alcatel-3l.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/alcatel_3l-pictures-9600.php",
+    "spec": "https://www.gsmarena.com/alcatel_3l-9600.php",
+    "pend": []
+  }
+]

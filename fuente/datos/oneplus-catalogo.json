@@ -1,0 +1,1126 @@
+{
+  "fuente": "oneplus_6792.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "oneplus-15",
+      "clean": "OnePlus 15",
+      "year": "",
+      "serie": "OnePlus Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "oneplus-15r",
+      "clean": "OnePlus 15R",
+      "year": "2025",
+      "serie": "OnePlus Series",
+      "codes": "CPH2769, CPH2767",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-15r.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_15r_5g-pictures-14358.php",
+      "spec": "https://www.gsmarena.com/oneplus_15r_5g-14358.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-15r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10230",
+      "webp": {
+        "bytes": 4532
+      }
+    },
+    {
+      "slug": "oneplus-13",
+      "clean": "OnePlus 13",
+      "year": "2024",
+      "serie": "OnePlus Series",
+      "codes": "CPH2655, CPH2653, PJZ110, CPH2649",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_13-pictures-13477.php",
+      "spec": "https://www.gsmarena.com/oneplus_13-13477.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-13.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9347",
+      "webp": {
+        "bytes": 6204
+      }
+    },
+    {
+      "slug": "oneplus-13r",
+      "clean": "OnePlus 13R",
+      "year": "2025",
+      "serie": "OnePlus Series",
+      "codes": "CPH2645, CPH2691, CPH2647",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13r.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_13r-pictures-13548.php",
+      "spec": "https://www.gsmarena.com/oneplus_13r-13548.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-13r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7776",
+      "webp": {
+        "bytes": 4916
+      }
+    },
+    {
+      "slug": "oneplus-13t",
+      "clean": "OnePlus 13T",
+      "year": "2025",
+      "serie": "OnePlus Series",
+      "codes": "PKX110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13t.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_13t_5g-pictures-13791.php",
+      "spec": "https://www.gsmarena.com/oneplus_13t_5g-13791.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-13t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9511",
+      "webp": {
+        "bytes": 3958
+      }
+    },
+    {
+      "slug": "oneplus-13s",
+      "clean": "OnePlus 13s",
+      "year": "2025",
+      "serie": "OnePlus Series",
+      "codes": "CPH2723",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13s-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_13s_5g-pictures-13818.php",
+      "spec": "https://www.gsmarena.com/oneplus_13s_5g-13818.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-13s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9761",
+      "webp": {
+        "bytes": 4280
+      }
+    },
+    {
+      "slug": "oneplus-12",
+      "clean": "OnePlus 12",
+      "year": "",
+      "serie": "OnePlus Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "oneplus-12r",
+      "clean": "OnePlus 12R",
+      "year": "2024",
+      "serie": "OnePlus Series",
+      "codes": "CPH2609, CPH2585, CPH2611",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-12r-new.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_12r-pictures-12727.php",
+      "spec": "https://www.gsmarena.com/oneplus_12r-12727.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-12r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8851",
+      "webp": {
+        "bytes": 5688
+      }
+    },
+    {
+      "slug": "oneplus-11-5g",
+      "clean": "OnePlus 11 5G",
+      "year": "",
+      "serie": "OnePlus Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "oneplus-11r-5g",
+      "clean": "OnePlus 11R 5G",
+      "year": "2023",
+      "serie": "OnePlus Series",
+      "codes": "CPH2487",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace2.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_11r-pictures-11915.php",
+      "spec": "https://www.gsmarena.com/oneplus_11r-11915.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-11r-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8487",
+      "webp": {
+        "bytes": 5554
+      }
+    },
+    {
+      "slug": "oneplus-10-pro-5g",
+      "clean": "OnePlus 10 Pro 5G",
+      "year": "",
+      "serie": "OnePlus Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "oneplus-10t-5g",
+      "clean": "OnePlus 10T 5G",
+      "year": "",
+      "serie": "OnePlus Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "oneplus-10r-5g",
+      "clean": "OnePlus 10R 5G",
+      "year": "2022",
+      "serie": "OnePlus Series",
+      "codes": "CPH2411",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-10r.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_10r-pictures-11445.php",
+      "spec": "https://www.gsmarena.com/oneplus_10r-11445.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-10r-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12177",
+      "webp": {
+        "bytes": 6144
+      }
+    },
+    {
+      "slug": "oneplus-9-pro-5g",
+      "clean": "OnePlus 9 Pro 5G",
+      "year": "2021",
+      "serie": "OnePlus Series",
+      "codes": "LE2121, LE2125, LE2123, LE2120, LE2127",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-9-pro-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_9_pro-pictures-10806.php",
+      "spec": "https://www.gsmarena.com/oneplus_9_pro-10806.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-9-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7443",
+      "webp": {
+        "bytes": 4648
+      }
+    },
+    {
+      "slug": "oneplus-9",
+      "clean": "OnePlus 9",
+      "year": "2021",
+      "serie": "OnePlus Series",
+      "codes": "LE2113, LE2111, LE2110, LE2117, LE2115",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-9-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_9-pictures-10747.php",
+      "spec": "https://www.gsmarena.com/oneplus_9-10747.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7083",
+      "webp": {
+        "bytes": 4276
+      }
+    },
+    {
+      "slug": "oneplus-9r",
+      "clean": "OnePlus 9R",
+      "year": "2021",
+      "serie": "OnePlus Series",
+      "codes": "LE2101, LE2100",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-9r.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_9r-pictures-10807.php",
+      "spec": "https://www.gsmarena.com/oneplus_9r-10807.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-9r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7444",
+      "webp": {
+        "bytes": 4328
+      }
+    },
+    {
+      "slug": "oneplus-9rt-5g",
+      "clean": "OnePlus 9RT 5G",
+      "year": "2021",
+      "serie": "OnePlus Series",
+      "codes": "MT2110, MT2111",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-9-rt-r.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_9rt_5g-pictures-11148.php",
+      "spec": "https://www.gsmarena.com/oneplus_9rt_5g-11148.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-9rt-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7034",
+      "webp": {
+        "bytes": 4452
+      }
+    },
+    {
+      "slug": "oneplus-8-pro",
+      "clean": "OnePlus 8 Pro",
+      "year": "2020",
+      "serie": "OnePlus Series",
+      "codes": "IN2023, IN2020, IN2021, IN2025",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8-pro.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_8_pro-pictures-9919.php",
+      "spec": "https://www.gsmarena.com/oneplus_8_pro-9919.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-8-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10309",
+      "webp": {
+        "bytes": 4990
+      }
+    },
+    {
+      "slug": "oneplus-8t",
+      "clean": "OnePlus 8T",
+      "year": "2020",
+      "serie": "OnePlus Series",
+      "codes": "KB2001, KB2000, KB2003, KB2005",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8t.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_8t-pictures-10420.php",
+      "spec": "https://www.gsmarena.com/oneplus_8t-10420.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-8t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11015",
+      "webp": {
+        "bytes": 5066
+      }
+    },
+    {
+      "slug": "oneplus-8",
+      "clean": "OnePlus 8",
+      "year": "2020",
+      "serie": "OnePlus Series",
+      "codes": "IN2013, IN2017, IN2010, IN2019, IN2011",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-8.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_8-pictures-10161.php",
+      "spec": "https://www.gsmarena.com/oneplus_8-10161.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9260",
+      "webp": {
+        "bytes": 4562
+      }
+    },
+    {
+      "slug": "oneplus-7-pro",
+      "clean": "OnePlus 7 Pro",
+      "year": "2019",
+      "serie": "OnePlus Series",
+      "codes": "GM1911, GM1913, GM1917, GM1910, GM1915",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7-pro-r1.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_7_pro-pictures-9689.php",
+      "spec": "https://www.gsmarena.com/oneplus_7_pro-9689.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9944",
+      "webp": {
+        "bytes": 4538
+      }
+    },
+    {
+      "slug": "oneplus-7t-pro",
+      "clean": "OnePlus 7T Pro",
+      "year": "2019",
+      "serie": "OnePlus Series",
+      "codes": "HD1911, HD1913, HD1910",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7t-pro.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_7t_pro-pictures-9872.php",
+      "spec": "https://www.gsmarena.com/oneplus_7t_pro-9872.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-7t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7885",
+      "webp": {
+        "bytes": 4652
+      }
+    },
+    {
+      "slug": "oneplus-7t",
+      "clean": "OnePlus 7T",
+      "year": "2019",
+      "serie": "OnePlus Series",
+      "codes": "HD1901, HD1903, HD1900, HD1907, HD1905",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7t-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_7t-pictures-9816.php",
+      "spec": "https://www.gsmarena.com/oneplus_7t-9816.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-7t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6844",
+      "webp": {
+        "bytes": 3858
+      }
+    },
+    {
+      "slug": "oneplus-7",
+      "clean": "OnePlus 7",
+      "year": "2019",
+      "serie": "OnePlus Series",
+      "codes": "GM1901, GM1900, GM1905, GM1903",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-7--.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_7-pictures-9623.php",
+      "spec": "https://www.gsmarena.com/oneplus_7-9623.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8085",
+      "webp": {
+        "bytes": 4010
+      }
+    },
+    {
+      "slug": "oneplus-6t",
+      "clean": "OnePlus 6T",
+      "year": "2018",
+      "serie": "OnePlus Series",
+      "codes": "A6010, A6013",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-6t-thunder-purple.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_6t-pictures-9350.php",
+      "spec": "https://www.gsmarena.com/oneplus_6t-9350.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-6t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9713",
+      "webp": {
+        "bytes": 5024
+      }
+    },
+    {
+      "slug": "oneplus-6",
+      "clean": "OnePlus 6",
+      "year": "",
+      "serie": "OnePlus Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "oneplus-5t",
+      "clean": "OnePlus 5T",
+      "year": "2017",
+      "serie": "OnePlus Series",
+      "codes": "A5010",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-5t.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_5t-pictures-8912.php",
+      "spec": "https://www.gsmarena.com/oneplus_5t-8912.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-5t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11350",
+      "webp": {
+        "bytes": 5848
+      }
+    },
+    {
+      "slug": "oneplus-5",
+      "clean": "OnePlus 5",
+      "year": "2017",
+      "serie": "OnePlus Series",
+      "codes": "A5000",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-5.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_5-pictures-8647.php",
+      "spec": "https://www.gsmarena.com/oneplus_5-8647.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6076",
+      "webp": {
+        "bytes": 4028
+      }
+    },
+    {
+      "slug": "oneplus-3t",
+      "clean": "OnePlus 3T",
+      "year": "2016",
+      "serie": "OnePlus Series",
+      "codes": "A3010, A3003",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-3t-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_3t-pictures-8416.php",
+      "spec": "https://www.gsmarena.com/oneplus_3t-8416.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-3t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10690",
+      "webp": {
+        "bytes": 6768
+      }
+    },
+    {
+      "slug": "oneplus-3",
+      "clean": "OnePlus 3",
+      "year": "2016",
+      "serie": "OnePlus Series",
+      "codes": "A3003, A3000, SM-A3000",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-3-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_3-pictures-7995.php",
+      "spec": "https://www.gsmarena.com/oneplus_3-7995.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15483",
+      "webp": {
+        "bytes": 7996
+      }
+    },
+    {
+      "slug": "oneplus-2",
+      "clean": "OnePlus 2",
+      "year": "2015",
+      "serie": "OnePlus Series",
+      "codes": "ONE A2003, ONE A2005, ONE A2001",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-two.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_2-pictures-6902.php",
+      "spec": "https://www.gsmarena.com/oneplus_2-6902.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11291",
+      "webp": {
+        "bytes": 5268
+      }
+    },
+    {
+      "slug": "oneplus-one",
+      "clean": "OnePlus One",
+      "year": "2014",
+      "serie": "OnePlus Series",
+      "codes": "A0001",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-one.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_one-pictures-6327.php",
+      "spec": "https://www.gsmarena.com/oneplus_one-6327.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-one.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9179",
+      "webp": {
+        "bytes": 3322
+      }
+    },
+    {
+      "slug": "oneplus-nord-6",
+      "clean": "OnePlus Nord 6",
+      "year": "2026",
+      "serie": "Nord Series",
+      "codes": "CPH2795, CPH2793",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-turbo-6.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_6_5g-pictures-14558.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_6_5g-14558.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10349",
+      "webp": {
+        "bytes": 4858
+      }
+    },
+    {
+      "slug": "oneplus-nord-5",
+      "clean": "OnePlus Nord 5",
+      "year": "2025",
+      "serie": "Nord Series",
+      "codes": "CPH2709, CPH2707",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord5.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_5_5g-pictures-13992.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_5_5g-13992.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9367",
+      "webp": {
+        "bytes": 3886
+      }
+    },
+    {
+      "slug": "oneplus-nord-4",
+      "clean": "OnePlus Nord 4",
+      "year": "2024",
+      "serie": "Nord Series",
+      "codes": "CPH2663, CPH2661",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord4.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_4-pictures-13200.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_4-13200.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-4.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8298",
+      "webp": {
+        "bytes": 5440
+      }
+    },
+    {
+      "slug": "oneplus-nord-3-5g",
+      "clean": "OnePlus Nord 3 5G",
+      "year": "2023",
+      "serie": "Nord Series",
+      "codes": "CPH2491, CPH2493",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-3r.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_3-pictures-12135.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_3-12135.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-3-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8479",
+      "webp": {
+        "bytes": 5482
+      }
+    },
+    {
+      "slug": "oneplus-nord-2t-5g",
+      "clean": "OnePlus Nord 2T 5G",
+      "year": "2022",
+      "serie": "Nord Series",
+      "codes": "CPH2399, CPH2401",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-2t.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_2t-pictures-11517.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_2t-11517.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-2t-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9866",
+      "webp": {
+        "bytes": 4958
+      }
+    },
+    {
+      "slug": "oneplus-nord-2-5g",
+      "clean": "OnePlus Nord 2 5G",
+      "year": "2021",
+      "serie": "Nord Series",
+      "codes": "DN2101, DN2103",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-2-5g-new.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_2_5g-pictures-10960.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_2_5g-10960.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-2-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6937",
+      "webp": {
+        "bytes": 4212
+      }
+    },
+    {
+      "slug": "oneplus-nord-ce5",
+      "clean": "OnePlus Nord CE5",
+      "year": "2025",
+      "serie": "Nord Series",
+      "codes": "CPH2719, CPH2717",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce5.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_ce5_5g-pictures-13792.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_ce5_5g-13792.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-ce5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8703",
+      "webp": {
+        "bytes": 3576
+      }
+    },
+    {
+      "slug": "oneplus-nord-ce4",
+      "clean": "OnePlus Nord CE4",
+      "year": "2024",
+      "serie": "Nord Series",
+      "codes": "CPH2613",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce4-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_ce4-pictures-12892.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_ce4-12892.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-ce4.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7765",
+      "webp": {
+        "bytes": 5100
+      }
+    },
+    {
+      "slug": "oneplus-nord-ce4-lite-5g",
+      "clean": "OnePlus Nord CE4 Lite 5G",
+      "year": "2024",
+      "serie": "Nord Series",
+      "codes": "CPH2621",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce4-lite-intl.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_ce4_lite-pictures-13166.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_ce4_lite-13166.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-ce4-lite-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7907",
+      "webp": {
+        "bytes": 4868
+      }
+    },
+    {
+      "slug": "oneplus-nord-ce-3-5g",
+      "clean": "OnePlus Nord CE 3 5G",
+      "year": "",
+      "serie": "Nord Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "oneplus-nord-ce-3-lite-5g",
+      "clean": "OnePlus Nord CE 3 Lite 5G",
+      "year": "2023",
+      "serie": "Nord Series",
+      "codes": "CPH2467, CPH2465",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-3-lite-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_ce_3_lite-pictures-12198.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_ce_3_lite-12198.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-ce-3-lite-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8077",
+      "webp": {
+        "bytes": 5070
+      }
+    },
+    {
+      "slug": "oneplus-nord-ce-2-5g",
+      "clean": "OnePlus Nord CE 2 5G",
+      "year": "2022",
+      "serie": "Nord Series",
+      "codes": "IV2201",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-2-5g.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_ce_2_5g-pictures-11269.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_ce_2_5g-11269.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-ce-2-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8145",
+      "webp": {
+        "bytes": 5008
+      }
+    },
+    {
+      "slug": "oneplus-nord-ce-2-lite-5g",
+      "clean": "OnePlus Nord CE 2 Lite 5G",
+      "year": "2022",
+      "serie": "Nord Series",
+      "codes": "CPH2381, CPH2409",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-2-lite-5g-0.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_ce_2_lite_5g-pictures-11344.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_ce_2_lite_5g-11344.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-ce-2-lite-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9720",
+      "webp": {
+        "bytes": 5118
+      }
+    },
+    {
+      "slug": "oneplus-nord-ce-5g",
+      "clean": "OnePlus Nord CE 5G",
+      "year": "2021",
+      "serie": "Nord Series",
+      "codes": "EB2101, EB2103",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-ce-5g.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_ce_5g-pictures-10944.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_ce_5g-10944.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-ce-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7224",
+      "webp": {
+        "bytes": 4638
+      }
+    },
+    {
+      "slug": "oneplus-nord",
+      "clean": "OnePlus Nord",
+      "year": "2020",
+      "serie": "Nord Series",
+      "codes": "AC2001, AC2003",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord-pictures-10289.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord-10289.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12183",
+      "webp": {
+        "bytes": 5760
+      }
+    },
+    {
+      "slug": "oneplus-nord-n10-5g",
+      "clean": "OnePlus Nord N10 5G",
+      "year": "2020",
+      "serie": "Nord Series",
+      "codes": "BE2029, BE2025, BE2026, BE2028",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n10-5g-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_n10_5g-pictures-10556.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_n10_5g-10556.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-n10-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6769",
+      "webp": {
+        "bytes": 4442
+      }
+    },
+    {
+      "slug": "oneplus-nord-n100",
+      "clean": "OnePlus Nord N100",
+      "year": "2020",
+      "serie": "Nord Series",
+      "codes": "BE2013, BE2015, BE2011, BE2012",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n100-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_n100-pictures-10557.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_n100-10557.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-n100.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6175",
+      "webp": {
+        "bytes": 3704
+      }
+    },
+    {
+      "slug": "oneplus-nord-n20-5g",
+      "clean": "OnePlus Nord N20 5G",
+      "year": "2022",
+      "serie": "Nord Series",
+      "codes": "GN2200, CPH2459",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n20-5g-.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_n20_5g-pictures-11218.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_n20_5g-11218.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-n20-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10376",
+      "webp": {
+        "bytes": 5446
+      }
+    },
+    {
+      "slug": "oneplus-nord-n20-se",
+      "clean": "OnePlus Nord N20 SE",
+      "year": "2022",
+      "serie": "Nord Series",
+      "codes": "CPH2469",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n20-se.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_n20_se-pictures-11738.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_n20_se-11738.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-n20-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8060",
+      "webp": {
+        "bytes": 4832
+      }
+    },
+    {
+      "slug": "oneplus-nord-n30-5g",
+      "clean": "OnePlus Nord N30 5G",
+      "year": "2023",
+      "serie": "Nord Series",
+      "codes": "CPH2515, CPH2513",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-nord-n30-5g.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_nord_n30-pictures-12220.php",
+      "spec": "https://www.gsmarena.com/oneplus_nord_n30-12220.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-nord-n30-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7854",
+      "webp": {
+        "bytes": 5192
+      }
+    },
+    {
+      "slug": "oneplus-ace-5",
+      "clean": "OnePlus Ace 5",
+      "year": "2024",
+      "serie": "Ace Series",
+      "codes": "PKG110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace5.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_ace_5-pictures-13592.php",
+      "spec": "https://www.gsmarena.com/oneplus_ace_5-13592.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-ace-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7997",
+      "webp": {
+        "bytes": 5290
+      }
+    },
+    {
+      "slug": "oneplus-ace-5-pro",
+      "clean": "OnePlus Ace 5 Pro",
+      "year": "2024",
+      "serie": "Ace Series",
+      "codes": "PKR110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace5-pro.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_ace_5_pro-pictures-13591.php",
+      "spec": "https://www.gsmarena.com/oneplus_ace_5_pro-13591.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-ace-5-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7990",
+      "webp": {
+        "bytes": 5232
+      }
+    },
+    {
+      "slug": "oneplus-ace-3",
+      "clean": "OnePlus Ace 3",
+      "year": "2024",
+      "serie": "Ace Series",
+      "codes": "PJE110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace3.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_ace_3-pictures-12775.php",
+      "spec": "https://www.gsmarena.com/oneplus_ace_3-12775.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-ace-3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8528",
+      "webp": {
+        "bytes": 5706
+      }
+    },
+    {
+      "slug": "oneplus-ace-3v",
+      "clean": "OnePlus Ace 3V",
+      "year": "2024",
+      "serie": "Ace Series",
+      "codes": "PJF110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-3v.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_ace_3v-pictures-12889.php",
+      "spec": "https://www.gsmarena.com/oneplus_ace_3v-12889.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-ace-3v.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7473",
+      "webp": {
+        "bytes": 4852
+      }
+    },
+    {
+      "slug": "oneplus-ace-3-pro",
+      "clean": "OnePlus Ace 3 Pro",
+      "year": "2024",
+      "serie": "Ace Series",
+      "codes": "PJX110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace3-pro.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_ace_3_pro-pictures-13179.php",
+      "spec": "https://www.gsmarena.com/oneplus_ace_3_pro-13179.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-ace-3-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8281",
+      "webp": {
+        "bytes": 5664
+      }
+    },
+    {
+      "slug": "oneplus-ace-2",
+      "clean": "OnePlus Ace 2",
+      "year": "2023",
+      "serie": "Ace Series",
+      "codes": "PHK110",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oneplus_ace_2-pictures-12103.php",
+      "spec": "https://www.gsmarena.com/oneplus_ace_2-12103.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con OnePlus 11R 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "oneplus-ace-2-pro",
+      "clean": "OnePlus Ace 2 Pro",
+      "year": "2023",
+      "serie": "Ace Series",
+      "codes": "PJA110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-ace-2-pro.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_ace_2_pro-ampp-pictures-12473.php",
+      "spec": "https://www.gsmarena.com/oneplus_ace_2_pro-ampp-12473.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-ace-2-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9137",
+      "webp": {
+        "bytes": 6200
+      }
+    },
+    {
+      "slug": "oneplus-open",
+      "clean": "OnePlus Open",
+      "year": "2023",
+      "serie": "Pad/Open Series",
+      "codes": "CPH2551",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-open-10.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_open-pictures-12619.php",
+      "spec": "https://www.gsmarena.com/oneplus_open-12619.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-open.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12603",
+      "webp": {
+        "bytes": 7506
+      }
+    },
+    {
+      "slug": "oneplus-pad",
+      "clean": "OnePlus Pad",
+      "year": "2023",
+      "serie": "Pad/Open Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_pad-pictures-12112.php",
+      "spec": "https://www.gsmarena.com/oneplus_pad-12112.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-pad.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5725",
+      "webp": {
+        "bytes": 3216
+      }
+    },
+    {
+      "slug": "oneplus-pad-2",
+      "clean": "OnePlus Pad 2",
+      "year": "2024",
+      "serie": "Pad/Open Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad2.jpg",
+      "pics": "https://www.gsmarena.com/oneplus_pad_2-pictures-13210.php",
+      "spec": "https://www.gsmarena.com/oneplus_pad_2-13210.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/oneplus/oneplus-pad-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5897",
+      "webp": {
+        "bytes": 3190
+      }
+    }
+  ]
+}
