@@ -95,7 +95,7 @@ window.HC_MODELOS = {
     {
       "id": "zte",
       "nombre": "ZTE",
-      "ejemplo": true,
+      "ejemplo": false,
       "tipo": "logo",
       "imagen": "assets/hc/marcas/zte.png"
     },
@@ -109,14 +109,14 @@ window.HC_MODELOS = {
     {
       "id": "lg",
       "nombre": "LG",
-      "ejemplo": true,
+      "ejemplo": false,
       "tipo": "logo",
       "imagen": "assets/hc/marcas/lg.png"
     },
     {
       "id": "alcatel",
       "nombre": "Alcatel",
-      "ejemplo": true,
+      "ejemplo": false,
       "tipo": "logo",
       "imagen": "assets/hc/marcas/alcatel.png"
     }
@@ -11027,13 +11027,13 @@ window.HC_MODELOS = {
       "modelo": "Pixel 11 Pro Fold",
       "nombre": "Pixel 11 Pro Fold",
       "anio": "2026",
-      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "imagen": "assets/hc/modelos/pixel/pixel-11-pro-fold.webp",
       "imagenPrueba": false,
       "imagenClave": "pixel-11-pro-fold",
       "ejemplo": false,
       "codigos": "GZDQ6",
-      "imagenAlt": "Pixel 11 Pro Fold: foto pendiente",
-      "fotoPendiente": true,
+      "imagenAlt": "Foto de Pixel 11 Pro Fold",
+      "fotoPendiente": false,
       "catalogoReal": true
     },
     {
@@ -11081,13 +11081,13 @@ window.HC_MODELOS = {
       "modelo": "Pixel 11",
       "nombre": "Pixel 11",
       "anio": "2026",
-      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "imagen": "assets/hc/modelos/pixel/pixel-11.webp",
       "imagenPrueba": false,
       "imagenClave": "pixel-11",
       "ejemplo": false,
       "codigos": "GUJ0N, GPQQ7",
-      "imagenAlt": "Pixel 11: foto pendiente",
-      "fotoPendiente": true,
+      "imagenAlt": "Foto de Pixel 11",
+      "fotoPendiente": false,
       "catalogoReal": true
     },
     {
@@ -11333,13 +11333,13 @@ window.HC_MODELOS = {
       "modelo": "Pixel Fold",
       "nombre": "Pixel Fold",
       "anio": "2023",
-      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "imagen": "assets/hc/modelos/pixel/pixel-fold.webp",
       "imagenPrueba": false,
       "imagenClave": "pixel-fold",
       "ejemplo": false,
       "codigos": "G9FPL",
-      "imagenAlt": "Pixel Fold: foto pendiente",
-      "fotoPendiente": true,
+      "imagenAlt": "Foto de Pixel Fold",
+      "fotoPendiente": false,
       "catalogoReal": true
     },
     {
@@ -11387,13 +11387,13 @@ window.HC_MODELOS = {
       "modelo": "Pixel 7",
       "nombre": "Pixel 7",
       "anio": "2022",
-      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "imagen": "assets/hc/modelos/pixel/pixel-7.webp",
       "imagenPrueba": false,
       "imagenClave": "pixel-7",
       "ejemplo": false,
       "codigos": "GVU6C, GQML3, GO3Z5",
-      "imagenAlt": "Pixel 7: foto pendiente",
-      "fotoPendiente": true,
+      "imagenAlt": "Foto de Pixel 7",
+      "fotoPendiente": false,
       "catalogoReal": true
     },
     {
@@ -11495,13 +11495,13 @@ window.HC_MODELOS = {
       "modelo": "Pixel 4a 5G",
       "nombre": "Pixel 4a 5G",
       "anio": "2020",
-      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "imagen": "assets/hc/modelos/pixel/pixel-4a-5g.webp",
       "imagenPrueba": false,
       "imagenClave": "pixel-4a-5g",
       "ejemplo": false,
       "codigos": "GD1YQ, G025I, G025E, G025H, G6QU3",
-      "imagenAlt": "Pixel 4a 5G: foto pendiente",
-      "fotoPendiente": true,
+      "imagenAlt": "Foto de Pixel 4a 5G",
+      "fotoPendiente": false,
       "catalogoReal": true
     },
     {
@@ -11585,13 +11585,13 @@ window.HC_MODELOS = {
       "modelo": "Pixel 3a",
       "nombre": "Pixel 3a",
       "anio": "2019",
-      "imagen": "assets/hc/modelos/pixel/placeholder.webp",
+      "imagen": "assets/hc/modelos/pixel/pixel-3a.webp",
       "imagenPrueba": false,
       "imagenClave": "pixel-3a",
       "ejemplo": false,
       "codigos": "G020A, G020E, G020B, G020G, G020H",
-      "imagenAlt": "Pixel 3a: foto pendiente",
-      "fotoPendiente": true,
+      "imagenAlt": "Foto de Pixel 3a",
+      "fotoPendiente": false,
       "catalogoReal": true
     },
     {
