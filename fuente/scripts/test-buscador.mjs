@@ -138,6 +138,10 @@ test("el índice real busca marcas, modelos y pantalla", () => {
   assert.equal(tabCode.items[0].u, "/tab-a11-plus-11-0-2025/");
   const phoneCode = B.preparar(idx, "XT2625-1");
   assert.equal(phoneCode.items[0].u, "/g47-xt2625-2026/");
+  const xiaomiCode = B.preparar(idx, "2602EPTC0G");
+  assert.equal(xiaomiCode.items[0].u, "/xiaomi-17t-pro/");
+  const honorCode = B.preparar(idx, "MRK-NX1");
+  assert.equal(honorCode.items[0].u, "/honor-600-smart-2026/");
   assert.equal(fs.existsSync(path.join(ROOT, "site/servicios/index.html")), true);
   assert.equal(fs.existsSync(path.join(ROOT, "site/css/buscador.css")), true);
   assert.equal(fs.existsSync(path.join(ROOT, "site/js/buscador.js")), true);

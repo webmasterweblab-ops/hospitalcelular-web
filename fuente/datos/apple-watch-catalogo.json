@@ -517,18 +517,18 @@
       "year": "",
       "serie": "Apple Watch Series 1",
       "codes": "A1803",
-      "fotoUrl": "https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series1-aluminum.png",
-      "pics": "https://support.apple.com/en-us/108056",
-      "spec": "https://support.apple.com/en-us/108056",
-      "fotonota": "vista oficial de serie (frente/caja Apple; sin trasera individual por talla)",
+      "fotoUrl": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111985_alu-spacegray-sp.jpg",
+      "pics": "https://support.apple.com/en-us/111985",
+      "spec": "https://support.apple.com/en-us/111985",
+      "fotonota": "foto oficial Apple Support, ficha técnica de Apple Watch Series 1",
       "pend": [
         "Año no indicado en la ficha de identificación de Apple Support"
       ],
       "imagen": "assets/hc/modelos/apple-watch/apple-watch-series-1-42mm.webp",
       "fotoReal": true,
-      "download": "200 image/png 170689",
+      "download": "200 image/jpeg 94257",
       "webp": {
-        "bytes": 5302
+        "bytes": 14738
       }
     },
     {

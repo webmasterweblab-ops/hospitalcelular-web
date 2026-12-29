@@ -482,6 +482,11 @@ const FASE1 = {
   applewatch: { logo: "assets/hc/marcas/apple-watch.png", buscar: "Buscar modelo Apple Watch…", desc: "Reparación de Apple Watch en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
   samsung: { logo: "assets/hc/marcas/samsung.png", buscar: "Buscar modelo Samsung…", desc: "Reparación de celulares Samsung en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
   motorola: { logo: "assets/hc/marcas/motorola.png", buscar: "Buscar modelo Motorola…", desc: "Reparación de Motorola en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  xiaomi: { logo: "assets/hc/marcas/xiaomi.png", buscar: "Buscar modelo Xiaomi…", desc: "Reparación de Xiaomi en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  redmi: { logo: "assets/hc/marcas/redmi.png", buscar: "Buscar modelo Redmi…", desc: "Reparación de Redmi en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  poco: { logo: "assets/hc/marcas/poco.png", buscar: "Buscar modelo POCO…", desc: "Reparación de POCO en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  huawei: { logo: "assets/hc/marcas/huawei.png", buscar: "Buscar modelo Huawei…", desc: "Reparación de Huawei en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
+  honor: { logo: "assets/hc/marcas/honor.png", buscar: "Buscar modelo Honor…", desc: "Reparación de Honor en Monterrey. Elige tu modelo y cotiza la reparación por WhatsApp." },
 };
 function aniosCatalogo(mods) {
   const years = [...new Set(mods.map(m => parseInt(m.anio, 10)).filter(Boolean))].sort((a, b) => b - a);
@@ -874,7 +879,7 @@ if (MODE !== "produccion") {
     const boot = t.match(/window\.HC_BOOT=(\{.*?\});/);
     let necesita = t.includes('id="land-shop"');
     if (boot) { try { necesita = necesita || JSON.parse(boot[1]).route === "modelos"; } catch (e) {} }
-    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=91" defer></script>')); conModelos++; }
+    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=92" defer></script>')); conModelos++; }
     else sinModelos++;
   }
   console.log(`[${MODE}] modelos.js en HTML: ${conModelos} páginas que lo usan al arrancar; bajo demanda en ${sinModelos} páginas`);

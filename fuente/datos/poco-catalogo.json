@@ -1,0 +1,990 @@
+{
+  "fuente": "poco_61d1.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "poco-x8-pro-max",
+      "clean": "Poco X8 Pro Max",
+      "year": "2026",
+      "serie": "POCO X Series",
+      "codes": "2602BPC18G, 2602BPC18I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x8-pro-max.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x8_pro_max_5g-pictures-14507.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x8_pro_max_5g-14507.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x8-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9668",
+      "webp": {
+        "bytes": 3748
+      },
+      "rawHash": "4d1ba7a51eb7e04192804f268d15b57290ca4f6f80051403e0a4a6947648b64c",
+      "webpHash": "428c5dba27dcdde88b988ca3d54872c24913276a34c35f4d312588f860f80704"
+    },
+    {
+      "slug": "poco-x8-pro",
+      "clean": "Poco X8 Pro",
+      "year": "",
+      "serie": "POCO X Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/poco/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "poco-x7-pro",
+      "clean": "Poco X7 Pro",
+      "year": "2025",
+      "serie": "POCO X Series",
+      "codes": "2412DPC0AG, 2412DPC0AI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x7-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x7_pro-pictures-13582.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x7_pro-13582.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7818",
+      "webp": {
+        "bytes": 4516
+      },
+      "rawHash": "f2dbc9efe755b50d7348b6b7dd8c48097c8ffeef0a69a89bcd124ceca8393b28",
+      "webpHash": "ba96737646375d8601a0c0b74d38a79d5c0cb53d2d064afaf00b46f2be42e227"
+    },
+    {
+      "slug": "poco-x7",
+      "clean": "Poco X7",
+      "year": "",
+      "serie": "POCO X Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/poco/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "poco-x6-pro",
+      "clean": "Poco X6 Pro",
+      "year": "2024",
+      "serie": "POCO X Series",
+      "codes": "2311DRK48G, 2311DRK48I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x6-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x6_pro-pictures-12717.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x6_pro-12717.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x6-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 24455",
+      "webp": {
+        "bytes": 6236
+      },
+      "rawHash": "fc1fb097531278350f63b8e1743b172d4b4d43e3b53de33aef5dac5a62ebb5e0",
+      "webpHash": "39b0b6eb0787e443d2d9840f6bd179bcf027f2f87d05372acc9added241118c4"
+    },
+    {
+      "slug": "poco-x6",
+      "clean": "Poco X6",
+      "year": "2024",
+      "serie": "POCO X Series",
+      "codes": "23122PCD1G, 23122PCD1I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x6.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x6-pictures-12723.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x6-12723.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 24729",
+      "webp": {
+        "bytes": 6648
+      },
+      "rawHash": "d84792f4e74928ad067b3daa0baebf721c43d7ce58be6ec26a61e9cc911040f3",
+      "webpHash": "480506e17c296db7258f1d5e7fdb8ad2726afdfcb66749e70037034b8008f14c"
+    },
+    {
+      "slug": "poco-x5-pro-5g",
+      "clean": "Poco X5 Pro 5G",
+      "year": "2023",
+      "serie": "POCO X Series",
+      "codes": "22101320G, 22101320I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x5-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x5_pro-pictures-12094.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x5_pro-12094.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x5-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12784",
+      "webp": {
+        "bytes": 8938
+      },
+      "rawHash": "22c0042c2ad9c6d86fd705508a0c0fa0862579b682fce3045a230beaa7e40208",
+      "webpHash": "2d2e629999ea5854ce3ad8e0f322b54c1c890a587c0121ee50d295548f4d5042"
+    },
+    {
+      "slug": "poco-x5",
+      "clean": "Poco X5",
+      "year": "2023",
+      "serie": "POCO X Series",
+      "codes": "22111317PG, 22111317PI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x5-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x5-pictures-12092.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x5-12092.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12158",
+      "webp": {
+        "bytes": 8588
+      },
+      "rawHash": "a6132fe0f890d3bcd7ceb9e2c30f7b9b056d0b7cdd6200050175f3602210736f",
+      "webpHash": "ba4f4b2abe84e0f607d0acbd26e8753a6b24df6f5ee9787f58e61eaa2db1193e"
+    },
+    {
+      "slug": "poco-x4-pro-5g",
+      "clean": "Poco X4 Pro 5G",
+      "year": "2022",
+      "serie": "POCO X Series",
+      "codes": "2201116PG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x4-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x4_pro_5g-pictures-11371.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x4_pro_5g-11371.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x4-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13141",
+      "webp": {
+        "bytes": 6678
+      },
+      "rawHash": "11477d90b8d6f9415050924a85ba274601012ba68a92b0b03854574e51a46f17",
+      "webpHash": "613907fd9f54c65198bba0d56e09847a0a10a79555b4296ce60c1077496a514f"
+    },
+    {
+      "slug": "poco-x4-gt",
+      "clean": "Poco X4 GT",
+      "year": "2022",
+      "serie": "POCO X Series",
+      "codes": "22041216G, 22041216UG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x4-gt.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x4_gt-pictures-11626.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x4_gt-11626.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x4-gt.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15481",
+      "webp": {
+        "bytes": 7730
+      },
+      "rawHash": "57f548f825c38cf6423ecb2d7544d18083f2c1bf36b83de906e73ce457fb7598",
+      "webpHash": "c29af048b35c956b56067ed7a055e72418f2fac82244149ae00026d4791190e6"
+    },
+    {
+      "slug": "poco-x3-nfc",
+      "clean": "Poco X3 NFC",
+      "year": "2020",
+      "serie": "POCO X Series",
+      "codes": "M2007J20CG, M2007J20CT",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x3-nfc.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x3_nfc-pictures-10415.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x3_nfc-10415.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x3-nfc.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13645",
+      "webp": {
+        "bytes": 5484
+      },
+      "rawHash": "1f09e76a0137a1df0910e27250ab80c07f3e0987ac4f3e169e1207411b2f9f27",
+      "webpHash": "d47d82f545f003fbf506a1882c00151f7a68767ea7003ba17dda6c2561fe157d"
+    },
+    {
+      "slug": "poco-x3-pro",
+      "clean": "Poco X3 Pro",
+      "year": "2021",
+      "serie": "POCO X Series",
+      "codes": "M2102J20SG, M2102J20SI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x3-pro-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x3_pro-pictures-10802.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x3_pro-10802.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x3-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11049",
+      "webp": {
+        "bytes": 7646
+      },
+      "rawHash": "774ca9b59d644677cf9a2402435847ba74809a42ebc8e4faa3a066e71de494ee",
+      "webpHash": "07971ec61176e6cee11353527f3e77e6c6a724ffbe01fe1b07524bf91118fc79"
+    },
+    {
+      "slug": "poco-x3-gt",
+      "clean": "Poco X3 GT",
+      "year": "2021",
+      "serie": "POCO X Series",
+      "codes": "21061110AG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-10-pro-china-new.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x3_gt-pictures-10949.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x3_gt-10949.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x3-gt.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8833",
+      "webp": {
+        "bytes": 5118
+      },
+      "rawHash": "a282769e34f1dbb08a15e99ada6cdec04003bf03833ae173186cc56af9c008c3",
+      "webpHash": "77fdf6349367f8f5eee62d697a11d148d58e69725770286d9de22542052092b7"
+    },
+    {
+      "slug": "poco-x3",
+      "clean": "Poco X3",
+      "year": "2020",
+      "serie": "POCO X Series",
+      "codes": "MZB07Z0IN, MZB07Z1IN, MZB07Z2IN, MZB07Z3IN, MZB07Z4IN, MZB9965IN, M2007J20CI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x3.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x3-pictures-10461.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x3-10461.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14189",
+      "webp": {
+        "bytes": 6652
+      },
+      "rawHash": "7e5da70e28c05354830ac5f7d754e35c26af5c1baddf54ed918fedd2328a3c5d",
+      "webpHash": "1a6c20a15e721527fcef7647b6184ac31bbf9e0a80fd287f803fa92dd6e75bf6"
+    },
+    {
+      "slug": "poco-x2",
+      "clean": "Poco X2",
+      "year": "2020",
+      "serie": "POCO X Series",
+      "codes": "MZB9011IN, MZB9012IN, MZB9013IN, MZB8741IN, MZB8742IN, MZB8743IN, MZB8744IN, MZB8745IN, MZB8746IN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-x2.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_x2-pictures-10050.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_x2-10050.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-x2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7078",
+      "webp": {
+        "bytes": 4228
+      },
+      "rawHash": "b22b2ea127103ad14fe4b4a887e2406d526b9481465945705d491579e0edc947",
+      "webpHash": "da7f652d1a704b7418bfba4bd2d46dc152dde719667d1474a7b95901a1cd2bce"
+    },
+    {
+      "slug": "poco-m8-pro-5g",
+      "clean": "Poco M8 Pro 5G",
+      "year": "",
+      "serie": "POCO M Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/poco/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "poco-m8-5g",
+      "clean": "Poco M8 5G",
+      "year": "2026",
+      "serie": "POCO M Series",
+      "codes": "25118PC98G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m8.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m8_5g-pictures-14391.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m8_5g-14391.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m8-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11076",
+      "webp": {
+        "bytes": 4478
+      },
+      "rawHash": "735d91946f4e67b08edeb85b491c63c19887f223768bbf7347eba2c1305c77fd",
+      "webpHash": "68247903ad865d342ba94e012d1c0c1f2c78a77232e419562df1ff746484f56c"
+    },
+    {
+      "slug": "poco-m7-plus",
+      "clean": "Poco M7 Plus",
+      "year": "2025",
+      "serie": "POCO M Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m7-plus.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m7_plus_5g-pictures-14046.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m7_plus_5g-14046.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/poco/poco-m7-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12419",
+      "webp": {
+        "bytes": 5686
+      },
+      "rawHash": "429804efdd55abbeb8f1c908c74b14873362b7b324c85f7d5d615f9b3eec8c4f",
+      "webpHash": "c8bfbc4f9164438bfe5acc055b288b2bf7bb0b8ce7590b783f039f9516dd4a61"
+    },
+    {
+      "slug": "poco-m7-pro-5g",
+      "clean": "Poco M7 Pro 5G",
+      "year": "2024",
+      "serie": "POCO M Series",
+      "codes": "2409FPCC4G, 2409FPCC4I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m7-pro-5g-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m7_pro_5g-pictures-13570.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m7_pro_5g-13570.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m7-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 24526",
+      "webp": {
+        "bytes": 7360
+      },
+      "rawHash": "82a9a0ee6c9fd467c78b3916a5a8ad6f6b886da5fca3885bf238e4c972272f0c",
+      "webpHash": "51a8f46e2dff06e2e0ffb303eda7285f0b122200e86121bfc5f4fe44e1645f7c"
+    },
+    {
+      "slug": "poco-m7-4g",
+      "clean": "Poco M7 4G",
+      "year": "2025",
+      "serie": "POCO M Series",
+      "codes": "25062PC34E, 25062PC34G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m7-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m7-pictures-14071.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m7-14071.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m7-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10770",
+      "webp": {
+        "bytes": 4466
+      },
+      "rawHash": "1ed6a9c439451b016e6b102043f65532a693373d80ed520d6887b87f57ffe920",
+      "webpHash": "b655066b585275ea93567ae9fd234bda8111090580e3a65273321d48f266b286"
+    },
+    {
+      "slug": "poco-m6-pro-4g",
+      "clean": "Poco M6 Pro 4G",
+      "year": "2024",
+      "serie": "POCO M Series",
+      "codes": "2312FPCA6G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m6-pro-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m6_pro_4g-pictures-12779.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m6_pro_4g-12779.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m6-pro-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 21526",
+      "webp": {
+        "bytes": 3962
+      },
+      "rawHash": "944216666e292e6c5e4dd4766856225dc737a343da581e499b524abe5daad141",
+      "webpHash": "8ec95156bd23e7620c1696e0d504f6c7e01c47a6c3ad3e7f1437d28fea58f700"
+    },
+    {
+      "slug": "poco-m6-pro",
+      "clean": "Poco M6 Pro",
+      "year": "2023",
+      "serie": "POCO M Series",
+      "codes": "23076PC4BI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m6-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m6_pro-pictures-12452.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m6_pro-12452.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m6-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11551",
+      "webp": {
+        "bytes": 7210
+      },
+      "rawHash": "1555b62679633be4110be8fd92d420e43d3030a73055ec49403814121f0d480a",
+      "webpHash": "5cf07dd87010f1e9e4334d618ee406ebe9286fb342f70838ad51c5b96a669cab"
+    },
+    {
+      "slug": "poco-m6-5g",
+      "clean": "Poco M6 5G",
+      "year": "",
+      "serie": "POCO M Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/poco/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "poco-m6-4g",
+      "clean": "Poco M6 4G",
+      "year": "2024",
+      "serie": "POCO M Series",
+      "codes": "2404APC5FG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m6-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m6_4g-pictures-13131.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m6_4g-13131.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m6-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7442",
+      "webp": {
+        "bytes": 4464
+      },
+      "rawHash": "2b64c52f712038e1ff00e6dc025090cc91ee2a07188f0fc422400aeb4741ff10",
+      "webpHash": "9bde6fef251ceb3ee78f468306dcb9cc49c51ff70b3d29d1e89f498c1f5f0564"
+    },
+    {
+      "slug": "poco-m5s",
+      "clean": "Poco M5s",
+      "year": "2022",
+      "serie": "POCO M Series",
+      "codes": "2207117BPG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m5s.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m5s-pictures-11832.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m5s-11832.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m5s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8954",
+      "webp": {
+        "bytes": 5800
+      },
+      "rawHash": "77d3a609fabbcd6b49bfb03bed82c069e07a7ab68f914349e8c633197a0a2c08",
+      "webpHash": "f2c24b1a68a950eacfda46c61da6776a31f39e1120bb86d2fb347ea7fab561c3"
+    },
+    {
+      "slug": "poco-m5",
+      "clean": "Poco M5",
+      "year": "2022",
+      "serie": "POCO M Series",
+      "codes": "22071219CG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m5.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m5-pictures-11850.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m5-11850.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9531",
+      "webp": {
+        "bytes": 5800
+      },
+      "rawHash": "84223fb79612dc1ae48ffd17b1ff07490dcab03b6f9c10aefbcffaa68e89782e",
+      "webpHash": "268a651bf42391c186e9e50b4efb639f8e6f078064140bcef0d13b4803d9f3be"
+    },
+    {
+      "slug": "poco-m4-pro-5g",
+      "clean": "Poco M4 Pro 5G",
+      "year": "2021",
+      "serie": "POCO M Series",
+      "codes": "21091116AG, MZB0BGVIN",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m4-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m4_pro_5g-pictures-11193.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m4_pro_5g-11193.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m4-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9128",
+      "webp": {
+        "bytes": 5542
+      },
+      "rawHash": "43f56cbedfb83e8aa8984b9c3b3503f794eab428c627a9d29ad51747b098f2e3",
+      "webpHash": "485b670c5d5d6bb5db464002aa18c3d2cde7e84f275a3b19021ff82794391fae"
+    },
+    {
+      "slug": "poco-m4-pro-4g",
+      "clean": "Poco M4 Pro 4G",
+      "year": "2022",
+      "serie": "POCO M Series",
+      "codes": "MZB0B5VIN, 2201117PI, 2201117PG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m4-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m4_pro-pictures-11388.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m4_pro-11388.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m4-pro-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10208",
+      "webp": {
+        "bytes": 6312
+      },
+      "rawHash": "e55b0a949ddeac8394a98a06e7620e74156b3f02f3e85f70cf2febf3eda0402a",
+      "webpHash": "9e60f3168f26b12c42f53e6f8d7849dce35054ff8afaa8dc2d7e94e03025e0bc"
+    },
+    {
+      "slug": "poco-m4-5g",
+      "clean": "Poco M4 5G",
+      "year": "2022",
+      "serie": "POCO M Series",
+      "codes": "22041219PG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m4-5g-global.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m4_5g-pictures-11762.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m4_5g-11762.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m4-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8758",
+      "webp": {
+        "bytes": 5936
+      },
+      "rawHash": "1ce9879e8ec94d34fb68629b5e65e1e6e5f2e10623abbf0ee0e96c2736326f98",
+      "webpHash": "78c58debf1e69db4f63bcd894f4e9d988f4ca01a16a2744cfc64d974b30f9f88"
+    },
+    {
+      "slug": "poco-m3-pro-5g",
+      "clean": "Poco M3 Pro 5G",
+      "year": "2021",
+      "serie": "POCO M Series",
+      "codes": "M2103K19PG, M2103K19PI, M2103K19PY",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m3-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m3_pro_5g-pictures-10857.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m3_pro_5g-10857.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m3-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8936",
+      "webp": {
+        "bytes": 5522
+      },
+      "rawHash": "543906a416f12e375f8d2915b607a8a0be7786a364a590ecbc58a009633f911a",
+      "webpHash": "dd72d0bc04a7389018910cdf5f46a6c336a5499420180ac93421f3d73100ea6b"
+    },
+    {
+      "slug": "poco-m3",
+      "clean": "Poco M3",
+      "year": "2020",
+      "serie": "POCO M Series",
+      "codes": "M2010J19CG, M2010J19CI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m3-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m3-pictures-10599.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m3-10599.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11144",
+      "webp": {
+        "bytes": 7094
+      },
+      "rawHash": "4d709ff8e2fc9f1bddf14bd4a7950a06c158e1cc3d4311b92aa5cbfa7c159c36",
+      "webpHash": "38f85192374cc5a5c4e970b811a3c9a86edb3c16ddf70298ccbd074c6cbee266"
+    },
+    {
+      "slug": "poco-m2-pro",
+      "clean": "Poco M2 Pro",
+      "year": "2020",
+      "serie": "POCO M Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/poco-m2-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m2_pro-pictures-10318.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m2_pro-10318.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/poco/poco-m2-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8806",
+      "webp": {
+        "bytes": 3950
+      },
+      "rawHash": "4b6081c7225fb2caa1ec80171003ba87c8ce801c5e5ef67276ffb911cbf8ab8d",
+      "webpHash": "39f52dc791405562fb5944f854cd1674cf32889ac865fd1a22083666a1adea4f"
+    },
+    {
+      "slug": "poco-m2",
+      "clean": "Poco M2",
+      "year": "2020",
+      "serie": "POCO M Series",
+      "codes": "MZB9919IN, M2004J19PI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-m2-mzb9921in.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_m2-pictures-10434.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_m2-10434.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-m2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12776",
+      "webp": {
+        "bytes": 6128
+      },
+      "rawHash": "32bdb276202bf6c3660468a2661984011b355ce587c7f7f7567de49d6e49373f",
+      "webpHash": "0c09beeff8504cbf037d6b1c026854de0be149eb3ef5c379aa914eba2c710753"
+    },
+    {
+      "slug": "poco-f8-max",
+      "clean": "Poco F8 Max",
+      "year": "",
+      "serie": "POCO F Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/poco/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "poco-f8-ultra",
+      "clean": "Poco F8 Ultra",
+      "year": "",
+      "serie": "POCO F Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/poco/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "poco-f8-pro",
+      "clean": "Poco F8 Pro",
+      "year": "",
+      "serie": "POCO F Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/poco/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "poco-f7-ultra",
+      "clean": "Poco F7 Ultra",
+      "year": "2025",
+      "serie": "POCO F Series",
+      "codes": "24122RKC7G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f7-ultra.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f7_ultra-pictures-13723.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f7_ultra-13723.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f7-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7762",
+      "webp": {
+        "bytes": 4936
+      },
+      "rawHash": "93cf260106f3740c1f0a3a37fd982e48d7d43e49b1df9147b09702584e07d65f",
+      "webpHash": "b2eaf680867c2aa4b68d5c495d7d0711c92549b2e9d9697a78bf4352bef267ee"
+    },
+    {
+      "slug": "poco-f7-pro",
+      "clean": "Poco F7 Pro",
+      "year": "2025",
+      "serie": "POCO F Series",
+      "codes": "24117RK2CG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f7-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f7_pro-pictures-13724.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f7_pro-13724.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6873",
+      "webp": {
+        "bytes": 4372
+      },
+      "rawHash": "284da2138ba3bbbd431d557cf556c91a7c4d896700187e941ad5c566d5bc0fed",
+      "webpHash": "350059224117fea362df1799e9a26abfe5604e12fdd885c2b04124ba0c342ebc"
+    },
+    {
+      "slug": "poco-f7",
+      "clean": "Poco F7",
+      "year": "2025",
+      "serie": "POCO F Series",
+      "codes": "25053PC47G, 25053PC47I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f7-new.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f7_5g-pictures-13951.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f7_5g-13951.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10274",
+      "webp": {
+        "bytes": 4654
+      },
+      "rawHash": "e2097c5797c8ed815bea8ecfd6172b4fb1c57603e124f3e54ed0b542cc6a3b96",
+      "webpHash": "56c392c7d19b2ea96148eea91342d8185fcfe52bb8d845f373f458084b185453"
+    },
+    {
+      "slug": "poco-f6-pro",
+      "clean": "Poco F6 Pro",
+      "year": "2024",
+      "serie": "POCO F Series",
+      "codes": "23113RKC6G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f6-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f6_pro-pictures-12992.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f6_pro-12992.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f6-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 21790",
+      "webp": {
+        "bytes": 5040
+      },
+      "rawHash": "ff3179ea593052f8ac229ff02b4ef568aeb730036399959760825193af95c6df",
+      "webpHash": "e9f03006d650a9320074c49913f7fde766ade70d08ec69d0aa1cf36f16e9015c"
+    },
+    {
+      "slug": "poco-f6",
+      "clean": "Poco F6",
+      "year": "2024",
+      "serie": "POCO F Series",
+      "codes": "24069PC21G, 24069PC21I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f6.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f6-pictures-13000.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f6-13000.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 21515",
+      "webp": {
+        "bytes": 4890
+      },
+      "rawHash": "35386d19918724a4f4e952eba58be11e27995cd16de3eb5e5ac86b1c64e1cb35",
+      "webpHash": "023fd78d4a809e386ca4231c192ab6626ef176a8a97cb952d915bec53f10d7e2"
+    },
+    {
+      "slug": "poco-f5-pro",
+      "clean": "Poco F5 Pro",
+      "year": "2023",
+      "serie": "POCO F Series",
+      "codes": "23013PC75G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f5-pro-2.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f5_pro-pictures-12257.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f5_pro-12257.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f5-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7549",
+      "webp": {
+        "bytes": 4920
+      },
+      "rawHash": "f540cbb09c801c9837b52893dc515e7d13911c3b8b0fceefc0d76a7d327e6e9b",
+      "webpHash": "7ffa00eb1c9113cad8d59f71753969c5c1777cd161caff88f93511092e339dd8"
+    },
+    {
+      "slug": "poco-f5",
+      "clean": "Poco F5",
+      "year": "2023",
+      "serie": "POCO F Series",
+      "codes": "23049PCD8G, 23049PCD8I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f5-2.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f5-pictures-12258.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f5-12258.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7399",
+      "webp": {
+        "bytes": 4766
+      },
+      "rawHash": "836f70c8f550558028b018d46088417588cf513de1f8669202ca7551b0a3f8ba",
+      "webpHash": "e5b733a09bee83f7508eb1a754803ee7e6097a520fd929247f5557accd402355"
+    },
+    {
+      "slug": "poco-f4-gt",
+      "clean": "Poco F4 GT",
+      "year": "2022",
+      "serie": "POCO F Series",
+      "codes": "21121210G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f4-gt.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f4_gt-pictures-11479.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f4_gt-11479.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f4-gt.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15502",
+      "webp": {
+        "bytes": 7724
+      },
+      "rawHash": "a0be1632f799bff4e374aacbad0917f408f20087d2f27964fd252017f223946f",
+      "webpHash": "39ae4a20342cd46708ecf75d2fa07668cf50460c1e4b77f8e6c8c91bc6cef0d9"
+    },
+    {
+      "slug": "poco-f4",
+      "clean": "Poco F4",
+      "year": "2022",
+      "serie": "POCO F Series",
+      "codes": "22021211RG, 22021211RI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f4-5g-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f4-pictures-11627.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f4-11627.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f4.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14496",
+      "webp": {
+        "bytes": 7246
+      },
+      "rawHash": "c8e43c7ad21d116390ca2070c0f54288dd8c863a8262c7732c45333c5336937c",
+      "webpHash": "2dfd16f6f8d25cf3e01fc9f829772e1ef65b834ce358c5563d16fbbda728897c"
+    },
+    {
+      "slug": "poco-f3",
+      "clean": "Poco F3",
+      "year": "2021",
+      "serie": "POCO F Series",
+      "codes": "M2012K11AG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f3.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f3-pictures-10758.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f3-10758.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10242",
+      "webp": {
+        "bytes": 6170
+      },
+      "rawHash": "2eb5c3a0dbf1f6c331e2803d1e625f5a2897ba22788851844d0fd9d0b541ce51",
+      "webpHash": "0905c339eff7471b3e5cb188027628f17c70860e0d8e25f712a9ae9db8ad1855"
+    },
+    {
+      "slug": "poco-f2-pro",
+      "clean": "Poco F2 Pro",
+      "year": "2020",
+      "serie": "POCO F Series",
+      "codes": "M2004J11G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-f2-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_poco_f2_pro-pictures-10220.php",
+      "spec": "https://www.gsmarena.com/xiaomi_poco_f2_pro-10220.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f2-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11712",
+      "webp": {
+        "bytes": 5500
+      },
+      "rawHash": "84380384ff3b31fb7ae9edd2729438f3b0c36e472d962a5a625aafbbd29152c2",
+      "webpHash": "07f1018b3505a5d8a1877366b38169173f89421fcebde6bf875b88eff3ecf811"
+    },
+    {
+      "slug": "poco-f2",
+      "clean": "Poco F2",
+      "year": "",
+      "serie": "POCO F Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/poco/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "poco-f1",
+      "clean": "Poco F1",
+      "year": "2018",
+      "serie": "POCO F Series",
+      "codes": "M1805E10A, POCO F1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-pocophone-f1-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_pocophone_f1-pictures-9293.php",
+      "spec": "https://www.gsmarena.com/xiaomi_pocophone_f1-9293.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/poco/poco-f1.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11352",
+      "webp": {
+        "bytes": 5700
+      },
+      "rawHash": "3d174f55877bf23f9087afd6e9436e5f6debd3b486c09b277914a64a1114c719",
+      "webpHash": "ea938f4d3bb336de10f46d44affe99260faff4602549a06f576710fc1009b98d"
+    }
+  ]
+}
