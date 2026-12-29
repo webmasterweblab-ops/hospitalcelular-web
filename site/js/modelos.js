@@ -5043,11 +5043,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A11 Plus 11.0\" (2025)\"",
       "nombre": "Tab A11 Plus 11.0\" (2025)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2025",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a11-plus-11-0-2025.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a11-plus-11-0-2025",
+      "ejemplo": false,
+      "codigos": "SM-X230, SM-X236B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A11 Plus 11.0″ (2025)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a11-8-7-2025",
@@ -5057,11 +5060,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A11 8.7\" (2025)\"",
       "nombre": "Tab A11 8.7\" (2025)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2025",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a11-8-7-2025.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a11-8-7-2025",
+      "ejemplo": false,
+      "codigos": "SM-X133, SM-X135, SM-X135F, SM-X135G",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A11 8.7″ (2025)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a9-plus-11-0-2023",
@@ -5071,11 +5077,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A9 Plus 11.0\" (2023)\"",
       "nombre": "Tab A9 Plus 11.0\" (2023)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2023",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a9-plus-11-0-2023.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a9-plus-11-0-2023",
+      "ejemplo": false,
+      "codigos": "SM-X210, SM-X215, SM-X216B, SM-X216R",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A9 Plus 11.0″ (2023)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a9-8-7-2023",
@@ -5085,11 +5094,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A9 8.7\" (2023)\"",
       "nombre": "Tab A9 8.7\" (2023)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2023",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a9-8-7-2023.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a9-8-7-2023",
+      "ejemplo": false,
+      "codigos": "SM-X110, SM-X115",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A9 8.7″ (2023)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a8-10-5-2021",
@@ -5099,11 +5111,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A8 10.5\" (2021)\"",
       "nombre": "Tab A8 10.5\" (2021)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2021",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a8-10-5-2021.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a8-10-5-2021",
+      "ejemplo": false,
+      "codigos": "SM-X200, SM-X205",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A8 10.5″ (2021)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a7-lite-8-7-2021",
@@ -5113,11 +5128,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A7 Lite 8.7\" (2021)\"",
       "nombre": "Tab A7 Lite 8.7\" (2021)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2021",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a7-lite-8-7-2021.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a7-lite-8-7-2021",
+      "ejemplo": false,
+      "codigos": "SM-T225, SM-T220, SM-T225N, SM-T227U",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A7 Lite 8.7″ (2021)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a7-10-4-2022",
@@ -5127,11 +5145,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A7 10.4\" (2022)\"",
       "nombre": "Tab A7 10.4\" (2022)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2022",
+      "imagen": "assets/hc/modelos/samsung-tab/placeholder-tablet.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a7-10-4-2022",
+      "ejemplo": false,
+      "codigos": "SM-T509, SM-T503",
+      "imagenAlt": "Samsung Galaxy Tab A7 10.4″ (2022): foto trasera pendiente",
+      "fotoPendiente": true
     },
     {
       "id": "samsung-tab-serie-a-tab-a7-10-4-2020",
@@ -5141,11 +5162,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A7 10.4\" (2020)\"",
       "nombre": "Tab A7 10.4\" (2020)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2020",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a7-10-4-2020.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a7-10-4-2020",
+      "ejemplo": false,
+      "codigos": "SM-T500, SM-T505, SM-T505N",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A7 10.4″ (2020)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-8-4-2020",
@@ -5155,11 +5179,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 8.4\" (2020)\"",
       "nombre": "Tab A 8.4\" (2020)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2020",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-8-4-2020.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-8-4-2020",
+      "ejemplo": false,
+      "codigos": "SM-T307U",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 8.4″ (2020)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-10-1-2019",
@@ -5169,11 +5196,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 10.1\" (2019)\"",
       "nombre": "Tab A 10.1\" (2019)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2019",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-10-1-2019.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-10-1-2019",
+      "ejemplo": false,
+      "codigos": "SM-T515, SM-T510",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 10.1″ (2019)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-8-0-2019",
@@ -5183,11 +5213,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 8.0\" (2019)\"",
       "nombre": "Tab A 8.0\" (2019)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2019",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-8-0-2019.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-8-0-2019",
+      "ejemplo": false,
+      "codigos": "SM-T290, SM-T295",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 8.0″ (2019)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-10-5-2018",
@@ -5197,11 +5230,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 10.5\" (2018)\"",
       "nombre": "Tab A 10.5\" (2018)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2018",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-10-5-2018.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-10-5-2018",
+      "ejemplo": false,
+      "codigos": "SM-T590, SM-T595",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 10.5″ (2018)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-8-0-2018",
@@ -5211,11 +5247,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 8.0\" (2018)\"",
       "nombre": "Tab A 8.0\" (2018)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2018",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-8-0-2018.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-8-0-2018",
+      "ejemplo": false,
+      "codigos": "SM-T387, SM-T387W, SM-T387V, SM-T387AA, SM-T387T",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 8.0″ (2018)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-8-0-2017",
@@ -5225,11 +5264,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 8.0\" (2017)\"",
       "nombre": "Tab A 8.0\" (2017)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2017",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-8-0-2017.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-8-0-2017",
+      "ejemplo": false,
+      "codigos": "SM-T380, SM-T385, SM-T385M",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 8.0″ (2017)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-10-1-2016",
@@ -5239,11 +5281,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 10.1\" (2016)\"",
       "nombre": "Tab A 10.1\" (2016)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2016",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-10-1-2016.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-10-1-2016",
+      "ejemplo": false,
+      "codigos": "SM-T580, SM-T585, SM-P580, SM-P585, SM-P585Y",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 10.1″ (2016)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-7-0-2016",
@@ -5253,11 +5298,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 7.0\" (2016)\"",
       "nombre": "Tab A 7.0\" (2016)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2016",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-7-0-2016.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-7-0-2016",
+      "ejemplo": false,
+      "codigos": "SM-T280, SM-T285",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 7.0″ (2016)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-9-7-2015",
@@ -5267,11 +5315,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 9.7\" (2015)\"",
       "nombre": "Tab A 9.7\" (2015)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2015",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-9-7-2015.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-9-7-2015",
+      "ejemplo": false,
+      "codigos": "SM-T555, SM-T550, SM-P555, SM-P550",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 9.7″ (2015)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-a-tab-a-8-0-2015",
@@ -5281,11 +5332,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab A 8.0\" (2015)\"",
       "nombre": "Tab A 8.0\" (2015)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-a.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-a",
-      "ejemplo": false
+      "anio": "2015",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-a-8-0-2015.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-a-8-0-2015",
+      "ejemplo": false,
+      "codigos": "SM-T350, SM-T355, SM-T355Y",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab A 8.0″ (2015)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s11-ultra-14-6-2025",
@@ -5295,11 +5349,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S11 Ultra 14.6\" (2025)\"",
       "nombre": "Tab S11 Ultra 14.6\" (2025)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2025",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s11-ultra-14-6-2025.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s11-ultra-14-6-2025",
+      "ejemplo": false,
+      "codigos": "SM-X930, SM-X936B, SM-X936N, SM-X930N",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S11 Ultra 14.6″ (2025)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s11-11-2025",
@@ -5309,11 +5366,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S11 11\" (2025)\"",
       "nombre": "Tab S11 11\" (2025)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2025",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s11-11-2025.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s11-11-2025",
+      "ejemplo": false,
+      "codigos": "SM-X730, SM-X736, SM-X736B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S11 11″ (2025)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s10-lite-10-9-2025",
@@ -5323,11 +5383,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S10 Lite 10.9\" (2025)\"",
       "nombre": "Tab S10 Lite 10.9\" (2025)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2025",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s10-lite-10-9-2025.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s10-lite-10-9-2025",
+      "ejemplo": false,
+      "codigos": "SM-X400, SM-X406, SM-X406B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S10 Lite 10.9″ (2025)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s10-fe-plus-13-1-2025",
@@ -5337,11 +5400,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S10 FE Plus 13.1\" (2025)\"",
       "nombre": "Tab S10 FE Plus 13.1\" (2025)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2025",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s10-fe-plus-13-1-2025.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s10-fe-plus-13-1-2025",
+      "ejemplo": false,
+      "codigos": "SM-X620, SM-X626, SM-X626B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S10 FE Plus 13.1″ (2025)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s10-fe-10-9-2025",
@@ -5351,11 +5417,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S10 FE 10.9\" (2025)\"",
       "nombre": "Tab S10 FE 10.9\" (2025)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2025",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s10-fe-10-9-2025.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s10-fe-10-9-2025",
+      "ejemplo": false,
+      "codigos": "SM-X520, SM-X526, SM-X526B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S10 FE 10.9″ (2025)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s10-ultra-14-6-2024",
@@ -5365,11 +5434,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S10 Ultra 14.6\" (2024)\"",
       "nombre": "Tab S10 Ultra 14.6\" (2024)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2024",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s10-ultra-14-6-2024.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s10-ultra-14-6-2024",
+      "ejemplo": false,
+      "codigos": "SM-X920, SM-X926B, SM-X926N, SM-X920N",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S10 Ultra 14.6″ (2024)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s10-plus-12-4-2024",
@@ -5379,11 +5451,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S10 Plus 12.4\" (2024)\"",
       "nombre": "Tab S10 Plus 12.4\" (2024)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2024",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s10-plus-12-4-2024.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s10-plus-12-4-2024",
+      "ejemplo": false,
+      "codigos": "SM-X820, SM-X826B, SM-X820N, SM-X826N",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S10 Plus 12.4″ (2024)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s9-fe-plus-12-4-2023",
@@ -5393,11 +5468,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S9 FE Plus 12.4\" (2023)\"",
       "nombre": "Tab S9 FE Plus 12.4\" (2023)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2023",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s9-fe-plus-12-4-2023.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s9-fe-plus-12-4-2023",
+      "ejemplo": false,
+      "codigos": "SM-X610, SM-X616B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S9 FE Plus 12.4″ (2023)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s9-fe-10-9-2023",
@@ -5407,11 +5485,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S9 FE 10.9\" (2023)\"",
       "nombre": "Tab S9 FE 10.9\" (2023)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2023",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s9-fe-10-9-2023.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s9-fe-10-9-2023",
+      "ejemplo": false,
+      "codigos": "SM-X510, SM-X516B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S9 FE 10.9″ (2023)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s9-ultra-14-6-2023",
@@ -5421,11 +5502,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S9 Ultra 14.6\" (2023)\"",
       "nombre": "Tab S9 Ultra 14.6\" (2023)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2023",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s9-ultra-14-6-2023.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s9-ultra-14-6-2023",
+      "ejemplo": false,
+      "codigos": "SM-X910, SM-X916B, SM-X918U",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S9 Ultra 14.6″ (2023)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s9-plus-12-4-2023",
@@ -5435,11 +5519,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S9 Plus 12.4\" (2023)\"",
       "nombre": "Tab S9 Plus 12.4\" (2023)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2023",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s9-plus-12-4-2023.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s9-plus-12-4-2023",
+      "ejemplo": false,
+      "codigos": "SM-X810, SM-X816B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S9 Plus 12.4″ (2023)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s9-11-2023",
@@ -5449,11 +5536,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S9 11\" (2023)\"",
       "nombre": "Tab S9 11\" (2023)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2023",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s9-11-2023.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s9-11-2023",
+      "ejemplo": false,
+      "codigos": "SM-X710, SM-X716B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S9 11″ (2023)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s8-ultra-14-6-2022",
@@ -5463,11 +5553,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S8 Ultra 14.6\" (2022)\"",
       "nombre": "Tab S8 Ultra 14.6\" (2022)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2022",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s8-ultra-14-6-2022.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s8-ultra-14-6-2022",
+      "ejemplo": false,
+      "codigos": "SM-X900, SM-X906, SM-X906B, SM-X906U, SM-X906N",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S8 Ultra 14.6″ (2022)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s8-plus-12-4-2022",
@@ -5477,11 +5570,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S8 Plus 12.4\" (2022)\"",
       "nombre": "Tab S8 Plus 12.4\" (2022)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2022",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s8-plus-12-4-2022.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s8-plus-12-4-2022",
+      "ejemplo": false,
+      "codigos": "SM-X800, SM-X806, SM-X806B, SM-X806U, SM-X806N",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S8 Plus 12.4″ (2022)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s8-11-0-2022",
@@ -5491,11 +5587,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S8 11.0\" (2022)\"",
       "nombre": "Tab S8 11.0\" (2022)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2022",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s8-11-0-2022.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s8-11-0-2022",
+      "ejemplo": false,
+      "codigos": "SM-X700, SM-X706, SM-X706B, SM-X706U, SM-X706N",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S8 11.0″ (2022)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s7-fe-12-4-2021",
@@ -5505,11 +5604,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S7 FE 12.4\" (2021)\"",
       "nombre": "Tab S7 FE 12.4\" (2021)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2021",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s7-fe-12-4-2021.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s7-fe-12-4-2021",
+      "ejemplo": false,
+      "codigos": "SM-T730, SM-T733, SM-T736B, SM-T735",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S7 FE 12.4″ (2021)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s7-plus-12-4-2020",
@@ -5519,11 +5621,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S7 Plus 12.4\" (2020)\"",
       "nombre": "Tab S7 Plus 12.4\" (2020)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2020",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s7-plus-12-4-2020.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s7-plus-12-4-2020",
+      "ejemplo": false,
+      "codigos": "SM-T970, SM-T976B, SM-T975",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S7 Plus 12.4″ (2020)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s7-11-2020",
@@ -5533,11 +5638,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S7 11\" (2020)\"",
       "nombre": "Tab S7 11\" (2020)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2020",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s7-11-2020.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s7-11-2020",
+      "ejemplo": false,
+      "codigos": "SM-T870, SM-T875, SM-T876B",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S7 11″ (2020)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s6-lite-10-4-2024",
@@ -5547,11 +5655,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S6 Lite 10.4\" (2024)\"",
       "nombre": "Tab S6 Lite 10.4\" (2024)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2024",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s6-lite-10-4-2024.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s6-lite-10-4-2024",
+      "ejemplo": false,
+      "codigos": "SM-P620, SM-P625",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S6 Lite 10.4″ (2024)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s6-lite-10-4-2022",
@@ -5561,11 +5672,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S6 Lite 10.4\" (2022)\"",
       "nombre": "Tab S6 Lite 10.4\" (2022)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2022",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s6-lite-10-4-2022.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s6-lite-10-4-2022",
+      "ejemplo": false,
+      "codigos": "SM-P613, SM-P619",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S6 Lite 10.4″ (2022)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s6-lite-10-4-2020",
@@ -5575,11 +5689,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S6 Lite 10.4\" (2020)\"",
       "nombre": "Tab S6 Lite 10.4\" (2020)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2020",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s6-lite-10-4-2020.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s6-lite-10-4-2020",
+      "ejemplo": false,
+      "codigos": "SM-P610N, SM-P615, SM-P610",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S6 Lite 10.4″ (2020)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s6-10-5-2019",
@@ -5589,11 +5706,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S6 10.5\" (2019)\"",
       "nombre": "Tab S6 10.5\" (2019)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2019",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s6-10-5-2019.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s6-10-5-2019",
+      "ejemplo": false,
+      "codigos": "SM-T860, SM-T865",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S6 10.5″ (2019)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s5e-10-5-2019",
@@ -5603,11 +5723,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S5e 10.5\" (2019)\"",
       "nombre": "Tab S5e 10.5\" (2019)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2019",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s5e-10-5-2019.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s5e-10-5-2019",
+      "ejemplo": false,
+      "codigos": "SM-T725, SM-T720",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S5e 10.5″ (2019)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s4-10-5-2018",
@@ -5617,11 +5740,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S4 10.5\" (2018)\"",
       "nombre": "Tab S4 10.5\" (2018)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2018",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s4-10-5-2018.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s4-10-5-2018",
+      "ejemplo": false,
+      "codigos": "SM-T830, SM-T835, SM-T837A",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S4 10.5″ (2018)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s3-9-7-2017",
@@ -5631,11 +5757,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S3 9.7\" (2017)\"",
       "nombre": "Tab S3 9.7\" (2017)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2017",
+      "imagen": "assets/hc/modelos/samsung-tab/placeholder-tablet.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s3-9-7-2017",
+      "ejemplo": false,
+      "codigos": "SM-T820, SM-T825, SM-T825Y",
+      "imagenAlt": "Samsung Galaxy Tab S3 9.7″ (2017): foto trasera pendiente",
+      "fotoPendiente": true
     },
     {
       "id": "samsung-tab-serie-s-tab-s2-9-7-2015",
@@ -5645,11 +5774,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S2 9.7\" (2015)\"",
       "nombre": "Tab S2 9.7\" (2015)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2015",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s2-9-7-2015.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s2-9-7-2015",
+      "ejemplo": false,
+      "codigos": "SM-T810, SM-T815, SM-T813N, SM-T819N, SM-T819, SM-T813, SM-T815Y, SM-T819Y, SM-T818V",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S2 9.7″ (2015)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s2-8-0-2015",
@@ -5659,11 +5791,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S2 8.0\" (2015)\"",
       "nombre": "Tab S2 8.0\" (2015)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2015",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s2-8-0-2015.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s2-8-0-2015",
+      "ejemplo": false,
+      "codigos": "SM-T715, SM-T710, SM-T719N, SM-T719, SM-T715Y, SM-T719Y, SM-T713",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S2 8.0″ (2015)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s-10-5-2014",
@@ -5673,11 +5808,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S 10.5\" (2014)\"",
       "nombre": "Tab S 10.5\" (2014)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2014",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s-10-5-2014.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s-10-5-2014",
+      "ejemplo": false,
+      "codigos": "SM-T800, T805S (GSMArena); SM-T805 en manual Samsung",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S 10.5″ (2014)",
+      "fotoPendiente": false
     },
     {
       "id": "samsung-tab-serie-s-tab-s-8-4-2014",
@@ -5687,11 +5825,14 @@ window.HC_MODELOS = {
       "categoria": "Reparación de celulares",
       "modelo": "Tab S 8.4\" (2014)\"",
       "nombre": "Tab S 8.4\" (2014)\"",
-      "anio": "",
-      "imagen": "assets/hc/modelos/prueba/samsung-s.webp",
-      "imagenPrueba": true,
-      "imagenClave": "samsung-s",
-      "ejemplo": false
+      "anio": "2014",
+      "imagen": "assets/hc/modelos/samsung-tab/tab-s-8-4-2014.webp",
+      "imagenPrueba": false,
+      "imagenClave": "tab-s-8-4-2014",
+      "ejemplo": false,
+      "codigos": "SM-T700 (GSMArena); LTE SM-T705, SM-T705C",
+      "imagenAlt": "Parte trasera de Samsung Galaxy Tab S 8.4″ (2014)",
+      "fotoPendiente": false
     },
     {
       "id": "motorola-moto-g-series-g47-xt2625-2026",

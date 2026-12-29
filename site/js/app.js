@@ -603,6 +603,7 @@
       if (words.some(w => w.includes(tok))) return 2;
       return -1;
     }
+    if (/\d/.test(tok) && !/^\d+$/.test(tok)) return blob.includes(tok) ? 6 : -1;
     if (blob.includes(tok)) return tok.length >= 2 ? 4 : 3;
     const pool = words.concat(aliases);
     let best = 99;
@@ -619,8 +620,22 @@
   }
 
   function modeloBlob(m) {
-    return foldTxt([m.nombre, m.modelo, m.marca, m.familia, m.categoria, m.marcaId].join(" "));
+    return foldTxt([m.nombre, m.modelo, m.marca, m.familia, m.categoria, m.marcaId, m.anio, m.codigos].join(" "));
   }
+  const esTab = m => m && m.marcaId === "samsung" && /^Tab /.test(m.familia || "");
+  const grupoAnio = m => {
+    const y = parseInt(m && m.anio, 10);
+    if (!y) return "";
+    return y <= 2021 ? "2021 o anterior" : String(y);
+  };
+  const TAB_SVC_ICOS = [
+    ["Pantalla", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 18h4"/></svg>`],
+    ["Batería", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="16" height="8" rx="1.5"/><path d="M19 11h2v2h-2"/><path d="M7 12h6"/></svg>`],
+    ["Cámara", `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3"/></svg>`],
+    ["Puerto", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M10 8h4M10 12h4"/></svg>`],
+    ["Micro", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>`]
+  ];
+  const tabSvcsHtml = () => `<ul class="tab-svcs">${TAB_SVC_ICOS.map(([n, ico]) => `<li>${ico}<span>${n}</span></li>`).join("")}</ul>`;
 
   function scoreModelo(m, toks) {
     if (!toks.length) return 0;
@@ -719,8 +734,23 @@
     return `<nav class="mod-pager" aria-label="Paginación de modelos">${items.join("")}</nav>`;
   }
   function cardHtml(m) {
-    const sub = [m.familia, m.ejemplo ? "Ejemplo" : ""].filter(Boolean).join(" · ");
     const label = waModelo(m);
+    if (esTab(m)) {
+      const nombre = cleanNombre(m.nombre);
+      const codes = String(m.codigos || "").trim();
+      const href = hcRuta(m);
+      return `<article class="mod-card tab-card">
+      <div class="mod-card-media"><img src="${esc(m.imagen)}" alt="${esc(m.imagenAlt || ("Parte trasera de " + label))}" width="600" height="600" loading="lazy"></div>
+      <span class="tab-chip">${esc(m.familia)}</span>
+      <h3 class="mod-card-name">${href ? `<a href="${esc(href)}">${esc(nombre)}</a>` : esc(nombre)}</h3>
+      ${codes ? `<p class="tab-codes">Modelos: ${esc(codes)}</p>` : ""}
+      ${tabSvcsHtml()}
+      <div class="mod-card-btn">
+        <a class="btn btn-main" href="${wa("Hola, quiero cotizar la reparación de mi " + label + ".")}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a>
+      </div>
+    </article>`;
+    }
+    const sub = [m.familia, m.ejemplo ? "Ejemplo" : ""].filter(Boolean).join(" · ");
     const imgFlag = m.imagenPrueba ? `<span class="mod-card-imgflag">Imagen de prueba</span>` : "";
     return `<article class="mod-card">
       <div class="mod-card-media"><img src="${esc(m.imagen)}" alt="${esc(m.nombre)}" width="160" height="200" loading="lazy"></div>
@@ -870,7 +900,36 @@
         <p>${p}</p>
       </div>
     </section>`;
+  function tabFicha(m) {
+    const label = waModelo(m);
+    const codes = String(m.codigos || "").trim();
+    const wtxt = wa(`Hola, quiero cotizar la reparación de mi ${label}.`);
+    const svcs = LAND_SVCS.map(([n, t]) => `<article class="land-svc"><h3>${esc(n)}</h3><p>${esc(t)}</p></article>`).join("");
+    return `
+    <section class="sec tab-ficha">
+      <div class="wrap tab-ficha-grid">
+        <div class="tab-ficha-photo"><img src="/${esc(m.imagen)}" alt="${esc(m.imagenAlt || ("Parte trasera de " + label))}" width="600" height="600"></div>
+        <div>
+          <nav class="tab-crumb" aria-label="Migas de pan"><a href="/">Inicio</a><span>›</span><a href="/modelos/">Marcas</a><span>›</span><a href="/samsung-galaxy-tab-reparacion-monterrey/">Samsung Galaxy Tab</a></nav>
+          <h1>Reparación de ${esc(label)} en Monterrey</h1>
+          <p class="tab-meta"><span>${esc(m.familia || "")}</span>${m.anio ? `<span>${esc(m.anio)}</span>` : ""}</p>
+          ${codes ? `<p class="tab-codes">Modelos: ${esc(codes)}</p>` : ""}
+          <p>Reparamos tu ${esc(label)}: cambio de pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito. Estamos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey.</p>
+          <div class="tab-ficha-svcs">${TAB_SVC_ICOS.map(([n, ico]) => `<div>${ico}${esc(n)}</div>`).join("")}</div>
+          <a class="btn btn-main" href="${esc(wtxt)}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a>
+        </div>
+      </div>
+    </section>
+    <section class="sec land-sec">
+      <div class="wrap">
+        <h2 class="h2 land-h2">Servicios para tu ${esc(label)}</h2>
+        <p class="lead land-lead">Te explicamos el servicio antes de comenzar y cada reparación lleva garantía por escrito.</p>
+        <div class="land-svcs">${svcs}</div>
+      </div>
+    </section>`;
+  }
   function modelView(m) {
+    if (esTab(m)) return tabFicha(m);
     const label = waModelo(m);
     const corto = String(m.nombre || "").replace(/\s*\(.*?\)/g, "").trim() || m.nombre;
     const ruta = brandRouteFor(m.marcaId, m.familia);
@@ -953,12 +1012,23 @@
     root.dataset.ready = "1";
     const marca = root.dataset.marca;
     const fams = (root.dataset.fams || "").split("|").filter(Boolean);
+    const tabCatalog = root.dataset.tabCatalog === "1";
     const per = MDATA().pagina || 12;
-    const st = { familias: [], search: "", page: 1 };
+    const st = { familias: [], anios: [], search: "", page: 1 };
     const marcaInfo = (MDATA().marcas || []).find(b => b.id === marca) || {};
     filterDrawer();
     const paint = () => {
-      const list = filterModelos({ marcas: [marca], familias: st.familias.length ? st.familias : fams, search: st.search });
+      let list = filterModelos({ marcas: [marca], familias: st.familias.length ? st.familias : fams, search: st.search });
+      if (tabCatalog) {
+        list = list.filter(m => esTab(m) && (!st.anios.length || st.anios.includes(grupoAnio(m))));
+        const cards = list.length ? list.map(cardHtml).join("") : `<div class="mod-empty"><b>No encontramos modelos</b>Prueba con otra serie, año o código.</div>`;
+        $("#mod-catalog-body").innerHTML = `<div class="mod-grid" id="mod-grid">${cards}</div>`;
+        const top = $("#mod-count-top");
+        if (top) top.textContent = `${list.length} modelo${list.length === 1 ? "" : "s"} encontrado${list.length === 1 ? "" : "s"}`;
+        const clear = $(".mod-filter-clear", root);
+        if (clear) clear.hidden = !st.familias.length && !st.anios.length && !st.search;
+        return;
+      }
       const box = pageItems(list, st.page, per);
       st.page = box.page;
       const note = marcaInfo.ejemplo ? `<p class="mod-note">Los modelos de ${esc(marcaInfo.nombre)} son de ejemplo. Se sustituirán cuando lleguen los CSV de la marca.</p>` : "";
@@ -975,13 +1045,14 @@
       const t = e.target;
       if (!(t instanceof HTMLInputElement) || t.type !== "checkbox") return;
       st.familias = $$("#mod-filter input[name=familia]:checked", root).map(i => i.value);
+      st.anios = $$("#mod-filter input[name=anio]:checked", root).map(i => i.value);
       st.page = 1;
       paint();
     });
     $("#mod-filter", root)?.addEventListener("click", e => {
       if (!e.target.closest(".mod-filter-clear")) return;
-      st.familias = []; st.search = ""; st.page = 1;
-      $$("#mod-filter input[name=familia]", root).forEach(i => { i.checked = false; });
+      st.familias = []; st.anios = []; st.search = ""; st.page = 1;
+      $$("#mod-filter input[name=familia], #mod-filter input[name=anio]", root).forEach(i => { i.checked = false; });
       const input = $("#mod-search input", root);
       if (input) input.value = "";
       paint();

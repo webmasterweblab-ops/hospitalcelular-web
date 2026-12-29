@@ -132,6 +132,8 @@ test("el índice real busca marcas, modelos y pantalla", () => {
 
   const lcd = B.preparar(idx, "all iphone lcds");
   assert.equal(lcd.items[0].u, "/all-iphone-lcds/");
+  const tabCode = B.preparar(idx, "SM-X230");
+  assert.equal(tabCode.items[0].u, "/tab-a11-plus-11-0-2025/");
   assert.equal(fs.existsSync(path.join(ROOT, "site/servicios/index.html")), true);
   assert.equal(fs.existsSync(path.join(ROOT, "site/css/buscador.css")), true);
   assert.equal(fs.existsSync(path.join(ROOT, "site/js/buscador.js")), true);
