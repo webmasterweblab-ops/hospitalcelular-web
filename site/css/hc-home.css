@@ -2844,7 +2844,7 @@ html[data-theme="dark"] .mnav > a:not(.logo) { color: var(--hc-fg, #fff); }
 .mnav .m-row { flex: 0 0 auto; }
 html.mnav-lock, html.mnav-lock body { overflow: hidden !important; }
 /* v79: el menú hamburguesa muestra los mismos 7 enlaces del menú de escritorio, con el mismo texto
-   (Servicios, Modelos, ¿Cómo funciona?, Garantía, Preguntas, Nosotros, Contacto), sin mayúsculas forzadas,
+   (Servicios, Marcas, ¿Cómo funciona?, Garantía, Preguntas, Nosotros, Contacto), sin mayúsculas forzadas,
    en lista con separadores; caben completos a 320px y en horizontal (si no, se desplazan dentro del panel). */
 .mnav > a:not(.logo) {
   text-transform: none !important;

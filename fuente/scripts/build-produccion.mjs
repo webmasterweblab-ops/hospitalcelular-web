@@ -84,7 +84,7 @@ const brandForModel = m => {
 // Secundarias (stubs de la SPA con URL real)
 const SECUNDARIAS = [
   { path: "/servicios/", route: "servicios", nombre: "Servicios", h1: "Reparación de celulares en Monterrey: servicios", title: "Cambio de Pantalla y Batería en Monterrey | Hospital Celular", desc: "Cambio de pantalla, batería, cámara y puerto de carga, microsoldadura y diagnóstico en Monterrey. Garantía por escrito. Cotiza por WhatsApp." },
-  { path: "/modelos/", route: "modelos", nombre: "Modelos", h1: "Modelos de celular que reparamos en Monterrey", title: "Modelos de Celular que Reparamos en Monterrey", desc: "Reparamos iPhone, Samsung, Xiaomi, Redmi, Huawei, OPPO, Motorola y más en Monterrey. Busca tu modelo y cotiza tu reparación por WhatsApp." },
+  { path: "/modelos/", route: "modelos", nombre: "Marcas", h1: "Marcas de celular que reparamos en Monterrey", title: "Marcas de Celular que Reparamos en Monterrey", desc: "Reparamos iPhone, Samsung, Xiaomi, Redmi, Huawei, OPPO, Motorola y más en Monterrey. Busca tu modelo y cotiza tu reparación por WhatsApp." },
   { path: "/preguntas-frecuentes/", route: "ayuda", nombre: "Preguntas frecuentes", h1: "Preguntas frecuentes sobre reparación de celulares", title: "Preguntas Frecuentes sobre Reparación | Hospital Celular", desc: "Resolvemos tus dudas sobre reparación de celulares en Monterrey: diagnóstico, tiempos, garantía por escrito y cómo agendar. Escríbenos." },
   { path: "/nosotros/", route: "nosotros", nombre: "Nosotros", h1: "Taller de reparación de celulares en Monterrey", title: "Taller de Reparación de Celulares en Mitras, Monterrey", desc: "Hospital Celular: taller de reparación de celulares en Monterrey, especialistas en microsoldadura y reparación a nivel componente." },
   { path: "/contacto/", route: "contacto", nombre: "Contacto", h1: "Contacto y ubicación en Monterrey", title: "Contacto y Ubicación en Monterrey | Hospital Celular", desc: "Visítanos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Llama al (81) 8370 7373 o escríbenos por WhatsApp para cotizar.", local: true },
@@ -481,7 +481,7 @@ ${modelos}
 `;
 }
 for (const b of BRANDS) {
-  const objs = [SEO_LANDINGS.has(b.key) ? servicioLanding(b) : servicio(b.nombre, b.path), crumbs([["Inicio", "/"], ["Modelos", "/modelos/"], [`Reparación ${b.nombre}`, b.path]])];
+  const objs = [SEO_LANDINGS.has(b.key) ? servicioLanding(b) : servicio(b.nombre, b.path), crumbs([["Inicio", "/"], ["Marcas", "/modelos/"], [`Reparación ${b.nombre}`, b.path]])];
   writePage(b.path, landingPage({ title: b.title, desc: b.desc, p: b.path, main: brandMain(b), objs, key: b.key }), "marca");
 }
 

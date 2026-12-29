@@ -88,7 +88,7 @@ test("el sitio generado incluye el buscador y conserva GTM", () => {
   const mnav = html.split('<nav class="mnav"')[1].split("</nav>")[0];
   assert.equal([...menu.matchAll(/<a\b/g)].length, 7);
   const textos = [...mnav.matchAll(/<a href="[^"]+"(?: data-scroll="[^"]+")?>([^<]+)<\/a>/g)].map(m => m[1]);
-  assert.deepEqual(textos, ["Servicios", "Modelos", "¿Cómo funciona?", "Garantía", "Preguntas", "Nosotros", "Contacto"]);
+  assert.deepEqual(textos, ["Servicios", "Marcas", "¿Cómo funciona?", "Garantía", "Preguntas", "Nosotros", "Contacto"]);
 
   const app = fs.readFileSync(path.join(ROOT, "site/js/app.js"), "utf8");
   assert.match(app, /Cotizar reparación/);

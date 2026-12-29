@@ -92,7 +92,7 @@
             <h1>Tu celular,<br>en manos<br><span class="hl">expertas.<img class="brush" src="assets/hc/hero-v4-brush.png" alt="" aria-hidden="true"></span></h1>
             <p class="lead">Expertos en microsoldadura y reparación a nivel componente, con garantía por escrito en cada reparación.</p>
             <div class="hero-cta">
-              <a class="btn btn-main btn-cotiza" href="${wa("Hola, quiero cotizar una reparación.")}" target="_blank" rel="noopener"><svg class="ico-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.6 5.6L4 17l3 3 5.1-5.1a4 4 0 0 0 5.6-5.6L16 11l-3-3 1.7-1.7z"/><path d="M16 8l3-3"/></svg> Cotiza tu reparación</a>
+              <a class="btn btn-main btn-cotiza" href="/modelos/"><svg class="ico-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.6 5.6L4 17l3 3 5.1-5.1a4 4 0 0 0 5.6-5.6L16 11l-3-3 1.7-1.7z"/><path d="M16 8l3-3"/></svg> Cotiza tu reparación</a>
               <a class="link hero-link" href="#/" data-scroll="hc09">Ver servicios ${ARROW}</a>
             </div>
             <ul class="hero-checks">
@@ -931,7 +931,7 @@
       ${hcl("hc17", "Cabecera de modelos")}
       <div class="mod-hero-slash" aria-hidden="true"></div>
       <div class="wrap">
-        <h1 class="mod-hero-title">Modelos que <em>reparamos</em></h1>
+        <h1 class="mod-hero-title">Marcas de celular que reparamos en Monterrey</h1>
         <span class="mod-hero-rule" aria-hidden="true"></span>
         <p class="mod-hero-lead">Elige tu marca para ver sus series y modelos y cotiza la reparación por WhatsApp.</p>
       </div>
@@ -1012,7 +1012,7 @@
     nosotros: "Taller de Reparación de Celulares en Mitras, Monterrey",
     ayuda: "Preguntas Frecuentes sobre Reparación | Hospital Celular",
     contacto: "Contacto y Ubicación en Monterrey | Hospital Celular",
-    modelos: "Modelos de Celular que Reparamos en Monterrey",
+    modelos: "Marcas de Celular que Reparamos en Monterrey",
     cotizar: "Solicita tu Cotización | Hospital Celular",
     recuperacion: "Recuperación de Datos de Celular en Monterrey"
   };
