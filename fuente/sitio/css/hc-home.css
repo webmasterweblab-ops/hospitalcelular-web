@@ -3077,3 +3077,70 @@ html[data-theme="dark"] .tab-ficha-svcs div {
   color: var(--hc-fg-dim);
 }
 html[data-theme="dark"] .tab-head img { background: #fff; }
+
+/* Popover reutilizable de cada ícono de servicio en las tarjetas del catálogo. */
+.tab-svcs li { position: relative; }
+.svc-ico {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  margin: 0;
+  padding: 2px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.svc-ico:focus-visible {
+  outline: 2px solid #d60000;
+  outline-offset: 2px;
+}
+.svc-pop {
+  position: fixed;
+  z-index: 90;
+  width: min(280px, calc(100vw - 24px));
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fff;
+  color: #333;
+  box-shadow: 0 12px 32px rgba(10, 12, 16, .18);
+  opacity: 0;
+  transform: translateY(6px);
+  pointer-events: none;
+  transition: opacity .18s ease, transform .18s ease;
+}
+.svc-pop.is-on {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+.svc-pop strong {
+  display: block;
+  margin: 0 0 4px;
+  color: #d60000;
+  font-family: var(--f-cond);
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1.2;
+}
+.svc-pop > span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #4b5563;
+}
+html[data-theme="dark"] .svc-pop {
+  background: var(--hc-elev);
+  color: var(--hc-fg);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .45);
+}
+html[data-theme="dark"] .svc-pop strong { color: var(--hc-link); }
+html[data-theme="dark"] .svc-pop > span { color: var(--hc-fg-dim); }
+@media (prefers-reduced-motion: reduce) {
+  .svc-pop { transition: none; }
+}

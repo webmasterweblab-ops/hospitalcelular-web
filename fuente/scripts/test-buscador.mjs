@@ -78,6 +78,8 @@ test("el sitio generado incluye el buscador y conserva GTM", () => {
   assert.match(html, /js\/buscador-core\.js\?v=1/);
   assert.match(html, /js\/buscador\.js\?v=2/);
   assert.match(html, /class="ico-btn bq-btn"/);
+  assert.match(html, /class="btn btn-main btn-cotiza" href="\/modelos\/">Cotiza tu reparación<\/a>/);
+  assert.doesNotMatch(html, /btn-cotiza" href="https:\/\/wa\.me/);
   assert.match(html, /class="mnav-buscar bq-btn"/);
   assert.match(visible, /GTM-WXGPKQRD/);
   assert.doesNotMatch(visible, /clarity\.ms\/tag/);

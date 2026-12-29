@@ -629,13 +629,109 @@
     return y <= 2021 ? "2021 o anterior" : String(y);
   };
   const TAB_SVC_ICOS = [
-    ["Pantalla", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 18h4"/></svg>`],
-    ["Batería", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="16" height="8" rx="1.5"/><path d="M19 11h2v2h-2"/><path d="M7 12h6"/></svg>`],
-    ["Cámara", `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3"/></svg>`],
-    ["Puerto", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M10 8h4M10 12h4"/></svg>`],
-    ["Micro", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>`]
+    ["Pantalla", "pantalla", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 18h4"/></svg>`],
+    ["Batería", "bateria", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="16" height="8" rx="1.5"/><path d="M19 11h2v2h-2"/><path d="M7 12h6"/></svg>`],
+    ["Cámara", "camara", `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3"/></svg>`],
+    ["Puerto", "puerto", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M10 8h4M10 12h4"/></svg>`],
+    ["Micro", "micro", `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>`]
   ];
-  const tabSvcsHtml = () => `<ul class="tab-svcs">${TAB_SVC_ICOS.map(([n, ico]) => `<li>${ico}<span>${n}</span></li>`).join("")}</ul>`;
+  /* Textos de las tarjetas de servicio de la landing y de LAND_SVCS. */
+  const SVC_POP = {
+    Pantalla: ["Cambio de pantalla", "Reparamos o sustituimos la pantalla de tu equipo. Te explicamos el servicio y el tiempo estimado al revisarlo."],
+    "Batería": ["Batería", "Si la batería ya no dura o el equipo se apaga solo, la revisamos y te indicamos la reparación recomendada."],
+    "Cámara": ["Cámara", "Atendemos fallas de cámara, enfoque o imagen. El diagnóstico se confirma al revisar el equipo."],
+    Puerto: ["Puerto de carga", "Si tu equipo no carga o el puerto falla, lo revisamos y te explicamos cómo proceder."],
+    Micro: ["Microsoldadura", "Reparación a nivel componente cuando el daño lo permite. Te informamos antes de comenzar."]
+  };
+  const tabSvcsHtml = uid => `<ul class="tab-svcs">${TAB_SVC_ICOS.map(([n, key, ico]) => {
+    const id = `svc-pop-${esc(uid)}-${key}`;
+    const [titulo, detalle] = SVC_POP[n];
+    return `<li><button type="button" class="svc-ico" aria-describedby="${id}" aria-expanded="false" aria-label="${esc(titulo)}">${ico}<span>${esc(n)}</span></button><span class="svc-pop" id="${id}" role="tooltip" hidden><strong>${esc(titulo)}</strong><span>${esc(detalle)}</span></span></li>`;
+  }).join("")}</ul>`;
+  function initSvcPops() {
+    if (document.body.dataset.svcPop) return;
+    document.body.dataset.svcPop = "1";
+    let openBtn = null;
+    let openedAt = 0;
+    const popOf = btn => document.getElementById(btn.getAttribute("aria-describedby") || "");
+    const close = () => {
+      if (!openBtn) return;
+      const pop = popOf(openBtn);
+      if (pop) { pop.classList.remove("is-on"); pop.hidden = true; }
+      openBtn.setAttribute("aria-expanded", "false");
+      openBtn = null;
+    };
+    const place = (btn, pop) => {
+      pop.hidden = false;
+      pop.classList.add("is-on");
+      const r = btn.getBoundingClientRect();
+      const pw = pop.offsetWidth, ph = pop.offsetHeight;
+      const headerBottom = document.querySelector(".hd")?.getBoundingClientRect().bottom || 0;
+      const cta = btn.closest(".mod-card")?.querySelector(".mod-card-btn");
+      const ctaTop = cta ? cta.getBoundingClientRect().top : window.innerHeight;
+      let left = r.left + r.width / 2 - pw / 2;
+      let top = r.top - ph - 10;
+      if (top < headerBottom + 8) {
+        const below = r.bottom + 10;
+        top = below + ph <= ctaTop - 8 ? below : Math.max(headerBottom + 8, ctaTop - ph - 8);
+      }
+      if (top + ph > ctaTop - 10) top = Math.max(headerBottom + 8, ctaTop - ph - 10);
+      left = Math.max(8, Math.min(left, window.innerWidth - pw - 8));
+      if (top + ph > window.innerHeight - 8) top = Math.max(headerBottom + 8, window.innerHeight - ph - 8);
+      pop.style.left = `${Math.round(left)}px`;
+      pop.style.top = `${Math.round(top)}px`;
+    };
+    const open = btn => {
+      if (openBtn === btn) return;
+      close();
+      const pop = popOf(btn);
+      if (!pop) return;
+      openBtn = btn;
+      openedAt = Date.now();
+      btn.setAttribute("aria-expanded", "true");
+      place(btn, pop);
+    };
+    document.addEventListener("pointerover", e => {
+      if (e.pointerType === "touch") return;
+      const btn = e.target.closest(".svc-ico");
+      if (btn) open(btn);
+    });
+    document.addEventListener("pointerout", e => {
+      if (e.pointerType === "touch") return;
+      const btn = e.target.closest(".svc-ico");
+      if (!btn || btn !== openBtn) return;
+      const next = e.relatedTarget;
+      if (next && (btn.contains(next) || popOf(btn)?.contains(next))) return;
+      close();
+    });
+    document.addEventListener("focusin", e => {
+      const btn = e.target.closest(".svc-ico");
+      if (btn) open(btn);
+    });
+    document.addEventListener("focusout", e => {
+      const btn = e.target.closest?.(".svc-ico");
+      if (btn && btn === openBtn) close();
+    });
+    document.addEventListener("click", e => {
+      const btn = e.target.closest(".svc-ico") || e.target.closest(".tab-svcs li")?.querySelector(".svc-ico");
+      if (btn) {
+        e.preventDefault();
+        if (openBtn === btn && window.matchMedia("(hover: none)").matches && Date.now() - openedAt > 450) close();
+        else open(btn);
+        return;
+      }
+      if (openBtn && !e.target.closest(".svc-pop")) close();
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") close();
+    });
+    window.addEventListener("scroll", () => {
+      if (!openBtn) return;
+      const pop = popOf(openBtn);
+      if (pop) place(openBtn, pop);
+    }, true);
+    window.addEventListener("resize", close);
+  }
 
   function scoreModelo(m, toks) {
     if (!toks.length) return 0;
@@ -744,7 +840,7 @@
       <span class="tab-chip">${esc(m.familia)}</span>
       <h3 class="mod-card-name">${href ? `<a href="${esc(href)}">${esc(nombre)}</a>` : esc(nombre)}</h3>
       ${codes ? `<p class="tab-codes">Modelos: ${esc(codes)}</p>` : ""}
-      ${tabSvcsHtml()}
+      ${tabSvcsHtml(m.id)}
       <div class="mod-card-btn">
         <a class="btn btn-main" href="${wa("Hola, quiero cotizar la reparación de mi " + label + ".")}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a>
       </div>
@@ -1256,6 +1352,7 @@
       reveal();
       bindHome();
       initBrandShop();
+      initSvcPops();
       return;
     }
     applyPathBoot();
@@ -1593,6 +1690,7 @@
 
   window.addEventListener("hashchange", routeTrasModelos);
   prepararModelosBuscador();
+  initSvcPops();
   if (vistaNecesitaModelos()) {
     cargarModelos().then(() => { route(); runPendingScroll(); });
   } else {
