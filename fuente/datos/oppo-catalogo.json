@@ -1,0 +1,3617 @@
+{
+  "fuente": "oppo_7e20.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "a98-5g",
+      "clean": "A98 5G",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "CPH2529",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a98-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a98-pictures-11974.php",
+      "spec": "https://www.gsmarena.com/oppo_a98-11974.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a98-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11550",
+      "webp": {
+        "bytes": 7140
+      }
+    },
+    {
+      "slug": "a98-4g",
+      "clean": "A98 4G",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior de Oppo A98 corresponde a un equipo 5G; falta verificar la variante 4G"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a97-5g",
+      "clean": "A97 5G",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "PFTM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a97-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a97-pictures-11655.php",
+      "spec": "https://www.gsmarena.com/oppo_a97-11655.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a97-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9072",
+      "webp": {
+        "bytes": 5542
+      }
+    },
+    {
+      "slug": "a96-5g",
+      "clean": "A96 5G",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "CPH2333",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a96-new.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a96-pictures-11434.php",
+      "spec": "https://www.gsmarena.com/oppo_a96-11434.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a96-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10698",
+      "webp": {
+        "bytes": 4692
+      }
+    },
+    {
+      "slug": "a96-4g",
+      "clean": "A96 4G",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "CPH2333",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_a96-pictures-11434.php",
+      "spec": "https://www.gsmarena.com/oppo_a96-11434.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con A96 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a95-5g",
+      "clean": "A95 5G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "PELM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a95-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a95_5g-pictures-10834.php",
+      "spec": "https://www.gsmarena.com/oppo_a95_5g-10834.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a95-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7138",
+      "webp": {
+        "bytes": 4106
+      }
+    },
+    {
+      "slug": "a95-4g",
+      "clean": "A95 4G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CHP2365, CPH2365",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a95.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a95-pictures-11195.php",
+      "spec": "https://www.gsmarena.com/oppo_a95-11195.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a95-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7559",
+      "webp": {
+        "bytes": 4248
+      }
+    },
+    {
+      "slug": "a94-5g",
+      "clean": "A94 5G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CPH2211",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a94-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a94_5g-pictures-10799.php",
+      "spec": "https://www.gsmarena.com/oppo_a94_5g-10799.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a94-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7408",
+      "webp": {
+        "bytes": 4516
+      }
+    },
+    {
+      "slug": "a94-4g",
+      "clean": "A94 4G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CPH2203",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno5-f-cph2217.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a94-pictures-10765.php",
+      "spec": "https://www.gsmarena.com/oppo_a94-10765.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a94-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7449",
+      "webp": {
+        "bytes": 4506
+      }
+    },
+    {
+      "slug": "a93-5g",
+      "clean": "A93 5G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "PCGM00, PEHM00, PEHT00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a93-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a93_5g-pictures-10683.php",
+      "spec": "https://www.gsmarena.com/oppo_a93_5g-10683.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a93-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12071",
+      "webp": {
+        "bytes": 5572
+      }
+    },
+    {
+      "slug": "a93-4g",
+      "clean": "A93 4G",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "CPH2121, CPH2123",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a93-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a93-pictures-10431.php",
+      "spec": "https://www.gsmarena.com/oppo_a93-10431.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a93-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11609",
+      "webp": {
+        "bytes": 6426
+      }
+    },
+    {
+      "slug": "a92",
+      "clean": "A92",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "CPH2059",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a92-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a92-pictures-10211.php",
+      "spec": "https://www.gsmarena.com/oppo_a92-10211.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a92.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11108",
+      "webp": {
+        "bytes": 4872
+      }
+    },
+    {
+      "slug": "a91",
+      "clean": "A91",
+      "year": "2019",
+      "serie": "A Series",
+      "codes": "PCPM00, CPH2001, CPH2021",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a91.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a91-pictures-10000.php",
+      "spec": "https://www.gsmarena.com/oppo_a91-10000.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a91.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8307",
+      "webp": {
+        "bytes": 4772
+      }
+    },
+    {
+      "slug": "a90-5g",
+      "clean": "A90 5G",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a89",
+      "clean": "A89",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a88",
+      "clean": "A88",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a79-5g",
+      "clean": "A79 5G",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "CPH2553, CPH2557",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a79-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a79-pictures-12636.php",
+      "spec": "https://www.gsmarena.com/oppo_a79-12636.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a79-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13338",
+      "webp": {
+        "bytes": 6260
+      }
+    },
+    {
+      "slug": "a78-5g",
+      "clean": "A78 5G",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "CPH2483, CPH2495",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a58.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a78-pictures-12073.php",
+      "spec": "https://www.gsmarena.com/oppo_a78-12073.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a78-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7886",
+      "webp": {
+        "bytes": 4870
+      }
+    },
+    {
+      "slug": "a78-4g",
+      "clean": "A78 4G",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "CPH2565",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a78-4g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a78_4g-pictures-12387.php",
+      "spec": "https://www.gsmarena.com/oppo_a78_4g-12387.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a78-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9942",
+      "webp": {
+        "bytes": 6312
+      }
+    },
+    {
+      "slug": "a77-5g",
+      "clean": "A77 5G",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "CPH2339",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a77-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a77-pictures-11599.php",
+      "spec": "https://www.gsmarena.com/oppo_a77-11599.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a77-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9666",
+      "webp": {
+        "bytes": 4362
+      }
+    },
+    {
+      "slug": "a77-4g",
+      "clean": "A77 4G",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "CPH2385",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a77-4g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a77_4g-pictures-11734.php",
+      "spec": "https://www.gsmarena.com/oppo_a77_4g-11734.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a77-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 23030",
+      "webp": {
+        "bytes": 4318
+      }
+    },
+    {
+      "slug": "a76-5g",
+      "clean": "A76 5G",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "CPH2375",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a36.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a76-pictures-11367.php",
+      "spec": "https://www.gsmarena.com/oppo_a76-11367.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a76-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12099",
+      "webp": {
+        "bytes": 4478
+      }
+    },
+    {
+      "slug": "a74-5g",
+      "clean": "A74 5G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CPH2197, CPH2263",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a74-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a74_5g-pictures-10830.php",
+      "spec": "https://www.gsmarena.com/oppo_a74_5g-10830.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a74-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7888",
+      "webp": {
+        "bytes": 4648
+      }
+    },
+    {
+      "slug": "a74-4g",
+      "clean": "A74 4G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CHP2219",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f19.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a74-pictures-10829.php",
+      "spec": "https://www.gsmarena.com/oppo_a74-10829.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a74-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6878",
+      "webp": {
+        "bytes": 4162
+      }
+    },
+    {
+      "slug": "a73-5g",
+      "clean": "A73 5G",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "CPH2161",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a73-5g-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a73_5g-pictures-10499.php",
+      "spec": "https://www.gsmarena.com/oppo_a73_5g-10499.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a73-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9777",
+      "webp": {
+        "bytes": 4750
+      }
+    },
+    {
+      "slug": "a72",
+      "clean": "A72",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "CPH2067",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a72.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a72-pictures-10196.php",
+      "spec": "https://www.gsmarena.com/oppo_a72-10196.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a72.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11112",
+      "webp": {
+        "bytes": 5312
+      }
+    },
+    {
+      "slug": "a71-5g",
+      "clean": "A71 5G",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior de Oppo A71 (2017) no indica 5G; falta verificar la variante 5G"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a71",
+      "clean": "A71",
+      "year": "2017",
+      "serie": "A Series",
+      "codes": "CPH1717",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a71-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a71-pictures-8849.php",
+      "spec": "https://www.gsmarena.com/oppo_a71-8849.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a71.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8964",
+      "webp": {
+        "bytes": 4188
+      }
+    },
+    {
+      "slug": "a70",
+      "clean": "A70",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a69",
+      "clean": "A69",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a68",
+      "clean": "A68",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a67-5g",
+      "clean": "A67 5G",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a66",
+      "clean": "A66",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a65",
+      "clean": "A65",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a60",
+      "clean": "A60",
+      "year": "2024",
+      "serie": "A Series",
+      "codes": "CPH2631",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a60.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a60-pictures-12964.php",
+      "spec": "https://www.gsmarena.com/oppo_a60-12964.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a60.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8445",
+      "webp": {
+        "bytes": 5294
+      }
+    },
+    {
+      "slug": "a59",
+      "clean": "A59",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "CPH2617",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a59-5g-new.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a59-pictures-12754.php",
+      "spec": "https://www.gsmarena.com/oppo_a59-12754.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a59.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20712",
+      "webp": {
+        "bytes": 5932
+      }
+    },
+    {
+      "slug": "a58-5g",
+      "clean": "A58 5G",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_a58-pictures-11967.php",
+      "spec": "https://www.gsmarena.com/oppo_a58-11967.php",
+      "fotonota": "",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena",
+        "Foto repetida con A78 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a57",
+      "clean": "A57",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "PFTM20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a57-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a57-pictures-11476.php",
+      "spec": "https://www.gsmarena.com/oppo_a57-11476.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a57.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10319",
+      "webp": {
+        "bytes": 5086
+      }
+    },
+    {
+      "slug": "a56",
+      "clean": "A56",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "PFVM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a56-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a56_5g-pictures-11172.php",
+      "spec": "https://www.gsmarena.com/oppo_a56_5g-11172.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a56.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7968",
+      "webp": {
+        "bytes": 4574
+      }
+    },
+    {
+      "slug": "a55-5g",
+      "clean": "A55 5G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CPH2325",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a55-4g-1.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a55-pictures-11114.php",
+      "spec": "https://www.gsmarena.com/oppo_a55-11114.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a55-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9095",
+      "webp": {
+        "bytes": 5484
+      }
+    },
+    {
+      "slug": "a54-5g",
+      "clean": "A54 5G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CPH2195, OPG02",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a54-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a54_5g-pictures-10866.php",
+      "spec": "https://www.gsmarena.com/oppo_a54_5g-10866.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a54-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9961",
+      "webp": {
+        "bytes": 6184
+      }
+    },
+    {
+      "slug": "a54-4g",
+      "clean": "A54 4G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CPH2239",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a54.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a54-pictures-10818.php",
+      "spec": "https://www.gsmarena.com/oppo_a54-10818.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a54-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6989",
+      "webp": {
+        "bytes": 4250
+      }
+    },
+    {
+      "slug": "a53-5g",
+      "clean": "A53 5G",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "PECM30, PECT30",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a53-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a53_5g-pictures-10608.php",
+      "spec": "https://www.gsmarena.com/oppo_a53_5g-10608.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a53-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9452",
+      "webp": {
+        "bytes": 4098
+      }
+    },
+    {
+      "slug": "a53s-5g",
+      "clean": "A53s 5G",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CPH2321",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a53s-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a53s_5g-pictures-10874.php",
+      "spec": "https://www.gsmarena.com/oppo_a53s_5g-10874.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a53s-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7481",
+      "webp": {
+        "bytes": 4640
+      }
+    },
+    {
+      "slug": "a52",
+      "clean": "A52",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "CPH2061, CPH2069, PADM00, PDAM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a52.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a52-pictures-10194.php",
+      "spec": "https://www.gsmarena.com/oppo_a52-10194.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a52.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10574",
+      "webp": {
+        "bytes": 5212
+      }
+    },
+    {
+      "slug": "a52s-5g",
+      "clean": "A52s 5G",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a51",
+      "clean": "A51",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a50",
+      "clean": "A50",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a49",
+      "clean": "A49",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a3",
+      "clean": "A3",
+      "year": "2024",
+      "serie": "A Series",
+      "codes": "CPH2683, CPH2693",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a3-int.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a3-pictures-13269.php",
+      "spec": "https://www.gsmarena.com/oppo_a3-13269.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7524",
+      "webp": {
+        "bytes": 4738
+      }
+    },
+    {
+      "slug": "a38",
+      "clean": "A38",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "CPH2579",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a38.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a38-pictures-12541.php",
+      "spec": "https://www.gsmarena.com/oppo_a38-12541.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a38.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10141",
+      "webp": {
+        "bytes": 6524
+      }
+    },
+    {
+      "slug": "a36",
+      "clean": "A36",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "PESM10",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_a36-pictures-11314.php",
+      "spec": "https://www.gsmarena.com/oppo_a36-11314.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con A76 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a35",
+      "clean": "A35",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "PEHM00, PEFM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a15s.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a35-pictures-10852.php",
+      "spec": "https://www.gsmarena.com/oppo_a35-10852.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a35.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8127",
+      "webp": {
+        "bytes": 3570
+      }
+    },
+    {
+      "slug": "a33",
+      "clean": "A33",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a32",
+      "clean": "A32",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "PDVM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a32.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a32-pictures-10454.php",
+      "spec": "https://www.gsmarena.com/oppo_a32-10454.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a32.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8774",
+      "webp": {
+        "bytes": 4232
+      }
+    },
+    {
+      "slug": "a31",
+      "clean": "A31",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "CPH2015, CPH2073, CPH2081, CPH2029, CPH2031",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a31-01.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a31-pictures-10083.php",
+      "spec": "https://www.gsmarena.com/oppo_a31-10083.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a31.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6322",
+      "webp": {
+        "bytes": 3682
+      }
+    },
+    {
+      "slug": "a30",
+      "clean": "A30",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a29",
+      "clean": "A29",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a28",
+      "clean": "A28",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a27",
+      "clean": "A27",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a26",
+      "clean": "A26",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a25",
+      "clean": "A25",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a23",
+      "clean": "A23",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a22",
+      "clean": "A22",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a21s",
+      "clean": "A21s",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a20",
+      "clean": "A20",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a20s",
+      "clean": "A20s",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena para OPPO; se descartó la coincidencia anterior con un Samsung. Confirmar con el cliente si este modelo existe"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a18",
+      "clean": "A18",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "CPH2591",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_a18-pictures-12591.php",
+      "spec": "https://www.gsmarena.com/oppo_a18-12591.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con A38; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a17",
+      "clean": "A17",
+      "year": "2022",
+      "serie": "A Series",
+      "codes": "CPH2477",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a17.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a17-pictures-11902.php",
+      "spec": "https://www.gsmarena.com/oppo_a17-11902.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a17.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7405",
+      "webp": {
+        "bytes": 4394
+      }
+    },
+    {
+      "slug": "a16",
+      "clean": "A16",
+      "year": "2021",
+      "serie": "A Series",
+      "codes": "CPH2269",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a16.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a16-pictures-11021.php",
+      "spec": "https://www.gsmarena.com/oppo_a16-11021.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a16.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6947",
+      "webp": {
+        "bytes": 3934
+      }
+    },
+    {
+      "slug": "a15",
+      "clean": "A15",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "CPH2185",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a15.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a15-pictures-10497.php",
+      "spec": "https://www.gsmarena.com/oppo_a15-10497.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a15.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7442",
+      "webp": {
+        "bytes": 4424
+      }
+    },
+    {
+      "slug": "a12",
+      "clean": "A12",
+      "year": "2020",
+      "serie": "A Series",
+      "codes": "CPH2083, CPH2077",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a12.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a12-pictures-10171.php",
+      "spec": "https://www.gsmarena.com/oppo_a12-10171.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a12.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13882",
+      "webp": {
+        "bytes": 6382
+      }
+    },
+    {
+      "slug": "a11",
+      "clean": "A11",
+      "year": "2019",
+      "serie": "A Series",
+      "codes": "PCHM10, PCHT10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a5-2020.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a11-pictures-9901.php",
+      "spec": "https://www.gsmarena.com/oppo_a11-9901.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a11.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7575",
+      "webp": {
+        "bytes": 3204
+      }
+    },
+    {
+      "slug": "a9",
+      "clean": "A9",
+      "year": "2019",
+      "serie": "A Series",
+      "codes": "PCAM10, CPH1938",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a9.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a9-pictures-9677.php",
+      "spec": "https://www.gsmarena.com/oppo_a9-9677.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14077",
+      "webp": {
+        "bytes": 7184
+      }
+    },
+    {
+      "slug": "a9-2020",
+      "clean": "A9 2020",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a8",
+      "clean": "A8",
+      "year": "2019",
+      "serie": "A Series",
+      "codes": "PDBM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a8-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a8-pictures-10002.php",
+      "spec": "https://www.gsmarena.com/oppo_a8-10002.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7090",
+      "webp": {
+        "bytes": 4350
+      }
+    },
+    {
+      "slug": "a7",
+      "clean": "A7",
+      "year": "2018",
+      "serie": "A Series",
+      "codes": "CPH1901, CPH1903, CPH1905, PBFM00, PBFT00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a7.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a7-pictures-9394.php",
+      "spec": "https://www.gsmarena.com/oppo_a7-9394.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11504",
+      "webp": {
+        "bytes": 5668
+      }
+    },
+    {
+      "slug": "a5",
+      "clean": "A5",
+      "year": "",
+      "serie": "A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "a3s",
+      "clean": "A3s",
+      "year": "2018",
+      "serie": "A Series",
+      "codes": "CPH1803, CPH1853, CPH1805",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a3s.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a3s-pictures-9269.php",
+      "spec": "https://www.gsmarena.com/oppo_a3s-9269.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a3s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9227",
+      "webp": {
+        "bytes": 4536
+      }
+    },
+    {
+      "slug": "a1",
+      "clean": "A1",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "PHS110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a1-5g-new.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a1-pictures-12213.php",
+      "spec": "https://www.gsmarena.com/oppo_a1-12213.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a1.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10598",
+      "webp": {
+        "bytes": 6694
+      }
+    },
+    {
+      "slug": "a2",
+      "clean": "A2",
+      "year": "2023",
+      "serie": "A Series",
+      "codes": "PJB110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a2.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a2-pictures-12683.php",
+      "spec": "https://www.gsmarena.com/oppo_a2-12683.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11108",
+      "webp": {
+        "bytes": 7256
+      }
+    },
+    {
+      "slug": "a1k",
+      "clean": "A1k",
+      "year": "2019",
+      "serie": "A Series",
+      "codes": "CPH1923",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a1k.jpg",
+      "pics": "https://www.gsmarena.com/oppo_a1k-pictures-9673.php",
+      "spec": "https://www.gsmarena.com/oppo_a1k-9673.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/a1k.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9734",
+      "webp": {
+        "bytes": 4202
+      }
+    },
+    {
+      "slug": "find-x9s-pro",
+      "clean": "Find X9s Pro",
+      "year": "2026",
+      "serie": "Find Series",
+      "codes": "PME110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x9s-pro-new.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x9s_pro-pictures-14592.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x9s_pro-14592.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x9s-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10388",
+      "webp": {
+        "bytes": 4600
+      }
+    },
+    {
+      "slug": "find-x9",
+      "clean": "Find X9",
+      "year": "2025",
+      "serie": "Find Series",
+      "codes": "CPH2797, PLJ110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x9.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x9_5g-pictures-14235.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x9_5g-14235.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9854",
+      "webp": {
+        "bytes": 4236
+      }
+    },
+    {
+      "slug": "find-x8s",
+      "clean": "Find X8s+",
+      "year": "2025",
+      "serie": "Find Series",
+      "codes": "PLB110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x8s-plus.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x8s+_5g-pictures-13770.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x8s+_5g-13770.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x8s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7390",
+      "webp": {
+        "bytes": 4690
+      }
+    },
+    {
+      "slug": "oppo-find-x8s",
+      "clean": "Find X8s",
+      "year": "2025",
+      "serie": "Find Series",
+      "codes": "PKT110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x8s.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x8s-pictures-13769.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x8s-13769.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/oppo-find-x8s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7262",
+      "webp": {
+        "bytes": 4584
+      }
+    },
+    {
+      "slug": "find-x8-pro",
+      "clean": "Find X8 Pro",
+      "year": "2024",
+      "serie": "Find Series",
+      "codes": "CPH2659, PKC110, PKC130",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x8-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x8_pro-pictures-13467.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x8_pro-13467.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x8-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6933",
+      "webp": {
+        "bytes": 4454
+      }
+    },
+    {
+      "slug": "find-x8",
+      "clean": "Find X8",
+      "year": "2024",
+      "serie": "Find Series",
+      "codes": "CPH2651, PKB110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x8.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x8-pictures-13407.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x8-13407.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7061",
+      "webp": {
+        "bytes": 4428
+      }
+    },
+    {
+      "slug": "find-x7-ultra",
+      "clean": "Find X7 Ultra",
+      "year": "2024",
+      "serie": "Find Series",
+      "codes": "PHY110, PHY120",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x7-ultra.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x7_ultra-pictures-12752.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x7_ultra-12752.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x7-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8341",
+      "webp": {
+        "bytes": 5204
+      }
+    },
+    {
+      "slug": "find-x7",
+      "clean": "Find X7",
+      "year": "2024",
+      "serie": "Find Series",
+      "codes": "PHZ110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x7.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x7-pictures-12778.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x7-12778.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7139",
+      "webp": {
+        "bytes": 4354
+      }
+    },
+    {
+      "slug": "find-x6-pro",
+      "clean": "Find X6 Pro",
+      "year": "2023",
+      "serie": "Find Series",
+      "codes": "PGEM110, PGEM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x6-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x6_pro-pictures-12105.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x6_pro-12105.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x6-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9179",
+      "webp": {
+        "bytes": 5938
+      }
+    },
+    {
+      "slug": "find-x6",
+      "clean": "Find X6",
+      "year": "2023",
+      "serie": "Find Series",
+      "codes": "PGFM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x6.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x6-pictures-12106.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x6-12106.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9281",
+      "webp": {
+        "bytes": 6064
+      }
+    },
+    {
+      "slug": "find-x5-pro",
+      "clean": "Find X5 Pro",
+      "year": "2022",
+      "serie": "Find Series",
+      "codes": "PFEM10, CPH2305, PFFM20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x5-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x5_pro-pictures-11236.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x5_pro-11236.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x5-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10805",
+      "webp": {
+        "bytes": 7214
+      }
+    },
+    {
+      "slug": "find-x5",
+      "clean": "Find X5",
+      "year": "2022",
+      "serie": "Find Series",
+      "codes": "PFFM10, CPH2307",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x5.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x5-pictures-11378.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x5-11378.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10518",
+      "webp": {
+        "bytes": 7162
+      }
+    },
+    {
+      "slug": "find-x5-lite",
+      "clean": "Find X5 Lite",
+      "year": "2022",
+      "serie": "Find Series",
+      "codes": "CPH2371",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x5-lite.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x5_lite-pictures-11323.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x5_lite-11323.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x5-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8124",
+      "webp": {
+        "bytes": 4724
+      }
+    },
+    {
+      "slug": "find-x3-pro",
+      "clean": "Find X3 Pro",
+      "year": "2021",
+      "serie": "Find Series",
+      "codes": "CPH2173, PEEM00, OPG03",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x3-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x3_pro-pictures-10627.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x3_pro-10627.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x3-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7525",
+      "webp": {
+        "bytes": 4586
+      }
+    },
+    {
+      "slug": "find-x3-neo",
+      "clean": "Find X3 Neo",
+      "year": "2021",
+      "serie": "Find Series",
+      "codes": "CPH2207",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno5-pro-plus-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x3_neo-pictures-10787.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x3_neo-10787.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x3-neo.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10253",
+      "webp": {
+        "bytes": 4490
+      }
+    },
+    {
+      "slug": "find-x3-lite",
+      "clean": "Find X3 Lite",
+      "year": "2021",
+      "serie": "Find Series",
+      "codes": "CPH2145",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno5-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x3_lite-pictures-10719.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x3_lite-10719.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x3-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7746",
+      "webp": {
+        "bytes": 4318
+      }
+    },
+    {
+      "slug": "find-x3",
+      "clean": "Find X3",
+      "year": "2021",
+      "serie": "Find Series",
+      "codes": "PEDM00",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_find_x3-pictures-10786.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x3-10786.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Find X3 Pro; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "find-x2-pro",
+      "clean": "Find X2 Pro",
+      "year": "2020",
+      "serie": "Find Series",
+      "codes": "CPH2025, PDEM30, OPG01",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x2-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x2_pro-pictures-9529.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x2_pro-9529.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x2-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10039",
+      "webp": {
+        "bytes": 6148
+      }
+    },
+    {
+      "slug": "find-x2-neo",
+      "clean": "Find X2 Neo",
+      "year": "2020",
+      "serie": "Find Series",
+      "codes": "CPH2009",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x2-neo.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x2_neo-pictures-10195.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x2_neo-10195.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x2-neo.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15540",
+      "webp": {
+        "bytes": 8574
+      }
+    },
+    {
+      "slug": "find-x2-lite",
+      "clean": "Find X2 Lite",
+      "year": "2020",
+      "serie": "Find Series",
+      "codes": "CPH2005",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x2-lite.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x2_lite-pictures-10176.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x2_lite-10176.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x2-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11080",
+      "webp": {
+        "bytes": 5344
+      }
+    },
+    {
+      "slug": "find-x2",
+      "clean": "Find X2",
+      "year": "2020",
+      "serie": "Find Series",
+      "codes": "CPH2023, PDEM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x2.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x2-pictures-10048.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x2-10048.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12750",
+      "webp": {
+        "bytes": 9120
+      }
+    },
+    {
+      "slug": "find-x",
+      "clean": "Find X",
+      "year": "2018",
+      "serie": "Find Series",
+      "codes": "CPH1871, PAFM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-x.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_x-pictures-7885.php",
+      "spec": "https://www.gsmarena.com/oppo_find_x-7885.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/find-x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11811",
+      "webp": {
+        "bytes": 6008
+      }
+    },
+    {
+      "slug": "find-5",
+      "clean": "Find 5",
+      "year": "2013",
+      "serie": "Find Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-find-5.jpg",
+      "pics": "https://www.gsmarena.com/oppo_find_5-pictures-5161.php",
+      "spec": "https://www.gsmarena.com/oppo_find_5-5161.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/oppo/find-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8554",
+      "webp": {
+        "bytes": 3984
+      }
+    },
+    {
+      "slug": "reno-14-pro-5g",
+      "clean": "Reno 14 Pro 5G",
+      "year": "2025",
+      "serie": "Reno Series",
+      "codes": "PKZ110, CPH2739",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno14-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno14_pro_5g-pictures-13865.php",
+      "spec": "https://www.gsmarena.com/oppo_reno14_pro_5g-13865.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-14-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8917",
+      "webp": {
+        "bytes": 3660
+      }
+    },
+    {
+      "slug": "reno-14-5g",
+      "clean": "Reno 14 5G",
+      "year": "2025",
+      "serie": "Reno Series",
+      "codes": "PLA110, CPH2737",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno14.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno14_5g-pictures-13866.php",
+      "spec": "https://www.gsmarena.com/oppo_reno14_5g-13866.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-14-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9145",
+      "webp": {
+        "bytes": 3720
+      }
+    },
+    {
+      "slug": "reno-14-f-5g",
+      "clean": "Reno 14 F 5G",
+      "year": "2025",
+      "serie": "Reno Series",
+      "codes": "CPH2743",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-14f-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno14_f_5g-pictures-13977.php",
+      "spec": "https://www.gsmarena.com/oppo_reno14_f_5g-13977.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-14-f-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9007",
+      "webp": {
+        "bytes": 3704
+      }
+    },
+    {
+      "slug": "reno-13-pro-5g",
+      "clean": "Reno 13 Pro 5G",
+      "year": "2024",
+      "serie": "Reno Series",
+      "codes": "CPH2697, PKK110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno13-pro-cn.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno13_pro-pictures-13514.php",
+      "spec": "https://www.gsmarena.com/oppo_reno13_pro-13514.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-13-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7074",
+      "webp": {
+        "bytes": 4510
+      }
+    },
+    {
+      "slug": "reno-13-5g",
+      "clean": "Reno 13 5G",
+      "year": "2024",
+      "serie": "Reno Series",
+      "codes": "CPH2689, PKM110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno13-cn.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno13-pictures-13515.php",
+      "spec": "https://www.gsmarena.com/oppo_reno13-13515.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-13-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7583",
+      "webp": {
+        "bytes": 4802
+      }
+    },
+    {
+      "slug": "reno-13-f-5g",
+      "clean": "Reno 13 F 5G",
+      "year": "2025",
+      "serie": "Reno Series",
+      "codes": "CPH2699",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-13f-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno13_f-pictures-13607.php",
+      "spec": "https://www.gsmarena.com/oppo_reno13_f-13607.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-13-f-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6324",
+      "webp": {
+        "bytes": 3690
+      }
+    },
+    {
+      "slug": "reno-12-pro-5g",
+      "clean": "Reno 12 Pro 5G",
+      "year": "2024",
+      "serie": "Reno Series",
+      "codes": "CPH2629",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno12-pro-cn.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno12_pro-pictures-13132.php",
+      "spec": "https://www.gsmarena.com/oppo_reno12_pro-13132.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-12-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7888",
+      "webp": {
+        "bytes": 5030
+      }
+    },
+    {
+      "slug": "reno-12-5g",
+      "clean": "Reno 12 5G",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-12-f-5g",
+      "clean": "Reno 12 F 5G",
+      "year": "2024",
+      "serie": "Reno Series",
+      "codes": "CPH2637",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno12-f.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno12_f-pictures-13182.php",
+      "spec": "https://www.gsmarena.com/oppo_reno12_f-13182.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-12-f-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8812",
+      "webp": {
+        "bytes": 5676
+      }
+    },
+    {
+      "slug": "reno-11-pro-5g",
+      "clean": "Reno 11 Pro 5G",
+      "year": "2024",
+      "serie": "Reno Series",
+      "codes": "CPH2607",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno11-china.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno11_pro-pictures-12790.php",
+      "spec": "https://www.gsmarena.com/oppo_reno11_pro-12790.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-11-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8842",
+      "webp": {
+        "bytes": 5468
+      }
+    },
+    {
+      "slug": "reno-11-5g",
+      "clean": "Reno 11 5G",
+      "year": "2024",
+      "serie": "Reno Series",
+      "codes": "CPH2599",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno11-international.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno11-pictures-12791.php",
+      "spec": "https://www.gsmarena.com/oppo_reno11-12791.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-11-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12453",
+      "webp": {
+        "bytes": 5806
+      }
+    },
+    {
+      "slug": "reno-11-f-5g",
+      "clean": "Reno 11 F 5G",
+      "year": "2024",
+      "serie": "Reno Series",
+      "codes": "CPH2603",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno11-f-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno11_f-pictures-12797.php",
+      "spec": "https://www.gsmarena.com/oppo_reno11_f-12797.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-11-f-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8950",
+      "webp": {
+        "bytes": 5498
+      }
+    },
+    {
+      "slug": "reno-10-pro-5g",
+      "clean": "Reno 10 Pro+ 5G",
+      "year": "2023",
+      "serie": "Reno Series",
+      "codes": "PHU110, CPH2521",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno10-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno10_pro+-pictures-12275.php",
+      "spec": "https://www.gsmarena.com/oppo_reno10_pro+-12275.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-10-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8422",
+      "webp": {
+        "bytes": 5566
+      }
+    },
+    {
+      "slug": "oppo-reno-10-pro-5g",
+      "clean": "Reno 10 Pro 5G",
+      "year": "2023",
+      "serie": "Reno Series",
+      "codes": "CPH2525",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno10-pro-international.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno10_pro-pictures-12413.php",
+      "spec": "https://www.gsmarena.com/oppo_reno10_pro-12413.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/oppo-reno-10-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8805",
+      "webp": {
+        "bytes": 5512
+      }
+    },
+    {
+      "slug": "reno-10-5g",
+      "clean": "Reno 10 5G",
+      "year": "2023",
+      "serie": "Reno Series",
+      "codes": "CPH2531",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno10-international.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno10-pictures-12414.php",
+      "spec": "https://www.gsmarena.com/oppo_reno10-12414.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-10-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9207",
+      "webp": {
+        "bytes": 5780
+      }
+    },
+    {
+      "slug": "reno-10x-zoom",
+      "clean": "Reno 10x Zoom",
+      "year": "2019",
+      "serie": "Reno Series",
+      "codes": "CPH1919, PCCM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-10x-zoom.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno_10x_zoom-pictures-9654.php",
+      "spec": "https://www.gsmarena.com/oppo_reno_10x_zoom-9654.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-10x-zoom.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13356",
+      "webp": {
+        "bytes": 6230
+      }
+    },
+    {
+      "slug": "reno-9-pro-5g",
+      "clean": "Reno 9 Pro+ 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "PGW110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno9-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno9_pro+-pictures-11996.php",
+      "spec": "https://www.gsmarena.com/oppo_reno9_pro+-11996.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-9-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8503",
+      "webp": {
+        "bytes": 4894
+      }
+    },
+    {
+      "slug": "oppo-reno-9-pro-5g",
+      "clean": "Reno 9 Pro 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "PGX110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno9-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno9_pro-pictures-11997.php",
+      "spec": "https://www.gsmarena.com/oppo_reno9_pro-11997.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/oppo-reno-9-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7194",
+      "webp": {
+        "bytes": 4142
+      }
+    },
+    {
+      "slug": "reno-9-5g",
+      "clean": "Reno 9 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "PHM110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno9.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno9-pictures-11998.php",
+      "spec": "https://www.gsmarena.com/oppo_reno9-11998.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-9-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8816",
+      "webp": {
+        "bytes": 5208
+      }
+    },
+    {
+      "slug": "reno-8-pro-5g",
+      "clean": "Reno 8 Pro 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "CPH2357",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno8-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno8_pro-pictures-11683.php",
+      "spec": "https://www.gsmarena.com/oppo_reno8_pro-11683.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-8-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7448",
+      "webp": {
+        "bytes": 4480
+      }
+    },
+    {
+      "slug": "reno-8-5g",
+      "clean": "Reno 8 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "CPH2359",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno8.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno8-pictures-11684.php",
+      "spec": "https://www.gsmarena.com/oppo_reno8-11684.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-8-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6945",
+      "webp": {
+        "bytes": 4084
+      }
+    },
+    {
+      "slug": "reno-8t-5g",
+      "clean": "Reno 8T 5G",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-8t-4g",
+      "clean": "Reno 8T 4G",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-8-z-5g",
+      "clean": "Reno 8 Z 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno8z-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno8_z-pictures-11735.php",
+      "spec": "https://www.gsmarena.com/oppo_reno8_z-11735.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/oppo/reno-8-z-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6836",
+      "webp": {
+        "bytes": 4016
+      }
+    },
+    {
+      "slug": "reno-7-pro-5g",
+      "clean": "Reno 7 Pro 5G",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "PFDM00, CPH2293",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno7-pro-r.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno7_pro_5g-pictures-11190.php",
+      "spec": "https://www.gsmarena.com/oppo_reno7_pro_5g-11190.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-7-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8674",
+      "webp": {
+        "bytes": 5042
+      }
+    },
+    {
+      "slug": "reno-7-5g",
+      "clean": "Reno 7 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "CPH2371",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno7.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno7_5g-pictures-11350.php",
+      "spec": "https://www.gsmarena.com/oppo_reno7_5g-11350.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-7-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7500",
+      "webp": {
+        "bytes": 4314
+      }
+    },
+    {
+      "slug": "reno-7-4g",
+      "clean": "Reno 7 4G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "CPH2363",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno7-4g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno7-pictures-11448.php",
+      "spec": "https://www.gsmarena.com/oppo_reno7-11448.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-7-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11411",
+      "webp": {
+        "bytes": 5178
+      }
+    },
+    {
+      "slug": "reno-7-z-5g",
+      "clean": "Reno 7 Z 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "CPH2343",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno7-z-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno7_z_5g-pictures-11397.php",
+      "spec": "https://www.gsmarena.com/oppo_reno7_z_5g-11397.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-7-z-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7066",
+      "webp": {
+        "bytes": 4068
+      }
+    },
+    {
+      "slug": "reno-7-lite-5g",
+      "clean": "Reno 7 Lite 5G",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "CPH2343",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_reno7_lite-pictures-11458.php",
+      "spec": "https://www.gsmarena.com/oppo_reno7_lite-11458.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Reno 7 Z 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-6-pro-5g",
+      "clean": "Reno 6 Pro 5G",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "PEPM00, CPH2249",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno6-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno6_pro_5g-pictures-10904.php",
+      "spec": "https://www.gsmarena.com/oppo_reno6_pro_5g-10904.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-6-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7646",
+      "webp": {
+        "bytes": 4406
+      }
+    },
+    {
+      "slug": "reno-6-5g",
+      "clean": "Reno 6 5G",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "PEQM00, CPH2251",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno6-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno6_5g-pictures-10932.php",
+      "spec": "https://www.gsmarena.com/oppo_reno6_5g-10932.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-6-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6780",
+      "webp": {
+        "bytes": 3972
+      }
+    },
+    {
+      "slug": "reno-6-z-5g",
+      "clean": "Reno 6 Z 5G",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "CPH2237",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-6z-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno6_z-pictures-10978.php",
+      "spec": "https://www.gsmarena.com/oppo_reno6_z-10978.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-6-z-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6800",
+      "webp": {
+        "bytes": 3878
+      }
+    },
+    {
+      "slug": "reno-6-lite",
+      "clean": "Reno 6 Lite",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "CPH2365",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno6-lite.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno6_lite-pictures-11196.php",
+      "spec": "https://www.gsmarena.com/oppo_reno6_lite-11196.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-6-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7527",
+      "webp": {
+        "bytes": 4378
+      }
+    },
+    {
+      "slug": "reno-5-pro-5g",
+      "clean": "Reno 5 Pro 5G",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "PDSM00, PDST00, CPH2201",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno5-pro-5g-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno5_pro_5g-pictures-10606.php",
+      "spec": "https://www.gsmarena.com/oppo_reno5_pro_5g-10606.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-5-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6937",
+      "webp": {
+        "bytes": 3972
+      }
+    },
+    {
+      "slug": "reno-5-5g",
+      "clean": "Reno 5 5G",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "PEGM00, PEGT00, CPH2145",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_reno5_5g-pictures-10589.php",
+      "spec": "https://www.gsmarena.com/oppo_reno5_5g-10589.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Find X3 Lite; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-5-4g",
+      "clean": "Reno 5 4G",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "CPH2159",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-5-4g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno5_4g-pictures-10654.php",
+      "spec": "https://www.gsmarena.com/oppo_reno5_4g-10654.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-5-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12306",
+      "webp": {
+        "bytes": 6056
+      }
+    },
+    {
+      "slug": "reno-5-z-5g",
+      "clean": "Reno 5 Z 5G",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "CPH2211",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f19-pro-plus-r.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno5_z-pictures-10760.php",
+      "spec": "https://www.gsmarena.com/oppo_reno5_z-10760.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-5-z-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7448",
+      "webp": {
+        "bytes": 4678
+      }
+    },
+    {
+      "slug": "reno-5-lite",
+      "clean": "Reno 5 Lite",
+      "year": "2021",
+      "serie": "Reno Series",
+      "codes": "CPH2205",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_reno5_lite-pictures-10716.php",
+      "spec": "https://www.gsmarena.com/oppo_reno5_lite-10716.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con A94 4G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-4-pro-5g",
+      "clean": "Reno 4 Pro 5G",
+      "year": "2020",
+      "serie": "Reno Series",
+      "codes": "PDNM00, PDNT00, CPH2089",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno4-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno4_pro_5g-pictures-10264.php",
+      "spec": "https://www.gsmarena.com/oppo_reno4_pro_5g-10264.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-4-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12871",
+      "webp": {
+        "bytes": 6058
+      }
+    },
+    {
+      "slug": "reno-4-5g",
+      "clean": "Reno 4 5G",
+      "year": "2020",
+      "serie": "Reno Series",
+      "codes": "PDPM00, PDPT00, CPH2091",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno4-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno4_5g-pictures-10265.php",
+      "spec": "https://www.gsmarena.com/oppo_reno4_5g-10265.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-4-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12064",
+      "webp": {
+        "bytes": 5536
+      }
+    },
+    {
+      "slug": "reno-4-4g",
+      "clean": "Reno 4 4G",
+      "year": "2020",
+      "serie": "Reno Series",
+      "codes": "CPH2113",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno4.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno4-pictures-10348.php",
+      "spec": "https://www.gsmarena.com/oppo_reno4-10348.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-4-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13571",
+      "webp": {
+        "bytes": 6990
+      }
+    },
+    {
+      "slug": "reno-4-z-5g",
+      "clean": "Reno 4 Z 5G",
+      "year": "2020",
+      "serie": "Reno Series",
+      "codes": "CPH2065",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a92s.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno4_z_5g-pictures-10375.php",
+      "spec": "https://www.gsmarena.com/oppo_reno4_z_5g-10375.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-4-z-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13792",
+      "webp": {
+        "bytes": 6844
+      }
+    },
+    {
+      "slug": "reno-3-pro-5g",
+      "clean": "Reno 3 Pro 5G",
+      "year": "2019",
+      "serie": "Reno Series",
+      "codes": "PCRM00, PCRT00, CPH2009",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno3-pro-5g-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno3_pro_5g-pictures-9992.php",
+      "spec": "https://www.gsmarena.com/oppo_reno3_pro_5g-9992.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-3-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8115",
+      "webp": {
+        "bytes": 5004
+      }
+    },
+    {
+      "slug": "reno-3-5g",
+      "clean": "Reno 3 5G",
+      "year": "2019",
+      "serie": "Reno Series",
+      "codes": "PCHM30, PDCM00, A001OP",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno3-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno3_5g-pictures-9942.php",
+      "spec": "https://www.gsmarena.com/oppo_reno3_5g-9942.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-3-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8499",
+      "webp": {
+        "bytes": 5234
+      }
+    },
+    {
+      "slug": "reno-3-4g",
+      "clean": "Reno 3 4G",
+      "year": "2020",
+      "serie": "Reno Series",
+      "codes": "CPH2043",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno3-lte-r.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno3-pictures-10125.php",
+      "spec": "https://www.gsmarena.com/oppo_reno3-10125.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-3-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8932",
+      "webp": {
+        "bytes": 5514
+      }
+    },
+    {
+      "slug": "reno-3-a",
+      "clean": "Reno 3 A",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Variante distinta: la ficha anterior correspondía a otro modelo OPPO; falta la ficha exacta de esta variante"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-2",
+      "clean": "Reno 2",
+      "year": "2019",
+      "serie": "Reno Series",
+      "codes": "PCKM70, PCKT00, PCKM00, CPH1907",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno2.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno2-pictures-9798.php",
+      "spec": "https://www.gsmarena.com/oppo_reno2-9798.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12079",
+      "webp": {
+        "bytes": 6180
+      }
+    },
+    {
+      "slug": "reno-2z",
+      "clean": "Reno 2Z",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-2f",
+      "clean": "Reno 2F",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-z",
+      "clean": "Reno Z",
+      "year": "2019",
+      "serie": "Reno Series",
+      "codes": "PCDM10, CPH1979",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-z.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno_z-pictures-9702.php",
+      "spec": "https://www.gsmarena.com/oppo_reno_z-9702.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-z.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12057",
+      "webp": {
+        "bytes": 5538
+      }
+    },
+    {
+      "slug": "reno-5g",
+      "clean": "Reno 5G",
+      "year": "2019",
+      "serie": "Reno Series",
+      "codes": "CPH1921",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_reno_5g-pictures-9676.php",
+      "spec": "https://www.gsmarena.com/oppo_reno_5g-9676.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Reno 10x Zoom; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-a",
+      "clean": "Reno A",
+      "year": "2019",
+      "serie": "Reno Series",
+      "codes": "CPH1983",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-a.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno_a-pictures-9808.php",
+      "spec": "https://www.gsmarena.com/oppo_reno_a-9808.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12397",
+      "webp": {
+        "bytes": 5598
+      }
+    },
+    {
+      "slug": "reno-ace",
+      "clean": "Reno Ace",
+      "year": "2019",
+      "serie": "Reno Series",
+      "codes": "PCLM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-ace.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno_ace-pictures-9894.php",
+      "spec": "https://www.gsmarena.com/oppo_reno_ace-9894.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-ace.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12953",
+      "webp": {
+        "bytes": 5870
+      }
+    },
+    {
+      "slug": "reno-ace-2",
+      "clean": "Reno Ace 2",
+      "year": "2020",
+      "serie": "Reno Series",
+      "codes": "PDHM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-ace2-new.jpg",
+      "pics": "https://www.gsmarena.com/oppo_ace2-pictures-10164.php",
+      "spec": "https://www.gsmarena.com/oppo_ace2-10164.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-ace-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11326",
+      "webp": {
+        "bytes": 5648
+      }
+    },
+    {
+      "slug": "reno-15-pro",
+      "clean": "Reno 15 Pro",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-15",
+      "clean": "Reno 15",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-15-f",
+      "clean": "Reno 15 F",
+      "year": "2026",
+      "serie": "Reno Series",
+      "codes": "CPH2801",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno15-f.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno15_f_5g-pictures-14396.php",
+      "spec": "https://www.gsmarena.com/oppo_reno15_f_5g-14396.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-15-f.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9242",
+      "webp": {
+        "bytes": 3958
+      }
+    },
+    {
+      "slug": "reno-14-fs",
+      "clean": "Reno 14 FS",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Variante distinta: la ficha anterior correspondía a otro modelo OPPO; falta la ficha exacta de esta variante"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-13-fs",
+      "clean": "Reno 13 FS",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Variante distinta: la ficha anterior correspondía a otro modelo OPPO; falta la ficha exacta de esta variante"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-12-fs",
+      "clean": "Reno 12 FS",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Variante distinta: la ficha anterior correspondía a otro modelo OPPO; falta la ficha exacta de esta variante"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-11-fs",
+      "clean": "Reno 11 FS",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Variante distinta: la ficha anterior correspondía a otro modelo OPPO; falta la ficha exacta de esta variante"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-8-lite",
+      "clean": "Reno 8 Lite",
+      "year": "2022",
+      "serie": "Reno Series",
+      "codes": "CPH2343",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno-8-lite.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno8_lite-pictures-11513.php",
+      "spec": "https://www.gsmarena.com/oppo_reno8_lite-11513.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-8-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10736",
+      "webp": {
+        "bytes": 4592
+      }
+    },
+    {
+      "slug": "reno-7-a",
+      "clean": "Reno 7 A",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Variante distinta: la ficha anterior correspondía a otro modelo OPPO; falta la ficha exacta de esta variante"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-5-a",
+      "clean": "Reno 5 A",
+      "year": "",
+      "serie": "Reno Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "reno-4-lite",
+      "clean": "Reno 4 Lite",
+      "year": "2020",
+      "serie": "Reno Series",
+      "codes": "CPH2125",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno4-lite.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno4_lite-pictures-10465.php",
+      "spec": "https://www.gsmarena.com/oppo_reno4_lite-10465.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-4-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12614",
+      "webp": {
+        "bytes": 5848
+      }
+    },
+    {
+      "slug": "reno-3-pro",
+      "clean": "Reno 3 Pro",
+      "year": "2020",
+      "serie": "Reno Series",
+      "codes": "CPH2035, CPH2037, CPH2036",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno3-pro-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_reno3_pro-pictures-10053.php",
+      "spec": "https://www.gsmarena.com/oppo_reno3_pro-10053.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/reno-3-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9061",
+      "webp": {
+        "bytes": 5388
+      }
+    },
+    {
+      "slug": "f29-pro-5g",
+      "clean": "F29 Pro 5G",
+      "year": "2025",
+      "serie": "F Series",
+      "codes": "CPH2705",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f29-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f29_pro-pictures-13720.php",
+      "spec": "https://www.gsmarena.com/oppo_f29_pro-13720.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f29-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7472",
+      "webp": {
+        "bytes": 4860
+      }
+    },
+    {
+      "slug": "f29-5g",
+      "clean": "F29 5G",
+      "year": "2025",
+      "serie": "F Series",
+      "codes": "CPH2721",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f29.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f29-pictures-13722.php",
+      "spec": "https://www.gsmarena.com/oppo_f29-13722.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f29-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6829",
+      "webp": {
+        "bytes": 4368
+      }
+    },
+    {
+      "slug": "f27-pro-5g",
+      "clean": "F27 Pro+ 5G",
+      "year": "2024",
+      "serie": "F Series",
+      "codes": "CPH2643",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-a3-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f27_pro+-pictures-13126.php",
+      "spec": "https://www.gsmarena.com/oppo_f27_pro+-13126.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f27-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8884",
+      "webp": {
+        "bytes": 5782
+      }
+    },
+    {
+      "slug": "f27-5g",
+      "clean": "F27 5G",
+      "year": "2024",
+      "serie": "F Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f27.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f27-pictures-13270.php",
+      "spec": "https://www.gsmarena.com/oppo_f27-13270.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/oppo/f27-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7530",
+      "webp": {
+        "bytes": 4854
+      }
+    },
+    {
+      "slug": "f25-pro-5g",
+      "clean": "F25 Pro 5G",
+      "year": "2024",
+      "serie": "F Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f25-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f25_pro-pictures-12854.php",
+      "spec": "https://www.gsmarena.com/oppo_f25_pro-12854.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/oppo/f25-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8256",
+      "webp": {
+        "bytes": 5198
+      }
+    },
+    {
+      "slug": "f23-5g",
+      "clean": "F23 5G",
+      "year": "2023",
+      "serie": "F Series",
+      "codes": "CPH2527",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f23-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f23-pictures-12270.php",
+      "spec": "https://www.gsmarena.com/oppo_f23-12270.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f23-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11134",
+      "webp": {
+        "bytes": 6846
+      }
+    },
+    {
+      "slug": "f21-pro-5g",
+      "clean": "F21 Pro 5G",
+      "year": "2022",
+      "serie": "F Series",
+      "codes": "CPH2341, CPH2455",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_f21_pro_5g-pictures-11471.php",
+      "spec": "https://www.gsmarena.com/oppo_f21_pro_5g-11471.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Reno 7 Z 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "f21-pro",
+      "clean": "F21 Pro",
+      "year": "2022",
+      "serie": "F Series",
+      "codes": "CPH2363, CPH2461",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_f21_pro-pictures-11450.php",
+      "spec": "https://www.gsmarena.com/oppo_f21_pro-11450.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Reno 7 4G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "f19-pro-5g",
+      "clean": "F19 Pro+ 5G",
+      "year": "2021",
+      "serie": "F Series",
+      "codes": "CPH2213",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_f19_pro+_5g-pictures-10762.php",
+      "spec": "https://www.gsmarena.com/oppo_f19_pro+_5g-10762.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Reno 5 Z 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "f19-pro",
+      "clean": "F19 Pro",
+      "year": "2021",
+      "serie": "F Series",
+      "codes": "CPH2285",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f19-pro-r.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f19_pro-pictures-10761.php",
+      "spec": "https://www.gsmarena.com/oppo_f19_pro-10761.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f19-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7319",
+      "webp": {
+        "bytes": 4506
+      }
+    },
+    {
+      "slug": "f19s",
+      "clean": "F19s",
+      "year": "2021",
+      "serie": "F Series",
+      "codes": "CPH2219, CPH2223",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f19s.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f19s-pictures-11108.php",
+      "spec": "https://www.gsmarena.com/oppo_f19s-11108.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f19s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6945",
+      "webp": {
+        "bytes": 3838
+      }
+    },
+    {
+      "slug": "f19",
+      "clean": "F19",
+      "year": "2021",
+      "serie": "F Series",
+      "codes": "CHP2219, CPH2219",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/oppo_f19-pictures-10764.php",
+      "spec": "https://www.gsmarena.com/oppo_f19-10764.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con A74 4G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "f17-pro",
+      "clean": "F17 Pro",
+      "year": "2020",
+      "serie": "F Series",
+      "codes": "CPH2119",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f17-pro---.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f17_pro-pictures-10388.php",
+      "spec": "https://www.gsmarena.com/oppo_f17_pro-10388.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f17-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10768",
+      "webp": {
+        "bytes": 4550
+      }
+    },
+    {
+      "slug": "f17",
+      "clean": "F17",
+      "year": "2020",
+      "serie": "F Series",
+      "codes": "CPH2095",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f17.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f17-pictures-10413.php",
+      "spec": "https://www.gsmarena.com/oppo_f17-10413.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f17.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13048",
+      "webp": {
+        "bytes": 6766
+      }
+    },
+    {
+      "slug": "f15",
+      "clean": "F15",
+      "year": "",
+      "serie": "F Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/oppo/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null
+    },
+    {
+      "slug": "f11-pro",
+      "clean": "F11 Pro",
+      "year": "2019",
+      "serie": "F Series",
+      "codes": "CPH1969, CPH2209, CPH1987",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f11-pro-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f11_pro-pictures-9566.php",
+      "spec": "https://www.gsmarena.com/oppo_f11_pro-9566.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f11-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9434",
+      "webp": {
+        "bytes": 4548
+      }
+    },
+    {
+      "slug": "f11",
+      "clean": "F11",
+      "year": "2019",
+      "serie": "F Series",
+      "codes": "CPH1913, CPH1911",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-f11-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_f11-pictures-9617.php",
+      "spec": "https://www.gsmarena.com/oppo_f11-9617.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/f11.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6893",
+      "webp": {
+        "bytes": 3854
+      }
+    },
+    {
+      "slug": "k13-turbo-pro",
+      "clean": "K13 Turbo Pro",
+      "year": "2025",
+      "serie": "K Series",
+      "codes": "PLE110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k13-turbo-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k13_turbo_pro_5g-pictures-14013.php",
+      "spec": "https://www.gsmarena.com/oppo_k13_turbo_pro_5g-14013.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k13-turbo-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10697",
+      "webp": {
+        "bytes": 4744
+      }
+    },
+    {
+      "slug": "k13-turbo",
+      "clean": "K13 Turbo",
+      "year": "2025",
+      "serie": "K Series",
+      "codes": "PLM110, CPH2761",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k13-turbo-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k13_turbo_5g-pictures-14022.php",
+      "spec": "https://www.gsmarena.com/oppo_k13_turbo_5g-14022.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k13-turbo.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 4913",
+      "webp": {
+        "bytes": 3638
+      }
+    },
+    {
+      "slug": "k12x",
+      "clean": "K12x",
+      "year": "2024",
+      "serie": "K Series",
+      "codes": "CPH2667",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k12x-int.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k12x-pictures-13237.php",
+      "spec": "https://www.gsmarena.com/oppo_k12x-13237.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k12x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7869",
+      "webp": {
+        "bytes": 4816
+      }
+    },
+    {
+      "slug": "k12",
+      "clean": "K12",
+      "year": "2024",
+      "serie": "K Series",
+      "codes": "PJR110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k12.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k12-pictures-12949.php",
+      "spec": "https://www.gsmarena.com/oppo_k12-12949.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k12.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6678",
+      "webp": {
+        "bytes": 4152
+      }
+    },
+    {
+      "slug": "k11x",
+      "clean": "K11x",
+      "year": "2023",
+      "serie": "K Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k11x.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k11x-pictures-12295.php",
+      "spec": "https://www.gsmarena.com/oppo_k11x-12295.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/oppo/k11x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16272",
+      "webp": {
+        "bytes": 3090
+      }
+    },
+    {
+      "slug": "k11",
+      "clean": "K11",
+      "year": "2023",
+      "serie": "K Series",
+      "codes": "PJC110",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k11-5g.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k11-pictures-12390.php",
+      "spec": "https://www.gsmarena.com/oppo_k11-12390.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k11.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8739",
+      "webp": {
+        "bytes": 5564
+      }
+    },
+    {
+      "slug": "k10x",
+      "clean": "K10x",
+      "year": "2022",
+      "serie": "K Series",
+      "codes": "PGGM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k10x-.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k10x-pictures-11877.php",
+      "spec": "https://www.gsmarena.com/oppo_k10x-11877.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k10x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7466",
+      "webp": {
+        "bytes": 4634
+      }
+    },
+    {
+      "slug": "k10",
+      "clean": "K10",
+      "year": "2022",
+      "serie": "K Series",
+      "codes": "CPH2373",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k10.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k10-pictures-11438.php",
+      "spec": "https://www.gsmarena.com/oppo_k10-11438.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k10.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10341",
+      "webp": {
+        "bytes": 4668
+      }
+    },
+    {
+      "slug": "k9-pro-5g",
+      "clean": "K9 Pro 5G",
+      "year": "2021",
+      "serie": "K Series",
+      "codes": "PEYM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k9-pro.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k9_pro-pictures-11111.php",
+      "spec": "https://www.gsmarena.com/oppo_k9_pro-11111.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k9-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9004",
+      "webp": {
+        "bytes": 5680
+      }
+    },
+    {
+      "slug": "k9s",
+      "clean": "K9s",
+      "year": "2021",
+      "serie": "K Series",
+      "codes": "PERM10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k9s-r.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k9s-pictures-11151.php",
+      "spec": "https://www.gsmarena.com/oppo_k9s-11151.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k9s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8907",
+      "webp": {
+        "bytes": 5504
+      }
+    },
+    {
+      "slug": "k9",
+      "clean": "K9",
+      "year": "2021",
+      "serie": "K Series",
+      "codes": "PEXM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k9.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k9-pictures-10894.php",
+      "spec": "https://www.gsmarena.com/oppo_k9-10894.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7381",
+      "webp": {
+        "bytes": 4646
+      }
+    },
+    {
+      "slug": "k7x",
+      "clean": "K7x",
+      "year": "2020",
+      "serie": "K Series",
+      "codes": "PERM00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/oppo-k7x.jpg",
+      "pics": "https://www.gsmarena.com/oppo_k7x-pictures-10573.php",
+      "spec": "https://www.gsmarena.com/oppo_k7x-10573.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/oppo/k7x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7868",
+      "webp": {
+        "bytes": 4566
+      }
+    }
+  ]
+}

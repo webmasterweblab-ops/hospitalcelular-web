@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "velvet",
+    "name": "Velvet",
+    "clean": "Velvet",
+    "year": "2020",
+    "serie": "Velvet",
+    "codes": "LMG910EMW, LM-G910EMW",
+    "page": "https://hospitalcelular.net/velvet/",
+    "img": "assets/hc/modelos/prueba/lg-velvet.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lg-velvet-4g.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lg_velvet-pictures-10340.php",
+    "spec": "https://www.gsmarena.com/lg_velvet-10340.php",
+    "pend": []
+  },
+  {
+    "slug": "wing",
+    "name": "Wing",
+    "clean": "Wing",
+    "year": "2020",
+    "serie": "Wing",
+    "codes": "LMF100N, LM-F100N, LM-F100V, LM-F100",
+    "page": "https://hospitalcelular.net/wing/",
+    "img": "assets/hc/modelos/prueba/lg-velvet.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lg-wing.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lg_wing_5g-pictures-10442.php",
+    "spec": "https://www.gsmarena.com/lg_wing_5g-10442.php",
+    "pend": []
+  },
+  {
+    "slug": "k62",
+    "name": "K62",
+    "clean": "K62",
+    "year": "2020",
+    "serie": "K",
+    "codes": "LMK525H, LMK525, LM-K525H, LM-K525",
+    "page": "https://hospitalcelular.net/k62/",
+    "img": "assets/hc/modelos/prueba/lg-k.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/lg-k62.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/lg_k62-pictures-10464.php",
+    "spec": "https://www.gsmarena.com/lg_k62-10464.php",
+    "pend": []
+  }
+]

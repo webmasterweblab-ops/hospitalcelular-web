@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "blade-v50",
+    "name": "Blade V50",
+    "clean": "Blade V50",
+    "year": "2023",
+    "serie": "Blade",
+    "codes": "7060",
+    "page": "https://hospitalcelular.net/blade-v50/",
+    "img": "assets/hc/modelos/prueba/zte-blade.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-v50-5g.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/zte_blade_v50-pictures-12613.php",
+    "spec": "https://www.gsmarena.com/zte_blade_v50-12613.php",
+    "pend": []
+  },
+  {
+    "slug": "blade-a54",
+    "name": "Blade A54",
+    "clean": "Blade A54",
+    "year": "2023",
+    "serie": "Blade",
+    "codes": "",
+    "page": "https://hospitalcelular.net/blade-a54/",
+    "img": "assets/hc/modelos/prueba/zte-blade.webp",
+    "foto": "https://fdn2.gsmarena.com/vv/bigpic/zte-blade-a54.jpg",
+    "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+    "pics": "https://www.gsmarena.com/zte_blade_a54-pictures-12769.php",
+    "spec": "https://www.gsmarena.com/zte_blade_a54-12769.php",
+    "pend": [
+      "Sin códigos técnicos listados en ficha GSMArena"
+    ]
+  },
+  {
+    "slug": "axon-50",
+    "name": "Axon 50",
+    "clean": "Axon 50",
+    "year": "",
+    "serie": "Axon",
+    "codes": "",
+    "page": "https://hospitalcelular.net/axon-50/",
+    "img": "assets/hc/modelos/prueba/zte-axon.webp",
+    "foto": "",
+    "fotonota": "",
+    "pics": "",
+    "spec": "",
+    "pend": [
+      "Sin ficha verificada en GSMArena (modelo no lanzado, nombre distinto o sin coincidencia exacta)"
+    ]
+  }
+]
