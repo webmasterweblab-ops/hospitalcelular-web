@@ -88,7 +88,7 @@ test("el sitio generado incluye el buscador y conserva GTM", () => {
   const mnav = html.split('<nav class="mnav"')[1].split("</nav>")[0];
   assert.equal([...menu.matchAll(/<a\b/g)].length, 7);
   const textos = [...mnav.matchAll(/<a href="[^"]+"(?: data-scroll="[^"]+")?>([^<]+)<\/a>/g)].map(m => m[1]);
-  assert.deepEqual(textos, ["Servicios", "Modelos", "¿Cómo funciona?", "Garantía", "Preguntas", "Nosotros", "Contacto"]);
+  assert.deepEqual(textos, ["Servicios", "Marcas", "¿Cómo funciona?", "Garantía", "Preguntas", "Nosotros", "Contacto"]);
 
   const app = fs.readFileSync(path.join(ROOT, "site/js/app.js"), "utf8");
   assert.match(app, /Cotizar reparación/);
@@ -132,6 +132,8 @@ test("el índice real busca marcas, modelos y pantalla", () => {
 
   const lcd = B.preparar(idx, "all iphone lcds");
   assert.equal(lcd.items[0].u, "/all-iphone-lcds/");
+  const tabCode = B.preparar(idx, "SM-X230");
+  assert.equal(tabCode.items[0].u, "/tab-a11-plus-11-0-2025/");
   assert.equal(fs.existsSync(path.join(ROOT, "site/servicios/index.html")), true);
   assert.equal(fs.existsSync(path.join(ROOT, "site/css/buscador.css")), true);
   assert.equal(fs.existsSync(path.join(ROOT, "site/js/buscador.js")), true);
