@@ -1,0 +1,1883 @@
+{
+  "fuente": "xiaomi_4525.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "xiaomi-17t-pro",
+      "clean": "Xiaomi 17T Pro",
+      "year": "2026",
+      "serie": "Xiaomi Series",
+      "codes": "2602EPTC0G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-17t-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_17t_pro_5g-pictures-14651.php",
+      "spec": "https://www.gsmarena.com/xiaomi_17t_pro_5g-14651.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-17t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8787",
+      "webp": {
+        "bytes": 3406
+      },
+      "rawHash": "20c339c3810888b5c8d60f02819f278963573ed7cd7bcfabd405e98759cfa2cc",
+      "webpHash": "be888bc5e3292f1907d6eab3f96547bd56c89e9930c95fcce968957ee778a269"
+    },
+    {
+      "slug": "xiaomi-17t",
+      "clean": "Xiaomi 17T",
+      "year": "2026",
+      "serie": "Xiaomi Series",
+      "codes": "2602DPT53G, 2602DPT53I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-17t.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_17t_5g-pictures-14652.php",
+      "spec": "https://www.gsmarena.com/xiaomi_17t_5g-14652.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-17t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9501",
+      "webp": {
+        "bytes": 4024
+      },
+      "rawHash": "45abf4f6e85d123f1910ec98577315f4f9f88b25300bbf036757a2a8ff1aeefc",
+      "webpHash": "04a00ce8d4dcb7fa427658e9809d109b702fdcc1572052310d11f53b69a1020a"
+    },
+    {
+      "slug": "xiaomi-17-ultra",
+      "clean": "Xiaomi 17 Ultra",
+      "year": "2026",
+      "serie": "Xiaomi Series",
+      "codes": "25128PNA1G, 2512BPNDAG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-17-ultra-global.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_17_ultra_5g-pictures-14380.php",
+      "spec": "https://www.gsmarena.com/xiaomi_17_ultra_5g-14380.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-17-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12087",
+      "webp": {
+        "bytes": 5796
+      },
+      "rawHash": "532268e4bb2aff3421e8561e58a9ce98fb6eb5e378a028615d56e89afd0d5f67",
+      "webpHash": "c9ed9415cc80b017da6e4c79e3edffe01fde5d0e74d44d5ceabfa8247c7d4cae"
+    },
+    {
+      "slug": "xiaomi-17-pro-max",
+      "clean": "Xiaomi 17 Pro Max",
+      "year": "2025",
+      "serie": "Xiaomi Series",
+      "codes": "2509FPN0BC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-17-pro-max.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_17_pro_max_5g-pictures-14181.php",
+      "spec": "https://www.gsmarena.com/xiaomi_17_pro_max_5g-14181.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-17-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11327",
+      "webp": {
+        "bytes": 5022
+      },
+      "rawHash": "21c4e0f2eb599e8364a52d122a0943b08827583f1241bc786d715f8d27c05839",
+      "webpHash": "57cfa7956ba2f4322441f311cbfb34cbf734a81b63f84028a5b0ea9b34a77b7b"
+    },
+    {
+      "slug": "xiaomi-17-pro",
+      "clean": "Xiaomi 17 Pro",
+      "year": "",
+      "serie": "Xiaomi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "xiaomi-17",
+      "clean": "Xiaomi 17",
+      "year": "",
+      "serie": "Xiaomi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "xiaomi-15-ultra",
+      "clean": "Xiaomi 15 Ultra",
+      "year": "2025",
+      "serie": "Xiaomi Series",
+      "codes": "25010PN30G, 25019PNF3C, 25010PN30I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15-ultra-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_15_ultra-pictures-13657.php",
+      "spec": "https://www.gsmarena.com/xiaomi_15_ultra-13657.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-15-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7207",
+      "webp": {
+        "bytes": 4248
+      },
+      "rawHash": "5fb513a0df826757613b2f7a480e620843634f0c26868a5042bd342740fd3a51",
+      "webpHash": "402e07beef809792a5f835fab38d3e8f57bc9f1acf00e0466a62d683d968e922"
+    },
+    {
+      "slug": "xiaomi-15c-4g",
+      "clean": "Xiaomi 15C 4G",
+      "year": "",
+      "serie": "Xiaomi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "xiaomi-15t-pro",
+      "clean": "Xiaomi 15T Pro",
+      "year": "2025",
+      "serie": "Xiaomi Series",
+      "codes": "2506BPN68G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15t-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_15t_pro_5g-pictures-14178.php",
+      "spec": "https://www.gsmarena.com/xiaomi_15t_pro_5g-14178.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-15t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9589",
+      "webp": {
+        "bytes": 4062
+      },
+      "rawHash": "8ed38a8a1cf0114565421a42db173dd78b729d1c17f6aabdedfa3c25bc7bcbe3",
+      "webpHash": "448c8a7de19b2edc51c41638e8afb287c908ec276029aa5f52714265ff55d860"
+    },
+    {
+      "slug": "xiaomi-15t-5g",
+      "clean": "Xiaomi 15T 5G",
+      "year": "2025",
+      "serie": "Xiaomi Series",
+      "codes": "25069PTEBG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15t.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_15t_5g-pictures-14177.php",
+      "spec": "https://www.gsmarena.com/xiaomi_15t_5g-14177.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-15t-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9299",
+      "webp": {
+        "bytes": 3904
+      },
+      "rawHash": "78359413f1480e302a0e60d00d027659c1bde182ef74b1d356eda818c74406e6",
+      "webpHash": "702901ea1a03892bece68504dc3f7716e976717a7f99af74b761e3c462a6cd9c"
+    },
+    {
+      "slug": "xiaomi-15s-pro",
+      "clean": "Xiaomi 15S Pro",
+      "year": "2025",
+      "serie": "Xiaomi Series",
+      "codes": "25042PN24C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15s-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_15s_pro_5g-pictures-13895.php",
+      "spec": "https://www.gsmarena.com/xiaomi_15s_pro_5g-13895.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-15s-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10019",
+      "webp": {
+        "bytes": 4354
+      },
+      "rawHash": "ec2a88bdc304a67405c25b2537d8013b420098ab58c3b59819c9f1f084a97c9c",
+      "webpHash": "56ae6602615c986207b0a9f843bf75a89b2e1e8c9851441b95a70994b15d66ad"
+    },
+    {
+      "slug": "xiaomi-15-pro",
+      "clean": "Xiaomi 15 Pro",
+      "year": "2024",
+      "serie": "Xiaomi Series",
+      "codes": "24101PNB7C, 2410DPN6CC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_15_pro-pictures-13473.php",
+      "spec": "https://www.gsmarena.com/xiaomi_15_pro-13473.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-15-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5694",
+      "webp": {
+        "bytes": 3566
+      },
+      "rawHash": "dcf2149b68b9b2e0cee3b5f3e9a00f4d9b62be8554436bbf6d2b7d2e98023968",
+      "webpHash": "50fd9ff736ef3566ccccd944c5a19eead896669c1bfbf027502d380b1e414a70"
+    },
+    {
+      "slug": "xiaomi-15",
+      "clean": "Xiaomi 15",
+      "year": "2024",
+      "serie": "Xiaomi Series",
+      "codes": "24129PN74G, 24129PN74I, 24129PN74C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_15-pictures-13472.php",
+      "spec": "https://www.gsmarena.com/xiaomi_15-13472.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-15.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5994",
+      "webp": {
+        "bytes": 3608
+      },
+      "rawHash": "4bcc5dff545c77f635638b1ca0cbb40c478fa15e636c91d39b147fbd6397c82a",
+      "webpHash": "6402ee8fc61aac018aaac664f439300c809bb2dda4e8af3b1c508320194afca9"
+    },
+    {
+      "slug": "xiaomi-14-ultra",
+      "clean": "Xiaomi 14 Ultra",
+      "year": "2024",
+      "serie": "Xiaomi Series",
+      "codes": "24031PN0DC, 24030PN60G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-14-ultra-new.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_14_ultra-pictures-12827.php",
+      "spec": "https://www.gsmarena.com/xiaomi_14_ultra-12827.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-14-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8287",
+      "webp": {
+        "bytes": 5414
+      },
+      "rawHash": "82c1b7ee797861b90515de6d42236765268490b31130b7544cfd615884f14a40",
+      "webpHash": "a5e45731d962e6cd330abb9f12e4cff585683d34671fe515fd3af0e21b93a4ca"
+    },
+    {
+      "slug": "xiaomi-14-pro",
+      "clean": "Xiaomi 14 Pro",
+      "year": "2023",
+      "serie": "Xiaomi Series",
+      "codes": "23116PN5BC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-14-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_14_pro-pictures-12643.php",
+      "spec": "https://www.gsmarena.com/xiaomi_14_pro-12643.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-14-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8736",
+      "webp": {
+        "bytes": 4576
+      },
+      "rawHash": "714ea42f3ac740a20508e1e644abfd69c529166478e72a290746d1ba3252f3a2",
+      "webpHash": "6d4054cfb10c2bfb35592cc9281ca816911e360273df0af59cc8923c5bc2afe9"
+    },
+    {
+      "slug": "xiaomi-14t-pro",
+      "clean": "Xiaomi 14T Pro",
+      "year": "2024",
+      "serie": "Xiaomi Series",
+      "codes": "2407FPN8EG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-14t-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_14t_pro-pictures-13328.php",
+      "spec": "https://www.gsmarena.com/xiaomi_14t_pro-13328.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-14t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20584",
+      "webp": {
+        "bytes": 4584
+      },
+      "rawHash": "6174c79f5ca404cc2511241ab2d93b216ebe6cebca083f9d33baa303c6179965",
+      "webpHash": "f12dfb74dbd16eb50b457e80e315a9201731356de65f805fe463c0b1e5d0a2bf"
+    },
+    {
+      "slug": "xiaomi-14t",
+      "clean": "Xiaomi 14T",
+      "year": "2024",
+      "serie": "Xiaomi Series",
+      "codes": "2406APNFAG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-14t.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_14t-pictures-13329.php",
+      "spec": "https://www.gsmarena.com/xiaomi_14t-13329.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-14t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20926",
+      "webp": {
+        "bytes": 4580
+      },
+      "rawHash": "76cc811fb0b07072b4692ef4e2d39a690a3ba0701a384e16117718b10241be14",
+      "webpHash": "bcd91b9f96f0668e679de0481432fb335a324bec22486c88033db2e5f2f19ab1"
+    },
+    {
+      "slug": "xiaomi-14",
+      "clean": "Xiaomi 14",
+      "year": "2023",
+      "serie": "Xiaomi Series",
+      "codes": "23127PN0CC, 23127PN0CG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-14-new.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_14-pictures-12626.php",
+      "spec": "https://www.gsmarena.com/xiaomi_14-12626.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-14.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6566",
+      "webp": {
+        "bytes": 4074
+      },
+      "rawHash": "d7ef8e96643511aefc466da54fa925f827ba7af4f8b1f8f0a14fa721e423685d",
+      "webpHash": "5bbbde95aed659cb1a5caa56fcfba964e581f96777e5587c83189f0124dd1650"
+    },
+    {
+      "slug": "xiaomi-13-ultra",
+      "clean": "Xiaomi 13 Ultra",
+      "year": "2023",
+      "serie": "Xiaomi Series",
+      "codes": "2304FPN6DC, 2304FPN6DG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-13-ultra.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_13_ultra-pictures-12236.php",
+      "spec": "https://www.gsmarena.com/xiaomi_13_ultra-12236.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-13-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6289",
+      "webp": {
+        "bytes": 4132
+      },
+      "rawHash": "7030ca1672adb85fbb9e7c5852c51c0b57b8001a17a234d983d46104fea4699d",
+      "webpHash": "c4c7f0d658be8855f456eab22cdda397bd416500bc5d30485276fe67f17e5a8a"
+    },
+    {
+      "slug": "xiaomi-13t-pro",
+      "clean": "Xiaomi 13T Pro",
+      "year": "2023",
+      "serie": "Xiaomi Series",
+      "codes": "23078PND5G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-13t-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_13t_pro-pictures-12388.php",
+      "spec": "https://www.gsmarena.com/xiaomi_13t_pro-12388.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-13t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7669",
+      "webp": {
+        "bytes": 4836
+      },
+      "rawHash": "ea1a48b7ac5492bd9f2c0d13409d6bc8c437c6d82273e2182d28987886f7eac2",
+      "webpHash": "2dbc18c004bf09ff969c9204b72d4aab499b9e875b67f2724af17cd836527423"
+    },
+    {
+      "slug": "xiaomi-13t",
+      "clean": "Xiaomi 13T",
+      "year": "2023",
+      "serie": "Xiaomi Series",
+      "codes": "2306EPN60G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-13t.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_13t-pictures-12389.php",
+      "spec": "https://www.gsmarena.com/xiaomi_13t-12389.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-13t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6588",
+      "webp": {
+        "bytes": 4018
+      },
+      "rawHash": "7c113d9ad124df3203d55fb45bc108a8720293981344b78c3ce6c1c0dbb097d7",
+      "webpHash": "2b70f348f7b13e0ea2fe2ed80140b0513f63ec956ed4f7688259b5af6acea13a"
+    },
+    {
+      "slug": "xiaomi-13-pro",
+      "clean": "Xiaomi 13 Pro",
+      "year": "2022",
+      "serie": "Xiaomi Series",
+      "codes": "2210132G, 2210132C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-13-pro-black.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_13_pro-pictures-11962.php",
+      "spec": "https://www.gsmarena.com/xiaomi_13_pro-11962.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-13-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 4974",
+      "webp": {
+        "bytes": 3122
+      },
+      "rawHash": "84e295b77b0f9390f1a1aaf917aa23be6be6b65608c7e18295c0a88b47832d02",
+      "webpHash": "db80fbbe7ad0c9302d45b286e7604458e9c87e180f0a5d69a22536f77a939be8"
+    },
+    {
+      "slug": "xiaomi-13",
+      "clean": "Xiaomi 13",
+      "year": "2022",
+      "serie": "Xiaomi Series",
+      "codes": "2211133C, 2211133G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-13-red.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_13-pictures-12013.php",
+      "spec": "https://www.gsmarena.com/xiaomi_13-12013.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-13.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6082",
+      "webp": {
+        "bytes": 3648
+      },
+      "rawHash": "3e98351726ea064d0238316d7c0115076c3f3b7f5c5bfa0363628a1e9c674a59",
+      "webpHash": "350ea7e6a6779764a342f2d2b6547211e0c23d47d2e9427fcb5a65e625908371"
+    },
+    {
+      "slug": "xiaomi-13-lite",
+      "clean": "Xiaomi 13 Lite",
+      "year": "2023",
+      "serie": "Xiaomi Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-13-lite.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_13_lite-pictures-12072.php",
+      "spec": "https://www.gsmarena.com/xiaomi_13_lite-12072.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-13-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5422",
+      "webp": {
+        "bytes": 3156
+      },
+      "rawHash": "ded6541b5de57ff2d7985f13618afc845f2d97a7f04f69bbbda8e7176217994d",
+      "webpHash": "ce605680985382890a1daf94d3be06727cf14763a045a7742c730d6c831a9ebd"
+    },
+    {
+      "slug": "xiaomi-12s-ultra",
+      "clean": "Xiaomi 12S Ultra",
+      "year": "2022",
+      "serie": "Xiaomi Series",
+      "codes": "2203121C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-12s-ultra.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_12s_ultra-pictures-11614.php",
+      "spec": "https://www.gsmarena.com/xiaomi_12s_ultra-11614.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-12s-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7748",
+      "webp": {
+        "bytes": 5184
+      },
+      "rawHash": "6b70e35f7588cec40cc54719819a5f8194badbcd741299c29b4bd37f8490d767",
+      "webpHash": "2e0237e91319e899b25679826159a9a0a649871a24cca5ca7d23603d8c509b5f"
+    },
+    {
+      "slug": "xiaomi-12t-pro",
+      "clean": "Xiaomi 12T Pro",
+      "year": "2022",
+      "serie": "Xiaomi Series",
+      "codes": "22081212UG, 22081212G, A201XM",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-12t-pro-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_12t_pro-pictures-11887.php",
+      "spec": "https://www.gsmarena.com/xiaomi_12t_pro-11887.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-12t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9047",
+      "webp": {
+        "bytes": 6108
+      },
+      "rawHash": "b4c596b08c99c2af5d6309006841d8e32a4430ca2320b67d0bc7a2dddd14629b",
+      "webpHash": "028a7106a672f019374fdb5b7736f141b8ce218f26b622aba2ddf9bf541f1c25"
+    },
+    {
+      "slug": "xiaomi-12t",
+      "clean": "Xiaomi 12T",
+      "year": "2022",
+      "serie": "Xiaomi Series",
+      "codes": "22071212AG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-12t-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_12t-pictures-11888.php",
+      "spec": "https://www.gsmarena.com/xiaomi_12t-11888.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-12t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9366",
+      "webp": {
+        "bytes": 6216
+      },
+      "rawHash": "081eb32180e0be4bae7f1109c5938862d3ed15e735ee76b9d95302abffaa186c",
+      "webpHash": "64e21846fe25457961c0f5e9d38c540c2c5a72a848869adb3b1b2744b13cbfe2"
+    },
+    {
+      "slug": "xiaomi-12s-pro",
+      "clean": "Xiaomi 12S Pro",
+      "year": "2022",
+      "serie": "Xiaomi Series",
+      "codes": "2206122SC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-12s-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_12s_pro-pictures-11651.php",
+      "spec": "https://www.gsmarena.com/xiaomi_12s_pro-11651.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-12s-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6086",
+      "webp": {
+        "bytes": 3664
+      },
+      "rawHash": "6b151b6610dbdae5137a13ccf3d9b488bd67cf9bf7349aaafca7477f2ef2e441",
+      "webpHash": "a53603475795d4479bfde742f1690d6c87be7fc929385cb7351ccc45098b62f1"
+    },
+    {
+      "slug": "xiaomi-12-pro",
+      "clean": "Xiaomi 12 Pro",
+      "year": "2021",
+      "serie": "Xiaomi Series",
+      "codes": "2201122C, 2201122G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-12-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_12_pro-pictures-11287.php",
+      "spec": "https://www.gsmarena.com/xiaomi_12_pro-11287.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-12-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6033",
+      "webp": {
+        "bytes": 3394
+      },
+      "rawHash": "5cc07b2cbd96d3317bb86e5a96a55877f8ad98133a31b37aed857ce4cbb004c0",
+      "webpHash": "86f0434dd035441244f53ea37a96f58bc11347936d498fd7f3d69a03cdbf9124"
+    },
+    {
+      "slug": "xiaomi-12-lite",
+      "clean": "Xiaomi 12 Lite",
+      "year": "2022",
+      "serie": "Xiaomi Series",
+      "codes": "2203129G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-12-lite-5g-new.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_12_lite-pictures-11472.php",
+      "spec": "https://www.gsmarena.com/xiaomi_12_lite-11472.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-12-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6298",
+      "webp": {
+        "bytes": 3664
+      },
+      "rawHash": "c846c9fb92d9c1f902f663b3ad59d04999f22344f6450e4eb9dccf05e881755a",
+      "webpHash": "0a7154d6356dc0ef1ff642a71ca564903d6366348f3e0e9e55e9a62e47739417"
+    },
+    {
+      "slug": "xiaomi-12",
+      "clean": "Xiaomi 12",
+      "year": "2021",
+      "serie": "Xiaomi Series",
+      "codes": "2201123G, 2201123C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-12.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_12-pictures-11285.php",
+      "spec": "https://www.gsmarena.com/xiaomi_12-11285.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-12.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5682",
+      "webp": {
+        "bytes": 3216
+      },
+      "rawHash": "2aaac2630382419f1243a352a1fb806754fd9c40449d071f2e0d754de3f7f32f",
+      "webpHash": "4d53be8e0c967d874a5de607b7a9a29b5118a32cd60fe3d84ed35cad1010c750"
+    },
+    {
+      "slug": "xiaomi-12x",
+      "clean": "Xiaomi 12X",
+      "year": "",
+      "serie": "Xiaomi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "xiaomi-11t-pro",
+      "clean": "Xiaomi 11T Pro",
+      "year": "2021",
+      "serie": "Xiaomi Series",
+      "codes": "2107113SG, 2107113SI, 2107113SR",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-11t-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_11t_pro-pictures-11100.php",
+      "spec": "https://www.gsmarena.com/xiaomi_11t_pro-11100.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-11t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8110",
+      "webp": {
+        "bytes": 5100
+      },
+      "rawHash": "9f7ffd896ea654796e5c08f429c9ce0c6ef81c46170fe4732aea9be7d3e22af7",
+      "webpHash": "c58c0c6bac98676c2127d38e1bdb1a30c4e8fb9fa9df814f9199ad529913941c"
+    },
+    {
+      "slug": "xiaomi-11t",
+      "clean": "Xiaomi 11T",
+      "year": "2021",
+      "serie": "Xiaomi Series",
+      "codes": "21081111RG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-11t.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_11t-pictures-11099.php",
+      "spec": "https://www.gsmarena.com/xiaomi_11t-11099.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-11t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8506",
+      "webp": {
+        "bytes": 5246
+      },
+      "rawHash": "0799ed2c5753e55b34247ac0e74718fdb08cf597fa30ced553c43a78d0ea8a83",
+      "webpHash": "6ca5e56041d2d40d4a7f8d4d43422653cf95dbfeeb00c3bdbf30802dc2aaef9b"
+    },
+    {
+      "slug": "xiaomi-11-lite-5g-ne",
+      "clean": "Xiaomi 11 Lite 5G NE",
+      "year": "2021",
+      "serie": "Xiaomi Series",
+      "codes": "2109119DG, 2107119DC, 2109119DI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-11-lite-5g-ne.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_11_lite_5g_ne-pictures-11101.php",
+      "spec": "https://www.gsmarena.com/xiaomi_11_lite_5g_ne-11101.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/xiaomi-11-lite-5g-ne.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7310",
+      "webp": {
+        "bytes": 4410
+      },
+      "rawHash": "883cb738bc28b4b3e5eb535a0da6eb9a5a03ffa15e4d0a6813130c438a508d35",
+      "webpHash": "388e10b2533e159a053aea6bec8f1ca3510de500a9ed78d095f9bb9a84cbaf32"
+    },
+    {
+      "slug": "mi-11x-pro",
+      "clean": "Mi 11X Pro",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2012K11I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi11x-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_11x_pro-pictures-10776.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_11x_pro-10776.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-11x-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9029",
+      "webp": {
+        "bytes": 5480
+      },
+      "rawHash": "6c8f17f25ca0b55bec2796691b367dec6f677203ce9269118bfa352d8c5e0dca",
+      "webpHash": "681cd99459686f97e6f262700cbc0ab13241d522fc4cd6fdb51b9204c26aa316"
+    },
+    {
+      "slug": "mi-11x",
+      "clean": "Mi 11X",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2012K11AI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi11x.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_11x-pictures-10775.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_11x-10775.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-11x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7988",
+      "webp": {
+        "bytes": 4854
+      },
+      "rawHash": "4e4baa0bf2e014064e58f165516795ddaa01c5466fed802703a2042f6b4da076",
+      "webpHash": "447b5fc74662ca1ea10ba1eb6bcef6705618ee1cad18e0324242dcb806c0f305"
+    },
+    {
+      "slug": "mi-11i",
+      "clean": "Mi 11i",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2012K11G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-11i-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_11i-pictures-10777.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_11i-10777.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-11i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7882",
+      "webp": {
+        "bytes": 4662
+      },
+      "rawHash": "789b194e10cee6ca3e206630f42ed796da7bba0c6b338db1823705c36d45acb1",
+      "webpHash": "9ebc308d7d7e323b3cba74b182998884b3609d1e847023499cc6fee579cc9a90"
+    },
+    {
+      "slug": "mi-11-ultra",
+      "clean": "Mi 11 Ultra",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2102K1G, M2102K1C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi11-ultra-5g-k1.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_11_ultra-pictures-10737.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_11_ultra-10737.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-11-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7380",
+      "webp": {
+        "bytes": 4578
+      },
+      "rawHash": "cffabe69e1726d138f0b5b19241324f3b0d621eb1695772294780818ee06217b",
+      "webpHash": "30dfbef11d54461175f70184e8a813e9a13a8ab01fb55825ccc0d641b04c350c"
+    },
+    {
+      "slug": "mi-11-pro",
+      "clean": "Mi 11 Pro",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2102K1AC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-11-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_11_pro-pictures-10816.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_11_pro-10816.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-11-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9372",
+      "webp": {
+        "bytes": 6176
+      },
+      "rawHash": "75bb00775f1e54bcf6cb1dfd75dd40ba3635c91440279ed30e520cc1ff9ab91b",
+      "webpHash": "19c78cc43170a6f4d96b88f8618fc11ebb55eab893ac640e2f438bfea32a8a4a"
+    },
+    {
+      "slug": "mi-11-lite-5g",
+      "clean": "Mi 11 Lite 5G",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2101K9G, M2101K9C, M2101K9R",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-11-lite-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_11_lite_5g-pictures-10815.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_11_lite_5g-10815.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-11-lite-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6826",
+      "webp": {
+        "bytes": 4148
+      },
+      "rawHash": "2135f1739ec8bbfb3b2b0e0addadff9fa887bb8627f644b827f9b1fc8688ad1a",
+      "webpHash": "fecf041ad94ecb6e9e51418634ecdfd234964918e939fc4a1a8fe7cd9f11d383"
+    },
+    {
+      "slug": "mi-11-lite-5g-ne",
+      "clean": "Mi 11 Lite 5G NE",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-11t-pro",
+      "clean": "Mi 11T Pro",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-11t",
+      "clean": "Mi 11T",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-11-lite",
+      "clean": "Mi 11 Lite",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2101K9AG, M2101K9AI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-11-lite-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_11_lite-pictures-10665.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_11_lite-10665.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-11-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7738",
+      "webp": {
+        "bytes": 4762
+      },
+      "rawHash": "0a4cd6c581edef16017099ef27ffd442a371aa01909e686ff4f22b8f8c65e48f",
+      "webpHash": "bcc59aa7a8da0539ae39afb2b72848514b21319b7ebd322a7ce69f985ee15868"
+    },
+    {
+      "slug": "mi-11-5g",
+      "clean": "Mi 11 5G",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2011K2C, M2011K2G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi11.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_11-pictures-10656.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_11-10656.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-11-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8610",
+      "webp": {
+        "bytes": 3900
+      },
+      "rawHash": "890b6cda84df78e56593e6a4fefcb5f97617855c19a36b25ec2b17fd1c4e1e21",
+      "webpHash": "5e42edcb60d03ad7b383bd4a61c9bda6c09386b473996a4969aa5ceaf386acc6"
+    },
+    {
+      "slug": "mi-10t-pro-5g",
+      "clean": "Mi 10T Pro 5G",
+      "year": "2020",
+      "serie": "Mi Series",
+      "codes": "M2007J3SG, M2007J3SP, M2007J3SI, M2007J17C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-10t-5g-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_10t_pro_5g-pictures-10437.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_10t_pro_5g-10437.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-10t-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9748",
+      "webp": {
+        "bytes": 4894
+      },
+      "rawHash": "469bbfbb19d4d6184c0f8000fdb2f957549f5698d585d1993d804d358c448416",
+      "webpHash": "e535fb11a2c34e92512df0a4027099daec59056c1dd20c3190308bd0ac8148bb"
+    },
+    {
+      "slug": "mi-10t-lite-5g",
+      "clean": "Mi 10T Lite 5G",
+      "year": "2020",
+      "serie": "Mi Series",
+      "codes": "M2007J17G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-10t-lite-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_10t_lite_5g-pictures-10480.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_10t_lite_5g-10480.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-10t-lite-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9421",
+      "webp": {
+        "bytes": 4318
+      },
+      "rawHash": "f5aff4081806ef640d1fd0d1abb99272bd68086ab3c461df25d20d8b80a69a7f",
+      "webpHash": "0ba68c99b15fdb15dccdfc4eabb38d8ddc4c9199c4210a927253cbe3fd8c7b8a"
+    },
+    {
+      "slug": "mi-10t-5g",
+      "clean": "Mi 10T 5G",
+      "year": "2020",
+      "serie": "Mi Series",
+      "codes": "M2007J3SY",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-10t-5g-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_10t_5g-pictures-10473.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_10t_5g-10473.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-10t-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8421",
+      "webp": {
+        "bytes": 3986
+      },
+      "rawHash": "52ba8bad9e8d67259b08d7c5ba248fbc3024ddd6f7bc4deb7624204afad385b1",
+      "webpHash": "765255382040246e07e1ce33ee1029404c1d706db67710fbb4589b355ef72b81"
+    },
+    {
+      "slug": "mi-10-pro-5g",
+      "clean": "Mi 10 Pro 5G",
+      "year": "2020",
+      "serie": "Mi Series",
+      "codes": "M2001J1G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-10-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_10_pro_5g-pictures-10055.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_10_pro_5g-10055.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-10-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8050",
+      "webp": {
+        "bytes": 5122
+      },
+      "rawHash": "da9fe8f439bbcb11739f500894025ef75fc384b8d20788dca9d7d3ed58be0d78",
+      "webpHash": "c0df74cacad827035d454b7ff018224bfd867c33329affcdb219c7bd51b68aaf"
+    },
+    {
+      "slug": "mi-10-lite-5g",
+      "clean": "Mi 10 Lite 5G",
+      "year": "2020",
+      "serie": "Mi Series",
+      "codes": "M2002J9G, M2002J9S, XIG01",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi10-lite-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_10_lite_5g-pictures-10159.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_10_lite_5g-10159.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-10-lite-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11077",
+      "webp": {
+        "bytes": 5124
+      },
+      "rawHash": "c34f8718476b4a445b508e3204f69e5b3374dcd85a9ddb2d6a4886aca9c8b2e0",
+      "webpHash": "522ad32c75d97eaa9f2d58f4aed79a1387f2b771b056fe78fe2e4b396ce2a598"
+    },
+    {
+      "slug": "mi-10-5g",
+      "clean": "Mi 10 5G",
+      "year": "2020",
+      "serie": "Mi Series",
+      "codes": "M2001J2G, M2001J2I, Mi 10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-10-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_10_5g-pictures-10082.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_10_5g-10082.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-10-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9003",
+      "webp": {
+        "bytes": 5598
+      },
+      "rawHash": "3e0fbe44352f0be65b8006594a9efa64082b974f9bc3573d3d1c3b76e5a49e5b",
+      "webpHash": "63dc20dbbe356b6c5fe05792801b02e6d35293e271f02d96fa417bdd692e893f"
+    },
+    {
+      "slug": "mi-9-pro",
+      "clean": "Mi 9 Pro",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-9-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_9_pro-pictures-9891.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_9_pro-9891.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/mi-9-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9517",
+      "webp": {
+        "bytes": 4594
+      },
+      "rawHash": "744b5acc58e62f16e2ca89396f60ea8cd9169acf645987f9d738b02ea1c94dcd",
+      "webpHash": "52f5e5273e7142a871c322adf0cbcf38ac5bded3ac3f7895e066af011ac78ea2"
+    },
+    {
+      "slug": "mi-9t-pro",
+      "clean": "Mi 9T Pro",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "M1903F11G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-9t.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_9t_pro-pictures-9791.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_9t_pro-9791.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-9t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9215",
+      "webp": {
+        "bytes": 5638
+      },
+      "rawHash": "cd196d149faced2fc705868936f151361498fcf3db84eca5de347cbd7f152a89",
+      "webpHash": "6cb1e5aa9e6aebae49b56c27e8ebad1397e49e0cf3d0403cb5faca540a278712"
+    },
+    {
+      "slug": "mi-9t",
+      "clean": "Mi 9T",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "M1903F10G",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_9t-pictures-9738.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_9t-9738.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Mi 9T Pro; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-9-lite",
+      "clean": "Mi 9 Lite",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "M1904F3BG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-cc9-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_9_lite-pictures-9862.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_9_lite-9862.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-9-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11041",
+      "webp": {
+        "bytes": 5088
+      },
+      "rawHash": "0fbefc4b76fbe1d2a6ba11c93e613221854a09029e324c7cfca3e1b956d2e6a0",
+      "webpHash": "e17e27ce7d42ce3a0c68b27b4d72033ec0c82d23997f5ca22db3c34666aa5cf2"
+    },
+    {
+      "slug": "mi-9-se",
+      "clean": "Mi 9 SE",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "M1903F2G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-9-se.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_9_se-pictures-9583.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_9_se-9583.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-9-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10585",
+      "webp": {
+        "bytes": 4940
+      },
+      "rawHash": "1a533729fe0adf013e5a2d809d7f996ae52d7f19424b13ee1545a125d4bdbb8d",
+      "webpHash": "857b73d0d9da68ff5160322c826287b7cc6e8adc9aaccc470297a7d17ea78db8"
+    },
+    {
+      "slug": "mi-9",
+      "clean": "Mi 9",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "M1902F1G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-9-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_9-pictures-9507.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_9-9507.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11740",
+      "webp": {
+        "bytes": 5722
+      },
+      "rawHash": "3d9c9e3d37394f8b4518d87495b6e798f88999e9f248dca30a76e54ca130684f",
+      "webpHash": "6c4cbd35c9ca47068be17f4d2753a30e12b48f7e40c290bb702040a5cf47f47d"
+    },
+    {
+      "slug": "mi-8-lite",
+      "clean": "Mi 8 Lite",
+      "year": "2018",
+      "serie": "Mi Series",
+      "codes": "M1808D2TG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-8-lite-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_8_lite-pictures-9329.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_8_lite-9329.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-8-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7401",
+      "webp": {
+        "bytes": 3502
+      },
+      "rawHash": "916eeb03ba35e26771bb7d5df520d95d7f8d9553720cbba9e55e5791b1e82df2",
+      "webpHash": "eb5b9727631f65b1f07116bc648d01015321502f78abf85c86d47ce0aa905f35"
+    },
+    {
+      "slug": "mi-8",
+      "clean": "Mi 8",
+      "year": "2018",
+      "serie": "Mi Series",
+      "codes": "M1803E1A",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi8.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_8-pictures-9065.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_8-9065.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14223",
+      "webp": {
+        "bytes": 7218
+      },
+      "rawHash": "82de913abaed6aecf7a529c9fa2c8fc801800596339463b612392f920941cab7",
+      "webpHash": "0f2d9006163513973ac4c15505702f53b4324fdaf00f0b303245e762bb41b44d"
+    },
+    {
+      "slug": "mi-6x",
+      "clean": "Mi 6x",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-6",
+      "clean": "Mi 6",
+      "year": "2017",
+      "serie": "Mi Series",
+      "codes": "MCE16",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-6.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_6-pictures-8507.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_6-8507.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8034",
+      "webp": {
+        "bytes": 4816
+      },
+      "rawHash": "a5016beaf41f3a6dcb7b4ea0a9ebb2910dba5211369bafb5e190f157a7a495fc",
+      "webpHash": "8f38c3704b79f6f34cdbf24ec44b1812567d669043e5bccd374bfa6b876c844b"
+    },
+    {
+      "slug": "mi-5x",
+      "clean": "Mi 5x",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-5s-plus",
+      "clean": "Mi 5S Plus",
+      "year": "2016",
+      "serie": "Mi Series",
+      "codes": "2016070",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-5s-plus.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_5s_plus-pictures-8350.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_5s_plus-8350.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-5s-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8580",
+      "webp": {
+        "bytes": 5438
+      },
+      "rawHash": "02caa6ba4ddf86704291ec10a5c7d653b91abf2d78061ab5d3eec653f9f43cc9",
+      "webpHash": "7dd4cc9afd8655f420edee43a24f37977607cf46f56096bdce7dc0158a886380"
+    },
+    {
+      "slug": "mi-5s",
+      "clean": "Mi 5S",
+      "year": "2016",
+      "serie": "Mi Series",
+      "codes": "2015711",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-5s1.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_5s-pictures-7260.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_5s-7260.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-5s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9795",
+      "webp": {
+        "bytes": 6606
+      },
+      "rawHash": "00cd4d20d08a2aafe1176c24aad00220f27941cee64f7461a3c55dbccb724177",
+      "webpHash": "32397988562cc30149fbccece447bf85816b7d56e743373829de4f54a5882c5a"
+    },
+    {
+      "slug": "mi-5",
+      "clean": "Mi 5",
+      "year": "2016",
+      "serie": "Mi Series",
+      "codes": "2015105",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-5.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_5-pictures-6948.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_5-6948.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15590",
+      "webp": {
+        "bytes": 6088
+      },
+      "rawHash": "f8f9af098eceae3c4c341271a9e59651c4124d20a68e65193b48adda5015741f",
+      "webpHash": "cfec3e7c4ef685992268c2753d121c554ec61977506d8b637e35442b5162cc9f"
+    },
+    {
+      "slug": "mi-mix-4",
+      "clean": "Mi Mix 4",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "2106118C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-mix-4.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mix_4-pictures-11040.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mix_4-11040.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-mix-4.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15083",
+      "webp": {
+        "bytes": 3256
+      },
+      "rawHash": "74cf1716c1a8821b8404715543cdc100b6a1bed9983a029b57e17e91bd148edf",
+      "webpHash": "60c87a172d8a9962abc7f6da468e63494e118e06b8e4f0e795f8fc5f2d94069d"
+    },
+    {
+      "slug": "mi-mix-3",
+      "clean": "Mi Mix 3",
+      "year": "2018",
+      "serie": "Mi Series",
+      "codes": "M1810E5A",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-mix3.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_mix_3-pictures-9378.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_mix_3-9378.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-mix-3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12041",
+      "webp": {
+        "bytes": 6316
+      },
+      "rawHash": "29704991386c00b49f11d1cbbb336d5a043437388b365cc0a4c68a113d0aaa12",
+      "webpHash": "3cb5f6397dc96e4084287b6ddd1d8f56b88675237bee6f465e3ac7a5c5d608ea"
+    },
+    {
+      "slug": "mi-mix-2",
+      "clean": "Mi Mix 2",
+      "year": "2017",
+      "serie": "Mi Series",
+      "codes": "MDE5",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-mix2-new.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_mix_2-pictures-8529.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_mix_2-8529.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-mix-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15320",
+      "webp": {
+        "bytes": 8550
+      },
+      "rawHash": "9e43e1ca5ebd5b5e8d9275cae4b0d68bf9cc79e705a752d81f60f7d7b5895c1a",
+      "webpHash": "9cfdc25ea3fdea089791503cae8e069b7b11e4ce60fc0a56d75d2c023acef5a3"
+    },
+    {
+      "slug": "mi-mix-mix-pro",
+      "clean": "Mi Mix / Mix Pro",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-max-2",
+      "clean": "Mi Max 2",
+      "year": "2017",
+      "serie": "Mi Series",
+      "codes": "MDE40, MDI40",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-max2.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_max_2-pictures-8582.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_max_2-8582.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-max-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6627",
+      "webp": {
+        "bytes": 3812
+      },
+      "rawHash": "f0ecc994244be99562eadf80f105485611fa05ad7afe611ebbaa5c0a08614c5a",
+      "webpHash": "94939412b7047ea118b7cef5e19a67bb36d195cb05cf8c0fb92abd7e72e5e952"
+    },
+    {
+      "slug": "mi-max",
+      "clean": "Mi Max",
+      "year": "2016",
+      "serie": "Mi Series",
+      "codes": "2016001, 2016002, 2016007",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-max-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_max-pictures-8057.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_max-8057.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7114",
+      "webp": {
+        "bytes": 3494
+      },
+      "rawHash": "0e06a4f306a9da60561839dfe9a901098c8beefe8bc43f37877b73d80cee43e9",
+      "webpHash": "088ad9b1f72f5c908ee828dc323dfea261fe2cfcb690a48eb0cb025c3edc6f08"
+    },
+    {
+      "slug": "mi-a3",
+      "clean": "Mi A3",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "M1906F9SH, M1906F9SI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-a3.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_a3-pictures-9769.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_a3-9769.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-a3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 23306",
+      "webp": {
+        "bytes": 6862
+      },
+      "rawHash": "20e29f4d4421c52d37fe024d5691fe8903688a1afba80b1efaed85bd37031ec7",
+      "webpHash": "ce1ff7385e49cc3310679a27c121341abe45bad3546ca6484634da7c4f16ea40"
+    },
+    {
+      "slug": "mi-cc9e",
+      "clean": "Mi CC9E",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-cc9e-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_cc9e-pictures-9759.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_cc9e-9759.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/mi-cc9e.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10840",
+      "webp": {
+        "bytes": 5008
+      },
+      "rawHash": "fc5107737bba706161a03b9bc96d0fa764ad467076a911b39158ae0c8a9c8b59",
+      "webpHash": "8b46adde18c9fae2de280a27548f48078c18c21b64583753ee0c82d5b801c2ff"
+    },
+    {
+      "slug": "mi-cc9-pro",
+      "clean": "Mi CC9 Pro",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-cc9",
+      "clean": "Mi CC9",
+      "year": "2019",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_cc9-pictures-9749.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_cc9-9749.php",
+      "fotonota": "",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena",
+        "Foto repetida con Mi 9 Lite; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-a2-lite",
+      "clean": "Mi A2 Lite",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-a2",
+      "clean": "Mi A2",
+      "year": "",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mi-mix-2s",
+      "clean": "Mi Mix 2S",
+      "year": "2018",
+      "serie": "Mi Series",
+      "codes": "M1803D5XA",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-mix-2s.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_mix_2s-pictures-9067.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_mix_2s-9067.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-mix-2s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10963",
+      "webp": {
+        "bytes": 4974
+      },
+      "rawHash": "2e6803f87f7fccea419f068198559966af1b921b4b3f2d5a7ae31fee733ca483",
+      "webpHash": "112d215acc9ca087830757e87d45437a2d797df5a2ab2304be53b1dd2b5130c2"
+    },
+    {
+      "slug": "mi-mix-fold",
+      "clean": "Mi Mix Fold",
+      "year": "2021",
+      "serie": "Mi Series",
+      "codes": "M2011J18C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi-mix-fold.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_mix_fold-pictures-10817.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_mix_fold-10817.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/mi-mix-fold.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 4808",
+      "webp": {
+        "bytes": 2758
+      },
+      "rawHash": "73a94915207cc1825dc599cc331c4c1f1f37cd07991b3a72c9e6fdb72e025698",
+      "webpHash": "8e01663a093b3851055e9e5bc2d3edd22e02b4d0eaa2747fe9b38874a322d90e"
+    },
+    {
+      "slug": "mi-8-se",
+      "clean": "Mi 8 SE",
+      "year": "2018",
+      "serie": "Mi Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-mi8-se.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_mi_8_se-pictures-9219.php",
+      "spec": "https://www.gsmarena.com/xiaomi_mi_8_se-9219.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/mi-8-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14483",
+      "webp": {
+        "bytes": 7366
+      },
+      "rawHash": "857c85903791c7bf4eb7ff5a809bccf2ab6c47163dec91a6d49bc5fc69b89351",
+      "webpHash": "6ceac32ec07cec9ab0110d04c1bdb1fad37af78a4b6ded106c8de38c062bf38a"
+    },
+    {
+      "slug": "black-shark-5-pro",
+      "clean": "Black Shark 5 Pro",
+      "year": "2022",
+      "serie": "Black Shark Series",
+      "codes": "SHARK KTUS-H0",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-5-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_5_pro-pictures-11453.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_5_pro-11453.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-5-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15562",
+      "webp": {
+        "bytes": 8128
+      },
+      "rawHash": "00601daa9c7137fcb736a4925e2231f4af4b47f959aa97d9ab3afc48ada99d90",
+      "webpHash": "dea93eb475155570a37f6df52ac69eaa9e5abe4afe31784fd0cc63bf43ceeb5c"
+    },
+    {
+      "slug": "black-shark-5-rs",
+      "clean": "Black Shark 5 RS",
+      "year": "2022",
+      "serie": "Black Shark Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-5-rs.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_5_rs-pictures-11455.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_5_rs-11455.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-5-rs.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15977",
+      "webp": {
+        "bytes": 7998
+      },
+      "rawHash": "f877f855c8f5363b61c15e73016c9f17cf8859763587deba08b285624f5802af",
+      "webpHash": "5554f90ef67755a76433998b314c796be7e359c796d69cc6309bd1649124cd62"
+    },
+    {
+      "slug": "black-shark-5",
+      "clean": "Black Shark 5",
+      "year": "2022",
+      "serie": "Black Shark Series",
+      "codes": "SHARK PAR-A0",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-5-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_5-pictures-11454.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_5-11454.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13735",
+      "webp": {
+        "bytes": 7146
+      },
+      "rawHash": "d92f888909a5b1a59a2a317141895c4a6fb475032611047dff2dfaac002c1392",
+      "webpHash": "5661767fa0cc65acf701c3f9ea187bb01e81b28a8d04620c7cd1b781fe7f7db5"
+    },
+    {
+      "slug": "black-shark-4s-pro",
+      "clean": "Black Shark 4s Pro",
+      "year": "2021",
+      "serie": "Black Shark Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-4s-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_4s_pro-pictures-11152.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_4s_pro-11152.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-4s-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11552",
+      "webp": {
+        "bytes": 7746
+      },
+      "rawHash": "57c8ddbf729b58ad433f6b7f86d3daaa523744baedbafc5d48b07c659e4e40b7",
+      "webpHash": "36bdedf1681b4c3323536363f2c25ab58bf4cd2f9c0ec0f18b38a86757c5f546"
+    },
+    {
+      "slug": "black-shark-4s",
+      "clean": "Black Shark 4s",
+      "year": "2021",
+      "serie": "Black Shark Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-4s.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_4s-pictures-11153.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_4s-11153.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-4s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10676",
+      "webp": {
+        "bytes": 7268
+      },
+      "rawHash": "3a9dbe41f3a11bce0a9efb083680bda5edb57a17852c507c890db5e242df8d2b",
+      "webpHash": "d045fe5e7d3f97e4660834c3728c19bd0a2626d92299e64dda9f5be2b206d29d"
+    },
+    {
+      "slug": "black-shark-4-pro",
+      "clean": "Black Shark 4 Pro",
+      "year": "2021",
+      "serie": "Black Shark Series",
+      "codes": "SHARK PAR-H0",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-4-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_4_pro-pictures-10805.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_4_pro-10805.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-4-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9581",
+      "webp": {
+        "bytes": 5836
+      },
+      "rawHash": "757a3b939fb951cbd4067288463825362ae033ce65fc30e0445da88751630cbc",
+      "webpHash": "275e9e75f17f890cb487ef1950892a010461e65fd7053047f73a16d37d09a1cf"
+    },
+    {
+      "slug": "black-shark-4",
+      "clean": "Black Shark 4",
+      "year": "2021",
+      "serie": "Black Shark Series",
+      "codes": "SHARK PRS-H0, SHARK PRS-A0, SHARK KSR-A0",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-4.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_4-pictures-10714.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_4-10714.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-4.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9021",
+      "webp": {
+        "bytes": 5650
+      },
+      "rawHash": "edc3e3840f03fb14aa5e9a48b23eb93ad026fe4be19447c7d865055e2d6ab4e6",
+      "webpHash": "6d640f1d245ab85168f47c468f1454fcd155c1583274cfc35790ad4fcc895ae2"
+    },
+    {
+      "slug": "black-shark-3s",
+      "clean": "Black Shark 3s",
+      "year": "2020",
+      "serie": "Black Shark Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-3s.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_3s-pictures-10350.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_3s-10350.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-3s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13377",
+      "webp": {
+        "bytes": 7124
+      },
+      "rawHash": "61272478185c3ae45967ad9dcca6dd74a09e27b4b628445a9e611f2ba435a4a2",
+      "webpHash": "9915e18ce3c0f831bc4cdfb3ca9c30e9dda730826a5d6f4015f4c560b47f5e2c"
+    },
+    {
+      "slug": "black-shark-3",
+      "clean": "Black Shark 3",
+      "year": "2020",
+      "serie": "Black Shark Series",
+      "codes": "KLE-H0, KLE-A0",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-3.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_3-pictures-10110.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_3-10110.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10673",
+      "webp": {
+        "bytes": 7058
+      },
+      "rawHash": "fe31319762eca79a47dc5ef05a468470ad23fbd058dc476996c5c5e3cb0ce1d3",
+      "webpHash": "1a59470d2ddfffe0ca1c35727ba8682646115c3c21e9730327b800f383b14895"
+    },
+    {
+      "slug": "black-shark-2-pro",
+      "clean": "Black Shark 2 Pro",
+      "year": "2019",
+      "serie": "Black Shark Series",
+      "codes": "DLT-A0, DLT-H0",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark2-pro-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_2_pro-pictures-9779.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_2_pro-9779.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-2-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9077",
+      "webp": {
+        "bytes": 5212
+      },
+      "rawHash": "fba718029756d93182c8213398f634dea6f0e2c22c10c652cd4778e210350305",
+      "webpHash": "3d7dad3ed2c2c4c5b6fbb6d85d8fc2dbad488b3e36fe5d616d2e37efb5496979"
+    },
+    {
+      "slug": "black-shark-2",
+      "clean": "Black Shark 2",
+      "year": "2019",
+      "serie": "Black Shark Series",
+      "codes": "SKW-H0, SKW-A0",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark-2.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark_2-pictures-9639.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark_2-9639.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8843",
+      "webp": {
+        "bytes": 4546
+      },
+      "rawHash": "ae93dda8e85622c766e6d349a3307a39207d0550381c105f8fcf6605c8a58624",
+      "webpHash": "3fa8b138107ad37ba7d758288beb3042d91191189ed890528cd5a7a1b0d2c0ea"
+    },
+    {
+      "slug": "black-shark",
+      "clean": "Black Shark",
+      "year": "2018",
+      "serie": "Black Shark Series",
+      "codes": "SKR-H0, SKR-A0, SHARK KSR-H0",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-black-shark.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_black_shark-pictures-9164.php",
+      "spec": "https://www.gsmarena.com/xiaomi_black_shark-9164.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/xiaomi/black-shark.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12813",
+      "webp": {
+        "bytes": 8378
+      },
+      "rawHash": "72e9bd42d43b6602de222df14ce68e5b0c8e3c1b426157f8aae96fd514df718e",
+      "webpHash": "ec5cd98c10c2b55c79d0f0f05dd80de6bceff70f69b66a9107028503fbb504ea"
+    }
+  ]
+}

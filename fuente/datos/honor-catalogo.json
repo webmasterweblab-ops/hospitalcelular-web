@@ -1,0 +1,3196 @@
+{
+  "fuente": "honor_b048.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "honor-600-smart-2026",
+      "clean": "Honor 600 Smart (2026)",
+      "year": "2026",
+      "serie": "Honor Series",
+      "codes": "MRK-NX1, MRK-NX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-600-smart-5g.jpg",
+      "pics": "https://www.gsmarena.com/honor_600_smart_5g-pictures-14738.php",
+      "spec": "https://www.gsmarena.com/honor_600_smart_5g-14738.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-600-smart-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8948",
+      "webp": {
+        "bytes": 3512
+      },
+      "rawHash": "c71921a7bb0bcedf2289d75cb2ea8cfb51a4b207eb9b2dfc91ef7d0ea6d4c166",
+      "webpHash": "f102c57e08afdf445c8b42e0efa6628d095f16e7a91c5807e272922d951763c3"
+    },
+    {
+      "slug": "honor-400-smart-5g-2025",
+      "clean": "Honor 400 Smart 5G (2025)",
+      "year": "2025",
+      "serie": "Honor Series",
+      "codes": "LGN-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-400-smart-5g.jpg",
+      "pics": "https://www.gsmarena.com/honor_400_smart_5g-pictures-14054.php",
+      "spec": "https://www.gsmarena.com/honor_400_smart_5g-14054.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-400-smart-5g-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9852",
+      "webp": {
+        "bytes": 4034
+      },
+      "rawHash": "54145e36b3c1c5768fc037d5881d691fdddf03fea1bd41b02314add8416d439c",
+      "webpHash": "0d2b52838bc1b3a2e2db44fb90daab4aa51b8a7560bb2d801b10c6ccaf6fb4ee"
+    },
+    {
+      "slug": "honor-400-smart-4g-2025",
+      "clean": "Honor 400 Smart 4G (2025)",
+      "year": "2025",
+      "serie": "Honor Series",
+      "codes": "LGN-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-400-smart.jpg",
+      "pics": "https://www.gsmarena.com/honor_400_smart-pictures-14142.php",
+      "spec": "https://www.gsmarena.com/honor_400_smart-14142.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-400-smart-4g-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10094",
+      "webp": {
+        "bytes": 4268
+      },
+      "rawHash": "f55f455bfa266187fa54d2f0c8baaa03070ac8cfb3604651548a89fa7c183524",
+      "webpHash": "a2cf6356759d370e2cd6567c1e1fb4bf9d41bba945d3fe0eb9f6fdd61bca13b5"
+    },
+    {
+      "slug": "honor-400-pro-2025",
+      "clean": "Honor 400 Pro (2025)",
+      "year": "2025",
+      "serie": "Honor Series",
+      "codes": "DNP-NX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-400-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_400_pro_5g-pictures-13798.php",
+      "spec": "https://www.gsmarena.com/honor_400_pro_5g-13798.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-400-pro-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10393",
+      "webp": {
+        "bytes": 4648
+      },
+      "rawHash": "64300cf5d290b5cfb86a003909f680a522e738f4fc62bb6cdd7b274d3688ad8e",
+      "webpHash": "e612162682d9d11a4358f567a2e67c65bffcd00571d17716606c8cb2dfe5e81a"
+    },
+    {
+      "slug": "honor-400-lite-2025",
+      "clean": "Honor 400 Lite (2025)",
+      "year": "2025",
+      "serie": "Honor Series",
+      "codes": "ABR-NX1, ABR-N31C1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-400-lite-5g.jpg",
+      "pics": "https://www.gsmarena.com/honor_400_lite-pictures-13742.php",
+      "spec": "https://www.gsmarena.com/honor_400_lite-13742.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-400-lite-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6963",
+      "webp": {
+        "bytes": 4262
+      },
+      "rawHash": "29f7769fd80ab1fd3a1ee68a0d6bbfbb8a5be2a9ba4ae9724156f8704df3e85c",
+      "webpHash": "6bafaa8e1506086a7061157c8ce952fecd8b29bed9396b2532fc22729ef3a04a"
+    },
+    {
+      "slug": "honor-400-2025",
+      "clean": "Honor 400 (2025)",
+      "year": "2025",
+      "serie": "Honor Series",
+      "codes": "DNY-NX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-400.jpg",
+      "pics": "https://www.gsmarena.com/honor_400_5g-pictures-13799.php",
+      "spec": "https://www.gsmarena.com/honor_400_5g-13799.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-400-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10177",
+      "webp": {
+        "bytes": 4462
+      },
+      "rawHash": "e942bda4b53545823b28628fff9f6e6a8ae1b754415b5181fabaff297ae27108",
+      "webpHash": "3e6e88723ee369f160ef7cd26bdbbcd5ac5473cc1e41339cf7c45e718c5cf5c5"
+    },
+    {
+      "slug": "honor-200-pro-2024",
+      "clean": "Honor 200 Pro (2024)",
+      "year": "2024",
+      "serie": "Honor Series",
+      "codes": "ELP-AN00, ELP-NX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-200-pro-.jpg",
+      "pics": "https://www.gsmarena.com/honor_200_pro-pictures-13049.php",
+      "spec": "https://www.gsmarena.com/honor_200_pro-13049.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-200-pro-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7978",
+      "webp": {
+        "bytes": 4760
+      },
+      "rawHash": "be3667e81e8eadc124279552a5f21e82790c82f7a447d02469534ee07311b8bf",
+      "webpHash": "74d2550c3c7267a3d62541912b41514c869fab9cf43e6d6efcfadce7f16a6cf1"
+    },
+    {
+      "slug": "honor-200-smart-2024",
+      "clean": "Honor 200 Smart (2024)",
+      "year": "2024",
+      "serie": "Honor Series",
+      "codes": "ALT-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-60-plus.jpg",
+      "pics": "https://www.gsmarena.com/honor_200_smart-pictures-13281.php",
+      "spec": "https://www.gsmarena.com/honor_200_smart-13281.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-200-smart-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7773",
+      "webp": {
+        "bytes": 4808
+      },
+      "rawHash": "64a2f34448415a0c45454bf6c6471b6090469e0cbaefcde1247f72aeec689aca",
+      "webpHash": "dabe24bcfa0b7e6cf247e6045fd3a016fa1c3b0f9cd257a84880a69a498d0faf"
+    },
+    {
+      "slug": "honor-200-lite-2024",
+      "clean": "Honor 200 Lite (2024)",
+      "year": "2024",
+      "serie": "Honor Series",
+      "codes": "LLY-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-200-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_200_lite-pictures-12948.php",
+      "spec": "https://www.gsmarena.com/honor_200_lite-12948.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-200-lite-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10283",
+      "webp": {
+        "bytes": 6364
+      },
+      "rawHash": "b0b368ca9c4a455d51f224e3d9a6a3d9d3fd424046b74f9f2679475f5d4cc8e0",
+      "webpHash": "eff9a6791bf13f47134f38fc4ec3de68cce79674c654b1c8f5610ecc4b213bf6"
+    },
+    {
+      "slug": "honor-200-2024",
+      "clean": "Honor 200 (2024)",
+      "year": "2024",
+      "serie": "Honor Series",
+      "codes": "ELI-AN00, ELI-NX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-200-.jpg",
+      "pics": "https://www.gsmarena.com/honor_200-pictures-13050.php",
+      "spec": "https://www.gsmarena.com/honor_200-13050.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-200-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7692",
+      "webp": {
+        "bytes": 4684
+      },
+      "rawHash": "fe15da83ecb41ecda8a10725522b19e49a30d7de94914b22b2490cfdbb9f2266",
+      "webpHash": "a1f8c3aaa0fd5171f0046a54792fffcd5fc411f23a57e82ad3fdcc2edcd8cd1b"
+    },
+    {
+      "slug": "honor-100-pro-2023",
+      "clean": "Honor 100 Pro (2023)",
+      "year": "2023",
+      "serie": "Honor Series",
+      "codes": "MAA-AN10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x100-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_100_pro-pictures-12699.php",
+      "spec": "https://www.gsmarena.com/honor_100_pro-12699.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-100-pro-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8231",
+      "webp": {
+        "bytes": 4964
+      },
+      "rawHash": "866de6c63dfaf1dbedbc9182de70a172b9e4b124b8912caa5f31df24f20bc46d",
+      "webpHash": "c033e2c43058e8703655b4431b4612d644f0e6ebdd8e2b62567f248c2f1009d6"
+    },
+    {
+      "slug": "honor-100-2023",
+      "clean": "Honor 100 (2023)",
+      "year": "2023",
+      "serie": "Honor Series",
+      "codes": "MAA-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x100.jpg",
+      "pics": "https://www.gsmarena.com/honor_100-pictures-12700.php",
+      "spec": "https://www.gsmarena.com/honor_100-12700.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-100-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7921",
+      "webp": {
+        "bytes": 4808
+      },
+      "rawHash": "b59348fb68376df342869a41de2aa7063ec8cf3f70e44d4c9027c27af122189e",
+      "webpHash": "57a4c39d7c6b32f5a91cf4a7a00456eef6db16b6136879f56de5764aa485b3ef"
+    },
+    {
+      "slug": "honor-90-smart-2023",
+      "clean": "Honor 90 Smart (2023)",
+      "year": "2024",
+      "serie": "Honor Series",
+      "codes": "CLK-NX1, CLK-NX3, CLK-NX2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-90-smart.jpg",
+      "pics": "https://www.gsmarena.com/honor_90_smart-pictures-12931.php",
+      "spec": "https://www.gsmarena.com/honor_90_smart-12931.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-90-smart-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9756",
+      "webp": {
+        "bytes": 6118
+      },
+      "rawHash": "b2634337d0ab7e4409b59df71845db88d8d41bb29f9245f3181a9ef3395bcb5d",
+      "webpHash": "a11de107f9f807bc75bb9dd5967de6d708b8bd6feef5eda101cc34bc57bc2d76"
+    },
+    {
+      "slug": "honor-90-pro-2023",
+      "clean": "Honor 90 Pro (2023)",
+      "year": "2023",
+      "serie": "Honor Series",
+      "codes": "REP-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-90-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_90_pro-pictures-12296.php",
+      "spec": "https://www.gsmarena.com/honor_90_pro-12296.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-90-pro-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9668",
+      "webp": {
+        "bytes": 6448
+      },
+      "rawHash": "ead243310638c2c7de181dbac287fde0362db85c167ebcea3056527f8fc2e961",
+      "webpHash": "d8b7a3400ddd9df0671778f734db2c71e23c69cd5e7d619848f3007f98ed104f"
+    },
+    {
+      "slug": "honor-90-lite-2023",
+      "clean": "Honor 90 Lite (2023)",
+      "year": "2023",
+      "serie": "Honor Series",
+      "codes": "CRT-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-90-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_90_lite-pictures-12377.php",
+      "spec": "https://www.gsmarena.com/honor_90_lite-12377.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-90-lite-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9959",
+      "webp": {
+        "bytes": 6302
+      },
+      "rawHash": "351d02e2f59f17019c365581cf18e757b555dcaba741077fd0c97fff755df112",
+      "webpHash": "5379fdde70dd7792ed5f774e85da489c49995c8f94a78c192073a5341ea16603"
+    },
+    {
+      "slug": "honor-90-2023",
+      "clean": "Honor 90 (2023)",
+      "year": "2023",
+      "serie": "Honor Series",
+      "codes": "REA-AN00, REA-NX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-90.jpg",
+      "pics": "https://www.gsmarena.com/honor_90-pictures-12297.php",
+      "spec": "https://www.gsmarena.com/honor_90-12297.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-90-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11733",
+      "webp": {
+        "bytes": 7888
+      },
+      "rawHash": "541acac98eea9e11f42762df6b46761c3d7beb239b4ad6de3e3ab796bc179eed",
+      "webpHash": "62fc066f939d251664ea8d3c2c6ab027254bdac9152c3cfef3bd519a815c4d5b"
+    },
+    {
+      "slug": "honor-80-pro-2022",
+      "clean": "Honor 80 Pro (2022)",
+      "year": "2022",
+      "serie": "Honor Series",
+      "codes": "ANP-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-80-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_80_pro-pictures-11992.php",
+      "spec": "https://www.gsmarena.com/honor_80_pro-11992.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-80-pro-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11235",
+      "webp": {
+        "bytes": 8220
+      },
+      "rawHash": "8a03103a669f9fd1c8854fddc33d02a44518912f33eee69e6686bb23356853f7",
+      "webpHash": "9267a536d9bed1d89cd72082d203287946015603f749ce5219d4806cef6ce955"
+    },
+    {
+      "slug": "honor-80-gt-2022",
+      "clean": "Honor 80 GT (2022)",
+      "year": "2022",
+      "serie": "Honor Series",
+      "codes": "AGT-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-80-gt.jpg",
+      "pics": "https://www.gsmarena.com/honor_80_gt-pictures-12043.php",
+      "spec": "https://www.gsmarena.com/honor_80_gt-12043.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-80-gt-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10190",
+      "webp": {
+        "bytes": 6104
+      },
+      "rawHash": "5e024867dafc911cdf048a62a07d2da4341101640191894516966597f1271a37",
+      "webpHash": "a222aa38795b6e0690b01d60dc05e352c243edcc54795eedb2e05ce089b65038"
+    },
+    {
+      "slug": "honor-80-se-2022",
+      "clean": "Honor 80 SE (2022)",
+      "year": "2022",
+      "serie": "Honor Series",
+      "codes": "GIA-AN8, GIA-AN80",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-80-se.jpg",
+      "pics": "https://www.gsmarena.com/honor_80_se-pictures-11995.php",
+      "spec": "https://www.gsmarena.com/honor_80_se-11995.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-80-se-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8837",
+      "webp": {
+        "bytes": 5344
+      },
+      "rawHash": "9f927d5325e8d54a6276b88d02d0200250164007cafc574aa4ccf55eb392a80a",
+      "webpHash": "3f9483dda88722dbf4d1a74d8860231b13c19a99588af7e7834dc52679277796"
+    },
+    {
+      "slug": "honor-80-2022",
+      "clean": "Honor 80 (2022)",
+      "year": "2022",
+      "serie": "Honor Series",
+      "codes": "ANN-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-80.jpg",
+      "pics": "https://www.gsmarena.com/honor_80-pictures-11993.php",
+      "spec": "https://www.gsmarena.com/honor_80-11993.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-80-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9597",
+      "webp": {
+        "bytes": 6520
+      },
+      "rawHash": "5c4cd741abdd0999db117432d634d31613621d128a15fe855fc5e77c24961854",
+      "webpHash": "eedb11d2bd8a9c1b020f1720557248f7b9ae9d5b8f31900ccd4a1b9ca55e285b"
+    },
+    {
+      "slug": "honor-70-pro-2022",
+      "clean": "Honor 70 Pro (2022)",
+      "year": "2022",
+      "serie": "Honor Series",
+      "codes": "SDY-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-70-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_70_pro-pictures-11576.php",
+      "spec": "https://www.gsmarena.com/honor_70_pro-11576.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-70-pro-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12916",
+      "webp": {
+        "bytes": 6584
+      },
+      "rawHash": "a17f40f00c58d9022b4ae33dde52a6311910d8f30d4bcecde36779482fd4fc82",
+      "webpHash": "b96e2bbef31dd30eec103e28edf4436953e6ba332a7cc99a8e8159c8088b0cb5"
+    },
+    {
+      "slug": "honor-70-lite-5g-2023",
+      "clean": "Honor 70 Lite 5G (2023)",
+      "year": "2023",
+      "serie": "Honor Series",
+      "codes": "RBN-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-70-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_70_lite-pictures-12180.php",
+      "spec": "https://www.gsmarena.com/honor_70_lite-12180.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-70-lite-5g-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8379",
+      "webp": {
+        "bytes": 5198
+      },
+      "rawHash": "97259500c187fd4204d7c8d6854330d0bc3ceb2bb6732ba05735dddea61f9caa",
+      "webpHash": "1b41e60816504e9386da4f8c6aacd39194e7f046680708497e6eb2c49fa33a7d"
+    },
+    {
+      "slug": "honor-70-2022",
+      "clean": "Honor 70 (2022)",
+      "year": "2022",
+      "serie": "Honor Series",
+      "codes": "FNE-AN00, FNE-NX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-70.jpg",
+      "pics": "https://www.gsmarena.com/honor_70-pictures-11575.php",
+      "spec": "https://www.gsmarena.com/honor_70-11575.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-70-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14941",
+      "webp": {
+        "bytes": 8070
+      },
+      "rawHash": "62834bbe5240dda2476628de3b7c8ecae6a15380499e82c841b03d81751c27c2",
+      "webpHash": "45451f1dd3d96c35005e2282b3e64fbb5e9b1c3d285d588604f4a0c65ec5d538"
+    },
+    {
+      "slug": "honor-60-pro-2021",
+      "clean": "Honor 60 Pro (2021)",
+      "year": "2021",
+      "serie": "Honor Series",
+      "codes": "TNA-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-60-pro-r.jpg",
+      "pics": "https://www.gsmarena.com/honor_60_pro-pictures-11248.php",
+      "spec": "https://www.gsmarena.com/honor_60_pro-11248.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-60-pro-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9056",
+      "webp": {
+        "bytes": 5364
+      },
+      "rawHash": "03464aecc96a29cf4e72a5ff343a79e542c6248ae42b6b20f0900d3dac3d9aed",
+      "webpHash": "54b8fb9eabdfca6e751895d87a9e3e570c3610dd9c9d21dbed1965db2b155702"
+    },
+    {
+      "slug": "honor-60-se-2021",
+      "clean": "Honor 60 SE (2021)",
+      "year": "2022",
+      "serie": "Honor Series",
+      "codes": "GIA-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-60-se.jpg",
+      "pics": "https://www.gsmarena.com/honor_60_se-pictures-11354.php",
+      "spec": "https://www.gsmarena.com/honor_60_se-11354.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-60-se-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7743",
+      "webp": {
+        "bytes": 4742
+      },
+      "rawHash": "9c16a2a6897819b5fd6077bd3dfbd48a9a3650a361854ce35af2dc6f84728573",
+      "webpHash": "934cfaa22ac22cfb901c5411e93be2c0bb04dd53ea907b79003c2ab66be20ee5"
+    },
+    {
+      "slug": "honor-60-2021",
+      "clean": "Honor 60 (2021)",
+      "year": "2021",
+      "serie": "Honor Series",
+      "codes": "LSA-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-60-r.jpg",
+      "pics": "https://www.gsmarena.com/honor_60-pictures-11255.php",
+      "spec": "https://www.gsmarena.com/honor_60-11255.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-60-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7575",
+      "webp": {
+        "bytes": 4392
+      },
+      "rawHash": "365a49e18d94582092a6098448cb87ce37e450be695948492f77fba9dbdf7810",
+      "webpHash": "e2a05d331fe18cccbe481931488fe6c87263c684b5d16a202e8c1e11591d4856"
+    },
+    {
+      "slug": "honor-50-lite-2021",
+      "clean": "Honor 50 Lite (2021)",
+      "year": "2021",
+      "serie": "Honor Series",
+      "codes": "NTN-L22, NTN-LX1, NTN-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-50-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_50_lite-pictures-11175.php",
+      "spec": "https://www.gsmarena.com/honor_50_lite-11175.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-50-lite-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7511",
+      "webp": {
+        "bytes": 4274
+      },
+      "rawHash": "25d76a12d65c291702505ad03136748702b9c6e0b4207f6b1dad51daadca3e67",
+      "webpHash": "f5c33221e39d878472d28a6662ce57474238339a10d423e258aaaec9559bdb40"
+    },
+    {
+      "slug": "honor-50-se-2021",
+      "clean": "Honor 50 SE (2021)",
+      "year": "2021",
+      "serie": "Honor Series",
+      "codes": "JLH-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-50-se.jpg",
+      "pics": "https://www.gsmarena.com/honor_50_se-pictures-10963.php",
+      "spec": "https://www.gsmarena.com/honor_50_se-10963.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-50-se-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7038",
+      "webp": {
+        "bytes": 4220
+      },
+      "rawHash": "a6184e1775e0f34ff123acb22ab525e1adb769d159f5278f04d8271cdda54b57",
+      "webpHash": "6c5681ac3732a654b46bc2a4fb5ba3c2a91a5a2b0fdc83ddd651908f39dc58b4"
+    },
+    {
+      "slug": "honor-50-pro-2021",
+      "clean": "Honor 50 Pro (2021)",
+      "year": "2021",
+      "serie": "Honor Series",
+      "codes": "RNA-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-50-pro-.jpg",
+      "pics": "https://www.gsmarena.com/honor_50_pro-pictures-10958.php",
+      "spec": "https://www.gsmarena.com/honor_50_pro-10958.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-50-pro-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7557",
+      "webp": {
+        "bytes": 4672
+      },
+      "rawHash": "956e4706696984fd2d8b4823209019357369fdab6a9bb8f34af67b1482949e8f",
+      "webpHash": "3bfdf81b9720b36588ff962e1342f9c65a957699dccea86bf8454f3f6e719c4a"
+    },
+    {
+      "slug": "honor-50-2021",
+      "clean": "Honor 50 (2021)",
+      "year": "2021",
+      "serie": "Honor Series",
+      "codes": "NTH-AN00, NTH-NX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-50-.jpg",
+      "pics": "https://www.gsmarena.com/honor_50-pictures-10962.php",
+      "spec": "https://www.gsmarena.com/honor_50-10962.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-50-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7574",
+      "webp": {
+        "bytes": 4716
+      },
+      "rawHash": "80704f7db549e6f81f28592f9e14be5813bbf4835c5cc1af1a44d6ee85f70aa7",
+      "webpHash": "43e0513271eb12d70ea01a0b6075a8541bddf26defb6f8a1798929ce6428557b"
+    },
+    {
+      "slug": "honor-30-youth-2020",
+      "clean": "Honor 30 Youth (2020)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "MXW-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-30-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_30_youth-pictures-10304.php",
+      "spec": "https://www.gsmarena.com/honor_30_youth-10304.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-30-youth-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8555",
+      "webp": {
+        "bytes": 3590
+      },
+      "rawHash": "2c2c8818e97ed33d82ad4b0e2720a966e9c6b39be58c21d51e4df076a24dca51",
+      "webpHash": "6de4d5a4157dfd5c417d7903706826638f1a9f46fa5674bb990522e53a39217c"
+    },
+    {
+      "slug": "honor-30-pro-2020",
+      "clean": "Honor 30 Pro (2020)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "EBG-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-30-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_30_pro-pictures-10181.php",
+      "spec": "https://www.gsmarena.com/honor_30_pro-10181.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-30-pro-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10938",
+      "webp": {
+        "bytes": 5126
+      },
+      "rawHash": "d7544eb664e650cef1d35bfdf048761c7104500e26f7be49f571fb5e2b9ac95c",
+      "webpHash": "859a11b3444dd111df3541c787dea66ddeb0ceb5ad7565f220e3d37cd671b2e2"
+    },
+    {
+      "slug": "honor-30-2020",
+      "clean": "Honor 30 (2020)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "BMH-AN10, BMH-AN20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-30.jpg",
+      "pics": "https://www.gsmarena.com/honor_30-pictures-10188.php",
+      "spec": "https://www.gsmarena.com/honor_30-10188.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-30-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12472",
+      "webp": {
+        "bytes": 5690
+      },
+      "rawHash": "f00196e39f572f88fb70aad14d7122a5edfdb1a93c65ced2bb35da2522f2ef22",
+      "webpHash": "666c56354600bebacd59e7807753fe3d58d0862612fd9fa0fa83e38ce5f10d31"
+    },
+    {
+      "slug": "honor-30s-2020",
+      "clean": "Honor 30S (2020)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "CDY-AN90, CDY-AN95, CDY-TN90",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-30s.jpg",
+      "pics": "https://www.gsmarena.com/honor_30s-pictures-10162.php",
+      "spec": "https://www.gsmarena.com/honor_30s-10162.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-30s-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10965",
+      "webp": {
+        "bytes": 4888
+      },
+      "rawHash": "952629c00f6ea74a048db90b59a3091d46cd3eabd0c5d44e75e1a35d3f66ed92",
+      "webpHash": "ffadebbb1702b87914fbf053805014b854181f8ff02a9a91ca842450287db913"
+    },
+    {
+      "slug": "honor-20-lite-2019",
+      "clean": "Honor 20 Lite (2019)",
+      "year": "2019",
+      "serie": "Honor Series",
+      "codes": "HRY-LX1T",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-20-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_20_lite-pictures-9641.php",
+      "spec": "https://www.gsmarena.com/honor_20_lite-9641.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-20-lite-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15883",
+      "webp": {
+        "bytes": 7614
+      },
+      "rawHash": "b9aa95d4cda9c295e9ebb9ff4cb707984dc6aa36fea0eb35b3a4f389ca715de2",
+      "webpHash": "9aa637ec229e685dc2823ad03f3916edbad5edb9febf4568a02d42cca7418bf9"
+    },
+    {
+      "slug": "honor-20-pro-2019",
+      "clean": "Honor 20 Pro (2019)",
+      "year": "2019",
+      "serie": "Honor Series",
+      "codes": "YAL-AL10, YAL-L41",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-20-pro-r.jpg",
+      "pics": "https://www.gsmarena.com/honor_20_pro-pictures-9710.php",
+      "spec": "https://www.gsmarena.com/honor_20_pro-9710.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-20-pro-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14119",
+      "webp": {
+        "bytes": 7464
+      },
+      "rawHash": "9d4967abf99825324353bbb30fd6a101a50bc46061be25aaf526ac06047c8818",
+      "webpHash": "4c3bb03885216b95515ae89c9b0efa8159bfb4d8697d6937d4bb7730510f781e"
+    },
+    {
+      "slug": "honor-20s-2019",
+      "clean": "Honor 20S (2019)",
+      "year": "2019",
+      "serie": "Honor Series",
+      "codes": "YAL-AL50",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-20s.jpg",
+      "pics": "https://www.gsmarena.com/honor_20s-pictures-9832.php",
+      "spec": "https://www.gsmarena.com/honor_20s-9832.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-20s-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12865",
+      "webp": {
+        "bytes": 6544
+      },
+      "rawHash": "3a429dc2a9e9fd4849b0120affba0804b6fe278ab8e90bc88f88d5350868b8b4",
+      "webpHash": "6d03af527d117cb9191cc3ec0e3069696ae48f8751fa471ab5939ccd3627b8a1"
+    },
+    {
+      "slug": "honor-20-2019",
+      "clean": "Honor 20 (2019)",
+      "year": "2019",
+      "serie": "Honor Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-10-lite-2018",
+      "clean": "Honor 10 Lite (2018)",
+      "year": "2018",
+      "serie": "Honor Series",
+      "codes": "HRY-LX1, HRY-LX1MEB, HRY-LX2, HRY-AL00a, HRY-AL00, HRY-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-10-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_10_lite-pictures-9403.php",
+      "spec": "https://www.gsmarena.com/honor_10_lite-9403.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-10-lite-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9034",
+      "webp": {
+        "bytes": 4202
+      },
+      "rawHash": "fdb99900c5b4158e71fc2ea57b289aa172b40669f948c4a138a61b9f2de37275",
+      "webpHash": "0d3efc4c1e63fe641d3db7a143cf83f443be5dff223eefc982538e04ee1c5707"
+    },
+    {
+      "slug": "honor-note-10-2018",
+      "clean": "Honor Note 10 (2018)",
+      "year": "2018",
+      "serie": "Honor Series",
+      "codes": "RVL-AL09",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-note10-cn.jpg",
+      "pics": "https://www.gsmarena.com/honor_note_10-pictures-8799.php",
+      "spec": "https://www.gsmarena.com/honor_note_10-8799.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-note-10-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12300",
+      "webp": {
+        "bytes": 6480
+      },
+      "rawHash": "f237c14e2845d9ae8ab248c5e3cbd76c61a7d2e4a20975ecbb4d0b9731ed73e3",
+      "webpHash": "f28255f91ff4dda1081c2f05a5db3a43d2e3c9f22bc60a3e4b3c25d0dbac284e"
+    },
+    {
+      "slug": "honor-10-2018",
+      "clean": "Honor 10 (2018)",
+      "year": "2018",
+      "serie": "Honor Series",
+      "codes": "COL-AL10, COL-L29, COL-L19, COL-TL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-10-.jpg",
+      "pics": "https://www.gsmarena.com/honor_10-pictures-9157.php",
+      "spec": "https://www.gsmarena.com/honor_10-9157.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-10-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8783",
+      "webp": {
+        "bytes": 3992
+      },
+      "rawHash": "5996d14be0029f771bab61d7671926933ca0bed97247569bf89e7420844d1f4d",
+      "webpHash": "2de7fb75d8c4283385ab0dc110f6a088ba588ddb3c2f93ee55ab9eccf0653f01"
+    },
+    {
+      "slug": "honor-9s-2020",
+      "clean": "Honor 9S (2020)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "DUA-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-9s.jpg",
+      "pics": "https://www.gsmarena.com/honor_9s-pictures-10213.php",
+      "spec": "https://www.gsmarena.com/honor_9s-10213.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-9s-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8675",
+      "webp": {
+        "bytes": 3736
+      },
+      "rawHash": "d53b316122a77fb69407e34d8b487b030a93f72fe7c6e9ef630973dfcd6cd78f",
+      "webpHash": "f3e8a5bae2693eec35a787335c0aab5e7de033a0baf22ed1563d55ea6513699f"
+    },
+    {
+      "slug": "honor-9c-2020",
+      "clean": "Honor 9C (2020)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "AKA-L29",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-9c.jpg",
+      "pics": "https://www.gsmarena.com/honor_9c-pictures-10214.php",
+      "spec": "https://www.gsmarena.com/honor_9c-10214.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-9c-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14476",
+      "webp": {
+        "bytes": 6708
+      },
+      "rawHash": "4e1c426af51415c0032d87b33d3f66c1a2cb6320aa8ffcaa8276d7d917240e86",
+      "webpHash": "2e367fe72eb66bcbb561654d2b10474dd79a5a5aaeab4c8e2b4a696ff5f237ca"
+    },
+    {
+      "slug": "honor-9a-2020",
+      "clean": "Honor 9A (2020)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "MOA-LX9N",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-9a.jpg",
+      "pics": "https://www.gsmarena.com/honor_9a-pictures-10215.php",
+      "spec": "https://www.gsmarena.com/honor_9a-10215.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-9a-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10991",
+      "webp": {
+        "bytes": 4740
+      },
+      "rawHash": "39a2cf0199edf0c2a5942c29e36c82169dea724aa6200a29a14378f37b19a7ef",
+      "webpHash": "9b5cdaef72a2c65ffeca7a436a1d785bf9cf062a88c3450e2e218a959a04ff45"
+    },
+    {
+      "slug": "honor-9x-lite-2020",
+      "clean": "Honor 9X Lite (2020)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "JSN-L21, JSN-L22, JSN-L23",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-9x-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_9x_lite-pictures-10085.php",
+      "spec": "https://www.gsmarena.com/honor_9x_lite-10085.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-9x-lite-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14301",
+      "webp": {
+        "bytes": 6538
+      },
+      "rawHash": "61cb6994f571f74fd302b6584990004d97c80612894d22237e9774d911af99c6",
+      "webpHash": "9d975d08ec7a80348efdb4ab6057a46a390d4a6a186970e8a9c82737a0677b79"
+    },
+    {
+      "slug": "honor-9x-pro-2019",
+      "clean": "Honor 9X Pro (2019)",
+      "year": "2019",
+      "serie": "Honor Series",
+      "codes": "HLK-AL10, HLK-TL10, HLK-L41, HLK-L42",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-9x-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_9x_pro-pictures-9772.php",
+      "spec": "https://www.gsmarena.com/honor_9x_pro-9772.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-9x-pro-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 25041",
+      "webp": {
+        "bytes": 7518
+      },
+      "rawHash": "66b07b8c42b83bafdedd72c40ba368701f59386468ff628c852ae64f0ea623cb",
+      "webpHash": "1cb3dabce9220f36fc590dd8b2b88d20c38a1a8c940bc163bc3e42e0f599e9ec"
+    },
+    {
+      "slug": "honor-9x-2019",
+      "clean": "Honor 9X (2019)",
+      "year": "2019",
+      "serie": "Honor Series",
+      "codes": "STK-LX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-9x-global-new.jpg",
+      "pics": "https://www.gsmarena.com/honor_9x-pictures-9931.php",
+      "spec": "https://www.gsmarena.com/honor_9x-9931.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-9x-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11821",
+      "webp": {
+        "bytes": 7094
+      },
+      "rawHash": "e19bc2d321b730a3187b460420a872541e1d1cc7421244b8753757aaef8eddda",
+      "webpHash": "4535dfbafd65ed3bf64c79ee966a67da619917c7518e41bcd402cc7c3033f507"
+    },
+    {
+      "slug": "honor-9n-9i-2018",
+      "clean": "Honor 9N / 9i (2018)",
+      "year": "2018",
+      "serie": "Honor Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-9-lite-2017",
+      "clean": "Honor 9 Lite (2017)",
+      "year": "2017",
+      "serie": "Honor Series",
+      "codes": "LLD-AL00, LLD-AL10, LLD-TL10, LLD-L31, LLD-L21, LLD-L11",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-9-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_9_lite-pictures-8962.php",
+      "spec": "https://www.gsmarena.com/honor_9_lite-8962.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-9-lite-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10064",
+      "webp": {
+        "bytes": 4586
+      },
+      "rawHash": "ca42cbeb68d7debfb92905ddf573fe00e73e32d3f8a17f57edb9301572a6b58e",
+      "webpHash": "be3c51ce867617c6f32d32191f729dcd4be87c8a38ad485af3c3acb5096c8826"
+    },
+    {
+      "slug": "honor-9-2017",
+      "clean": "Honor 9 (2017)",
+      "year": "2017",
+      "serie": "Honor Series",
+      "codes": "STF-AL00, STF-AL10, STF-AL10, STF-TL10, STF-L09, STF-L09S",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-9-1.jpg",
+      "pics": "https://www.gsmarena.com/honor_9-pictures-8704.php",
+      "spec": "https://www.gsmarena.com/honor_9-8704.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-9-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12163",
+      "webp": {
+        "bytes": 6662
+      },
+      "rawHash": "08ed9b23ddd9a2b657273ad43687a4f0dbd17b3344eb8e2a4e5f796d91733fda",
+      "webpHash": "40cb483a26044df2f6601b825c630ac4d8c168a5f11d0619e1259669af3286b7"
+    },
+    {
+      "slug": "honor-8a-pro-2019",
+      "clean": "Honor 8a Pro (2019)",
+      "year": "2019",
+      "serie": "Honor Series",
+      "codes": "JAT-L41, JAT-LX1, JAT-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-8a-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_8a_pro-pictures-9662.php",
+      "spec": "https://www.gsmarena.com/honor_8a_pro-9662.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-8a-pro-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16045",
+      "webp": {
+        "bytes": 8324
+      },
+      "rawHash": "dee810455656abca45a673d0d3d5a1aa9b6f02c27e18d9c5c13741af0cadfe53",
+      "webpHash": "ba576bcef18de54047b835871e515d5caa3f2f2a4e454478b6439ae7186f0927"
+    },
+    {
+      "slug": "honor-8a-2019",
+      "clean": "Honor 8a (2019)",
+      "year": "2020",
+      "serie": "Honor Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-8a-2020-uk.jpg",
+      "pics": "https://www.gsmarena.com/honor_8a_2020-pictures-10182.php",
+      "spec": "https://www.gsmarena.com/honor_8a_2020-10182.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/honor/honor-8a-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10467",
+      "webp": {
+        "bytes": 4266
+      },
+      "rawHash": "ae8c2b4087b6fa1c593190803a9725fba9442784563f24b990d13283e38f9af8",
+      "webpHash": "bd2901909787d4879ed37b07edca8bb1d7a7c6befa39c906a8606d89ff28cd1f"
+    },
+    {
+      "slug": "honor-8x-max-2018",
+      "clean": "Honor 8X Max (2018)",
+      "year": "2018",
+      "serie": "Honor Series",
+      "codes": "ARE-AL00, ARE-L22HN, ARE-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-8x-max.jpg",
+      "pics": "https://www.gsmarena.com/honor_8x_max-pictures-9306.php",
+      "spec": "https://www.gsmarena.com/honor_8x_max-9306.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-8x-max-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12884",
+      "webp": {
+        "bytes": 6956
+      },
+      "rawHash": "0bb352cfdeaeac8253868af100d5da12f2aef72bd6d43c69a5f825f6d263497c",
+      "webpHash": "2c60063462fbbd56e2c502c9aed6b034e043900c9da3cb46a49c6ac12db428bd"
+    },
+    {
+      "slug": "honor-8x-2018",
+      "clean": "Honor 8X (2018)",
+      "year": "2018",
+      "serie": "Honor Series",
+      "codes": "JSN-L22, JSN-L42, JSN-L11, JSN-L21, JSN-L21, JSN-L23, JSN-AL00, JSN-TL00, JSN-AL00a, ARE-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-8x.jpg",
+      "pics": "https://www.gsmarena.com/honor_8x-pictures-9313.php",
+      "spec": "https://www.gsmarena.com/honor_8x-9313.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-8x-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14050",
+      "webp": {
+        "bytes": 6932
+      },
+      "rawHash": "e92e59c3513fe0bcc62d4b3dc71fab2fdec67310b06d2545b76f95c94c426241",
+      "webpHash": "9542cdabf6d4ca8891a5280e6cadd55bf00b09576743a87bea99f5ac99269667"
+    },
+    {
+      "slug": "honor-8c-2018",
+      "clean": "Honor 8C (2018)",
+      "year": "2018",
+      "serie": "Honor Series",
+      "codes": "BKK-LX2, BKK-LX1, BKK-L21, BKK-AL00, BKK-TL00, BKK-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-8c.jpg",
+      "pics": "https://www.gsmarena.com/honor_8c-pictures-9366.php",
+      "spec": "https://www.gsmarena.com/honor_8c-9366.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-8c-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7620",
+      "webp": {
+        "bytes": 3664
+      },
+      "rawHash": "149e6a50faa9099e3b4947f7127c1a7c1c131086a1add3f18a0519175ae70e2c",
+      "webpHash": "664bfc1dbd0af48c89386616898adf2696215724d29e39f10f7b8381d2d3acd2"
+    },
+    {
+      "slug": "honor-8-lite-2017",
+      "clean": "Honor 8 Lite (2017)",
+      "year": "2017",
+      "serie": "Honor Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-8-2016",
+      "clean": "Honor 8 (2016)",
+      "year": "2016",
+      "serie": "Honor Series",
+      "codes": "FRD-L19 FRD-L14, FRD-L04, FRD-AL00, FRD-TL00, FRD-AL10, FRD-L09, FRD-L02, FRD-L19, FRD-L14, FRD-DL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-8r1.jpg",
+      "pics": "https://www.gsmarena.com/honor_8-pictures-8195.php",
+      "spec": "https://www.gsmarena.com/honor_8-8195.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-8-2016.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8226",
+      "webp": {
+        "bytes": 5050
+      },
+      "rawHash": "819f10ed9b948d0a260af3c4ef4fe13c53cf61e564a34482b2458654b0a9c048",
+      "webpHash": "d9a0f759c9cd65a05bf1505e6ba93975047badceb64e41e684093a95014402c2"
+    },
+    {
+      "slug": "honor-7a-2018",
+      "clean": "Honor 7A (2018)",
+      "year": "2018",
+      "serie": "Honor Series",
+      "codes": "AUM-AL00IN, AUM-TL20, AUM-AL00, AUM-AL20, AUM-l29, AUM-L29, AUM-L33",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-7a-.jpg",
+      "pics": "https://www.gsmarena.com/honor_7a-pictures-9075.php",
+      "spec": "https://www.gsmarena.com/honor_7a-9075.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-7a-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9478",
+      "webp": {
+        "bytes": 4276
+      },
+      "rawHash": "cb3a0d3c71acb5b9bba9f44e3b58677fddea8a20fbf8f7b7f4038e1c59de3d26",
+      "webpHash": "49dc8acba73e6524e180f0137574bb240986f7cdf9cef0e7b2afb4936b24c388"
+    },
+    {
+      "slug": "honor-7x-2017",
+      "clean": "Honor 7X (2017)",
+      "year": "2017",
+      "serie": "Honor Series",
+      "codes": "BND-AL10, BND-TL10, BND-L21, BND-L22, BND-L24, BND-L31, BND-L2, BND-L34, BND-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-7x.jpg",
+      "pics": "https://www.gsmarena.com/honor_7x-pictures-8880.php",
+      "spec": "https://www.gsmarena.com/honor_7x-8880.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-7x-2017.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9593",
+      "webp": {
+        "bytes": 4890
+      },
+      "rawHash": "ed496dee20c4ed6fcabf486115f043cbd8f81b5abc2d2a67eb1fa759ecdf1892",
+      "webpHash": "1e8651d48ab3c34087679c880ffe13d90d8eda9de40646901bd0e6248e44c47d"
+    },
+    {
+      "slug": "honor-7-2015",
+      "clean": "Honor 7 (2015)",
+      "year": "2015",
+      "serie": "Honor Series",
+      "codes": "PLK-L01, PLK-AL10, PLK-UL00, PLK-TL01H, PLK-TL00, PLK-CL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-7r.jpg",
+      "pics": "https://www.gsmarena.com/honor_7-pictures-7269.php",
+      "spec": "https://www.gsmarena.com/honor_7-7269.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-7-2015.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8370",
+      "webp": {
+        "bytes": 3974
+      },
+      "rawHash": "2a089e799194c7638e3d4135c47cd3d8783d1524d62da58c3b9419297e27944e",
+      "webpHash": "8db1fd7dd1a6feb9cdce82492b5a3f84298ce284420097f4ef5d9c584eb70612"
+    },
+    {
+      "slug": "honor-6-2014",
+      "clean": "Honor 6 (2014)",
+      "year": "2014",
+      "serie": "Honor Series",
+      "codes": "H60-L02, H60-L01, H60-L12, H60-L04, H60-L11, HW-H60-J1, H60-L03",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-6.jpg",
+      "pics": "https://www.gsmarena.com/honor_6-pictures-6461.php",
+      "spec": "https://www.gsmarena.com/honor_6-6461.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-6-2014.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10673",
+      "webp": {
+        "bytes": 4660
+      },
+      "rawHash": "585c7c6c92fefbfc1d84ecf7462c7e9f5c0fbfa2f2b966a87675cebc1508b795",
+      "webpHash": "cd27aafd7be05017b601d6eb609e705d58e6d96927d8d44a4048dd31cce452a8"
+    },
+    {
+      "slug": "honor-5x-2015",
+      "clean": "Honor 5X (2015)",
+      "year": "2015",
+      "serie": "Honor Series",
+      "codes": "KII-L21, KII-L22, KII-L23, KIW-AL10, KIW-CL00, KIW-TL00, KIW-TL00H, KIW-UL00, KIW-L21, KIW-L22, KIW-L24, KII-L05",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-5x.jpg",
+      "pics": "https://www.gsmarena.com/honor_5x-pictures-7590.php",
+      "spec": "https://www.gsmarena.com/honor_5x-7590.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-5x-2015.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10534",
+      "webp": {
+        "bytes": 4846
+      },
+      "rawHash": "54eca2b187aaf94ad3ce0f9ec2e7b6ca8ff3758080da4fb5ce09a6b58e19597d",
+      "webpHash": "8d3ee6356e2871afae9152fc8889868898734764a465fda8e9ff5086b2ec904b"
+    },
+    {
+      "slug": "honor-5c-2016",
+      "clean": "Honor 5C (2016)",
+      "year": "2016",
+      "serie": "Honor Series",
+      "codes": "NEM-UL10, NEM-TL00H, NEM-L21, NMO-L31, NMO-L22, NMO-L23, NMO-L01, NEM-L22, NEM-L51, NEM-AL10, NEM-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-5c-1.jpg",
+      "pics": "https://www.gsmarena.com/honor_5c-pictures-8074.php",
+      "spec": "https://www.gsmarena.com/honor_5c-8074.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-5c-2016.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8232",
+      "webp": {
+        "bytes": 3648
+      },
+      "rawHash": "34abfd7ab1ef16b02d3e2d764b26d73cfe279a224fffdd897c2cfe0200654b41",
+      "webpHash": "f588860a259ec818176b95da5f3ce69cfe87c4d4ac295c724f48c59a2a939edb"
+    },
+    {
+      "slug": "honor-x7b-2023",
+      "clean": "Honor X7b (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "CLK-LX1, CLK-LX2, CLK-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x7b-new.jpg",
+      "pics": "https://www.gsmarena.com/honor_x7b-pictures-12721.php",
+      "spec": "https://www.gsmarena.com/honor_x7b-12721.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x7b-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10474",
+      "webp": {
+        "bytes": 6578
+      },
+      "rawHash": "6dfb9d2545c804d913888d836d17a3584ca697e7068d0b4294377f890c84bdf4",
+      "webpHash": "5451ed0ce567d6966ccfa95a6bf328cab8076848d25f2fdc9cb67380cfb75270"
+    },
+    {
+      "slug": "honor-x7a-2023",
+      "clean": "Honor X7a (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "RKY-LX1, RKY-LX2, RKY-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x7a.jpg",
+      "pics": "https://www.gsmarena.com/honor_x7a-pictures-12076.php",
+      "spec": "https://www.gsmarena.com/honor_x7a-12076.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x7a-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7866",
+      "webp": {
+        "bytes": 4770
+      },
+      "rawHash": "af9335c45c56bc9ba7e7b18480359b1f4f4ad556db755660724a403c866a851c",
+      "webpHash": "b2b0fd4582adb394d436fa67a04c99cad5e5cccc32e88824c33477546af39ebf"
+    },
+    {
+      "slug": "honor-x7-2022",
+      "clean": "Honor X7 (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "CMA-LX2, CMA-LX1, CMA-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x7.jpg",
+      "pics": "https://www.gsmarena.com/honor_x7-pictures-11452.php",
+      "spec": "https://www.gsmarena.com/honor_x7-11452.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x7-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11591",
+      "webp": {
+        "bytes": 5304
+      },
+      "rawHash": "30e2a6021f8a92e36ec61fbad05a35e07a0dbd0043756fed281bd97cbe5dca81",
+      "webpHash": "a3d1cccf1a1913580b507502a361154a49e6677ab248b9f186062d4c99288068"
+    },
+    {
+      "slug": "honor-x60-pro-2024",
+      "clean": "Honor X60 Pro (2024)",
+      "year": "2024",
+      "serie": "Honor X Series",
+      "codes": "BRP-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x60-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_x60_pro-pictures-13443.php",
+      "spec": "https://www.gsmarena.com/honor_x60_pro-13443.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x60-pro-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8597",
+      "webp": {
+        "bytes": 5296
+      },
+      "rawHash": "1da7afbbd94b6e34c9420698ba824e67a1a47bafe81a7126ef03c00f2363084d",
+      "webpHash": "90fc0c02eec9c6adb53c5a492b5f80f5e811c4d055cb213ebb235997e9e8e793"
+    },
+    {
+      "slug": "honor-x60i-2024",
+      "clean": "Honor X60i (2024)",
+      "year": "2024",
+      "serie": "Honor X Series",
+      "codes": "LYN-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x60i.jpg",
+      "pics": "https://www.gsmarena.com/honor_x60i-pictures-13208.php",
+      "spec": "https://www.gsmarena.com/honor_x60i-13208.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x60i-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9086",
+      "webp": {
+        "bytes": 5792
+      },
+      "rawHash": "c846e655d37f1ca28f561ae9ee25db7ca13a2dd89fcb72cd56eb2be5a9998192",
+      "webpHash": "fd9cc0d5c461f679abbb92e24e810091f488eb35b41c81ce975472089edb202c"
+    },
+    {
+      "slug": "honor-x60-2024",
+      "clean": "Honor X60 (2024)",
+      "year": "2024",
+      "serie": "Honor X Series",
+      "codes": "BRC-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x60.jpg",
+      "pics": "https://www.gsmarena.com/honor_x60-pictures-13415.php",
+      "spec": "https://www.gsmarena.com/honor_x60-13415.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x60-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8657",
+      "webp": {
+        "bytes": 5308
+      },
+      "rawHash": "89a288820eecd05962251836c2591a0c9da1f564ec5de2764f7b28b9be7e88d2",
+      "webpHash": "5eebb5d3c02f13b576ce650e4083fa1ee2184e97f516e79e8fc9f1264766bd16"
+    },
+    {
+      "slug": "honor-x6c-2025",
+      "clean": "Honor X6c (2025)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "NIC-LX1, NIC-LX2, NIC-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x6c.jpg",
+      "pics": "https://www.gsmarena.com/honor_x6c-pictures-13938.php",
+      "spec": "https://www.gsmarena.com/honor_x6c-13938.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x6c-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10401",
+      "webp": {
+        "bytes": 4374
+      },
+      "rawHash": "7a2fb20e3aad2600b4fbcdaa3f9fe48cb821e3db57606e20af3bad6e6cea64e3",
+      "webpHash": "02d551d1cf502315c90c82ed9bbe544f9b4148f9eb11a20e7516a8c479c34e5c"
+    },
+    {
+      "slug": "honor-x6s-2022",
+      "clean": "Honor X6s (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x6b-2024",
+      "clean": "Honor X6b (2024)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x6b-5g.jpg",
+      "pics": "https://www.gsmarena.com/honor_x6b_5g-pictures-14195.php",
+      "spec": "https://www.gsmarena.com/honor_x6b_5g-14195.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/honor/honor-x6b-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12054",
+      "webp": {
+        "bytes": 5316
+      },
+      "rawHash": "72e4d1435eaaa8b00368f68d28308591956535fae49675e6c5b50ef90ac9e432",
+      "webpHash": "e1fedb5f294ec39be9122c61651fa1399a5b327484720e700bdd6ed4fd0becc0"
+    },
+    {
+      "slug": "honor-x6a-2023",
+      "clean": "Honor X6a (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "WDY-LX1, WDY-LX2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x6a.jpg",
+      "pics": "https://www.gsmarena.com/honor_x6a-pictures-12442.php",
+      "spec": "https://www.gsmarena.com/honor_x6a-12442.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x6a-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20517",
+      "webp": {
+        "bytes": 4078
+      },
+      "rawHash": "0fbfd05bc7ab958e6d9b5e9f33d808cd38444a751ceb185598e3903a9f34b62c",
+      "webpHash": "31d52ba50030a49bac3deb71847d871a533ad03f7bed6d59ea6f9725fd8ccaf2"
+    },
+    {
+      "slug": "honor-x6-2022",
+      "clean": "Honor X6 (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "VNE-LX1, VNE-LX2, VNE-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x6.jpg",
+      "pics": "https://www.gsmarena.com/honor_x6-pictures-11894.php",
+      "spec": "https://www.gsmarena.com/honor_x6-11894.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x6-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8504",
+      "webp": {
+        "bytes": 5172
+      },
+      "rawHash": "7ef6d2cc965891fba121a9a2393ac0c6bcd9f076d66e8db5253387ae9e51e337",
+      "webpHash": "30ce457f29780a418ba9d32c2f6e155723b9a30822c0146810a1147912be8798"
+    },
+    {
+      "slug": "honor-x5c-plus-2025",
+      "clean": "Honor X5c Plus (2025)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "NLA-LX2P",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x5c-plus-r.jpg",
+      "pics": "https://www.gsmarena.com/honor_x5c_plus-pictures-14156.php",
+      "spec": "https://www.gsmarena.com/honor_x5c_plus-14156.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x5c-plus-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10368",
+      "webp": {
+        "bytes": 4150
+      },
+      "rawHash": "3678d5ed88a559f8bbfb310d6a94fe967b42c1d7c28d833f08914c692fdfa99c",
+      "webpHash": "d784f65881bd7f07cddf44867e5197973c1bfd04c31063cc819985d3a690af07"
+    },
+    {
+      "slug": "honor-x5c-2025",
+      "clean": "Honor X5c (2025)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "NLA-LX2",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/honor_x5c-pictures-14251.php",
+      "spec": "https://www.gsmarena.com/honor_x5c-14251.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Honor X5c Plus (2025); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x5b-plus-2024",
+      "clean": "Honor X5b Plus (2024)",
+      "year": "2024",
+      "serie": "Honor X Series",
+      "codes": "GFY-LX2P, GFY-LX2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x5b-plus.jpg",
+      "pics": "https://www.gsmarena.com/honor_x5b_plus-pictures-13464.php",
+      "spec": "https://www.gsmarena.com/honor_x5b_plus-13464.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x5b-plus-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9550",
+      "webp": {
+        "bytes": 5784
+      },
+      "rawHash": "520d861c40db45f20144057d66a551a95e45c81553a4b57474a6989fdc274fa3",
+      "webpHash": "39ee2920996b839bdfe6ea2b59da95c19d90357fdeec29ee95391ba01e6789c7"
+    },
+    {
+      "slug": "honor-x5b-2024",
+      "clean": "Honor X5b (2024)",
+      "year": "2024",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x5b.jpg",
+      "pics": "https://www.gsmarena.com/honor_x5b-pictures-13463.php",
+      "spec": "https://www.gsmarena.com/honor_x5b-13463.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/honor/honor-x5b-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9254",
+      "webp": {
+        "bytes": 5756
+      },
+      "rawHash": "678361b6e594e1f713038377f1de19fea769dbdf6457df9038642be88b1b0d11",
+      "webpHash": "bb24afec981d6e7b04602f4be97337e58378b9a2a79e283652a357915fa6efa7"
+    },
+    {
+      "slug": "honor-x5-plus-2023",
+      "clean": "Honor X5 Plus (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "WOD-LX1, WOD-LX2, WOD-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x5-plus.jpg",
+      "pics": "https://www.gsmarena.com/honor_x5_plus-pictures-12645.php",
+      "spec": "https://www.gsmarena.com/honor_x5_plus-12645.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x5-plus-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11635",
+      "webp": {
+        "bytes": 5426
+      },
+      "rawHash": "f71ab3d176520d8823b3445d450b38ce282c13552371aa21fdda899dbdb51df3",
+      "webpHash": "11f99efbe5a1bed18a11fb9e7520519e255bd4659f359dd97ddb15e236725451"
+    },
+    {
+      "slug": "honor-x50i-plus-2023",
+      "clean": "Honor X50i Plus (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "LLY-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x50i-plus.jpg",
+      "pics": "https://www.gsmarena.com/honor_x50i+-pictures-12693.php",
+      "spec": "https://www.gsmarena.com/honor_x50i+-12693.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x50i-plus-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10776",
+      "webp": {
+        "bytes": 6964
+      },
+      "rawHash": "138ba336c9c7c93f3b819c0526b42cbea256c31beba5ba45693db81348c74a0e",
+      "webpHash": "6ebb08a1b4cc4e5ad9be64e66bbacb48af037c62d1f8e109d6e7791ba7dfc381"
+    },
+    {
+      "slug": "honor-x50i-2023",
+      "clean": "Honor X50i (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x50-gt-2024",
+      "clean": "Honor X50 GT (2024)",
+      "year": "2024",
+      "serie": "Honor X Series",
+      "codes": "ALP-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x50-gt.jpg",
+      "pics": "https://www.gsmarena.com/honor_x50_gt-pictures-12777.php",
+      "spec": "https://www.gsmarena.com/honor_x50_gt-12777.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x50-gt-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10071",
+      "webp": {
+        "bytes": 5928
+      },
+      "rawHash": "640397700c96fd3f7cf7c67d9d72f9c42db0af225a410989e5dd36ce97750057",
+      "webpHash": "f7facc780afda8f43f0e8e674661fa25a09f5780c181a37d25da26991f8ce47d"
+    },
+    {
+      "slug": "honor-x50-pro-2023",
+      "clean": "Honor X50 Pro (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "ALP-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x50-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_x50_pro-pictures-12763.php",
+      "spec": "https://www.gsmarena.com/honor_x50_pro-12763.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x50-pro-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9413",
+      "webp": {
+        "bytes": 5830
+      },
+      "rawHash": "ff08197d6fe8a1fa70e9691ded4b46f1c2d20182a4e74c32d2ba5d14102b872e",
+      "webpHash": "eb02ce93acfc252f242b22e7ce97ed49fd87194ccf4924d94d52a4526ae8f2ab"
+    },
+    {
+      "slug": "honor-x50-2023",
+      "clean": "Honor X50 (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "ALI-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x50-.jpg",
+      "pics": "https://www.gsmarena.com/honor_x50-pictures-12384.php",
+      "spec": "https://www.gsmarena.com/honor_x50-12384.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x50-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10755",
+      "webp": {
+        "bytes": 6574
+      },
+      "rawHash": "3bfc3ffa640559bdd8e8c36771d81dd59ac3f47a0f320c8526464ea4c456dac8",
+      "webpHash": "c097557799281b4c677a9a54937ab5b5abb7b032ba8b6113b17df43470eeb58a"
+    },
+    {
+      "slug": "honor-x40i-2022",
+      "clean": "Honor X40i (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "DIO-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-40i.jpg",
+      "pics": "https://www.gsmarena.com/honor_x40i-pictures-11671.php",
+      "spec": "https://www.gsmarena.com/honor_x40i-11671.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x40i-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12981",
+      "webp": {
+        "bytes": 6504
+      },
+      "rawHash": "0e2113cf8c4bebdaf38128a1f312cd2715ba576cc08f4ad4d5624b189e39d39d",
+      "webpHash": "2109dd79d4a6e1a8fe379a6bd2f1b121190c8cea91f391d1f677132c03795a62"
+    },
+    {
+      "slug": "honor-x40-gt-2022",
+      "clean": "Honor X40 GT (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "ADT-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x40-gt.jpg",
+      "pics": "https://www.gsmarena.com/honor_x40_gt-pictures-11933.php",
+      "spec": "https://www.gsmarena.com/honor_x40_gt-11933.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x40-gt-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11130",
+      "webp": {
+        "bytes": 8702
+      },
+      "rawHash": "0b56d8b98dde41604ec206e6b6fb98bf9719e1ff72a5ea138884602593da0f6f",
+      "webpHash": "9898fde6d89494aeee34b8fc2c86d378187a60fd3dee530fca23d6b974167725"
+    },
+    {
+      "slug": "honor-x40-2022",
+      "clean": "Honor X40 (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "RMO-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x40.jpg",
+      "pics": "https://www.gsmarena.com/honor_x40-pictures-11875.php",
+      "spec": "https://www.gsmarena.com/honor_x40-11875.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x40-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7997",
+      "webp": {
+        "bytes": 4880
+      },
+      "rawHash": "53651d8057989c0d4cbdf5c2fb065146ed518a2e37d68fed33af0302955fab52",
+      "webpHash": "59bb54af5ebfbac30e0f830f747953297ace2bcdc555189cc7e6d22e26605a49"
+    },
+    {
+      "slug": "honor-x30i-2021",
+      "clean": "Honor X30i (2021)",
+      "year": "2021",
+      "serie": "Honor X Series",
+      "codes": "TFY-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x30i.jpg",
+      "pics": "https://www.gsmarena.com/honor_x30i-pictures-11179.php",
+      "spec": "https://www.gsmarena.com/honor_x30i-11179.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x30i-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7276",
+      "webp": {
+        "bytes": 4170
+      },
+      "rawHash": "640de1496922da8dfcf8a61d2f527a93316623815ba04ea6ab3730653318ec37",
+      "webpHash": "cf74aa7e586378c80dbce271d371f94e7ec4a72e82dd563c1e15a1fac2456dc9"
+    },
+    {
+      "slug": "honor-x30-2021",
+      "clean": "Honor X30 (2021)",
+      "year": "2021",
+      "serie": "Honor X Series",
+      "codes": "ANY-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x30.jpg",
+      "pics": "https://www.gsmarena.com/honor_x30-pictures-11270.php",
+      "spec": "https://www.gsmarena.com/honor_x30-11270.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x30-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7718",
+      "webp": {
+        "bytes": 4766
+      },
+      "rawHash": "ed3602d8de82fe27f5c4bc54c5f04398513142a100e12cf2a8b29d8ffe47a019",
+      "webpHash": "c45d16cb5890fde9c7685df419357aa6026b62ea4dc2dab7eb16f309e4f6394e"
+    },
+    {
+      "slug": "honor-x20-se-2021",
+      "clean": "Honor X20 SE (2021)",
+      "year": "2021",
+      "serie": "Honor X Series",
+      "codes": "CHL-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x20-se.jpg",
+      "pics": "https://www.gsmarena.com/honor_x20_se-pictures-10995.php",
+      "spec": "https://www.gsmarena.com/honor_x20_se-10995.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x20-se-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6787",
+      "webp": {
+        "bytes": 4248
+      },
+      "rawHash": "49a1a1011159ae006411bcf3dac1173bb7c47f3f2b4aadfcdb7c90d2633166e3",
+      "webpHash": "e821323830e7a00405794e4e3c18d09d75ce13a1cf5a135731fb1171488f9199"
+    },
+    {
+      "slug": "honor-x20-2021",
+      "clean": "Honor X20 (2021)",
+      "year": "2021",
+      "serie": "Honor X Series",
+      "codes": "NTN-AN20",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/honor_x20-pictures-11052.php",
+      "spec": "https://www.gsmarena.com/honor_x20-11052.php",
+      "fotonota": "",
+      "pend": [
+        "La imagen anterior era una miniatura de una noticia; falta confirmar una foto trasera propia del modelo"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x10-5g-2020",
+      "clean": "Honor X10 5G (2020)",
+      "year": "2020",
+      "serie": "Honor X Series",
+      "codes": "TEL-AN00, TEL-TN00, TEL-AN00a, TEL-AN10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x10-5g.jpg",
+      "pics": "https://www.gsmarena.com/honor_x10_5g-pictures-10228.php",
+      "spec": "https://www.gsmarena.com/honor_x10_5g-10228.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x10-5g-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15792",
+      "webp": {
+        "bytes": 7978
+      },
+      "rawHash": "3aade34943d077d23bda0ca983b3f9f7e10a40fb5d8e14991a1d685789013cfb",
+      "webpHash": "0a494830cca9e878869f39478a5295be0c59a294f83f89403b56891decbc953a"
+    },
+    {
+      "slug": "honor-x7-refresh-2026",
+      "clean": "Honor X7 Refresh (2026)",
+      "year": "",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a Honor X7 de 2022; falta verificar Honor X7 Refresh (2026)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x70i-2025",
+      "clean": "Honor X70i (2025)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x70-2025",
+      "clean": "Honor X70 (2025)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "MTN-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x70.jpg",
+      "pics": "https://www.gsmarena.com/honor_x70_5g-pictures-13994.php",
+      "spec": "https://www.gsmarena.com/honor_x70_5g-13994.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x70-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11255",
+      "webp": {
+        "bytes": 5002
+      },
+      "rawHash": "2266468d1e9271bb8e6c4084ac585ed597d3dbaa033ef869d198b18482eb5469",
+      "webpHash": "a33da68d3ddabe75a5a349c2061ec6a28ec78d19be7a57aac340748a8e8f13ca"
+    },
+    {
+      "slug": "honor-x9d-2025",
+      "clean": "Honor X9d (2025)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "MTN-NX1",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/honor_x9d_5g-pictures-14176.php",
+      "spec": "https://www.gsmarena.com/honor_x9d_5g-14176.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Honor X70 (2025); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x9c-smart-2024",
+      "clean": "Honor X9c Smart (2024)",
+      "year": "2024",
+      "serie": "Honor X Series",
+      "codes": "BRC-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x9c-smart.jpg",
+      "pics": "https://www.gsmarena.com/honor_x9c_smart-pictures-13536.php",
+      "spec": "https://www.gsmarena.com/honor_x9c_smart-13536.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x9c-smart-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7893",
+      "webp": {
+        "bytes": 4854
+      },
+      "rawHash": "a014fbd0a0424ee7ab33a2cf4aa70a1db77bee57ac87d05e632adb727c04e458",
+      "webpHash": "e78e36e8ce36227af556bfa7f617759378a1631efdec373d90c24cd10ee8743f"
+    },
+    {
+      "slug": "honor-x9c-2024",
+      "clean": "Honor X9c (2024)",
+      "year": "2024",
+      "serie": "Honor X Series",
+      "codes": "BRP-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x9c.jpg",
+      "pics": "https://www.gsmarena.com/honor_x9c-pictures-13490.php",
+      "spec": "https://www.gsmarena.com/honor_x9c-13490.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x9c-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6958",
+      "webp": {
+        "bytes": 4370
+      },
+      "rawHash": "983f3d7c629352ecb8c296e8d965ec289661e24c1d6a3bffb7d6e5206a852f8d",
+      "webpHash": "350ffb9761bbf530b9bf71cb89dceee235c7599dbd1a36749572a50da336c6ad"
+    },
+    {
+      "slug": "honor-x9b-2023",
+      "clean": "Honor X9b (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "ALI-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x9b.jpg",
+      "pics": "https://www.gsmarena.com/honor_x9b-pictures-12629.php",
+      "spec": "https://www.gsmarena.com/honor_x9b-12629.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x9b-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11289",
+      "webp": {
+        "bytes": 5690
+      },
+      "rawHash": "b6c6955f6fbbae6b5d64374f10be453fa15681e3cf07f9605ea47a25d735e9fc",
+      "webpHash": "0a0527087bbf3f80c56321b869e9e3071b14d321f2a980f53871004f6f064c27"
+    },
+    {
+      "slug": "honor-x9a-2023",
+      "clean": "Honor X9a (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "RMO-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x9a.jpg",
+      "pics": "https://www.gsmarena.com/honor_x9a-pictures-12075.php",
+      "spec": "https://www.gsmarena.com/honor_x9a-12075.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x9a-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8258",
+      "webp": {
+        "bytes": 4984
+      },
+      "rawHash": "ce89525eadb0e4f4e4543daba29c01693ca9d3ce9904636fca471aa0d0d05df5",
+      "webpHash": "60b7e1e37f8adbf9ba3044759ad376f3be5a957e0c557dc829a2a56e1237ea33"
+    },
+    {
+      "slug": "honor-x9-5g-2022",
+      "clean": "Honor X9 5G (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "ANY-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x9.jpg",
+      "pics": "https://www.gsmarena.com/honor_x9_5g-pictures-11447.php",
+      "spec": "https://www.gsmarena.com/honor_x9_5g-11447.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x9-5g-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9420",
+      "webp": {
+        "bytes": 4818
+      },
+      "rawHash": "2b6859f236313d827383951a1fe05bf536f80f732f810f388f68484bc92c15e8",
+      "webpHash": "5f4ad7e5c7ec19cdf508e34b92e36462aa640afbd7c97899bfb8e43ea2cfc9f2"
+    },
+    {
+      "slug": "honor-x9-2022",
+      "clean": "Honor X9 (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x9-4g.jpg",
+      "pics": "https://www.gsmarena.com/honor_x9-pictures-11456.php",
+      "spec": "https://www.gsmarena.com/honor_x9-11456.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/honor/honor-x9-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9736",
+      "webp": {
+        "bytes": 5044
+      },
+      "rawHash": "b84a8f8f96bf774edfd87ce8e08c187e4587a82b4361cd6fbf15c24e0559bf80",
+      "webpHash": "ee2c179a74d6fe042016592a6c42671e3e9579228e2d4945f742436ec3afdf49"
+    },
+    {
+      "slug": "honor-x8b-2023",
+      "clean": "Honor X8b (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "LLY-LX1, LLY-LX2, LLY-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x8b.jpg",
+      "pics": "https://www.gsmarena.com/honor_x8b-pictures-12748.php",
+      "spec": "https://www.gsmarena.com/honor_x8b-12748.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x8b-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9585",
+      "webp": {
+        "bytes": 5954
+      },
+      "rawHash": "67ebaf9f157767752de0484638b1f3de91c8639969b6f13e08a7a6d2534d568d",
+      "webpHash": "7852a0b6d97115ce5ad8256a0b4955e9cec632d28e915f626b116ab00a2af5b5"
+    },
+    {
+      "slug": "honor-x8a-2023",
+      "clean": "Honor X8a (2023)",
+      "year": "2023",
+      "serie": "Honor X Series",
+      "codes": "CRT-LX1, CRT-LX2, CRT-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x8a.jpg",
+      "pics": "https://www.gsmarena.com/honor_x8a-pictures-12113.php",
+      "spec": "https://www.gsmarena.com/honor_x8a-12113.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x8a-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10158",
+      "webp": {
+        "bytes": 6196
+      },
+      "rawHash": "15744044f04913c41b74d4219a14d94e96e72bde73da6c7a55c95aac0ccb693e",
+      "webpHash": "d91b569ea7ae114fc412ea57c7212a11df847b2231ceeeb89b1efc1b0c4687bc"
+    },
+    {
+      "slug": "honor-x8-5g-2022",
+      "clean": "Honor X8 5G (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "VNE-N41",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x8-5g.jpg",
+      "pics": "https://www.gsmarena.com/honor_x8_5g-pictures-11718.php",
+      "spec": "https://www.gsmarena.com/honor_x8_5g-11718.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x8-5g-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8633",
+      "webp": {
+        "bytes": 5252
+      },
+      "rawHash": "3c780ad34509d48683f2ca72e8f837825e5c04bd7d7287d8870a0789d684271b",
+      "webpHash": "f67546a5335da8e3febf9d281892ce5f90d1e154777f106ffc764c70b20581f2"
+    },
+    {
+      "slug": "honor-x8-2022",
+      "clean": "Honor X8 (2022)",
+      "year": "2022",
+      "serie": "Honor X Series",
+      "codes": "TFY-LX1, TFY-LX2, TFY-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x8.jpg",
+      "pics": "https://www.gsmarena.com/honor_x8-pictures-11417.php",
+      "spec": "https://www.gsmarena.com/honor_x8-11417.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x8-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11820",
+      "webp": {
+        "bytes": 5638
+      },
+      "rawHash": "c604ff062fe6505ebd0dc6997dde61ad71dd1ca62a457df4e47ceed9a7adf8df",
+      "webpHash": "1da08262b8a6cb29ba23861afe02e8b50c747c515b2fcb4cfb47a077d92e0a9c"
+    },
+    {
+      "slug": "honor-x7e-2026",
+      "clean": "Honor X7e (2026)",
+      "year": "2026",
+      "serie": "Honor X Series",
+      "codes": "LAB-LX1, LAB-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x7e-.jpg",
+      "pics": "https://www.gsmarena.com/honor_x7e-pictures-14677.php",
+      "spec": "https://www.gsmarena.com/honor_x7e-14677.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x7e-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10909",
+      "webp": {
+        "bytes": 4600
+      },
+      "rawHash": "ae7e8c3b6496eb30ef8c1812fdc66d4ed9fa4e19f2f54d774db19085a4db85c4",
+      "webpHash": "c227b5d9466da2daf32d51798c7f6dfe65d3d29f64006649538f5d410dc8935f"
+    },
+    {
+      "slug": "honor-x7d-5g-2025",
+      "clean": "Honor X7d 5G (2025)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "LGN-NX1",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/honor_x7d_5g-pictures-14175.php",
+      "spec": "https://www.gsmarena.com/honor_x7d_5g-14175.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Honor 400 Smart 5G (2025); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x7d-4g-2025",
+      "clean": "Honor X7d 4G (2025)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-x7e-plus-5g-2026",
+      "clean": "Honor X7e Plus 5G (2026)",
+      "year": "2026",
+      "serie": "Honor X Series",
+      "codes": "MRK-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x7e-plus.jpg",
+      "pics": "https://www.gsmarena.com/honor_x7e_plus_5g-pictures-14834.php",
+      "spec": "https://www.gsmarena.com/honor_x7e_plus_5g-14834.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x7e-plus-5g-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9171",
+      "webp": {
+        "bytes": 3650
+      },
+      "rawHash": "8422fe37bd80b4bd4faddddb06ff130429b9dfdb75d23b57ace14f11079e15be",
+      "webpHash": "2b1e55a3e994acd6604fc00313c6e3c8c948c8b99425733afeff29d834af4a92"
+    },
+    {
+      "slug": "honor-x7e-plus-4g-2026",
+      "clean": "Honor X7e Plus 4G (2026)",
+      "year": "2026",
+      "serie": "Honor X Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x7e-plus-4g.jpg",
+      "pics": "https://www.gsmarena.com/honor_x7e_plus-pictures-14896.php",
+      "spec": "https://www.gsmarena.com/honor_x7e_plus-14896.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/honor/honor-x7e-plus-4g-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11030",
+      "webp": {
+        "bytes": 4688
+      },
+      "rawHash": "dca491b23f40c2a7f80e4ecd7a343b8a202c365648cde0743b78cecf790c8ead",
+      "webpHash": "6976477cc2dca7c8a13835222515be9c110ce0395ed941b5add8bb956278ceeb"
+    },
+    {
+      "slug": "honor-x7c-2024",
+      "clean": "Honor X7c (2024)",
+      "year": "2025",
+      "serie": "Honor X Series",
+      "codes": "ALT-NX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-x7c-5g.jpg",
+      "pics": "https://www.gsmarena.com/honor_x7c_5g-pictures-14065.php",
+      "spec": "https://www.gsmarena.com/honor_x7c_5g-14065.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-x7c-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10578",
+      "webp": {
+        "bytes": 4816
+      },
+      "rawHash": "599a77b615e0b8deb0f2833fa72017b21327be76266f603b1359541e6f439391",
+      "webpHash": "3f63554cf4e8faa3418f1b35d67418923e8d3571ba4e144e914477d99685739c"
+    },
+    {
+      "slug": "honor-play-80-plus-2026",
+      "clean": "Honor Play 80 Plus (2026)",
+      "year": "2026",
+      "serie": "Honor Play Series",
+      "codes": "LAB-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-80-plus-.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_80_plus_5g-pictures-14650.php",
+      "spec": "https://www.gsmarena.com/honor_play_80_plus_5g-14650.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-80-plus-2026.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10572",
+      "webp": {
+        "bytes": 4512
+      },
+      "rawHash": "ee705976af3d2ec447a73055366667507b4db1b84087c03d5d6927e39697f090",
+      "webpHash": "8ee38a462ff81a15cf6656b19a4d1e2ed86847a8e3d82111d3d5e9b3933f200a"
+    },
+    {
+      "slug": "honor-play-60-2025",
+      "clean": "Honor Play 60 (2025)",
+      "year": "2025",
+      "serie": "Honor Play Series",
+      "codes": "NIC-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-60.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_60_5g-pictures-13803.php",
+      "spec": "https://www.gsmarena.com/honor_play_60_5g-13803.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-60-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10735",
+      "webp": {
+        "bytes": 4444
+      },
+      "rawHash": "021a57462b6ce8ecaa08e267d4628dd83437b3309fef938807c4d2aa26ac51f3",
+      "webpHash": "168cad0bb28c2f819ec932cf522bbb0f169f04956df89e337f6bd2c94b4c8c6d"
+    },
+    {
+      "slug": "honor-play-10c-2025",
+      "clean": "Honor Play 10C (2025)",
+      "year": "2025",
+      "serie": "Honor Play Series",
+      "codes": "NIC-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-10c.jpg",
+      "pics": "https://www.gsmarena.com/honor_play10c_5g-pictures-14060.php",
+      "spec": "https://www.gsmarena.com/honor_play10c_5g-14060.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-10c-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11216",
+      "webp": {
+        "bytes": 4686
+      },
+      "rawHash": "89c477b7145ae780f67132a458625caf267920c6af389849151aa8c9c8117ba0",
+      "webpHash": "8506fa6b5d2c5def33b7e52623fe58bd0cbbf8949d588ae44440f60b81d592de"
+    },
+    {
+      "slug": "honor-play-10a-2025",
+      "clean": "Honor Play 10A (2025)",
+      "year": "2025",
+      "serie": "Honor Play Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-play-9t-2024",
+      "clean": "Honor Play 9T (2024)",
+      "year": "2024",
+      "serie": "Honor Play Series",
+      "codes": "ALT-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play9t.jpg",
+      "pics": "https://www.gsmarena.com/honor_play9t-pictures-13494.php",
+      "spec": "https://www.gsmarena.com/honor_play9t-13494.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-9t-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7805",
+      "webp": {
+        "bytes": 4568
+      },
+      "rawHash": "0c80e26d40d3804e015036d5fbd207d8bc9f9ecc9ec5357b1075c686c5bbf712",
+      "webpHash": "ffcdcae757152f86cc584bc859fdf3a0df9e14869b5e5cdec86be35c874e3b9a"
+    },
+    {
+      "slug": "honor-play-9a-2020",
+      "clean": "Honor Play 9A (2020)",
+      "year": "2020",
+      "serie": "Honor Play Series",
+      "codes": "MOA-AL00, MOA-TL00, MED-AL20, MOA-AL20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-9a-r.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_9a-pictures-10155.php",
+      "spec": "https://www.gsmarena.com/honor_play_9a-10155.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-9a-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10757",
+      "webp": {
+        "bytes": 4554
+      },
+      "rawHash": "5dd90362b05f5b8fbc6a18715334fb8905d9ce8973cc0217b9a4ec790f2869f6",
+      "webpHash": "38a80816704af09913805cd76f354bb760dc4e807e3ad8ac770993fe99d8a4d2"
+    },
+    {
+      "slug": "honor-play-8t-2023",
+      "clean": "Honor Play 8T (2023)",
+      "year": "2023",
+      "serie": "Honor Play Series",
+      "codes": "CLK-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-8t.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_8t-pictures-12628.php",
+      "spec": "https://www.gsmarena.com/honor_play_8t-12628.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-8t-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11025",
+      "webp": {
+        "bytes": 4934
+      },
+      "rawHash": "817ef218d0e92efe91bfcd580fcd4baac25e7199d0d2b190506cecdfd5c8a431",
+      "webpHash": "ff32bd8097a0aa7ed66eedb5d1aa788940515d9edcfa2c341dd6c86840af0b67"
+    },
+    {
+      "slug": "honor-play-7t-pro-2023",
+      "clean": "Honor Play 7T Pro (2023)",
+      "year": "2023",
+      "serie": "Honor Play Series",
+      "codes": "DIO-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play7t-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_play7t_pro-pictures-12200.php",
+      "spec": "https://www.gsmarena.com/honor_play7t_pro-12200.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-7t-pro-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7480",
+      "webp": {
+        "bytes": 4300
+      },
+      "rawHash": "1ca3e29055b256a83b732dfb9a5dceddff93c0b5a4d942930c9d8bebe56fb9b2",
+      "webpHash": "0385ff890d906fa259efebce4fdd8a647828b1d5763840006cd715c1f413a0de"
+    },
+    {
+      "slug": "honor-play-7t-2023",
+      "clean": "Honor Play 7T (2023)",
+      "year": "2023",
+      "serie": "Honor Play Series",
+      "codes": "RKY-AN10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play7t.jpg",
+      "pics": "https://www.gsmarena.com/honor_play7t-pictures-12201.php",
+      "spec": "https://www.gsmarena.com/honor_play7t-12201.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-7t-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8040",
+      "webp": {
+        "bytes": 4926
+      },
+      "rawHash": "40eb81962815214b82b18b5482072152efcd11df058e595f4ecf7e326411cb68",
+      "webpHash": "8415afd47acc2315137f0c586a61b03eab7a649ceadb7d0b31d0dca5a42a00b8"
+    },
+    {
+      "slug": "honor-play-6c-2022",
+      "clean": "Honor Play 6C (2022)",
+      "year": "2022",
+      "serie": "Honor Play Series",
+      "codes": "VNE-AN40",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-6c.jpg",
+      "pics": "https://www.gsmarena.com/honor_play6c-pictures-11932.php",
+      "spec": "https://www.gsmarena.com/honor_play6c-11932.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-6c-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7692",
+      "webp": {
+        "bytes": 4594
+      },
+      "rawHash": "eca0b4e0594954e8547ac57f866c4b541019657029c9d5d0be88fa662770792d",
+      "webpHash": "432487c4eafd5390a0112fad01c2c71b0b8ce26992e32fce85778ccd58e78aa0"
+    },
+    {
+      "slug": "honor-play-60-plus-2024",
+      "clean": "Honor Play 60 Plus (2024)",
+      "year": "2024",
+      "serie": "Honor Play Series",
+      "codes": "ALT-AN00",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/honor_play_60_plus-pictures-13161.php",
+      "spec": "https://www.gsmarena.com/honor_play_60_plus-13161.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Honor 200 Smart (2024); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-play-6t-pro-2022",
+      "clean": "Honor Play 6T Pro (2022)",
+      "year": "2022",
+      "serie": "Honor Play Series",
+      "codes": "TFY-AN40",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-6t-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_play6t_pro-pictures-11463.php",
+      "spec": "https://www.gsmarena.com/honor_play6t_pro-11463.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-6t-pro-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11137",
+      "webp": {
+        "bytes": 5112
+      },
+      "rawHash": "bccd1a53c5f5c69a26badc7c7e421dea00394abe82f0613c4abad5e47c02ec3f",
+      "webpHash": "bf253e1ec4df56272673b36cc24b21323c11dc0882496513a91f0edb42637a00"
+    },
+    {
+      "slug": "honor-play-6t-2022",
+      "clean": "Honor Play 6T (2022)",
+      "year": "2022",
+      "serie": "Honor Play Series",
+      "codes": "CMA-AN40",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-6t-new.jpg",
+      "pics": "https://www.gsmarena.com/honor_play6t-pictures-11464.php",
+      "spec": "https://www.gsmarena.com/honor_play6t-11464.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-6t-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12636",
+      "webp": {
+        "bytes": 5622
+      },
+      "rawHash": "ceb7dbd0a0d6ace2f7e9fe1b31807c04f739972ae94e6185de1b99a2f6b97ed8",
+      "webpHash": "67ea51b36d324fdc44b24e9d702cefdd06bddcc2c5f977d1ed408536419ef93f"
+    },
+    {
+      "slug": "honor-play-50-plus-2023",
+      "clean": "Honor Play 50 Plus (2023)",
+      "year": "2023",
+      "serie": "Honor Play Series",
+      "codes": "CLK-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-50-plus.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_50_plus-pictures-12618.php",
+      "spec": "https://www.gsmarena.com/honor_play_50_plus-12618.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-50-plus-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11563",
+      "webp": {
+        "bytes": 5306
+      },
+      "rawHash": "0e73be59bbd83918e521f1fc6a390a16b90312200d55b7b4dc8098d00da743af",
+      "webpHash": "eefe0c4edb6473f22fee523808932cdfb592bf09a81853c48e09f7a697ce2a6c"
+    },
+    {
+      "slug": "honor-play-5t-youth-2021",
+      "clean": "Honor Play 5T Youth (2021)",
+      "year": "2021",
+      "serie": "Honor Play Series",
+      "codes": "NZA-AL00, KOZ-AL40",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-5t-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_5t_youth-pictures-10863.php",
+      "spec": "https://www.gsmarena.com/honor_play_5t_youth-10863.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-5t-youth-2021.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7348",
+      "webp": {
+        "bytes": 4478
+      },
+      "rawHash": "2dba85a9dba534c276281e2ba9cc2f9d7d66ce74ea5f62f658b799ffcc8e618e",
+      "webpHash": "0cf7c565d156c749d599e699bbd76cc52aa18e65b6493da5f6e978f219cf873d"
+    },
+    {
+      "slug": "honor-play-40-2023",
+      "clean": "Honor Play 40 (2023)",
+      "year": "2023",
+      "serie": "Honor Play Series",
+      "codes": "WDY-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play40-.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_40-pictures-12401.php",
+      "spec": "https://www.gsmarena.com/honor_play_40-12401.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-40-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8658",
+      "webp": {
+        "bytes": 5194
+      },
+      "rawHash": "56ca591f92e6aee972d761a85f1420cb0e4b80f53d6fdc2d94b06adf3f5715ac",
+      "webpHash": "8377de7b87be23618a743c06dd1aa150357a1c2d783d5e2197f31bdb2caac924"
+    },
+    {
+      "slug": "honor-play-40-plus-2022",
+      "clean": "Honor Play 40 Plus (2022)",
+      "year": "2022",
+      "serie": "Honor Play Series",
+      "codes": "RKY-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/Honor-play-40-plus.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_40_plus-pictures-11943.php",
+      "spec": "https://www.gsmarena.com/honor_play_40_plus-11943.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-40-plus-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8358",
+      "webp": {
+        "bytes": 5184
+      },
+      "rawHash": "276f0aaad51ae597047c834baa08693e0fb7203ee99365a7994743cc82a224de",
+      "webpHash": "447c9ffe462e1ef7c756dcdf997d263bc42411839694ebdd28d2a0c8448db276"
+    },
+    {
+      "slug": "honor-play-4t-pro-2020",
+      "clean": "Honor Play 4T Pro (2020)",
+      "year": "2020",
+      "serie": "Honor Play Series",
+      "codes": "AQM-AL10, AQM-TL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-4t-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_4t_pro-pictures-10168.php",
+      "spec": "https://www.gsmarena.com/honor_play_4t_pro-10168.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-4t-pro-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16212",
+      "webp": {
+        "bytes": 7292
+      },
+      "rawHash": "09ae09e251b0eb98f0c317480b286fdaebb8d248207a87808de8cff6905edf6f",
+      "webpHash": "ca91ab1a24b4c63afd7e6546016ae2804641c0a5bda34365cf133e15b0c8ac63"
+    },
+    {
+      "slug": "honor-play-4-pro-2020",
+      "clean": "Honor Play 4 Pro (2020)",
+      "year": "2020",
+      "serie": "Honor Play Series",
+      "codes": "OXP-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-4-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_play4_pro-pictures-10258.php",
+      "spec": "https://www.gsmarena.com/honor_play4_pro-10258.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-4-pro-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15300",
+      "webp": {
+        "bytes": 7174
+      },
+      "rawHash": "867055f4f486c0b11fa59598f300083bb585b0ea7107087fc5f1949077003606",
+      "webpHash": "10058f196cfbed8558176c1f5635a5b6b31e321c275227b4c87182e18cb80929"
+    },
+    {
+      "slug": "honor-play-30-plus-2022",
+      "clean": "Honor Play 30 Plus (2022)",
+      "year": "2022",
+      "serie": "Honor Play Series",
+      "codes": "CMA-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play30-plus.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_30_plus-pictures-11271.php",
+      "spec": "https://www.gsmarena.com/honor_play_30_plus-11271.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-30-plus-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7502",
+      "webp": {
+        "bytes": 4434
+      },
+      "rawHash": "8cb82869f610c47da68e8c717c6fa53a4610768ddd25e09067c3b3bed8e379d6",
+      "webpHash": "115739771cf19a5eaace8c0259a57999c527c048c10264f512aea0f393e6396f"
+    },
+    {
+      "slug": "honor-play-8a-2019",
+      "clean": "Honor Play 8a (2019)",
+      "year": "2019",
+      "serie": "Honor Play Series",
+      "codes": "JAT-L09, JAT-L29, JAT-AL00, JAT-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-play-8a.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_8a-pictures-9509.php",
+      "spec": "https://www.gsmarena.com/honor_play_8a-9509.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-8a-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11612",
+      "webp": {
+        "bytes": 3948
+      },
+      "rawHash": "fbab87bbe97e882140c024f989720a87aad34638d948a5db1dd0d8903a3bde4a",
+      "webpHash": "2e8d99364f2190d406743c412b6a5bc0e9656cb57c45a0a8f88d8416d3406ed6"
+    },
+    {
+      "slug": "honor-play-3-2019",
+      "clean": "Honor Play 3 (2019)",
+      "year": "2019",
+      "serie": "Honor Play Series",
+      "codes": "ASK-AL00x",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-play-3.jpg",
+      "pics": "https://www.gsmarena.com/honor_play_3-pictures-9829.php",
+      "spec": "https://www.gsmarena.com/honor_play_3-9829.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-3-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9534",
+      "webp": {
+        "bytes": 4140
+      },
+      "rawHash": "6e8a3855983823c4e5ab4771dd4c69582517558f8740c45204284989ac6aa045",
+      "webpHash": "105104285294d119535c9217f8a1e71fcd979a2c68c2fe2cb84223cd881e3255"
+    },
+    {
+      "slug": "honor-play-2018",
+      "clean": "Honor Play (2018)",
+      "year": "2018",
+      "serie": "Honor Play Series",
+      "codes": "COR-L29, COR-L09, COR-AL00, COR-AL10, COR-TL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-play-ofic.jpg",
+      "pics": "https://www.gsmarena.com/honor_play-pictures-9230.php",
+      "spec": "https://www.gsmarena.com/honor_play-9230.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-play-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14052",
+      "webp": {
+        "bytes": 7406
+      },
+      "rawHash": "435bf2efcb294669742395dc73ec46b3b10e9b882d97760120c0db90c11e0e8e",
+      "webpHash": "12bd62bfb49e73d8dde9061610b0541a4705fca554018f321a8333398cfeceee"
+    },
+    {
+      "slug": "honor-magic8-lite-2025",
+      "clean": "Honor Magic8 Lite (2025)",
+      "year": "2025",
+      "serie": "Honor Magic Series",
+      "codes": "MTN-NX1M, MTN-NX3",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/honor_magic8_lite_5g-pictures-14341.php",
+      "spec": "https://www.gsmarena.com/honor_magic8_lite_5g-14341.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Honor X70 (2025); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-magic7-pro-2024",
+      "clean": "Honor Magic7 Pro (2024)",
+      "year": "2024",
+      "serie": "Honor Magic Series",
+      "codes": "PTP-N49, PTP-AN10, PTP-AN70",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic7-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic7_pro-pictures-13480.php",
+      "spec": "https://www.gsmarena.com/honor_magic7_pro-13480.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic7-pro-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5644",
+      "webp": {
+        "bytes": 3578
+      },
+      "rawHash": "3db94d2e1535e62e457b78da0ac7a2bafe221842cf5c4b8c8b94ab6ffa355c53",
+      "webpHash": "794712cce1ec1fd82d0fa42ffaaf7c36d285e86e5b0b9f46ad9ad4f62d092f53"
+    },
+    {
+      "slug": "honor-magic7-lite-2024",
+      "clean": "Honor Magic7 Lite (2024)",
+      "year": "2025",
+      "serie": "Honor Magic Series",
+      "codes": "BRP-NX1, BRP-NX1M",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/honor_magic7_lite-pictures-13581.php",
+      "spec": "https://www.gsmarena.com/honor_magic7_lite-13581.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Honor X9c (2024); marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-magic6-pro-2024",
+      "clean": "Honor Magic6 Pro (2024)",
+      "year": "2024",
+      "serie": "Honor Magic Series",
+      "codes": "BVL-AN16, BVL-N49",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic6-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic6_pro-pictures-12786.php",
+      "spec": "https://www.gsmarena.com/honor_magic6_pro-12786.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic6-pro-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11554",
+      "webp": {
+        "bytes": 5274
+      },
+      "rawHash": "7c9711d8710035b86bb6d0eed7d62bed53b1fba7afcc1a3ac8f445034d295c62",
+      "webpHash": "018d786a7836683640e898f2eda26149a38a8e14b1b0fae54d886039d72cba49"
+    },
+    {
+      "slug": "honor-magic6-lite-2024",
+      "clean": "Honor Magic6 Lite (2024)",
+      "year": "2023",
+      "serie": "Honor Magic Series",
+      "codes": "ALI-NX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic6-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic6_lite-pictures-12730.php",
+      "spec": "https://www.gsmarena.com/honor_magic6_lite-12730.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic6-lite-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11636",
+      "webp": {
+        "bytes": 8210
+      },
+      "rawHash": "93ae2aadc31672417cca851e8214f740e834a612e5b0c17bc543cbdfae324032",
+      "webpHash": "382760526335e9ef1dad510de455ab3e9ff96fa263aefaaff55d54442a3cfe02"
+    },
+    {
+      "slug": "honor-magic6-2024",
+      "clean": "Honor Magic6 (2024)",
+      "year": "2024",
+      "serie": "Honor Magic Series",
+      "codes": "BVL-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic6.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic6-pictures-12788.php",
+      "spec": "https://www.gsmarena.com/honor_magic6-12788.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic6-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12240",
+      "webp": {
+        "bytes": 5866
+      },
+      "rawHash": "163a3d5ae12133dd24e983cb40964a0da88ba103d20c426abafff2e75b607735",
+      "webpHash": "a951639df8a17d56900f1feeed4e4cd213f40c1f9170564df87bb3971c106cfe"
+    },
+    {
+      "slug": "honor-magic5-pro-2023",
+      "clean": "Honor Magic5 Pro (2023)",
+      "year": "2023",
+      "serie": "Honor Magic Series",
+      "codes": "PGT-AN10, PGT-N19",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic5-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic5_pro-pictures-12148.php",
+      "spec": "https://www.gsmarena.com/honor_magic5_pro-12148.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic5-pro-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9151",
+      "webp": {
+        "bytes": 6650
+      },
+      "rawHash": "ef2ab51e3c7b595cfd7d0db524e293c1d8ecac081ec55431d980b6925e296b60",
+      "webpHash": "54ccee28b3cabc82ad162459a111c746f345d09ee153174a41621462d30e42e5"
+    },
+    {
+      "slug": "honor-magic5-lite-2023",
+      "clean": "Honor Magic5 Lite (2023)",
+      "year": "2023",
+      "serie": "Honor Magic Series",
+      "codes": "RMO-NX1, RMO-NX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic5-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic5_lite-pictures-12107.php",
+      "spec": "https://www.gsmarena.com/honor_magic5_lite-12107.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic5-lite-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10024",
+      "webp": {
+        "bytes": 6882
+      },
+      "rawHash": "29b97f5598bcc2018ffadcf61b52416d4929f9d30c91fca39382c85012de7529",
+      "webpHash": "bab74f285533ef29b576f12dea3c0753c60a88b4934a424c7996213802b2ae7f"
+    },
+    {
+      "slug": "honor-magic5-2023",
+      "clean": "Honor Magic5 (2023)",
+      "year": "2023",
+      "serie": "Honor Magic Series",
+      "codes": "PGT-AN00, PGT-N09",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic5-.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic5-pictures-12149.php",
+      "spec": "https://www.gsmarena.com/honor_magic5-12149.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic5-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8608",
+      "webp": {
+        "bytes": 5896
+      },
+      "rawHash": "6a73d5dbed7c957aec49b3741c9a29f6bbceee9f61285f6583fecd270474da50",
+      "webpHash": "9aaf0e4acc11abec6877f8556c290e4c6b6407d9f4a09a4061432e14484d1495"
+    },
+    {
+      "slug": "honor-magic4-pro-2022",
+      "clean": "Honor Magic4 Pro (2022)",
+      "year": "2022",
+      "serie": "Honor Magic Series",
+      "codes": "LGE-NX9, LGE-N49B, LGE-N19B, LGE-AN10, GBD-NX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic4-pro.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic4_pro-pictures-11390.php",
+      "spec": "https://www.gsmarena.com/honor_magic4_pro-11390.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic4-pro-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7389",
+      "webp": {
+        "bytes": 4632
+      },
+      "rawHash": "3c3529af688c4bad46392723d0f6a6f4a48723d7f7d0d9802d873fcd6bb129d1",
+      "webpHash": "e00e2db6c1aefedd4d0bc0cf742359896e0cb7a02272bf6e3352832a7c57c022"
+    },
+    {
+      "slug": "honor-magic4-lite-2022",
+      "clean": "Honor Magic4 Lite (2022)",
+      "year": "2022",
+      "serie": "Honor Magic Series",
+      "codes": "ANY-LX1, ANY-LX2, ANY-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic4-lite.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic4_lite-pictures-11423.php",
+      "spec": "https://www.gsmarena.com/honor_magic4_lite-11423.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic4-lite-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9587",
+      "webp": {
+        "bytes": 4902
+      },
+      "rawHash": "ec267f8d3e14c9edd83641e4ea84a5a6611a71152c3d9747e815d4bfe834b471",
+      "webpHash": "3e48d706650c0e2426d1eb20e5a07af11862583805ddab0c3d0d1592777632d1"
+    },
+    {
+      "slug": "honor-magic4-ultimate-2022",
+      "clean": "Honor Magic4 Ultimate (2022)",
+      "year": "2022",
+      "serie": "Honor Magic Series",
+      "codes": "LGE-AN20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic4-ultimate.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic4_ultimate-pictures-11432.php",
+      "spec": "https://www.gsmarena.com/honor_magic4_ultimate-11432.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic4-ultimate-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9817",
+      "webp": {
+        "bytes": 5296
+      },
+      "rawHash": "dfe94d914766903050c8976a45b5ba1c676341d32df51bb24ab1019d4e967f38",
+      "webpHash": "bee274a670b8c7b476395f46c7695500194e34414f57e3ed1a8e3bfd1b66ba79"
+    },
+    {
+      "slug": "honor-magic4-2022",
+      "clean": "Honor Magic4 (2022)",
+      "year": "2022",
+      "serie": "Honor Magic Series",
+      "codes": "LGE-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic4.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic4-pictures-11389.php",
+      "spec": "https://www.gsmarena.com/honor_magic4-11389.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic4-2022.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7174",
+      "webp": {
+        "bytes": 4406
+      },
+      "rawHash": "6dfc55e536c4dd09ef29f7cb88b56c9df79bdef398267ae041e4dbbe1e2b1c81",
+      "webpHash": "5f6deb551147938aed9c97516f2c76a578986d1a185ff5e8328749ae95057fd6"
+    },
+    {
+      "slug": "honor-magic-v5-2025",
+      "clean": "Honor Magic V5 (2025)",
+      "year": "2025",
+      "serie": "Honor Magic Series",
+      "codes": "MBH-N49, MHG-AN00, MBH-AN10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic-v5.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic_v5-pictures-13982.php",
+      "spec": "https://www.gsmarena.com/honor_magic_v5-13982.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic-v5-2025.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9119",
+      "webp": {
+        "bytes": 4030
+      },
+      "rawHash": "aeee834be516d0c5c3629dbfab2a1a3f7aefe98708652fc81766313f14412b22",
+      "webpHash": "3da8bd1aeb02faff93726b6e1ccdd886a0e7990de519435baf2bc651661734f6"
+    },
+    {
+      "slug": "honor-magic-v3-2024",
+      "clean": "Honor Magic V3 (2024)",
+      "year": "2024",
+      "serie": "Honor Magic Series",
+      "codes": "FCP-AN10, FCP-N49",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic-v3.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic_v3-pictures-13202.php",
+      "spec": "https://www.gsmarena.com/honor_magic_v3-13202.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic-v3-2024.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7995",
+      "webp": {
+        "bytes": 3324
+      },
+      "rawHash": "ebb6ebeb686a0f1a662c4b6a994d5ace8d120d91d7eb628e5e0908139851ad99",
+      "webpHash": "bc60dc8f37992df400747457a8212037871d607c04228bf10544f33662458665"
+    },
+    {
+      "slug": "honor-magic-v2-2023",
+      "clean": "Honor Magic V2 (2023)",
+      "year": "2023",
+      "serie": "Honor Magic Series",
+      "codes": "VER-AN10, VER-N49",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic-2.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic_v2-pictures-12383.php",
+      "spec": "https://www.gsmarena.com/honor_magic_v2-12383.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic-v2-2023.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8732",
+      "webp": {
+        "bytes": 5712
+      },
+      "rawHash": "b4eb2a086126ad192eb7269a3000103e735178ffed2a59df7e071fad0619b79c",
+      "webpHash": "1b610d38d8ce22a1b11295b9cbceed1e0abc134fa810517a56ff8ecdf22e1999"
+    },
+    {
+      "slug": "honor-magic-2-2018",
+      "clean": "Honor Magic 2 (2018)",
+      "year": "2018",
+      "serie": "Honor Magic Series",
+      "codes": "TNY-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/honor-magic-2-.jpg",
+      "pics": "https://www.gsmarena.com/honor_magic_2-pictures-9381.php",
+      "spec": "https://www.gsmarena.com/honor_magic_2-9381.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-magic-2-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10030",
+      "webp": {
+        "bytes": 5492
+      },
+      "rawHash": "e780d3b3cc431960a5ad2e8c48b51f8d0d26946974e7a66300d6f04d1bb3cc00",
+      "webpHash": "e83e36b200f1fba6c41bc9cadb373fab1d448797b428557b1696ae97d09ddfe8"
+    },
+    {
+      "slug": "honor-view-40-lite-2021",
+      "clean": "Honor View 40 Lite (2021)",
+      "year": "2021",
+      "serie": "Honor View Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-view-40-2021",
+      "clean": "Honor View 40 (2021)",
+      "year": "2021",
+      "serie": "Honor View Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-view-30-pro-2019",
+      "clean": "Honor View 30 Pro (2019)",
+      "year": "2019",
+      "serie": "Honor View Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-view-30-2019",
+      "clean": "Honor View 30 (2019)",
+      "year": "2019",
+      "serie": "Honor View Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "honor-view-20-2018",
+      "clean": "Honor View 20 (2018)",
+      "year": "2018",
+      "serie": "Honor View Series",
+      "codes": "PCT-AL10, PCT-TL10, PCT-L29",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-view-20-ofic.jpg",
+      "pics": "https://www.gsmarena.com/honor_view_20-pictures-9468.php",
+      "spec": "https://www.gsmarena.com/honor_view_20-9468.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-view-20-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14819",
+      "webp": {
+        "bytes": 5776
+      },
+      "rawHash": "016c187702e274a381d0b32636e2371315e2cdf7beaa0a149b98b2f4e5ce3d6a",
+      "webpHash": "61e0caed84ce8d4b19cd9d7ec65503d5c9a6d3b19b6d275a17133959ae125eb9"
+    },
+    {
+      "slug": "honor-view-10-2018",
+      "clean": "Honor View 10 (2018)",
+      "year": "2018",
+      "serie": "Honor View Series",
+      "codes": "BKL-AL20, BKL-L04, BKL-L09, BKL-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-honor-view-10.jpg",
+      "pics": "https://www.gsmarena.com/honor_view_10-pictures-8938.php",
+      "spec": "https://www.gsmarena.com/honor_view_10-8938.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/honor/honor-view-10-2018.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7042",
+      "webp": {
+        "bytes": 3392
+      },
+      "rawHash": "cf3c87b12dd654add708c09225a3a43345c7482f62a3e077a16fa3c12326b394",
+      "webpHash": "5e8f98aa1cf26086e31a66d47f7a8128eec8875643bf9a5ab0843adea5f76a06"
+    },
+    {
+      "slug": "honor-view-8-2016",
+      "clean": "Honor View 8 (2016)",
+      "year": "2016",
+      "serie": "Honor View Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/honor/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    }
+  ]
+}

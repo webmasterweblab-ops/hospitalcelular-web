@@ -31,12 +31,10 @@
       "spec": "https://support.apple.com/en-us/108043",
       "fotonota": "frente+trasera (oficial Apple)",
       "pend": [],
-      "imagen": "assets/hc/modelos/ipad/ipad-pro-13-7th-gen-2024.webp",
-      "fotoReal": true,
-      "download": "200 image/png 539333",
-      "webp": {
-        "bytes": 15058
-      }
+      "imagen": "assets/hc/modelos/ipad/placeholder.webp",
+      "fotoReal": false,
+      "download": "foto repetida por hash con otro modelo del mismo grupo; sin foto oficial distinta verificada",
+      "webp": null
     },
     {
       "slug": "ipad-pro-12-9-6th-gen-2022",
@@ -175,12 +173,10 @@
       "spec": "https://support.apple.com/en-us/108043",
       "fotonota": "frente+trasera (oficial Apple)",
       "pend": [],
-      "imagen": "assets/hc/modelos/ipad/ipad-pro-11-5th-gen-2024.webp",
-      "fotoReal": true,
-      "download": "200 image/png 467775",
-      "webp": {
-        "bytes": 15320
-      }
+      "imagen": "assets/hc/modelos/ipad/placeholder.webp",
+      "fotoReal": false,
+      "download": "foto repetida por hash con otro modelo del mismo grupo; sin foto oficial distinta verificada",
+      "webp": null
     },
     {
       "slug": "ipad-pro-11-4th-gen-2022",
@@ -337,12 +333,10 @@
       "spec": "https://support.apple.com/en-us/108043",
       "fotonota": "frente+trasera (oficial Apple)",
       "pend": [],
-      "imagen": "assets/hc/modelos/ipad/ipad-air-13-2025.webp",
-      "fotoReal": true,
-      "download": "200 image/png 1181669",
-      "webp": {
-        "bytes": 22374
-      }
+      "imagen": "assets/hc/modelos/ipad/placeholder.webp",
+      "fotoReal": false,
+      "download": "foto repetida por hash con otro modelo del mismo grupo; sin foto oficial distinta verificada",
+      "webp": null
     },
     {
       "slug": "ipad-air-11-2025",
@@ -355,12 +349,10 @@
       "spec": "https://support.apple.com/en-us/108043",
       "fotonota": "frente+trasera (oficial Apple)",
       "pend": [],
-      "imagen": "assets/hc/modelos/ipad/ipad-air-11-2025.webp",
-      "fotoReal": true,
-      "download": "200 image/png 786581",
-      "webp": {
-        "bytes": 19146
-      }
+      "imagen": "assets/hc/modelos/ipad/placeholder.webp",
+      "fotoReal": false,
+      "download": "foto repetida por hash con otro modelo del mismo grupo; sin foto oficial distinta verificada",
+      "webp": null
     },
     {
       "slug": "ipad-air-13-2024",
@@ -373,12 +365,10 @@
       "spec": "https://support.apple.com/en-us/108043",
       "fotonota": "frente+trasera (oficial Apple)",
       "pend": [],
-      "imagen": "assets/hc/modelos/ipad/ipad-air-13-2024.webp",
-      "fotoReal": true,
-      "download": "200 image/png 1181669",
-      "webp": {
-        "bytes": 22374
-      }
+      "imagen": "assets/hc/modelos/ipad/placeholder.webp",
+      "fotoReal": false,
+      "download": "foto repetida por hash con otro modelo del mismo grupo; sin foto oficial distinta verificada",
+      "webp": null
     },
     {
       "slug": "ipad-air-11-2024",
@@ -391,12 +381,10 @@
       "spec": "https://support.apple.com/en-us/108043",
       "fotonota": "frente+trasera (oficial Apple)",
       "pend": [],
-      "imagen": "assets/hc/modelos/ipad/ipad-air-11-2024.webp",
-      "fotoReal": true,
-      "download": "200 image/png 786581",
-      "webp": {
-        "bytes": 19146
-      }
+      "imagen": "assets/hc/modelos/ipad/placeholder.webp",
+      "fotoReal": false,
+      "download": "foto repetida por hash con otro modelo del mismo grupo; sin foto oficial distinta verificada",
+      "webp": null
     },
     {
       "slug": "ipad-air-5-2022",

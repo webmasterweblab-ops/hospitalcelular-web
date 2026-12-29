@@ -1,0 +1,3874 @@
+{
+  "fuente": "huawei_7736.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "pura-80",
+      "clean": "Pura 80",
+      "year": "2025",
+      "serie": "Pura Series",
+      "codes": "HED-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura80.jpg",
+      "pics": "https://www.gsmarena.com/huawei_pura_80_5g-pictures-13947.php",
+      "spec": "https://www.gsmarena.com/huawei_pura_80_5g-13947.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/pura-80.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9256",
+      "webp": {
+        "bytes": 3708
+      },
+      "rawHash": "24c638dee7df722f8eb28e3d415936be4a68ed1407839a8e247461da9bc0c399",
+      "webpHash": "7970aecc01f8112d65d5a696656e0e8115227ef864c9ac2534567e222aad442d"
+    },
+    {
+      "slug": "pura-80-pro",
+      "clean": "Pura 80 Pro",
+      "year": "2025",
+      "serie": "Pura Series",
+      "codes": "LMR-AL00, LMR-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura80-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_pura_80_pro_5g-pictures-13946.php",
+      "spec": "https://www.gsmarena.com/huawei_pura_80_pro_5g-13946.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/pura-80-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9573",
+      "webp": {
+        "bytes": 3852
+      },
+      "rawHash": "303d8563b2f656094823377ad1b6bc92b9e92f04d3f22a930150623f29e761b9",
+      "webpHash": "0012941c799569f7c92b2768f1b34c0bde24eb372fe90d5e95de55929eb442cb"
+    },
+    {
+      "slug": "huawei-pura-80-pro",
+      "clean": "Pura 80 Pro+",
+      "year": "2025",
+      "serie": "Pura Series",
+      "codes": "LMR-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura80-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_pura_80_pro+_5g-pictures-13945.php",
+      "spec": "https://www.gsmarena.com/huawei_pura_80_pro+_5g-13945.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/huawei-pura-80-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10860",
+      "webp": {
+        "bytes": 4938
+      },
+      "rawHash": "016fc862106b01bc203179729c1faab2bfe99b04b61717fe65116ee676ca2a9f",
+      "webpHash": "f1f35b0f11bb9092a3438ce2c81fba8948f55222d3c1ea868dde8da6afda7267"
+    },
+    {
+      "slug": "pura-80-ultra",
+      "clean": "Pura 80 Ultra",
+      "year": "2025",
+      "serie": "Pura Series",
+      "codes": "LMR-AL10, LMU-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura80-ultra-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_pura_80_ultra_5g-pictures-13944.php",
+      "spec": "https://www.gsmarena.com/huawei_pura_80_ultra_5g-13944.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/pura-80-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10883",
+      "webp": {
+        "bytes": 4760
+      },
+      "rawHash": "67f31e97debd948acf6611d485e129efdb8575cffbe0082d424fbbaa65035f17",
+      "webpHash": "a61ffac9f2bfc7fcc8f9a75d83399d2d931c0299eb792a7867c843d363bfbc1e"
+    },
+    {
+      "slug": "pura-70",
+      "clean": "Pura 70",
+      "year": "2024",
+      "serie": "Pura Series",
+      "codes": "ADY-LX9, ADY-AL00, ADY-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70.jpg",
+      "pics": "https://www.gsmarena.com/huawei_pura_70-pictures-12943.php",
+      "spec": "https://www.gsmarena.com/huawei_pura_70-12943.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/pura-70.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6971",
+      "webp": {
+        "bytes": 4466
+      },
+      "rawHash": "208cf5197e29637b650a6ecd8cf54c91ebc50098beaf82a1b834ce4ee351b676",
+      "webpHash": "4b9d0536d7e65b03801d2e786ae2b7a6d8f58e68cd124d107fbe5aa40370276e"
+    },
+    {
+      "slug": "pura-70-pro",
+      "clean": "Pura 70 Pro",
+      "year": "2024",
+      "serie": "Pura Series",
+      "codes": "HBN-LX9, HBN-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_pura_70_pro-pictures-12942.php",
+      "spec": "https://www.gsmarena.com/huawei_pura_70_pro-12942.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/pura-70-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6770",
+      "webp": {
+        "bytes": 4394
+      },
+      "rawHash": "e60028fed2ef5268674296013b3c4933dc22bea2e2e012a93d810f44a6ff1abb",
+      "webpHash": "c2c3fa12ec1251bd21b057dd08c25e8dd67aeb8f7fdb74b67b8e0a986999be6e"
+    },
+    {
+      "slug": "huawei-pura-70-pro",
+      "clean": "Pura 70 Pro+",
+      "year": "2024",
+      "serie": "Pura Series",
+      "codes": "HBN-AL10, HBN-AL80",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_pura_70_pro+-pictures-12941.php",
+      "spec": "https://www.gsmarena.com/huawei_pura_70_pro+-12941.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/huawei-pura-70-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6827",
+      "webp": {
+        "bytes": 4330
+      },
+      "rawHash": "72ed013fc13dc44e86993d89309a82fe0ad26e003634578acc45ee9123b4e965",
+      "webpHash": "ce1fd3d6b80ff1a382ff99ab64ff95c093b35ae4ea25dbf936ea5411d70e9788"
+    },
+    {
+      "slug": "pura-70-ultra",
+      "clean": "Pura 70 Ultra",
+      "year": "2024",
+      "serie": "Pura Series",
+      "codes": "HBP-LX9, HBP-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-pura70-ultra.jpg",
+      "pics": "https://www.gsmarena.com/huawei_pura_70_ultra-pictures-12940.php",
+      "spec": "https://www.gsmarena.com/huawei_pura_70_ultra-12940.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/pura-70-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6576",
+      "webp": {
+        "bytes": 4010
+      },
+      "rawHash": "7562bdd593d25c1540339fc4929e2a1bb38a92b18bb4fa97aedade7c2caba3c9",
+      "webpHash": "3e3adf9278665610345ee86f0c433eafc98c7a95447b3a47f8ed4586483f77cc"
+    },
+    {
+      "slug": "pura-60",
+      "clean": "Pura 60",
+      "year": "",
+      "serie": "Pura Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "pura-60-pro",
+      "clean": "Pura 60 Pro",
+      "year": "",
+      "serie": "Pura Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p60",
+      "clean": "P60",
+      "year": "2023",
+      "serie": "P Series",
+      "codes": "LNA-AL00, LNA-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p60.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p60-pictures-12191.php",
+      "spec": "https://www.gsmarena.com/huawei_p60-12191.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p60.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8295",
+      "webp": {
+        "bytes": 5176
+      },
+      "rawHash": "c6432f8e2437d381c23f49008f7a87f87130d1fd2282256eec948f66963fde76",
+      "webpHash": "7eeb61987869b49f0b47049627ea055bbc1f6722b64b2891791015585aefb7c8"
+    },
+    {
+      "slug": "p60-pro",
+      "clean": "P60 Pro",
+      "year": "2023",
+      "serie": "P Series",
+      "codes": "MNA-AL00, MNA-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p60-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p60_pro-pictures-12172.php",
+      "spec": "https://www.gsmarena.com/huawei_p60_pro-12172.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p60-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7432",
+      "webp": {
+        "bytes": 4438
+      },
+      "rawHash": "51b9d4f22ef6b36e402a411f933927d0d79ceea7dbcc9ec7ad1c568cd588d7d1",
+      "webpHash": "e33662d8ee4f231df135ba6b5e3f5d1e8396035c902b7b43ba959a60e0dd64ac"
+    },
+    {
+      "slug": "p60-art",
+      "clean": "P60 Art",
+      "year": "2023",
+      "serie": "P Series",
+      "codes": "MNA-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p60-art.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p60_art-pictures-12192.php",
+      "spec": "https://www.gsmarena.com/huawei_p60_art-12192.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p60-art.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8365",
+      "webp": {
+        "bytes": 5196
+      },
+      "rawHash": "b5f5e5fd14929bc73dc6914438a7e1c53ed6ab34dbd18d5a9dab83c84560b750",
+      "webpHash": "d76395405ca37d07132df05e3539c7c59da5c23638a2584e45011ca686538fcb"
+    },
+    {
+      "slug": "p50",
+      "clean": "P50",
+      "year": "2021",
+      "serie": "P Series",
+      "codes": "ABR-AL00, ABR-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p50.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p50-pictures-10788.php",
+      "spec": "https://www.gsmarena.com/huawei_p50-10788.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p50.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6946",
+      "webp": {
+        "bytes": 4538
+      },
+      "rawHash": "09af8645e3243f1f7195e22884e7148286d10f6a9252ce04628e302eabd27f1e",
+      "webpHash": "7daff89f0b52b91d362548c2f06c5596547deefa6487afc6cec07e21c2f25e16"
+    },
+    {
+      "slug": "p50-pro",
+      "clean": "P50 Pro",
+      "year": "2021",
+      "serie": "P Series",
+      "codes": "JAD-AL50, JAD-LX9, JAD-AL00, JAD-AL80",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p50-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p50_pro-pictures-11029.php",
+      "spec": "https://www.gsmarena.com/huawei_p50_pro-11029.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p50-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7316",
+      "webp": {
+        "bytes": 4632
+      },
+      "rawHash": "378c0147e7e272972356fa12aec1db64c9aa2aad60cdd82c7d14c34a50aa6655",
+      "webpHash": "79802006adb124c87d759194600905a089d06aca6ef6310897388b2c31b699df"
+    },
+    {
+      "slug": "p50-pocket",
+      "clean": "P50 Pocket",
+      "year": "2021",
+      "serie": "P Series",
+      "codes": "BAL-AL00, BAL-L49",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p50-pocket.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p50_pocket-pictures-11280.php",
+      "spec": "https://www.gsmarena.com/huawei_p50_pocket-11280.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p50-pocket.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10507",
+      "webp": {
+        "bytes": 7770
+      },
+      "rawHash": "01029acc970f77510535cd8bff08049c5319eee626958f6edf0bc2d626c80139",
+      "webpHash": "2bd618ef100fed9af268548fc1b3bcce769aa658430cd707a7c9b0e35c72a0ad"
+    },
+    {
+      "slug": "p50e",
+      "clean": "P50E",
+      "year": "2022",
+      "serie": "P Series",
+      "codes": "ABR-AL60",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p50e.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p50e-pictures-11428.php",
+      "spec": "https://www.gsmarena.com/huawei_p50e-11428.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p50e.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12383",
+      "webp": {
+        "bytes": 5726
+      },
+      "rawHash": "e282c4c8b1de3428d15d7ca2959cdd6fc4fc62bb1651070e0bb0cb52dd8304ea",
+      "webpHash": "55a4a4499a37653936f09172da0cea9c1775f8f1c8f7060cc3818fb46120ca61"
+    },
+    {
+      "slug": "p40",
+      "clean": "P40",
+      "year": "2020",
+      "serie": "P Series",
+      "codes": "ANA-AN00, ANA-TN00, ANA-NX9, ANA-LX4",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p40.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p40-pictures-10153.php",
+      "spec": "https://www.gsmarena.com/huawei_p40-10153.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p40.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11957",
+      "webp": {
+        "bytes": 5648
+      },
+      "rawHash": "409a7d14ac340238eeb3837cb0d20d703df87a3a59df18fa0fcb531cc92a3a4e",
+      "webpHash": "2b138b2befaf8391ef2431a324d0f2e2c950ddfa0c8bda6fa205a67bccd753f6"
+    },
+    {
+      "slug": "p40-pro",
+      "clean": "P40 Pro",
+      "year": "2020",
+      "serie": "P Series",
+      "codes": "ELS-NX9, ELS-N04, ELS-AN00, ELS-TN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p40-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p40_pro-pictures-10152.php",
+      "spec": "https://www.gsmarena.com/huawei_p40_pro-10152.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p40-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9789",
+      "webp": {
+        "bytes": 4444
+      },
+      "rawHash": "4a97a1a5c7dbdfebd6e61211c59fe227b654685fcdcaec8694b96f8ecb14c138",
+      "webpHash": "ee0d2e2cf4c494af4b12dc29bcb9db6f77f0383540ab2efe9e65d128d7844bd8"
+    },
+    {
+      "slug": "huawei-p40-pro",
+      "clean": "P40 Pro+",
+      "year": "2020",
+      "serie": "P Series",
+      "codes": "ELS-N39, ELS-AN10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p40-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p40_pro+-pictures-10118.php",
+      "spec": "https://www.gsmarena.com/huawei_p40_pro+-10118.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/huawei-p40-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10838",
+      "webp": {
+        "bytes": 5068
+      },
+      "rawHash": "632e398a5403a66a35f68d4e197f46d16de7809d84cbe223897755f81770c202",
+      "webpHash": "63eb72f75d86eeb4d0dade09d3407b23072226555ff99c6e38c839fcb212dfd8"
+    },
+    {
+      "slug": "p40-pro-4g",
+      "clean": "P40 Pro 4G",
+      "year": "",
+      "serie": "P Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior es compartida con Huawei P40 Pro 5G; falta verificar la variante 4G"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p40-4g",
+      "clean": "P40 4G",
+      "year": "2021",
+      "serie": "P Series",
+      "codes": "ANA-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p40-4g.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p40_4g-pictures-10755.php",
+      "spec": "https://www.gsmarena.com/huawei_p40_4g-10755.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p40-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8232",
+      "webp": {
+        "bytes": 5116
+      },
+      "rawHash": "6ca6530c9e7843f48deddd5c785496ec7ae208cb1dd4fee841d6def0e277274e",
+      "webpHash": "686da17bccf1930f29a339e76a664f1e40ec9e242bb963922fdeb35787faaac8"
+    },
+    {
+      "slug": "p40-lite",
+      "clean": "P40 lite",
+      "year": "2020",
+      "serie": "P Series",
+      "codes": "JNY-L21A, JNY-L01A, JNY-L21B, JNY-L22A, JNY-L02A, JNY-L22B, JNY-LX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p40-lite.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p40_lite-pictures-9996.php",
+      "spec": "https://www.gsmarena.com/huawei_p40_lite-9996.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p40-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7307",
+      "webp": {
+        "bytes": 4272
+      },
+      "rawHash": "33d4a5c8277c0c053f9a618572dea788cf989a47b53460cffe6ab9b6a5bd3ceb",
+      "webpHash": "8eb2271f6cef9ab106fb97aefd07494c44e1755d753cff6e238d67c2c5861a43"
+    },
+    {
+      "slug": "p40-lite-e",
+      "clean": "P40 lite E",
+      "year": "2020",
+      "serie": "P Series",
+      "codes": "ART-L28, ART-L29, ART-L29N",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-y7p-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p40_lite_e-pictures-10112.php",
+      "spec": "https://www.gsmarena.com/huawei_p40_lite_e-10112.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p40-lite-e.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9819",
+      "webp": {
+        "bytes": 5644
+      },
+      "rawHash": "ef757fbb02801531dc77f2a82618387090f32b88df9228dfb3fbeb5360ba2ef0",
+      "webpHash": "21da762d8517418676db850ebfae9fb8f63aff27fdffa549a617e097e672950d"
+    },
+    {
+      "slug": "p40-lite-5g",
+      "clean": "P40 lite 5G",
+      "year": "2020",
+      "serie": "P Series",
+      "codes": "CDY-NX9A",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p40-lite-5g.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p40_lite_5g-pictures-10236.php",
+      "spec": "https://www.gsmarena.com/huawei_p40_lite_5g-10236.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p40-lite-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9176",
+      "webp": {
+        "bytes": 4478
+      },
+      "rawHash": "002e88dc4eaa87f82de53b0ced00b8d571bcbbe9699c27c8f66b980fdd2b054d",
+      "webpHash": "d788002972ae49b8482c0e5d6e43021c0ff026e86ba4aaab8216cfa455394563"
+    },
+    {
+      "slug": "p30",
+      "clean": "P30",
+      "year": "2019",
+      "serie": "P Series",
+      "codes": "ELE-L29, ELE-L09, ELE-AL00, ELE-TL00, ELE-L04",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p30.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p30-pictures-9530.php",
+      "spec": "https://www.gsmarena.com/huawei_p30-9530.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p30.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16883",
+      "webp": {
+        "bytes": 8078
+      },
+      "rawHash": "1a3d368ec8d471edec54683d98b3931e18a2b858830c6b6f3ae5cc2bea438882",
+      "webpHash": "4e483436b17d069cf62b47508b1f824af3b63a984e98bb36ec44fe0f119828df"
+    },
+    {
+      "slug": "p30-pro",
+      "clean": "P30 Pro",
+      "year": "2019",
+      "serie": "P Series",
+      "codes": "VOG-L29, VOG-L09, VOG-AL00, VOG-TL00, VOG-L04, VOG-AL10, HW-02L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p30-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p30_pro-pictures-9635.php",
+      "spec": "https://www.gsmarena.com/huawei_p30_pro-9635.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p30-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16922",
+      "webp": {
+        "bytes": 8130
+      },
+      "rawHash": "748eebb6703da7a49fdad20361f8ef0156372184a801d6dadb398c4921160a56",
+      "webpHash": "8f84f03fe9af832ec0779caff1bf436b1a23631d97a6793c89aaff3266f77546"
+    },
+    {
+      "slug": "p30-lite",
+      "clean": "P30 lite",
+      "year": "2019",
+      "serie": "P Series",
+      "codes": "MAR-LX1M, MAR-AL00, MAR-TL00, MAR-LX2, Marie-L21A, Marie-L01A, Marie-L21MEA, Marie-L22A, MAR-LX1A, MAR-LX3A, MAR-LX2J, MAR-LX1B, MAR-LX3Bm, MAR-LX3Am",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p30-lite-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p30_lite-pictures-9545.php",
+      "spec": "https://www.gsmarena.com/huawei_p30_lite-9545.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p30-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9991",
+      "webp": {
+        "bytes": 4336
+      },
+      "rawHash": "e473bb732261ff2c87372fd4a0044e58cde540f278b57c04ea74b318f1bb3ebc",
+      "webpHash": "c71d0a5da9e7d3776de8d4395a56c3c61ed3407415e9a3d0a75891002a98116a"
+    },
+    {
+      "slug": "p30-lite-new-edition",
+      "clean": "P30 lite New Edition",
+      "year": "2020",
+      "serie": "P Series",
+      "codes": "Marie-L21BX, MAR-LX2B, HWV33",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p30-lite-new-edition.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p30_lite_new_edition-pictures-10073.php",
+      "spec": "https://www.gsmarena.com/huawei_p30_lite_new_edition-10073.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p30-lite-new-edition.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15626",
+      "webp": {
+        "bytes": 7150
+      },
+      "rawHash": "da9c477bc2712a58d8d9d3a3586409580dc86323db050913b7e350a05c0ee88d",
+      "webpHash": "5fc7b36f9e8edc1b5bd64bec7b5ed7e6148a1e4844831b752358dd5608319106"
+    },
+    {
+      "slug": "p30-new-edition",
+      "clean": "P30 New Edition",
+      "year": "",
+      "serie": "P Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "La ficha anterior correspondía a Huawei P30; falta verificar la edición New Edition"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p20",
+      "clean": "P20",
+      "year": "2018",
+      "serie": "P Series",
+      "codes": "EML-L29C, EML-L09C, EML-AL00 EML-TL00, EML-L29, EML-L09, EML-AL00, EML-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p20-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p20-pictures-9107.php",
+      "spec": "https://www.gsmarena.com/huawei_p20-9107.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p20.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10495",
+      "webp": {
+        "bytes": 6290
+      },
+      "rawHash": "4f8233f10fdcf2673d01132855c756d9151ae4a8c81c54adcf945cec7527b805",
+      "webpHash": "cfb55d5481f6eb196d03f104ba52cb4bc4c83285d2b705f478e2485ed966a033"
+    },
+    {
+      "slug": "p20-pro",
+      "clean": "P20 Pro",
+      "year": "2018",
+      "serie": "P Series",
+      "codes": "CLT-L29C, CLT-L29, CLT-L09C, CLT-L09, CLT-AL00, CLT-AL01, CLT-TL01, CLT-AL00L, CLT-L04, HW-01K, CLT-L0J",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p20-pro-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p20_pro-pictures-9106.php",
+      "spec": "https://www.gsmarena.com/huawei_p20_pro-9106.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p20-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11055",
+      "webp": {
+        "bytes": 6522
+      },
+      "rawHash": "8814ea7bfcb9940bb9f7b0bccc3bc4a35d63339bafcbba4002ebab75ddd56daf",
+      "webpHash": "a4964d93d75bec21536f9e74d3dd5e40f0df74baade3848d64bbf6296c2bb3e9"
+    },
+    {
+      "slug": "p20-lite",
+      "clean": "P20 lite",
+      "year": "2018",
+      "serie": "P Series",
+      "codes": "NE-TL00, ANE-LX1, ANE-LX2, ANE-LX3, ANE-LX2J, ANE-AL00, ANE-L23, ANE-L22, ANE-L21, HWV32, ANE-TL00, ANY-LX2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p20-lite-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p20_lite-pictures-9098.php",
+      "spec": "https://www.gsmarena.com/huawei_p20_lite-9098.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p20-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10562",
+      "webp": {
+        "bytes": 5276
+      },
+      "rawHash": "0cda6a482dc697053f9cbfb926ed81ba56094f3d5237b04e87e252f64ead1dcb",
+      "webpHash": "89cd3b41cc7983b3b0f81459c01a2dc9b4035a574c75ac270eb017c322cbb427"
+    },
+    {
+      "slug": "p10",
+      "clean": "P10",
+      "year": "2017",
+      "serie": "P Series",
+      "codes": "VTR-L29, VTR-AL00, VTR-TL00, VTR-L09",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p10-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p10-pictures-8514.php",
+      "spec": "https://www.gsmarena.com/huawei_p10-8514.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p10.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8222",
+      "webp": {
+        "bytes": 5188
+      },
+      "rawHash": "1170b9dadfa52a58f7dd9ed658c461869f56efda3c08498ef48d0fef60f95976",
+      "webpHash": "ea2005ab96b490022b74a0b411c33c10039826585e2338625a3ba1aac80bed75"
+    },
+    {
+      "slug": "p10-plus",
+      "clean": "P10 Plus",
+      "year": "2017",
+      "serie": "P Series",
+      "codes": "VKY-L29, VKY-L09, VKY-AL00, VKY-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p10-plus-r1.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p10_plus-pictures-8515.php",
+      "spec": "https://www.gsmarena.com/huawei_p10_plus-8515.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p10-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6686",
+      "webp": {
+        "bytes": 3990
+      },
+      "rawHash": "cb9b150ec65c4f1e862841cd75af7798f10e6082b4f8a27438b116c78f14d281",
+      "webpHash": "f738af566dd9a3552ae74b6d8dcc534baeef35e5f395a0b53cc9bc8218ff5fe4"
+    },
+    {
+      "slug": "p10-lite",
+      "clean": "P10 lite",
+      "year": "2017",
+      "serie": "P Series",
+      "codes": "WAS-LX1, WAS-LX2, WAS-LX3, WAS-LX1A, WAS-LX2J, WAS-L03T, WAS-AL00, WAS-TL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p10-lite.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p10_lite-pictures-8598.php",
+      "spec": "https://www.gsmarena.com/huawei_p10_lite-8598.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p10-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10681",
+      "webp": {
+        "bytes": 5780
+      },
+      "rawHash": "25e7ea761f4b9a926c786ec9f91b71be0292dbebb65d9d91b4637361c862ffbb",
+      "webpHash": "615d025c941d61428eb4fac4721d63720246004c1f0b3ba6547e8be1107e79ad"
+    },
+    {
+      "slug": "p9",
+      "clean": "P9",
+      "year": "2016",
+      "serie": "P Series",
+      "codes": "EVA-L09, EVA-L19, EVA-L29, EVA-AL10, EVA-TL00, EVA-AL00, EVA-DL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p9r2.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p9-pictures-7972.php",
+      "spec": "https://www.gsmarena.com/huawei_p9-7972.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10772",
+      "webp": {
+        "bytes": 5552
+      },
+      "rawHash": "9c4bff00a3a7c2e36cbf6374a762fab70074c8a8682cfa56c80b6878e42969c1",
+      "webpHash": "23d16bd13d724483970815e88f2a5dd28e7b7dcbd3c3628bd9c0f5fd5fad10e6"
+    },
+    {
+      "slug": "p9-plus",
+      "clean": "P9 Plus",
+      "year": "2016",
+      "serie": "P Series",
+      "codes": "VIE-L09, VIE-L29, VIE-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p9-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p9_plus-pictures-7745.php",
+      "spec": "https://www.gsmarena.com/huawei_p9_plus-7745.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p9-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11296",
+      "webp": {
+        "bytes": 6062
+      },
+      "rawHash": "d2b4e74cf7e70440bb2207b324b83125e45a3f672ca65e7cd5171fd1f15fac7f",
+      "webpHash": "20a0d52e27d6bd2df8026e35a8c458f27cf0c3b2e7b0ba875e850984a1b0bd78"
+    },
+    {
+      "slug": "p9-lite",
+      "clean": "P9 lite",
+      "year": "2016",
+      "serie": "P Series",
+      "codes": "VNS-L31, VNS-L21, VNS-L22, VNS-L23, VNS-L53, VNS-AL00, VNS-L62, VNS-L52, VNS-DL00, VNS-TL00, DIG-L22",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p9-lite-r1.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p9_lite-pictures-7983.php",
+      "spec": "https://www.gsmarena.com/huawei_p9_lite-7983.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p9-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11175",
+      "webp": {
+        "bytes": 5820
+      },
+      "rawHash": "5c4820718004cec724fc3998ec37076294332e6d1bf0cdc3cbc7b12b82cb5b40",
+      "webpHash": "5f107e53e4355fcae571e69e8bec4be31beb77d27e21bada0a3458cf4877116b"
+    },
+    {
+      "slug": "p8",
+      "clean": "P8",
+      "year": "2015",
+      "serie": "P Series",
+      "codes": "GRA-UL00, GRA-L09, GRA-UL10, GRA-TL00, GRA-CL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p8.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p8-pictures-7006.php",
+      "spec": "https://www.gsmarena.com/huawei_p8-7006.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13992",
+      "webp": {
+        "bytes": 6382
+      },
+      "rawHash": "aab9bd547861ee46d72e1a8e7a952e8a0e18ee6c59fe4cb9e81c90a24b96eece",
+      "webpHash": "22413ff152b51a8afd1ec3734950261d3f5eeb8701232109f44327dbbf65aaa1"
+    },
+    {
+      "slug": "p8-lite",
+      "clean": "P8 Lite",
+      "year": "",
+      "serie": "P Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p8-lite-2017",
+      "clean": "P8 Lite 2017",
+      "year": "",
+      "serie": "P Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p8-max",
+      "clean": "P8 Max",
+      "year": "",
+      "serie": "P Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mate-80-pro",
+      "clean": "Mate 80 Pro",
+      "year": "",
+      "serie": "Mate Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mate-70",
+      "clean": "Mate 70",
+      "year": "2024",
+      "serie": "Mate Series",
+      "codes": "CLS-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_70-pictures-13519.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_70-13519.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-70.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8980",
+      "webp": {
+        "bytes": 6158
+      },
+      "rawHash": "79c83cd4df828d984946c40123e95b4f8adfbb7d024b304e8a857adb46d94249",
+      "webpHash": "f20f53ffc83e6e36ff39b41088e6d9dbd6de78fd96256186bc93062e15e3f55e"
+    },
+    {
+      "slug": "mate-70-pro",
+      "clean": "Mate 70 Pro",
+      "year": "2024",
+      "serie": "Mate Series",
+      "codes": "PLR-AL00, PLR-AL50, PLR-AL30",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_70_pro-pictures-13518.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_70_pro-13518.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-70-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8568",
+      "webp": {
+        "bytes": 5822
+      },
+      "rawHash": "4bc228f4ba4232c9e498794ddf8a3a0205620292b7fa960a5e73b492a0258cdf",
+      "webpHash": "71b6c1b8f6104abc15d35a7e8569b130605f8a4bd70800eba1d52e0c7976f19f"
+    },
+    {
+      "slug": "huawei-mate-70-pro",
+      "clean": "Mate 70 Pro+",
+      "year": "2024",
+      "serie": "Mate Series",
+      "codes": "PLA-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_70_pro+-pictures-13517.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_70_pro+-13517.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/huawei-mate-70-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9463",
+      "webp": {
+        "bytes": 6284
+      },
+      "rawHash": "e9397fc2dc6b6faf98bfa20f619a159b48b8effed1eca051e7c25cacd9efe374",
+      "webpHash": "8c581075d209c03541bd3ef67f4edbf5fae61d40c899363a55acdbdd6510bcbd"
+    },
+    {
+      "slug": "mate-70-rs-ultimate",
+      "clean": "Mate 70 RS Ultimate",
+      "year": "2024",
+      "serie": "Mate Series",
+      "codes": "PLU-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-70-rs-ultimate.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_70_rs_ultimate-pictures-13520.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_70_rs_ultimate-13520.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-70-rs-ultimate.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7649",
+      "webp": {
+        "bytes": 4926
+      },
+      "rawHash": "0e43aaf95bd23e59f1be7d6b2f490e67f2e9a6d12c923ee89270e412925bba5e",
+      "webpHash": "46ec3e47bfa59bdf0c0195f1e23dad7f3351d086176d241b1a09b3bbb7029c95"
+    },
+    {
+      "slug": "mate-60",
+      "clean": "Mate 60",
+      "year": "2023",
+      "serie": "Mate Series",
+      "codes": "ALN-AL00, BRA-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-60.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_60-pictures-12539.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_60-12539.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-60.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 21203",
+      "webp": {
+        "bytes": 4710
+      },
+      "rawHash": "4737bfed89377868a669d7f0b8afd6f9232d2d5e7692b7feb0b0e1efe6e3be92",
+      "webpHash": "2c8edcdbc5314e7984f701e22afb9799b69b31b3ae69218d8a106d11c1e680d6"
+    },
+    {
+      "slug": "mate-60-pro",
+      "clean": "Mate 60 Pro",
+      "year": "2023",
+      "serie": "Mate Series",
+      "codes": "ALN-AL00, ALN-AL80",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-60-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_60_pro-pictures-12530.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_60_pro-12530.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-60-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 21756",
+      "webp": {
+        "bytes": 4852
+      },
+      "rawHash": "ca6f60dae274682d89be22f7309b3137a5a371279c4a62af0a94bd2a775a383e",
+      "webpHash": "05508d0540f8fdce87d79e31397762d7f0354571e948b87c62647cd6f0ac4a45"
+    },
+    {
+      "slug": "huawei-mate-60-pro",
+      "clean": "Mate 60 Pro+",
+      "year": "2023",
+      "serie": "Mate Series",
+      "codes": "ALN-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-60-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_60_pro+-pictures-12549.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_60_pro+-12549.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/huawei-mate-60-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9847",
+      "webp": {
+        "bytes": 6604
+      },
+      "rawHash": "881e6475108dc5662b5d4dfef8e79250907da18347aa6ad7b4ad11457fa3eba2",
+      "webpHash": "37b44111cb6609301030c4d30b181afc2c4c4e38495e4eba191f39a839bd2606"
+    },
+    {
+      "slug": "mate-60-rs-ultimate-design",
+      "clean": "Mate 60 RS Ultimate Design",
+      "year": "2023",
+      "serie": "Mate Series",
+      "codes": "ALN-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-60-rs-ultimate.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_60_rs_ultimate-pictures-12585.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_60_rs_ultimate-12585.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-60-rs-ultimate-design.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6519",
+      "webp": {
+        "bytes": 3728
+      },
+      "rawHash": "c958aed39d900909c97e27e11f5df1aa77f2938a9d58214a42c6bde3c081a47d",
+      "webpHash": "8f312b0f16830a802d48d845c95f2fce6e73f9cc8190b03a8e1d96feb2502e7d"
+    },
+    {
+      "slug": "mate-50",
+      "clean": "Mate 50",
+      "year": "2022",
+      "serie": "Mate Series",
+      "codes": "CET-AL00, CET-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-50.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_50-pictures-11857.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_50-11857.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-50.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9602",
+      "webp": {
+        "bytes": 6636
+      },
+      "rawHash": "ddfaa49e2a69be511d58dfe95131293b3c00756ef315fbeb0a9ddeedd22d58e9",
+      "webpHash": "8e51c160dfc2612dc705baab3958e60d8db0d6bcce22d7b6def2e53d133bb7ca"
+    },
+    {
+      "slug": "mate-50-pro",
+      "clean": "Mate 50 Pro",
+      "year": "2022",
+      "serie": "Mate Series",
+      "codes": "DCO-AL00, DCO-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-50-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_50_pro-pictures-11856.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_50_pro-11856.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-50-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10118",
+      "webp": {
+        "bytes": 6782
+      },
+      "rawHash": "a60080a58b226330ace25a31e967fe75e8f6a8866f47cdb8579a2874cbc969b3",
+      "webpHash": "92c108a5f7559d4b84999756a1edc0dcaee01577bf40c1fa7c9d805505410bae"
+    },
+    {
+      "slug": "mate-50-rs-porsche-design",
+      "clean": "Mate 50 RS Porsche Design",
+      "year": "2022",
+      "serie": "Mate Series",
+      "codes": "DCO-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-50-rs-porsche-design.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_50_rs_porsche_design-pictures-11858.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_50_rs_porsche_design-11858.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-50-rs-porsche-design.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7697",
+      "webp": {
+        "bytes": 3616
+      },
+      "rawHash": "a5b81ba534fb690c0ad87c84f7b6f229a81d0856885e1e425e7ae5c72b88d099",
+      "webpHash": "8d32b11884d3f35bb59d3d48d697096c5c48011872c3b31fa585f7c276b3bad6"
+    },
+    {
+      "slug": "mate-50e",
+      "clean": "Mate 50E",
+      "year": "2022",
+      "serie": "Mate Series",
+      "codes": "CET-AL60",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-50e.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_50e-pictures-11859.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_50e-11859.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-50e.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9926",
+      "webp": {
+        "bytes": 6552
+      },
+      "rawHash": "d11f0cd6829f66e3910009a87993213e7eec7f783bde0b7ec70d809cffcd8333",
+      "webpHash": "2d88399a481ad80a52f136ca9540f9002cb46e01ffecf705c03402a95677c236"
+    },
+    {
+      "slug": "mate-40",
+      "clean": "Mate 40",
+      "year": "2020",
+      "serie": "Mate Series",
+      "codes": "OCE-AN10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-40.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_40-pictures-10553.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_40-10553.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-40.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11359",
+      "webp": {
+        "bytes": 5686
+      },
+      "rawHash": "14390a56154f5f0506b342ea20c43df0b0659e23b0285486383c4b1e162ad922",
+      "webpHash": "955fecd16c7f947164a86ca854d105010d94e2aca025ade6517137cafbc21af1"
+    },
+    {
+      "slug": "mate-40-pro",
+      "clean": "Mate 40 Pro",
+      "year": "2020",
+      "serie": "Mate Series",
+      "codes": "NOH-NX9, NOH-AN00, NOH-AN01",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate40-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_40_pro-pictures-10528.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_40_pro-10528.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-40-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8560",
+      "webp": {
+        "bytes": 5492
+      },
+      "rawHash": "bac1e96796c063ced31893ded08c50d244f8db94563a98fbf2c26413c1c39198",
+      "webpHash": "59c3295ad9c903ba597bf9dfba6b4bbbdfb2f4afe03853d73f23fa146492d600"
+    },
+    {
+      "slug": "huawei-mate-40-pro",
+      "clean": "Mate 40 Pro+",
+      "year": "2020",
+      "serie": "Mate Series",
+      "codes": "NOP-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate40-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_40_pro+-pictures-10550.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_40_pro+-10550.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/huawei-mate-40-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8038",
+      "webp": {
+        "bytes": 5268
+      },
+      "rawHash": "a2f236a5597fd4d26462261fd8e78c1009c3ede9d78d1e87a7afed63a5c7b2bd",
+      "webpHash": "2b83c02066cd19aefb50165fe0b964f41f37900e0463b792cafb7c1a6d0dfb76"
+    },
+    {
+      "slug": "mate-40-rs-porsche-design",
+      "clean": "Mate 40 RS Porsche Design",
+      "year": "2020",
+      "serie": "Mate Series",
+      "codes": "NOP-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate40-rs.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_40_rs_porsche_design-pictures-10551.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_40_rs_porsche_design-10551.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-40-rs-porsche-design.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5725",
+      "webp": {
+        "bytes": 3128
+      },
+      "rawHash": "6ed51d96ed4083ed04be35e677e699eb42c54115e396da084f099eb7832a7355",
+      "webpHash": "e961e821f38573d12eba7d3f41f0d5b81d759b8ec203ebb8017c45bd48173655"
+    },
+    {
+      "slug": "mate-40e",
+      "clean": "Mate 40E",
+      "year": "2021",
+      "serie": "Mate Series",
+      "codes": "OCE-AN50",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_mate_40e-pictures-10783.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_40e-10783.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Mate 40; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mate-30",
+      "clean": "Mate 30",
+      "year": "2019",
+      "serie": "Mate Series",
+      "codes": "TAS-L09, TAS-L29, TAS-AL00, TAS-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate30-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_30-pictures-9886.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_30-9886.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-30.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14059",
+      "webp": {
+        "bytes": 6810
+      },
+      "rawHash": "3a3f90564c48b67f38538edf26ebac8d306eda929e09d32b6ff704952307c8bb",
+      "webpHash": "05728b2dfd3b59e52b6ebf9caac56d5c1150bbbc15dcea843375ba39174aba37"
+    },
+    {
+      "slug": "mate-30-pro",
+      "clean": "Mate 30 Pro",
+      "year": "2019",
+      "serie": "Mate Series",
+      "codes": "LIO-L09, LIO-L29, LIO-AL00, LIO-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate30-pro-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_30_pro-pictures-9885.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_30_pro-9885.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-30-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13612",
+      "webp": {
+        "bytes": 6510
+      },
+      "rawHash": "95e3e744ca97087b0e821aa319dce1d70a7382187e265478eefe89096fe040f2",
+      "webpHash": "3beae3aefe6cac2f06fd1b6e5362992fac7a660f7abc30ab22921c41b20b30e7"
+    },
+    {
+      "slug": "mate-30-pro-5g",
+      "clean": "Mate 30 Pro 5G",
+      "year": "2019",
+      "serie": "Mate Series",
+      "codes": "LIO-N29, LIO-AL10, LIO-TL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate30-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_30_pro_5g-pictures-9880.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_30_pro_5g-9880.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-30-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14849",
+      "webp": {
+        "bytes": 7216
+      },
+      "rawHash": "43da3566ed2636aff1c4f1459d86bdc9366235ec49dde2ae9e72748df87140e7",
+      "webpHash": "87c4263969a6c7ff0bf50a2053a575bd5d094b8d5aef1c9bbbdb386b73dadc3a"
+    },
+    {
+      "slug": "mate-30e-pro-5g",
+      "clean": "Mate 30E Pro 5G",
+      "year": "2020",
+      "serie": "Mate Series",
+      "codes": "LIO-AN00m",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_mate_30e_pro_5g-pictures-10555.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_30e_pro_5g-10555.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Mate 30 Pro 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mate-20",
+      "clean": "Mate 20",
+      "year": "2018",
+      "serie": "Mate Series",
+      "codes": "HMA-L29, HMA-L09, HMA-LX9, HMA-AL00, HMA-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-20-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_20-pictures-9367.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_20-9367.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-20.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12520",
+      "webp": {
+        "bytes": 6072
+      },
+      "rawHash": "61615a6c855145cffc11ab834a2be8094bd697689ff78325fa618d78050f70bf",
+      "webpHash": "aac118dae97df3340d816d602ec196a3a4d4513a8a2eae5f478dc8ce5c9398aa"
+    },
+    {
+      "slug": "mate-20-pro",
+      "clean": "Mate 20 Pro",
+      "year": "2018",
+      "serie": "Mate Series",
+      "codes": "LYA-L09, LYA-L29, LYA-AL00, LYA-AL10, LYA-TL00, LYA-L0C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-20-pro-1.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_20_pro-pictures-9343.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_20_pro-9343.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-20-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13155",
+      "webp": {
+        "bytes": 6656
+      },
+      "rawHash": "2373edb1196a53629076aa964f300722e68a0f1a063c1e846b2ac792056c9cbb",
+      "webpHash": "5f89e4244dbb06418b20cbcce5fd1243c80f01bb79929f886c99c897a89bccd2"
+    },
+    {
+      "slug": "mate-20-x",
+      "clean": "Mate 20 X",
+      "year": "2018",
+      "serie": "Mate Series",
+      "codes": "EVR-L29, EVR-AL00, EVR-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-20x-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_20_x-pictures-9369.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_20_x-9369.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-20-x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12118",
+      "webp": {
+        "bytes": 6144
+      },
+      "rawHash": "03936e37558c7dcbd7a8db028775fad7b298757c913e9d1d96e2f4bc564b6a54",
+      "webpHash": "7bea2546fc07ecd6f52378c152ac5098cedb1fb7d69ca1a9927ffe699bb49a77"
+    },
+    {
+      "slug": "mate-20-x-5g",
+      "clean": "Mate 20 X 5G",
+      "year": "",
+      "serie": "Mate Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mate-20-lite",
+      "clean": "Mate 20 lite",
+      "year": "2018",
+      "serie": "Mate Series",
+      "codes": "SNE-AL00, SNE-LX1, SNE-LX2, SNE-LX3, INE-LX2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-20-lite-r1.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_20_lite-pictures-9284.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_20_lite-9284.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-20-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11548",
+      "webp": {
+        "bytes": 6058
+      },
+      "rawHash": "7fc880f7b1924f85d4b0129af7e1419d849decef2ba5cb8e1b0b79434f6427f2",
+      "webpHash": "eed26434c0709bec8bb0ca0b8aa41bc0eb153ba1b0c6f6bdcc119f2fb1e1b747"
+    },
+    {
+      "slug": "mate-20-rs-porsche-design",
+      "clean": "Mate 20 RS Porsche Design",
+      "year": "2018",
+      "serie": "Mate Series",
+      "codes": "LYA-L29, LYA-AL00P",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-20-rs-porsche-design-red.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_20_rs_porsche_design-pictures-9368.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_20_rs_porsche_design-9368.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-20-rs-porsche-design.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15367",
+      "webp": {
+        "bytes": 6188
+      },
+      "rawHash": "0839a43eeaba600aa7af79deaeee24c44efbca140185decf847f94e5d0916ae0",
+      "webpHash": "1be33b7f4ae62465bb067a6051899d5778f37ad5482551f599892facc812afea"
+    },
+    {
+      "slug": "mate-10",
+      "clean": "Mate 10",
+      "year": "2017",
+      "serie": "Mate Series",
+      "codes": "ALP-L29, ALP-L09, ALP-AL00, ALP-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate10-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_10-pictures-8877.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_10-8877.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-10.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9375",
+      "webp": {
+        "bytes": 4614
+      },
+      "rawHash": "4d171c7ccbd0428cef7479c2608cedbb39b5fb93daf9d7e3e94ed8316ab47077",
+      "webpHash": "ab559b290f9aa798c5d969ed7dfdd1fed10ea7a351bb6d8e75fffabe6eb1db84"
+    },
+    {
+      "slug": "mate-10-pro",
+      "clean": "Mate 10 Pro",
+      "year": "2017",
+      "serie": "Mate Series",
+      "codes": "BLA-L29, BLA-L09, BLA-AL00, BLA-A09, BLA-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate10-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_10_pro-pictures-8854.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_10_pro-8854.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-10-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9364",
+      "webp": {
+        "bytes": 4810
+      },
+      "rawHash": "665a7dfd739090485a7f8b05936e33f8fe21613643f9cbafb08664a9f63728a5",
+      "webpHash": "34c6b5583d727e59b5bb4e63a17e95e8a39a719090feafaac5a1b612851a9343"
+    },
+    {
+      "slug": "mate-10-lite",
+      "clean": "Mate 10 lite",
+      "year": "2017",
+      "serie": "Mate Series",
+      "codes": "RNE-L21, RNE-L22, RNE-L01, RNE-L02, RNE-L11, RNE-L23, RNE-L03, RNE-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-10-lite.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_10_lite-pictures-8857.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_10_lite-8857.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-10-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6433",
+      "webp": {
+        "bytes": 2994
+      },
+      "rawHash": "78de743d7701cf16bccb3d2aaab0bc7d457b910aaf36b1fcc8d7a31243f6360f",
+      "webpHash": "068a557b598915ff904be65e0de547221023dbcaee3dfeb8af32609b3778b2e6"
+    },
+    {
+      "slug": "mate-10-porsche-design",
+      "clean": "Mate 10 Porsche Design",
+      "year": "2017",
+      "serie": "Mate Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate10-porshe-design-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_10_porsche_design-pictures-8899.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_10_porsche_design-8899.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/huawei/mate-10-porsche-design.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6054",
+      "webp": {
+        "bytes": 3222
+      },
+      "rawHash": "2b5b82e2d0f7b1e05d9201ac203268fd12e817e912b7c3b9dd0770a033ef598b",
+      "webpHash": "bb21a390f7a0805b442a53feda986d0e61bd44c5accd3c035f5fbcbb1bef1e06"
+    },
+    {
+      "slug": "mate-9",
+      "clean": "Mate 9",
+      "year": "2016",
+      "serie": "Mate Series",
+      "codes": "MHA-L29, MHA-L09, MHA-AL00, MHA-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-9.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_9-pictures-8073.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_9-8073.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8406",
+      "webp": {
+        "bytes": 5402
+      },
+      "rawHash": "ff7b9704338de39fb60b0b6353ecd97f62f2d1f48bb0cd9b26dbabec66e4afef",
+      "webpHash": "bb6a946d41ec2ac4331e1193ba1766265f552ba82ea2da3e5570682c91bdfa2d"
+    },
+    {
+      "slug": "mate-9-pro",
+      "clean": "Mate 9 Pro",
+      "year": "2017",
+      "serie": "Mate Series",
+      "codes": "LON-L29, LON-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-9-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_9_pro-pictures-8396.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_9_pro-8396.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-9-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10232",
+      "webp": {
+        "bytes": 6494
+      },
+      "rawHash": "fe29785d4e6e84367e01de4f7c8548b93b3d09dbacbf5f641b91a7b51ddf3dba",
+      "webpHash": "487f9e7ea316f58345a0e76df82c0355cc76049e5cab6571eca4fa59cdf53489"
+    },
+    {
+      "slug": "mate-9-porsche-design",
+      "clean": "Mate 9 Porsche Design",
+      "year": "2017",
+      "serie": "Mate Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-9-porshe-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_9_porsche_design-pictures-8415.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_9_porsche_design-8415.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/huawei/mate-9-porsche-design.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8113",
+      "webp": {
+        "bytes": 5084
+      },
+      "rawHash": "3954effa93b74386d608a71cc35785ef7f3b6b6298bcc239ed6ddee3dec50399",
+      "webpHash": "6739f30e83cf3207ea1b719afbbda75e93d2ccca7b3f68e6f28da7173e51a025"
+    },
+    {
+      "slug": "mate-9-lite",
+      "clean": "Mate 9 lite",
+      "year": "",
+      "serie": "Mate Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "mate-8",
+      "clean": "Mate 8",
+      "year": "2015",
+      "serie": "Mate Series",
+      "codes": "NXT-AL10, NXT-CL00, NXT-DL00, NXT-TL00, NXT-L09, NXT-L29",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-8r1.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_8-pictures-7239.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_8-7239.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6762",
+      "webp": {
+        "bytes": 3248
+      },
+      "rawHash": "8a2f93d87dfce6fa5745f11b26ac9c770cb599f229d2193f69f80c7d122c0ca1",
+      "webpHash": "c9786b9077dc812cd56199b507dceadf2f0967cdc1eb1fcd41b8a4c8284da9ab"
+    },
+    {
+      "slug": "mate-7",
+      "clean": "Mate 7",
+      "year": "2014",
+      "serie": "Mate Series",
+      "codes": "MT7-TL00, MT7-L09, MT7-TL10, MT7-CL00, MT7-UL00, MT7-J1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-ascend-mate7.jpg",
+      "pics": "https://www.gsmarena.com/huawei_ascend_mate7-pictures-6543.php",
+      "spec": "https://www.gsmarena.com/huawei_ascend_mate7-6543.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11049",
+      "webp": {
+        "bytes": 4426
+      },
+      "rawHash": "f7f49626332d96be035ff6a8d8edc5a8eced73a9724d8be9d9fba1b9fc3b509c",
+      "webpHash": "766f3e110d7cd8d48cd43a74b041ba2a5847bcac126638ec0d8b7a4d239a0b27"
+    },
+    {
+      "slug": "mate-s",
+      "clean": "Mate S",
+      "year": "2015",
+      "serie": "Mate Series",
+      "codes": "CRR-UL00, CRR-L09, CRR-UL20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-s--.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_s-pictures-7533.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_s-7533.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8322",
+      "webp": {
+        "bytes": 4136
+      },
+      "rawHash": "360e43facc674b42dcde97f8ce26802c54a4d0ad97293a251d296ed1b5234d64",
+      "webpHash": "726338825e6c3c2e24247f6c94205afd14e0a2a62be4b453cdf4434c9e352259"
+    },
+    {
+      "slug": "mate-x7",
+      "clean": "Mate X7",
+      "year": "2025",
+      "serie": "Mate X Series",
+      "codes": "DEL-AL10, DEL-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x7.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_x7_5g-pictures-14314.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_x7_5g-14314.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-x7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9329",
+      "webp": {
+        "bytes": 3602
+      },
+      "rawHash": "678e407f1a40e3f8a6690f5d4c65e6e66f8db56efb13f16ea248b60f23b578b0",
+      "webpHash": "a807c00f425780f7dff623f685838fb57742969236b152ca28cfdfcfde90b5d3"
+    },
+    {
+      "slug": "mate-x6",
+      "clean": "Mate X6",
+      "year": "2024",
+      "serie": "Mate X Series",
+      "codes": "ICL-AL10, ICL-LX9, ICL-AL20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x6-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_x6-pictures-13521.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_x6-13521.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-x6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8890",
+      "webp": {
+        "bytes": 5660
+      },
+      "rawHash": "29157b9f7e8f50200d2f7efb30c064efcdeca6b7ea2ee858b6d79659cb4bdb47",
+      "webpHash": "c6d5e47906bde97b21f7e4ab0f94d52af1a3a059b9b5355f28f22e67c4e8cbc4"
+    },
+    {
+      "slug": "mate-x5",
+      "clean": "Mate X5",
+      "year": "2023",
+      "serie": "Mate X Series",
+      "codes": "ALT-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x5.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_x5-pictures-12550.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_x5-12550.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-x5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8428",
+      "webp": {
+        "bytes": 5276
+      },
+      "rawHash": "52037d3942af8fab60d77a5007046d90bb2422e94e0121b32d7dd6e727e7d44c",
+      "webpHash": "630332e2c0c465630592ee272b679f3f653252811ae493167b59bb58339edd8e"
+    },
+    {
+      "slug": "mate-x3",
+      "clean": "Mate X3",
+      "year": "2023",
+      "serie": "Mate X Series",
+      "codes": "ALT-AL00, ALT-L29",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x3.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_x3-pictures-12186.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_x3-12186.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-x3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6294",
+      "webp": {
+        "bytes": 3756
+      },
+      "rawHash": "6092c913d2f31370a8b13d0e1b6e6b0bb73224157117302e9af0f386d0914628",
+      "webpHash": "03f4dbc6c0254366b8e6d384ff3959a1f512d16507cd85950545809b87d5b176"
+    },
+    {
+      "slug": "mate-x2",
+      "clean": "Mate X2",
+      "year": "2021",
+      "serie": "Mate X Series",
+      "codes": "TET-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x2-new.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_x2-pictures-10697.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_x2-10697.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-x2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7072",
+      "webp": {
+        "bytes": 3988
+      },
+      "rawHash": "6eabbe4b2c013c654faa23c156b769aa5a95c023cf4b601bc371f02adae54589",
+      "webpHash": "d037aaf2fb8661f7d7bb447a40280f35cb53cb7c5385ce477245bd9a22aa4968"
+    },
+    {
+      "slug": "mate-xs-2",
+      "clean": "Mate Xs 2",
+      "year": "2022",
+      "serie": "Mate X Series",
+      "codes": "PAL-AL00, PAL-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-xs-2.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_xs_2-pictures-11503.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_xs_2-11503.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-xs-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12692",
+      "webp": {
+        "bytes": 6582
+      },
+      "rawHash": "e3072b46e33147c5ccd189a074d1cca6d3a27a5a47355e412a785873e0f2740d",
+      "webpHash": "1e519f7d2c33ce5ed74950c5c48183bfa9f1ce286dfe741eb08a97a0785ecde0"
+    },
+    {
+      "slug": "mate-xs",
+      "clean": "Mate Xs",
+      "year": "2020",
+      "serie": "Mate X Series",
+      "codes": "TAH-N29m",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-xs-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_xs-pictures-10098.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_xs-10098.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-xs.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10529",
+      "webp": {
+        "bytes": 6472
+      },
+      "rawHash": "cdf4cb213feec80152b84e3471609d6e3f1f83a3c1d23af6eb5dc9dd593c3162",
+      "webpHash": "55cf4dad085d11df4676b0f5eadaa4f7fb51045296da488dc03b1d9b8e8f4c89"
+    },
+    {
+      "slug": "mate-x",
+      "clean": "Mate X",
+      "year": "2019",
+      "serie": "Mate X Series",
+      "codes": "TAH-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-x-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_x-pictures-9605.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_x-9605.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12309",
+      "webp": {
+        "bytes": 6504
+      },
+      "rawHash": "15798fec1140b5ee27cb3a8bc0c1af0282a3a262c2906480c01238ae01016dbf",
+      "webpHash": "53a0e62e390b9c37c263007171fff094c7d861b2f359b393d2f6d1952e0bddf5"
+    },
+    {
+      "slug": "mate-xt-ultimate-design",
+      "clean": "Mate XT Ultimate Design",
+      "year": "2024",
+      "serie": "Mate X Series",
+      "codes": "GRL-LX9, GRL-AL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-mate-xt-ultimate.jpg",
+      "pics": "https://www.gsmarena.com/huawei_mate_xt_ultimate-pictures-13320.php",
+      "spec": "https://www.gsmarena.com/huawei_mate_xt_ultimate-13320.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/mate-xt-ultimate-design.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6922",
+      "webp": {
+        "bytes": 3966
+      },
+      "rawHash": "e9b75dc28da92e93406b0c9ab60c861f639a6940587538e5c7ee853b7da406ce",
+      "webpHash": "500bb0093f93b9738e14189a43a8e33a656eb4dc1635de5dfb533a628f57c908"
+    },
+    {
+      "slug": "nova-14",
+      "clean": "nova 14",
+      "year": "2025",
+      "serie": "nova Series",
+      "codes": "TLR-AL00, TLR-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova14.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_14_5g-pictures-13879.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_14_5g-13879.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-14.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9474",
+      "webp": {
+        "bytes": 3800
+      },
+      "rawHash": "ee372cd0708acc5f2399a8c3e8ffa69a6ebc005b24908e09568713f33a4a0ec1",
+      "webpHash": "7ed25ca024235c1fb6946cf65fcc4e42ac5fa838b6351cd4d1e112e2c16c2e5e"
+    },
+    {
+      "slug": "nova-14-pro",
+      "clean": "nova 14 Pro",
+      "year": "2025",
+      "serie": "nova Series",
+      "codes": "MIA-AL00, MIA-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova14-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_14_pro_5g-pictures-13878.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_14_pro_5g-13878.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-14-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11204",
+      "webp": {
+        "bytes": 5024
+      },
+      "rawHash": "27e8159039f11e2450b099b0ba66838fdf637a37b1797fbccbc7eafc491b1c92",
+      "webpHash": "6c193eb01055f48eb4f95fe7d1242e4eb5a5042387af89522fce11acaacda6f4"
+    },
+    {
+      "slug": "nova-13",
+      "clean": "nova 13",
+      "year": "2024",
+      "serie": "nova Series",
+      "codes": "BLK-AL80, BLK-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huavei-nova-13.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_13-pictures-13466.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_13-13466.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-13.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6574",
+      "webp": {
+        "bytes": 4208
+      },
+      "rawHash": "bb8dfe00484f0d47a037b7afa6dffb87b93b6992ef8727f415a42340da9d59de",
+      "webpHash": "dc1566e364adea2aec9bc4e747f7b4ea38166de76f7f11ad15bbf3223f24a1f0"
+    },
+    {
+      "slug": "nova-13-pro",
+      "clean": "nova 13 Pro",
+      "year": "2024",
+      "serie": "nova Series",
+      "codes": "MIS-AL00, MIS-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huavei-nova-13-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_13_pro-pictures-13465.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_13_pro-13465.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-13-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6585",
+      "webp": {
+        "bytes": 4226
+      },
+      "rawHash": "b0478d14a50b250e7be28e1d978bdf708fef570a969fac0f5213af9d8fd7629a",
+      "webpHash": "5dd6df4a23f739600815875c2ec7082fc498434fd0e2ca272e1b5e3d0add6af3"
+    },
+    {
+      "slug": "nova-13i",
+      "clean": "nova 13i",
+      "year": "2025",
+      "serie": "nova Series",
+      "codes": "CTR-L91",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-13i.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_13i-pictures-13606.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_13i-13606.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-13i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7047",
+      "webp": {
+        "bytes": 4186
+      },
+      "rawHash": "165582e1b598143d9b9f2cd58a1a1e5b653dcdcdfac434c22f93f0eedebad562",
+      "webpHash": "2058d54dbbbebee9aa959ab5d1c78798551c867b97ec649d1050414120d8284a"
+    },
+    {
+      "slug": "nova-12",
+      "clean": "nova 12",
+      "year": "2024",
+      "serie": "nova Series",
+      "codes": "BLK-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_12-pictures-12589.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_12-12589.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-12.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5746",
+      "webp": {
+        "bytes": 3624
+      },
+      "rawHash": "c4e80ad3c4064eec625b8442277917b0a4196dfeb6456c960413048eaccdd163",
+      "webpHash": "158dfe59c295f5b89b733350313f80cdb6c245fa75aae07a2f9d768dd32b3aa6"
+    },
+    {
+      "slug": "nova-12-pro",
+      "clean": "nova 12 Pro",
+      "year": "2024",
+      "serie": "nova Series",
+      "codes": "ADA-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_12_pro-pictures-12588.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_12_pro-12588.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-12-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8729",
+      "webp": {
+        "bytes": 5562
+      },
+      "rawHash": "6369e2dcc513587b1a991f30d171b343071f231ec7f90a37cf762d52abfca567",
+      "webpHash": "7a7dc2dd3620f87e7492f958dd9e25d19f06e32892c133c95da78e087e3e10f6"
+    },
+    {
+      "slug": "nova-12s",
+      "clean": "nova 12s",
+      "year": "2024",
+      "serie": "nova Series",
+      "codes": "FOA-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12s.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_12s-pictures-12880.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_12s-12880.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-12s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9046",
+      "webp": {
+        "bytes": 6018
+      },
+      "rawHash": "d7080eb49239ca7a9d8154e9d97461110da4c40ccaaf273bcf641256d27bc0cd",
+      "webpHash": "7583c5eab678b74fffa2ad71ab27ebaa04d26174bca2a93c709a0e74f1bb58ce"
+    },
+    {
+      "slug": "nova-12-se",
+      "clean": "nova 12 SE",
+      "year": "2024",
+      "serie": "nova Series",
+      "codes": "BNE-LX1, BNE-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-11-se.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_12_se-pictures-12881.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_12_se-12881.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-12-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10296",
+      "webp": {
+        "bytes": 5080
+      },
+      "rawHash": "a89c0889a90370422e6e76f4fb8716208b96f902190101c29fba4e3adce6042f",
+      "webpHash": "b3c4133b409f53d1991eb5a168585d75a177ea6395caf2d2559f96c35bdc1a0a"
+    },
+    {
+      "slug": "nova-12i",
+      "clean": "nova 12i",
+      "year": "2024",
+      "serie": "nova Series",
+      "codes": "CTR-AL20, CTR-L81",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-12i.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_12i-pictures-12882.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_12i-12882.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-12i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10248",
+      "webp": {
+        "bytes": 6330
+      },
+      "rawHash": "220670fc53c12d3c4ae7d4e4d2bca50f7c9a36701b87c851ef8f572d5c63a8b3",
+      "webpHash": "a13c47b8c10b5476875f7640dab118c58f36aab97994db9acc723f866306704e"
+    },
+    {
+      "slug": "nova-11",
+      "clean": "nova 11",
+      "year": "2023",
+      "serie": "nova Series",
+      "codes": "FOA-AL00, FOA-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova11.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_11-pictures-12234.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_11-12234.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-11.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6164",
+      "webp": {
+        "bytes": 3498
+      },
+      "rawHash": "50fe9add9bd6dad1ebf7d60441859337df4191d77724330d8193a5b5d5abe82b",
+      "webpHash": "2602a8e90884e5854b3f98ec8bb1bb43ba148b6f579020c11742133415610543"
+    },
+    {
+      "slug": "nova-11-pro",
+      "clean": "nova 11 Pro",
+      "year": "2023",
+      "serie": "nova Series",
+      "codes": "GOA-AL80, GOA-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova11-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_11_pro-pictures-12233.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_11_pro-12233.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-11-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10005",
+      "webp": {
+        "bytes": 7184
+      },
+      "rawHash": "9e8ac6ad2f2937082a07522a4d1b47cc3a0c17fc1bef0d25a90f77399336c012",
+      "webpHash": "bcca8c57e43015461e7dca734b68a7fea850c7af6bff565004f0ddba43660edb"
+    },
+    {
+      "slug": "nova-11i",
+      "clean": "nova 11i",
+      "year": "2023",
+      "serie": "nova Series",
+      "codes": "MAO-LX9, MAO-LX9N",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-11i.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_11i-pictures-12268.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_11i-12268.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-11i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6276",
+      "webp": {
+        "bytes": 3782
+      },
+      "rawHash": "cda5e9a18a181f12618573425218d42c6ae7c0fa9c032fd7737b35363ab1bd98",
+      "webpHash": "d05a5f2da5fa832894913906cac3bacd4933eeb816021b59be59853b86037146"
+    },
+    {
+      "slug": "nova-11-se",
+      "clean": "nova 11 SE",
+      "year": "2023",
+      "serie": "nova Series",
+      "codes": "BON-AL00",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_nova_11_se-pictures-12648.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_11_se-12648.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con nova 12 SE; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "nova-10",
+      "clean": "nova 10",
+      "year": "2022",
+      "serie": "nova Series",
+      "codes": "NCO-AL00, NCO-LX1, NCO-LX3, ALH-BD00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-10.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_10-pictures-11641.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_10-11641.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-10.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12980",
+      "webp": {
+        "bytes": 6728
+      },
+      "rawHash": "4afc13c14dd5d4a719c4a063a94da39e308143d390e033f1fbeedffc771a22b5",
+      "webpHash": "9530054be753b7e034be8f5c87b13ac26c99b9eb834519bb45593ee0e3a6176f"
+    },
+    {
+      "slug": "nova-10-pro",
+      "clean": "nova 10 Pro",
+      "year": "2022",
+      "serie": "nova Series",
+      "codes": "GLA-AL00, GLA-LX1, MGZ-BD00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-10-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_10_pro-pictures-11640.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_10_pro-11640.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-10-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12660",
+      "webp": {
+        "bytes": 6594
+      },
+      "rawHash": "e38920c4ece4bb46b8092e6ab4ae62c5720ed7e7ddf420ef23a9328152cccea7",
+      "webpHash": "f30e832036ece0ccfdc9a0579a82765d733f66e15ff435dea0e18aac2f624745"
+    },
+    {
+      "slug": "nova-10-se",
+      "clean": "nova 10 SE",
+      "year": "2022",
+      "serie": "nova Series",
+      "codes": "BNE-LX1, BNE-LX3, BNE-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova10-se.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_10_se-pictures-11918.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_10_se-11918.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-10-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8493",
+      "webp": {
+        "bytes": 5470
+      },
+      "rawHash": "3f84d54bc1cffe5908455d219c1abab6a249a343319d3bc141523cdbb01c63d4",
+      "webpHash": "6ca6a63b6632006d1e789443fad0a61838218457440b1293a252e9e812e7a42e"
+    },
+    {
+      "slug": "nova-10z",
+      "clean": "nova 10z",
+      "year": "2022",
+      "serie": "nova Series",
+      "codes": "CHA-AL80",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huavei-nova-10z.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_10z-pictures-11853.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_10z-11853.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-10z.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9915",
+      "webp": {
+        "bytes": 6846
+      },
+      "rawHash": "25b332988f3d11a775e8f03591c63132fc99f47d3b356ed060be023235df581e",
+      "webpHash": "edf9934084d308847f7e73811747116009ad5d8948eb8b9b9a930f77eef95e28"
+    },
+    {
+      "slug": "nova-9",
+      "clean": "nova 9",
+      "year": "2021",
+      "serie": "nova Series",
+      "codes": "NAM-AL00, NAM-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-9-5g.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_9-pictures-11121.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_9-11121.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6700",
+      "webp": {
+        "bytes": 4066
+      },
+      "rawHash": "eca289d2ff97f1aa7452e66ce77c7f55e6629a0e02b86ac9cf284e70c18f4997",
+      "webpHash": "c2fada5e8fb99156ec8fc0a7d9187dcc7ce0cf1c6d738ef5aabfc73e8773a9b4"
+    },
+    {
+      "slug": "nova-9-pro",
+      "clean": "nova 9 Pro",
+      "year": "2021",
+      "serie": "nova Series",
+      "codes": "RTE-AL00, Hebe-BD00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-9-pro-5g-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_9_pro-pictures-11120.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_9_pro-11120.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-9-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6431",
+      "webp": {
+        "bytes": 3840
+      },
+      "rawHash": "c59d06ae3786182489649f5e8d6db66f25ce23af45771f9a54110c88f43a2ac0",
+      "webpHash": "0a436140ddf3ea7dd8147804fa0cdd1ac8d69734bf341775a5074b13a52f0c56"
+    },
+    {
+      "slug": "nova-9-se",
+      "clean": "nova 9 SE",
+      "year": "2022",
+      "serie": "nova Series",
+      "codes": "JLN-LX1, JLN-LX3, JuliaQN-L01B, JuliaQN-L21B, JuliaQN-L23A, RMX2190, FIO-BD00, JLN-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-9-se.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_9_se-pictures-11399.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_9_se-11399.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-9-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7728",
+      "webp": {
+        "bytes": 4866
+      },
+      "rawHash": "aa30133e337eeda6f7a03cf57e0c5f166b3832f21e2292c53cab367a83816602",
+      "webpHash": "abe657ddcd1ca6b1455d06cb62e4667bc9f89fbf03d3fb44c98eb7853200285a"
+    },
+    {
+      "slug": "nova-9z",
+      "clean": "nova 9z",
+      "year": "",
+      "serie": "nova Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "nova-8",
+      "clean": "nova 8",
+      "year": "2021",
+      "serie": "nova Series",
+      "codes": "ANG-L02B, ANG-L21B, ANG-L22B, ANG-LX1, ANG-LX2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-8.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_8-pictures-11048.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_8-11048.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14496",
+      "webp": {
+        "bytes": 3038
+      },
+      "rawHash": "e51c0b3e541d4863acc9e83c949a7097beeeab516c43aa23c07a53fa10219052",
+      "webpHash": "41975d84741e965ef40034d847c6ba9c6710d5966ece52331d55a1244e1105e4"
+    },
+    {
+      "slug": "nova-8-pro",
+      "clean": "nova 8 Pro",
+      "year": "2021",
+      "serie": "nova Series",
+      "codes": "BRQ-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-8-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_8_pro_4g-pictures-10875.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_8_pro_4g-10875.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-8-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9372",
+      "webp": {
+        "bytes": 4338
+      },
+      "rawHash": "f43b89868fd6c59d1b54d21f4927e5002c10b8fc8ba644d49c1baefe8c6a564e",
+      "webpHash": "11c4c90d5bf64b807d2dac9f0cb56d6736e004b3cde5503bd8e886f9012dab4b"
+    },
+    {
+      "slug": "nova-8i",
+      "clean": "nova 8i",
+      "year": "2021",
+      "serie": "nova Series",
+      "codes": "NEN-L22, NEN-LX1, NEN-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-8i.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_8i-pictures-11002.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_8i-11002.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-8i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6574",
+      "webp": {
+        "bytes": 3908
+      },
+      "rawHash": "ff57632700acc565e777b2e8a1d3e218bd2219131f433b8911eee77c778e182d",
+      "webpHash": "1d8b0a16b71e82c2640337531c25e83b32eed1f2cce73e380797bdff631661d0"
+    },
+    {
+      "slug": "nova-8-se",
+      "clean": "nova 8 SE",
+      "year": "2020",
+      "serie": "nova Series",
+      "codes": "JSC-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-8-se.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_8_se-pictures-10579.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_8_se-10579.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-8-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6641",
+      "webp": {
+        "bytes": 4154
+      },
+      "rawHash": "46a254f2a03ab826d5c826c01507c6db6f5c9834d89d243ec8db215c60f1ef86",
+      "webpHash": "7501db4351a0dc5688af1ed3ce135f48e5a268ca8cb305fc147fafeb7e31dfc8"
+    },
+    {
+      "slug": "nova-7",
+      "clean": "nova 7",
+      "year": "2020",
+      "serie": "nova Series",
+      "codes": "JEF-TN00, JEF-AN00, JEF-NX9, JEF-AN20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova7-5g.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_7_5g-pictures-10204.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_7_5g-10204.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10225",
+      "webp": {
+        "bytes": 5130
+      },
+      "rawHash": "1a352f5ed8a56ee9b9031f7ea832c17fcc86726ff7378f58bc3f04b2bf7c84bf",
+      "webpHash": "42ecec4d9edfbbe73cab7e75c6554d711648aff819f1aa6d93182b853319bb39"
+    },
+    {
+      "slug": "nova-7-pro",
+      "clean": "nova 7 Pro",
+      "year": "2020",
+      "serie": "nova Series",
+      "codes": "JER-AN10, JER-AN20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova7-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_7_pro_5g-pictures-10203.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_7_pro_5g-10203.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12155",
+      "webp": {
+        "bytes": 5530
+      },
+      "rawHash": "9c9f0a5fb807a750895f5164c9c4b76b395e8d2e37377049204a4fd869bd63cc",
+      "webpHash": "a3aa88de0329191611236e09c0be7452c76ae8c91a219049b2267aad0756d824"
+    },
+    {
+      "slug": "nova-7-se",
+      "clean": "nova 7 SE",
+      "year": "2020",
+      "serie": "nova Series",
+      "codes": "CDY-AN00, CDY-NX9B, CDY-TN00, CDY-AN20, CDL-AN50",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova7-se-new.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_7_se-pictures-10205.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_7_se-10205.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-7-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10164",
+      "webp": {
+        "bytes": 4720
+      },
+      "rawHash": "4322582c656928571d4c3d5da9910d557f7fe77f126b60f263a292e77415e434",
+      "webpHash": "a836fdc047884b0ea3021af019e5a92ea5a7ff78810ba9ff7a269f00f0cf0316"
+    },
+    {
+      "slug": "nova-7i",
+      "clean": "nova 7i",
+      "year": "2020",
+      "serie": "nova Series",
+      "codes": "JNY-L22B, JNY-L21A, JNY-L01A, JNY-L21B, JNY-L22A, JNY-L02A, JNY-LX2",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_nova_7i-pictures-10058.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_7i-10058.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con P40 lite; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "nova-6",
+      "clean": "nova 6",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "WLZ-AL10, WLZ-TL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-6.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_6-pictures-9971.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_6-9971.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9528",
+      "webp": {
+        "bytes": 5494
+      },
+      "rawHash": "4128136d05d1cbb3706ec08c3e64ee476093c38b4938d2f5908a08cf0b42fe80",
+      "webpHash": "4d2ab6ad6a66a21e531258d1aa928a4807438bcb0eeedc3b68b2ff4757cc879e"
+    },
+    {
+      "slug": "nova-6-5g",
+      "clean": "nova 6 5G",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "WLZ-AN00, WLZ-TN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-6-5g.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_6_5g-pictures-9983.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_6_5g-9983.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-6-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9977",
+      "webp": {
+        "bytes": 6288
+      },
+      "rawHash": "44db30ccc1d33a42d82fa4218d72a4ed6a26268aa6a779f981777ad75a910d7d",
+      "webpHash": "6c3237e72b9c58f7c7b94364e5e047509420fb7483e9e152ed5a0e54ba3ec3db"
+    },
+    {
+      "slug": "nova-6-se",
+      "clean": "nova 6 SE",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "JNY-AL10, JNY-TL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-6-se.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_6_se-pictures-9989.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_6_se-9989.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-6-se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7727",
+      "webp": {
+        "bytes": 4978
+      },
+      "rawHash": "c15cdc102923b804904f8ecc609cf01e574d88aeb9d904c32b3bfccb2f676659",
+      "webpHash": "57a4e63256a9eae9f9e0c9046dfeb931a60bad07dc1f6dc12a890cc46182b55c"
+    },
+    {
+      "slug": "nova-5",
+      "clean": "nova 5",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "SEA-AL00, SEA-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-5-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_5-pictures-9728.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_5-9728.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12984",
+      "webp": {
+        "bytes": 6506
+      },
+      "rawHash": "d3923968be35fbcccdae797186a0d93bc713c19b05daa1a603488b3311fad14f",
+      "webpHash": "1a40c8846f41db3b2c00c65cf904b5dec0219c5797c8db9492d99f4a3e2606a4"
+    },
+    {
+      "slug": "nova-5-pro",
+      "clean": "nova 5 Pro",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "SEA-AL10, SEA-TL10",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-5-pro-new.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_5_pro-pictures-9746.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_5_pro-9746.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-5-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12459",
+      "webp": {
+        "bytes": 6122
+      },
+      "rawHash": "9f18c241a3298459eb1ccf6814a79c1b1b327a97aa2f128d797ebb160c5fb5db",
+      "webpHash": "fd80b419bec526f6f43ef012abc2000a111cf71e7dab2893297dd9c237deba18"
+    },
+    {
+      "slug": "nova-5t",
+      "clean": "nova 5T",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "YAL-L21, YAL-L61, YAL-L71, YAL-L61D",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-5t.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_5t-pictures-9803.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_5t-9803.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-5t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13691",
+      "webp": {
+        "bytes": 7090
+      },
+      "rawHash": "923b00b8b522f104b478fa0ad3457b4da92f78ac5d5a08b5eab118e000f13f75",
+      "webpHash": "8097be523c69a1fe1ab4c212e59e0b53a41af41188a8ad92f392fa2f75b42284"
+    },
+    {
+      "slug": "nova-5i",
+      "clean": "nova 5i",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "GLK-LX1, GLK-LX2, GLK-LX3, GLK-LX1U, GLK-AL00, GLK-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p20-lite-2019-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_5i-pictures-9727.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_5i-9727.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-5i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14104",
+      "webp": {
+        "bytes": 6534
+      },
+      "rawHash": "664eca3005a5049d23c181864f948c3ffbf672d5adbd19da2e01f073e7e888ef",
+      "webpHash": "a6dccb0915e0231005ad713d4f0be9dc23b8d5f3c594db11bc3934decee62927"
+    },
+    {
+      "slug": "nova-5i-pro",
+      "clean": "nova 5i Pro",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "SPN-AL00, SPN-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-5i-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_5i_pro-pictures-9765.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_5i_pro-9765.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-5i-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 19181",
+      "webp": {
+        "bytes": 5120
+      },
+      "rawHash": "899a0fb35e1919c265e424f2fb6eb37489b5973914a0984d7a2ba6c3cbec5cba",
+      "webpHash": "27461e1587d519d3cff5ef583a34e85c8d85bbec776d98c358d312077da5391d"
+    },
+    {
+      "slug": "nova-5z",
+      "clean": "nova 5z",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "SPN-AL00, SPN-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-5z.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_5z-pictures-9922.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_5z-9922.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-5z.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10099",
+      "webp": {
+        "bytes": 6386
+      },
+      "rawHash": "9944d9b04d3d84b1c2b3a6e0688c7f79afdb0c4dadc0c0e52cee71a7603b9ae7",
+      "webpHash": "f8aaa2000cebbea9b8b0e502f0707b549024e6a1b9278ba4fc1c3302067d1556"
+    },
+    {
+      "slug": "nova-4",
+      "clean": "nova 4",
+      "year": "2018",
+      "serie": "nova Series",
+      "codes": "VCE-AL00, VCE-TL00, VCE-L22",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-4-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_4-pictures-9481.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_4-9481.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-4.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11345",
+      "webp": {
+        "bytes": 5202
+      },
+      "rawHash": "ff36450cab6f38a20352fbe8e30832ffd2612277fae6503c5b5cbc4c4e6678da",
+      "webpHash": "b42e22bf70435bee4435b837d480f8356ba5d2d8b0dc5084ef77e065ce38961f"
+    },
+    {
+      "slug": "nova-4e",
+      "clean": "nova 4e",
+      "year": "2019",
+      "serie": "nova Series",
+      "codes": "MAR-AL00, MAR-TL00, MAR-LX2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-4e-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_4e-pictures-9627.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_4e-9627.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-4e.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11466",
+      "webp": {
+        "bytes": 5490
+      },
+      "rawHash": "537a801e2fef476682e9dc02ab538936eb423ad6354e53d2bed1812c23f6bd5f",
+      "webpHash": "fdffcd05c1c169c5bdb94c1cd6b96e0508d372e1977c56e608420944077935f6"
+    },
+    {
+      "slug": "nova-3",
+      "clean": "nova 3",
+      "year": "2018",
+      "serie": "nova Series",
+      "codes": "PAR-AL00, PAR-LX1M, PAR-LX1, PAR-LX9, PAR-TL20, PAR-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova3.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_3-pictures-9267.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_3-9267.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11491",
+      "webp": {
+        "bytes": 5648
+      },
+      "rawHash": "b7f0d1ef52926da6ca8bc1fd2cf7dc26d7bafa5648745219a586a392848872f2",
+      "webpHash": "4f491d7a8181d72463ca2f299b56f78ff1851dc2d7f57a18e7bffb43f9d1abc8"
+    },
+    {
+      "slug": "nova-3i",
+      "clean": "nova 3i",
+      "year": "2018",
+      "serie": "nova Series",
+      "codes": "INE-LX1, INE-LX1r, INE-LX1, Sydney 6353, INE-LX2r, INE-AL00, INE-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-3i.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_3i-pictures-9632.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_3i-9632.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-3i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9012",
+      "webp": {
+        "bytes": 4188
+      },
+      "rawHash": "27206b32062d067986aee884ba17c5370720aa995b0df4bd6fed2d3882aa0fed",
+      "webpHash": "05e9690eda60acaa662c40bd3211f6a6ddda47518ed1a67c5803353527b23cf2"
+    },
+    {
+      "slug": "nova-3e",
+      "clean": "nova 3e",
+      "year": "",
+      "serie": "nova Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "nova-2",
+      "clean": "nova 2",
+      "year": "2017",
+      "serie": "nova Series",
+      "codes": "PIC-AL00, PIC-TL00, PIC-LX9, HWV31",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-2.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_2-pictures-8672.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_2-8672.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7214",
+      "webp": {
+        "bytes": 4404
+      },
+      "rawHash": "06bb51ce305a31e1defc9ac429fface9a4df8f7aed6752c393d4d83a94f83780",
+      "webpHash": "4656203f0e791bb5e9930e7363b680c7762cc347665d749209891906a05abf63"
+    },
+    {
+      "slug": "nova-2-plus",
+      "clean": "nova 2 Plus",
+      "year": "2017",
+      "serie": "nova Series",
+      "codes": "BAC-AL00, BAC-L03, BAC-L23, BAC-L21, BAC-L22, BAC-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-2-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_2_plus-pictures-8703.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_2_plus-8703.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-2-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7700",
+      "webp": {
+        "bytes": 4534
+      },
+      "rawHash": "e2d552cad918c0341c83f967ec331a2ce398211a8d970ac72b323988befd8f5c",
+      "webpHash": "3fa47d7c4f89705735e0b0e284438894c5af8172ccea2ee4d4f1191649686ee7"
+    },
+    {
+      "slug": "nova-2i",
+      "clean": "nova 2i",
+      "year": "",
+      "serie": "nova Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "nova-y91",
+      "clean": "nova Y91",
+      "year": "2023",
+      "serie": "nova Y Series",
+      "codes": "STG-LX1, STG-LX2",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-y91.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_y91-pictures-12290.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_y91-12290.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-y91.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 18179",
+      "webp": {
+        "bytes": 3776
+      },
+      "rawHash": "32fead7d96a505ffe39b375ab333eb5206ce46acd23ffa9a309c9adfef07f8d7",
+      "webpHash": "b6ee7ab1342b9675aca5cf33fcb809751bd58c9eaaa6f1dcef859e0db039cc33"
+    },
+    {
+      "slug": "nova-y90",
+      "clean": "nova Y90",
+      "year": "2022",
+      "serie": "nova Y Series",
+      "codes": "CTR-LX2, CTR-LX1, CTR-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-nova-y90.jpg",
+      "pics": "https://www.gsmarena.com/huawei_nova_y90-pictures-11639.php",
+      "spec": "https://www.gsmarena.com/huawei_nova_y90-11639.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/nova-y90.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11696",
+      "webp": {
+        "bytes": 5420
+      },
+      "rawHash": "335274a1aec05cd5e01d905bcbfd4915268e2d53a442c27ca7fcf0ef215fa081",
+      "webpHash": "2c67824266c0a9d875c933dbd89f186a01c365cc9e7a4489b1f950e70a312927"
+    },
+    {
+      "slug": "nova-y-de-generaciones-anteriores",
+      "clean": "nova Y de generaciones anteriores",
+      "year": "",
+      "serie": "nova Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Entrada genérica que agrupa varias generaciones; la ficha anterior correspondía solo a Huawei nova Y90"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y9a",
+      "clean": "Y9a",
+      "year": "2020",
+      "serie": "Y Series",
+      "codes": "FRL-22, FRL-23, FRL-L22, FRL-L23",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-y9a.jpg",
+      "pics": "https://www.gsmarena.com/huawei_y9a-pictures-10429.php",
+      "spec": "https://www.gsmarena.com/huawei_y9a-10429.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/y9a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9501",
+      "webp": {
+        "bytes": 4654
+      },
+      "rawHash": "7a3d5816768c8c07252234bb9fa907f805c3f226291c726fd959761b303dbc2e",
+      "webpHash": "b4b002f5bf5b5139376299cc9e11c3f3e74fa977569853e0140e3c977a632eaf"
+    },
+    {
+      "slug": "y9-prime-2019",
+      "clean": "Y9 Prime 2019",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y9s",
+      "clean": "Y9s",
+      "year": "2019",
+      "serie": "Y Series",
+      "codes": "STK-L21, STK-LX3, STK-L22",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-y9s.jpg",
+      "pics": "https://www.gsmarena.com/huawei_y9s-pictures-9956.php",
+      "spec": "https://www.gsmarena.com/huawei_y9s-9956.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/y9s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8337",
+      "webp": {
+        "bytes": 5056
+      },
+      "rawHash": "afe65ad0d8deffb05ac0d56db6f5e99da05676830a81087da956765664f71a80",
+      "webpHash": "c4978d6a0691cf656589e9fe5b95e31a8c44dde2f0ae1b9fbfe9aec7df337494"
+    },
+    {
+      "slug": "y9-2019",
+      "clean": "Y9 2019",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y9-2018",
+      "clean": "Y9 2018",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y8p",
+      "clean": "Y8p",
+      "year": "2020",
+      "serie": "Y Series",
+      "codes": "AQM-LX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-10s.jpg",
+      "pics": "https://www.gsmarena.com/huawei_y8p-pictures-10249.php",
+      "spec": "https://www.gsmarena.com/huawei_y8p-10249.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/y8p.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8129",
+      "webp": {
+        "bytes": 4714
+      },
+      "rawHash": "83c126968eef0ac5b090111318818a3d6c0991f1d566dde8e812642d0ca095a0",
+      "webpHash": "448be2ba0d931cf2731ae501ab51ad4332c7bb54b4ee483354f55f87f404186f"
+    },
+    {
+      "slug": "y8s",
+      "clean": "Y8s",
+      "year": "2020",
+      "serie": "Y Series",
+      "codes": "JKM-LX1, JKM-LX2, JKM-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-y8s.png",
+      "pics": "https://www.gsmarena.com/huawei_y8s-pictures-10227.php",
+      "spec": "https://www.gsmarena.com/huawei_y8s-10227.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/y8s.webp",
+      "fotoReal": true,
+      "download": "200 image/png 12931",
+      "webp": {
+        "bytes": 6002
+      },
+      "rawHash": "f95b2f37dd0c123660998b192988df6725cca87bb6ca57c006ecd75e05dd3a46",
+      "webpHash": "1e015d26b5d8d6404126a9b7504aa39124ef3f40bfdba62bc38842f18429ff63"
+    },
+    {
+      "slug": "y7a",
+      "clean": "Y7a",
+      "year": "2020",
+      "serie": "Y Series",
+      "codes": "PPA-LX3",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p-smart-2021.jpg",
+      "pics": "https://www.gsmarena.com/huawei_y7a-pictures-10546.php",
+      "spec": "https://www.gsmarena.com/huawei_y7a-10546.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/y7a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9280",
+      "webp": {
+        "bytes": 4148
+      },
+      "rawHash": "0c13d68bd2824a48b6fc2f85c43a638799dfa83eeca3c312ea823315af4c5289",
+      "webpHash": "d6d89ffdb1f22f46e705351d289ff020eda8b13de6a3639812238db2f92467d4"
+    },
+    {
+      "slug": "y7p",
+      "clean": "Y7p",
+      "year": "2020",
+      "serie": "Y Series",
+      "codes": "ART-L28, ART-L29",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_y7p-pictures-10074.php",
+      "spec": "https://www.gsmarena.com/huawei_y7p-10074.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con P40 lite E; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y7-2019",
+      "clean": "Y7 2019",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y7-2018",
+      "clean": "Y7 2018",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y7-prime-2019",
+      "clean": "Y7 Prime 2019",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y7-prime-2018",
+      "clean": "Y7 Prime 2018",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y6p",
+      "clean": "Y6p",
+      "year": "2020",
+      "serie": "Y Series",
+      "codes": "MED-LX9, MED-LX9N",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-y6p.jpg",
+      "pics": "https://www.gsmarena.com/huawei_y6p-pictures-10222.php",
+      "spec": "https://www.gsmarena.com/huawei_y6p-10222.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/y6p.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13757",
+      "webp": {
+        "bytes": 6358
+      },
+      "rawHash": "703461d1fdfd27f7d0af37c4aabef5f8c8256a0450464553b16116c34235ace3",
+      "webpHash": "f69e11eaa177da2860555e545875b5ba2bcd3be9ed8fd74001bcfa94770e41db"
+    },
+    {
+      "slug": "y6s",
+      "clean": "Y6s",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y6-2019",
+      "clean": "Y6 2019",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y6-2018",
+      "clean": "Y6 2018",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y6-prime-2018",
+      "clean": "Y6 Prime 2018",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y5p",
+      "clean": "Y5p",
+      "year": "2020",
+      "serie": "Y Series",
+      "codes": "DRA-LX9",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-y5p.jpg",
+      "pics": "https://www.gsmarena.com/huawei_y5p-pictures-10223.php",
+      "spec": "https://www.gsmarena.com/huawei_y5p-10223.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/y5p.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12199",
+      "webp": {
+        "bytes": 5580
+      },
+      "rawHash": "a56b5d166b909f77f6a250363ad7340961faa4e0a73abc19741d1cca0c420db4",
+      "webpHash": "7383ee3d2aaae752c23c345c9ac3ca7f7e3ec1849fd1eb856742b90f1518fd20"
+    },
+    {
+      "slug": "y5-2019",
+      "clean": "Y5 2019",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y5-2018",
+      "clean": "Y5 2018",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y5-prime-2018",
+      "clean": "Y5 Prime 2018",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y5-lite",
+      "clean": "Y5 Lite",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y5-ii",
+      "clean": "Y5 II",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y5-2017",
+      "clean": "Y5 2017",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y3-2017",
+      "clean": "Y3 2017",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y3-ii",
+      "clean": "Y3 II",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y3-2018",
+      "clean": "Y3 2018",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y2",
+      "clean": "Y2",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y6-ii",
+      "clean": "Y6 II",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y6-pro",
+      "clean": "Y6 Pro",
+      "year": "2015",
+      "serie": "Y Series",
+      "codes": "TIT-AL00, TIT-U02, TIT-L01, TIT-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-5.jpg",
+      "pics": "https://www.gsmarena.com/huawei_y6_pro-pictures-7647.php",
+      "spec": "https://www.gsmarena.com/huawei_y6_pro-7647.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/y6-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12214",
+      "webp": {
+        "bytes": 6562
+      },
+      "rawHash": "81e805100c97803daea2aca49f54bf29e0387755f0453012c07b4d7c41718129",
+      "webpHash": "7088039a80650774e330625b7133c19e488e45737562221ee99762f811e81abf"
+    },
+    {
+      "slug": "y5c",
+      "clean": "Y5c",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "y5-ii-compact",
+      "clean": "Y5 II Compact",
+      "year": "",
+      "serie": "Y Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p-smart-2021",
+      "clean": "P Smart 2021",
+      "year": "",
+      "serie": "P Smart Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p-smart-2020",
+      "clean": "P Smart 2020",
+      "year": "2020",
+      "serie": "P Smart Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p-smart-2020-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p_smart_2020-pictures-10212.php",
+      "spec": "https://www.gsmarena.com/huawei_p_smart_2020-10212.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/huawei/p-smart-2020.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11619",
+      "webp": {
+        "bytes": 5286
+      },
+      "rawHash": "2df73a98c5ad4037c7494c69d29cd1a2d6832da0123a5a19a350a8bbf259e49b",
+      "webpHash": "8d123886b24a7bf82f3e2cbc91d9a890540c5780d77d2829858f528589e8d0c7"
+    },
+    {
+      "slug": "p-smart-2019",
+      "clean": "P Smart 2019",
+      "year": "",
+      "serie": "P Smart Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "huawei-p-smart-2019",
+      "clean": "P Smart+ 2019",
+      "year": "2018",
+      "serie": "P Smart Series",
+      "codes": "POT-LX1T",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p-smart-plus-2019-starlight-blue.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p_smart+_2019-pictures-9272.php",
+      "spec": "https://www.gsmarena.com/huawei_p_smart+_2019-9272.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/huawei-p-smart-2019.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11630",
+      "webp": {
+        "bytes": 5380
+      },
+      "rawHash": "2e038ceb0d028f139022d5badc0cb8b99501ef40e5d2362d00cb77d740fe55c6",
+      "webpHash": "b57b0f2a6f7f023820be477503aa00aab86de389e5990c3b0de21fdfd1bcd72b"
+    },
+    {
+      "slug": "p-smart-z",
+      "clean": "P Smart Z",
+      "year": "2019",
+      "serie": "P Smart Series",
+      "codes": "STK-LX1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-p-smart-z-.jpg",
+      "pics": "https://www.gsmarena.com/huawei_p_smart_z-pictures-9694.php",
+      "spec": "https://www.gsmarena.com/huawei_p_smart_z-9694.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/p-smart-z.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11458",
+      "webp": {
+        "bytes": 4828
+      },
+      "rawHash": "535cd83fdbce11eafd0f90e29ef31e9de93c526a7426831074632f36d1e46e0d",
+      "webpHash": "371165ec3d5204810b604a4b7130b69546fac4a588e4a803923bf7a95cf7bc9e"
+    },
+    {
+      "slug": "p-smart-s",
+      "clean": "P Smart S",
+      "year": "2020",
+      "serie": "P Smart Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_p_smart_s-pictures-10292.php",
+      "spec": "https://www.gsmarena.com/huawei_p_smart_s-10292.php",
+      "fotonota": "",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena",
+        "Foto repetida con Y8p; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p-smart-pro",
+      "clean": "P Smart Pro",
+      "year": "2019",
+      "serie": "P Smart Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_p_smart_pro_2019-pictures-9799.php",
+      "spec": "https://www.gsmarena.com/huawei_p_smart_pro_2019-9799.php",
+      "fotonota": "",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena",
+        "Foto repetida con Y9s; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p-smart-2018",
+      "clean": "P Smart 2018",
+      "year": "",
+      "serie": "P Smart Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "p-smart",
+      "clean": "P Smart+",
+      "year": "2018",
+      "serie": "P Smart Series",
+      "codes": "POT-LX1T",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_p_smart+_2019-pictures-9272.php",
+      "spec": "https://www.gsmarena.com/huawei_p_smart+_2019-9272.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con P Smart+ 2019; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "enjoy-70",
+      "clean": "Enjoy 70",
+      "year": "2023",
+      "serie": "Enjoy Series",
+      "codes": "FGD-AL00, GFY-AL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-70.jpg",
+      "pics": "https://www.gsmarena.com/huawei_enjoy_70-pictures-12720.php",
+      "spec": "https://www.gsmarena.com/huawei_enjoy_70-12720.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/enjoy-70.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9902",
+      "webp": {
+        "bytes": 5988
+      },
+      "rawHash": "d18a24a70707e500c50bcdf766531d7b826ed2964357a4ffd7c58f21f2c5e1b9",
+      "webpHash": "459b25b652413e844dc950b1db50350b78bd12d3bf7897c59e46190f0d63ae7a"
+    },
+    {
+      "slug": "enjoy-60",
+      "clean": "Enjoy 60",
+      "year": "2023",
+      "serie": "Enjoy Series",
+      "codes": "MGA-AL40",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-60.jpg",
+      "pics": "https://www.gsmarena.com/huawei_enjoy_60-pictures-12193.php",
+      "spec": "https://www.gsmarena.com/huawei_enjoy_60-12193.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/enjoy-60.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7270",
+      "webp": {
+        "bytes": 4574
+      },
+      "rawHash": "d829ad14a50edc90d4064596b2aa9ada59fdd1f9a530ca083a88251b3637943c",
+      "webpHash": "48ec1aafdae6ebe6be1c18abe8bbc89f630fe41ba919a6d8cefe12ccb945a4fd"
+    },
+    {
+      "slug": "enjoy-50",
+      "clean": "Enjoy 50",
+      "year": "",
+      "serie": "Enjoy Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "enjoy-20",
+      "clean": "Enjoy 20",
+      "year": "2020",
+      "serie": "Enjoy Series",
+      "codes": "WKG-AN00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-20.jpg",
+      "pics": "https://www.gsmarena.com/huawei_enjoy_20_5g-pictures-10418.php",
+      "spec": "https://www.gsmarena.com/huawei_enjoy_20_5g-10418.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/enjoy-20.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9159",
+      "webp": {
+        "bytes": 4280
+      },
+      "rawHash": "b1e815793dbe650c27929e4089cedab744c8962fa87eaf33a4b88d3f7fe3ca91",
+      "webpHash": "40343ea1e8c482f358ee34e296adb0ee1523a216ed80dda7005745002b3375bc"
+    },
+    {
+      "slug": "enjoy-20-pro",
+      "clean": "Enjoy 20 Pro",
+      "year": "2020",
+      "serie": "Enjoy Series",
+      "codes": "DVC-AN20",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-20-pro.jpg",
+      "pics": "https://www.gsmarena.com/huawei_enjoy_20_pro-pictures-10299.php",
+      "spec": "https://www.gsmarena.com/huawei_enjoy_20_pro-10299.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/enjoy-20-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11656",
+      "webp": {
+        "bytes": 5754
+      },
+      "rawHash": "81eef34bce5e87c62f41019d1ea9cc635d74fbbfb8f53d9a943c652fcc731660",
+      "webpHash": "ad9d29d331a9d2d47f6b40b680db916856e3c60a8c5b611dd3152c257dca67ff"
+    },
+    {
+      "slug": "enjoy-10",
+      "clean": "Enjoy 10",
+      "year": "2019",
+      "serie": "Enjoy Series",
+      "codes": "ART-TL00, ART-AL00, ART-AL00x",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-10.jpg",
+      "pics": "https://www.gsmarena.com/huawei_enjoy_10-pictures-9905.php",
+      "spec": "https://www.gsmarena.com/huawei_enjoy_10-9905.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/enjoy-10.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9710",
+      "webp": {
+        "bytes": 6180
+      },
+      "rawHash": "d7eed8e87f10f0ef578fd508902b408688e0f7d1f9fc9b30672cf658a06b811a",
+      "webpHash": "24314cd48250e4ae708760143a4ba57072b5d9335bccfcaa07351e920e2c4b18"
+    },
+    {
+      "slug": "enjoy-10-plus",
+      "clean": "Enjoy 10 Plus",
+      "year": "2019",
+      "serie": "Enjoy Series",
+      "codes": "STK-AL00, STK-TL00",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-10-plus.jpg",
+      "pics": "https://www.gsmarena.com/huawei_enjoy_10_plus-pictures-9830.php",
+      "spec": "https://www.gsmarena.com/huawei_enjoy_10_plus-9830.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/enjoy-10-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10524",
+      "webp": {
+        "bytes": 4520
+      },
+      "rawHash": "d23a36ab4e1c2c3870a912979acd3829b1dedbe48c4f620da390d52bf5b13e64",
+      "webpHash": "db89c73ee8ee8c1a7bf230cb4d3b3f24e58eff4efd545a7c1d14a326cb8bd7b4"
+    },
+    {
+      "slug": "enjoy-10s",
+      "clean": "Enjoy 10S",
+      "year": "2019",
+      "serie": "Enjoy Series",
+      "codes": "AQM-AL00, AQM-TL00",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/huawei_enjoy_10s-pictures-9933.php",
+      "spec": "https://www.gsmarena.com/huawei_enjoy_10s-9933.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Y8p; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "enjoy-9",
+      "clean": "Enjoy 9",
+      "year": "2018",
+      "serie": "Enjoy Series",
+      "codes": "DUB-AL00, DUB-TL00, DUB-AL20, DUB-AL00a",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/huawei-enjoy-9.jpg",
+      "pics": "https://www.gsmarena.com/huawei_enjoy_9-pictures-9466.php",
+      "spec": "https://www.gsmarena.com/huawei_enjoy_9-9466.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/huawei/enjoy-9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15094",
+      "webp": {
+        "bytes": 6356
+      },
+      "rawHash": "a3a706e28beebee74d4242878b4fb22e8091c8e00c638c4d2ff2394274fb87b6",
+      "webpHash": "0c260a72cfbf6eb28430079db7e82b30a257f44ae25c1441fbc27680bf81b7f7"
+    },
+    {
+      "slug": "enjoy-9-plus",
+      "clean": "Enjoy 9 Plus",
+      "year": "",
+      "serie": "Enjoy Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/huawei/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    }
+  ]
+}

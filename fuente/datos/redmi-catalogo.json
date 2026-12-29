@@ -1,0 +1,3350 @@
+{
+  "fuente": "redmi_d603.json",
+  "nota": "Solo fotos y códigos verificados. Sin foto verificada se usa placeholder. No reutilizar fotos.",
+  "modelos": [
+    {
+      "slug": "redmi-turbo-5-max",
+      "clean": "Redmi Turbo 5 Max",
+      "year": "2026",
+      "serie": "Redmi Series",
+      "codes": "2602BRT18C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-turbo-5-max.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_turbo_5_max_5g-pictures-14453.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_turbo_5_max_5g-14453.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-turbo-5-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9841",
+      "webp": {
+        "bytes": 3936
+      },
+      "rawHash": "6793efaf6dab6af24b276b29673b1f3a2908ab026dc686039a1daf7a8910b0e3",
+      "webpHash": "cd40873f077d309f7abb433b0889511d999294318579d78bd11ca93b95f0bdea"
+    },
+    {
+      "slug": "redmi-turbo-5",
+      "clean": "Redmi Turbo 5",
+      "year": "2026",
+      "serie": "Redmi Series",
+      "codes": "2511FRT34C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-turbo-5.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_turbo_5_5g-pictures-14454.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_turbo_5_5g-14454.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-turbo-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9849",
+      "webp": {
+        "bytes": 4118
+      },
+      "rawHash": "dbe48602ac7cd08887e0a0136e8565d8d5d3458ae942dfaf70fcb7ab151ab92c",
+      "webpHash": "3ef46df21aaf7e9fe9c4a4f97981b8fd89c872bab126d558c505e8c0c5e2d5d6"
+    },
+    {
+      "slug": "redmi-turbo-4-pro",
+      "clean": "Redmi Turbo 4 Pro",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-turbo-4",
+      "clean": "Redmi Turbo 4",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-turbo-3",
+      "clean": "Redmi Turbo 3",
+      "year": "2024",
+      "serie": "Redmi Series",
+      "codes": "24069RA21C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-turbo3.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_turbo_3-pictures-12920.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_turbo_3-12920.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-turbo-3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11655",
+      "webp": {
+        "bytes": 9140
+      },
+      "rawHash": "5f9c0338d2858ef7a6603c806c6528f9f508b5dadece0a450afc9fadfb83993a",
+      "webpHash": "0bf92f1589f8ce01075d2134609b3ecb7d91269af1fff6cc3110a0c115c96608"
+    },
+    {
+      "slug": "redmi-15a",
+      "clean": "Redmi 15A",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-15r",
+      "clean": "Redmi 15R",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-15c-5g",
+      "clean": "Redmi 15C 5G",
+      "year": "2025",
+      "serie": "Redmi Series",
+      "codes": "2508CRN2BE, 2508CRN2BC, 2508CRN2BG, 2508CRN2BI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-15c.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_15c_5g-pictures-14039.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_15c_5g-14039.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-15c-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9520",
+      "webp": {
+        "bytes": 3808
+      },
+      "rawHash": "84ab4e91fe933076c259c37ccbb28b0a0156f12e43194c19a50056fdfb655c76",
+      "webpHash": "b2ea6b72fc99b87e19bc095484a435e16baf08507b66d3f69df08edf13577821"
+    },
+    {
+      "slug": "redmi-15c-4g",
+      "clean": "Redmi 15C 4G",
+      "year": "2025",
+      "serie": "Redmi Series",
+      "codes": "25078RA3EA, 25078RA3EL, 25078RA3EY",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-15c-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_15c_4g-pictures-14005.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_15c_4g-14005.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-15c-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11272",
+      "webp": {
+        "bytes": 4988
+      },
+      "rawHash": "af756a2b30f8d8136770dd7e4083ff0059e5e91cc1a5a9d2d0bbebec3931965b",
+      "webpHash": "782a3b7f33fa61b0621967ce5a7c0f05fc15aed76e52f19c34f6d8bb69c8a9c4"
+    },
+    {
+      "slug": "redmi-15-5g",
+      "clean": "Redmi 15 5G",
+      "year": "2025",
+      "serie": "Redmi Series",
+      "codes": "25057RN09E, 25057RN09G, 25057RN09I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-15-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_15_5g-pictures-14036.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_15_5g-14036.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-15-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10665",
+      "webp": {
+        "bytes": 4548
+      },
+      "rawHash": "d0941e30be3590612d7230fb8436a03a9f94c8bd763fd98794fabed20bfeba69",
+      "webpHash": "a70d149dfe7d9a4c908ba0194254d449a94bd05827b0d77f39b121e09c9fc349"
+    },
+    {
+      "slug": "redmi-15-4g",
+      "clean": "Redmi 15 4G",
+      "year": "2025",
+      "serie": "Redmi Series",
+      "codes": "25062RN2DE, 25062RN2DA, 25062RN2DY, 25062RN2DL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-15-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_15-pictures-14037.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_15-14037.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-15-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9809",
+      "webp": {
+        "bytes": 4040
+      },
+      "rawHash": "a6e2e1967b2b0f974fbdfb6498e7dccf03d8ea4c67821fb373d4c9e23395598e",
+      "webpHash": "a67fc583459a0218da327b6cad2ed4281a33efba4e08c0fe180ec7d9de68e960"
+    },
+    {
+      "slug": "redmi-14r",
+      "clean": "Redmi 14R",
+      "year": "2024",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-14r.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_14r-pictures-13338.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_14r-13338.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-14r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7621",
+      "webp": {
+        "bytes": 4442
+      },
+      "rawHash": "7bebc793ffc7cee485ad49997259c222aefe553fe9555cff6f75b62524fe9fb4",
+      "webpHash": "46ec59f5724f2c1bc7141820b0b2ded8fc02b030c0893bc4aa2d2a49894bb379"
+    },
+    {
+      "slug": "redmi-14c-5g",
+      "clean": "Redmi 14C 5G",
+      "year": "2025",
+      "serie": "Redmi Series",
+      "codes": "2411DRN47I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-14c.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_14c_5g-pictures-13595.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_14c_5g-13595.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-14c-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7698",
+      "webp": {
+        "bytes": 4838
+      },
+      "rawHash": "f552a572a49d33b6116297119435e2c93f58ef9c089e9d75c9187e496d4d1c11",
+      "webpHash": "05eb10adfa74784226ca8fbeaf78e6dd97e8a85a14c842cff81df892cd62b607"
+    },
+    {
+      "slug": "redmi-14c-4g",
+      "clean": "Redmi 14C 4G",
+      "year": "2024",
+      "serie": "Redmi Series",
+      "codes": "2411DRN47C, 2409BRN2CA, 2409BRN2CG, 2409BRN2CY, 2409BRN2CL",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_14c-pictures-13291.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_14c-13291.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Redmi 14C 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-13r",
+      "clean": "Redmi 13R",
+      "year": "2023",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-13r-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_13r-pictures-12735.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_13r-12735.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-13r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7874",
+      "webp": {
+        "bytes": 4642
+      },
+      "rawHash": "549f62f375fde0c1480873140311cf344692e30039fe97e292feb22cd8d55132",
+      "webpHash": "da0e1200c038f86e389f56189e09960390bd3d7109e042167315e7a9af4c1198"
+    },
+    {
+      "slug": "redmi-13-5g",
+      "clean": "Redmi 13 5G",
+      "year": "2024",
+      "serie": "Redmi Series",
+      "codes": "2406ERN9CI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-13-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_13_5g-pictures-13157.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_13_5g-13157.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-13-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 23208",
+      "webp": {
+        "bytes": 7038
+      },
+      "rawHash": "507513941179e2960a9fd1062e6f3ffb87059db6438d273f05c127df6029e62e",
+      "webpHash": "7301a0d7da154e0eaff04bef21b73d577f9f5c50c3748f34d5b9e8ece5e5a027"
+    },
+    {
+      "slug": "redmi-13-4g",
+      "clean": "Redmi 13 4G",
+      "year": "2024",
+      "serie": "Redmi Series",
+      "codes": "2404ARN45A, 24040RN64Y",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-13-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_13-pictures-13102.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_13-13102.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-13-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20881",
+      "webp": {
+        "bytes": 4532
+      },
+      "rawHash": "d61d6d77a52d2cbc02bdcef0cd0197f326491268d8f957d8bbd8ec3a9d35633c",
+      "webpHash": "9f830fc1721e565e0336d74a691557e42628b5ce34710d39d492527056a63070"
+    },
+    {
+      "slug": "redmi-13c-5g",
+      "clean": "Redmi 13C 5G",
+      "year": "2023",
+      "serie": "Redmi Series",
+      "codes": "23124RN87G, 23124RN87I, 23124RN87C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-13c-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_13c_5g-pictures-12726.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_13c_5g-12726.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-13c-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20769",
+      "webp": {
+        "bytes": 6086
+      },
+      "rawHash": "ec888f56eb7286d6a2f67c96881dc833b30e694884292b03a571194f049db63a",
+      "webpHash": "3528a94e9281b747f59ce2d1db82028f77ea571dd8176b5134feab6ed7ca5935"
+    },
+    {
+      "slug": "redmi-13c-4g",
+      "clean": "Redmi 13C 4G",
+      "year": "2023",
+      "serie": "Redmi Series",
+      "codes": "23100RN82L, 23106RN0DA, 23108RN04Y, 2311DRN14I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-13c.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_13c-pictures-12689.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_13c-12689.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-13c-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7888",
+      "webp": {
+        "bytes": 4812
+      },
+      "rawHash": "abb03ca7a87c3729d4e0c2741cc88caf756672078de55223baadd0797c0751fd",
+      "webpHash": "118b5a94ede0ce413e2de1e30f9ef704e0981274bad022217bcdbd165e5f6fc8"
+    },
+    {
+      "slug": "redmi-12c",
+      "clean": "Redmi 12C",
+      "year": "2023",
+      "serie": "Redmi Series",
+      "codes": "22120RN86G, 22120RN86I, 22126RN91Y, 2212ARNC4L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-12c.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_12c-pictures-12051.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_12c-12051.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-12c.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9247",
+      "webp": {
+        "bytes": 5716
+      },
+      "rawHash": "4da6c289c1c757f2f9bf126f3ce5314562b79bb0f4711108c27cff5f177999a3",
+      "webpHash": "e9f05b7949180f771d9bfa29943780ed97c2bc29054f257f091d85757a386d07"
+    },
+    {
+      "slug": "redmi-12-5g",
+      "clean": "Redmi 12 5G",
+      "year": "2023",
+      "serie": "Redmi Series",
+      "codes": "23076RN4BI, 23076RN8DY, 2AFZZRN8DY",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-12-5g-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_12_5g-pictures-12446.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_12_5g-12446.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-12-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9015",
+      "webp": {
+        "bytes": 5714
+      },
+      "rawHash": "7712e705525e62a83bf838c4446956b381b696365cbb6b9e4c77c3b4ef352fae",
+      "webpHash": "70d0bc3fd6d0fc0d00144fda6394ad53b5db8e183f5cafe12c82044c644a9253"
+    },
+    {
+      "slug": "redmi-12-4g",
+      "clean": "Redmi 12 4G",
+      "year": "2023",
+      "serie": "Redmi Series",
+      "codes": "23053RN02A, 23053RN02Y, 23053RN02I, 23053RN02L, 23077RABDC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-12-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_12-pictures-12328.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_12-12328.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-12-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7116",
+      "webp": {
+        "bytes": 4342
+      },
+      "rawHash": "a71e334b5f3177b25b6ada089e00c7e6f4d1f9e83ec520d84bf4e3f70b97de16",
+      "webpHash": "e536d894dd177cb292dd1846909bdd0992a3f9f73f65d801503d6b0a7dee5db2"
+    },
+    {
+      "slug": "redmi-11a",
+      "clean": "Redmi 11A",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "22120RN86C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-11a-r.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_11a-pictures-11982.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_11a-11982.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "GSMArena indica que el modelo fue cancelado y no tiene año de lanzamiento"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-11a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7685",
+      "webp": {
+        "bytes": 4376
+      },
+      "rawHash": "363686ae01962b5fd2e8f66986e2e194bcb1f666ce12c4e90217abbe0608db9e",
+      "webpHash": "b29d607c3541ec4aea9a8e482a4999043d4ee1044aa1cd0251e5b135bf82e42c"
+    },
+    {
+      "slug": "redmi-11-prime-5g",
+      "clean": "Redmi 11 Prime 5G",
+      "year": "2022",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-10-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_11_prime_5g-pictures-11834.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_11_prime_5g-11834.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-11-prime-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7292",
+      "webp": {
+        "bytes": 4518
+      },
+      "rawHash": "4f0f75d56bcd274b3584b765c0b33ddc2c928c8eb63879cca0d68cc04cd7ad34",
+      "webpHash": "8ce11363611da30a871757059b5a3428d27f4febfe9495a50c56e6f9aee0293c"
+    },
+    {
+      "slug": "redmi-11-prime",
+      "clean": "Redmi 11 Prime",
+      "year": "2022",
+      "serie": "Redmi Series",
+      "codes": "22071219AI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-11-prime-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_11_prime-pictures-11855.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_11_prime-11855.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-11-prime.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10840",
+      "webp": {
+        "bytes": 7522
+      },
+      "rawHash": "14a6cde470ce1d9cc45fcdb23a45f16cdb2f91bc9c81ab8a51da4f7f8adb4d1b",
+      "webpHash": "42fd88e0eb065b48053b7fe89cf8a5293467feb859ed41034b5d62454585b96c"
+    },
+    {
+      "slug": "redmi-10x-pro-5g",
+      "clean": "Redmi 10X Pro 5G",
+      "year": "2020",
+      "serie": "Redmi Series",
+      "codes": "M2004J7BC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-10x-pro-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_10x_pro_5g-pictures-10267.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_10x_pro_5g-10267.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-10x-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13286",
+      "webp": {
+        "bytes": 6226
+      },
+      "rawHash": "515fe87339347534233bbcd24703cc46da5fd8b4d4c85c7f6df4b9c9c2090069",
+      "webpHash": "62bbe668bb4e47da13a7b57d87a7e139e6dd6298c7eacc8f57b06e5a79be3974"
+    },
+    {
+      "slug": "redmi-10x-5g",
+      "clean": "Redmi 10X 5G",
+      "year": "2020",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-10x-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_10x_5g-pictures-10266.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_10x_5g-10266.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-10x-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11955",
+      "webp": {
+        "bytes": 5906
+      },
+      "rawHash": "1ab7622382869295dd25d971d9db30d0aa9dad7d2c97867561df5c58e94616f9",
+      "webpHash": "6ab4804345e83091f50bc3c6b29f134dce1ff42c3505e7d4ea1337712d7aadca"
+    },
+    {
+      "slug": "redmi-10x-4g",
+      "clean": "Redmi 10X 4G",
+      "year": "2020",
+      "serie": "Redmi Series",
+      "codes": "M2003J15SC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-10x-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_10x_4g-pictures-10202.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_10x_4g-10202.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-10x-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 17528",
+      "webp": {
+        "bytes": 8428
+      },
+      "rawHash": "df0115da43239665b022e75b41aed3c250317da38ef282f520137615bf1950fa",
+      "webpHash": "9285060e408696735b286a6bddd639672a05d1e66b0600ddf6d81214aee0e87b"
+    },
+    {
+      "slug": "redmi-10a",
+      "clean": "Redmi 10A",
+      "year": "2022",
+      "serie": "Redmi Series",
+      "codes": "220233L2C, 220233L2G, 220233L2I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-10a.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_10a-pictures-11449.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_10a-11449.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-10a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10003",
+      "webp": {
+        "bytes": 4570
+      },
+      "rawHash": "46bb0e500995592304ef3938afdd832cd9dc8630dfb18099701cdceda2690a0d",
+      "webpHash": "411f53dabc7c62fbffd06d563a97e71ee3d727a6f39c366d89900e6accce628b"
+    },
+    {
+      "slug": "redmi-10c",
+      "clean": "Redmi 10C",
+      "year": "2022",
+      "serie": "Redmi Series",
+      "codes": "220333QAG, 220333QBI, 220333QNY, 220333QL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-10c.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_10c-pictures-11418.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_10c-11418.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-10c.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10551",
+      "webp": {
+        "bytes": 4910
+      },
+      "rawHash": "df8a1ac547da17e97e244b3acad28df4c58428257774c870cadebacc0cb2bd89",
+      "webpHash": "18dc5de1b2835dc7a9e71d296122d2461e311b070692e3ae3add08f95bd9c3db"
+    },
+    {
+      "slug": "redmi-10-5g",
+      "clean": "Redmi 10 5G",
+      "year": "2022",
+      "serie": "Redmi Series",
+      "codes": "22041219G, 22041219NY",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_10_5g-pictures-11425.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_10_5g-11425.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Redmi 11 Prime 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-10-prime",
+      "clean": "Redmi 10 Prime",
+      "year": "2021",
+      "serie": "Redmi Series",
+      "codes": "21061119BI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-10-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_10_prime-pictures-11079.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_10_prime-11079.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-10-prime.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7166",
+      "webp": {
+        "bytes": 4308
+      },
+      "rawHash": "696bad7c76a2b8fdd00e017c71cca1967be4d3e30a44f1da1a0c39da22a0bb97",
+      "webpHash": "d8ade2210164e92fb0632857c36c398d9c8582d960e78f9b368a1929506bb907"
+    },
+    {
+      "slug": "redmi-10",
+      "clean": "Redmi 10",
+      "year": "2021",
+      "serie": "Redmi Series",
+      "codes": "21061119AG, 21061119DG, 21061119AL",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_10-pictures-11060.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_10-11060.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Redmi 10 Prime; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-9-power",
+      "clean": "Redmi 9 Power",
+      "year": "2020",
+      "serie": "Redmi Series",
+      "codes": "M2010J19SI, M2010J19SL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-9-power.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_9_power-pictures-10616.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_9_power-10616.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-9-power.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 14158",
+      "webp": {
+        "bytes": 6790
+      },
+      "rawHash": "45d9bdcc27d561ad1bfd6b4479743298a6f120bfcfda0c3d4f8468c797203e7e",
+      "webpHash": "e90636c0f36966e1f69aca369168058ce1022605528f451085ffdb739a14d9c4"
+    },
+    {
+      "slug": "redmi-9t",
+      "clean": "Redmi 9T",
+      "year": "2021",
+      "serie": "Redmi Series",
+      "codes": "J19S, M2010J19SG, M2010J19SY",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_9t-pictures-10670.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_9t-10670.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Redmi 9 Power; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-9at",
+      "clean": "Redmi 9AT",
+      "year": "2020",
+      "serie": "Redmi Series",
+      "codes": "M2006C3LVG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-9a-1.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_9at-pictures-10591.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_9at-10591.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-9at.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6882",
+      "webp": {
+        "bytes": 2730
+      },
+      "rawHash": "402e87b6f220e62ef9fae6b17c8ad21e27622cb84ff58aeb418d76671a0e5f14",
+      "webpHash": "86ac5f4bf6995698853a4059af6ada205073ce3ead6ea121950372c17adc87ac"
+    },
+    {
+      "slug": "redmi-9c",
+      "clean": "Redmi 9C",
+      "year": "2020",
+      "serie": "Redmi Series",
+      "codes": "M2006C3MG, M2006C3MT",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-9c-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_9c-pictures-10278.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_9c-10278.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-9c.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12003",
+      "webp": {
+        "bytes": 5360
+      },
+      "rawHash": "bad05bda6ef2febdd0d4066ea394a681ae066c8c8c257ba481eb59cc0a20a4bf",
+      "webpHash": "d2afd133867e56767c8732a8340d5987b2d9f701a04b66a966f13317021184aa"
+    },
+    {
+      "slug": "redmi-9a",
+      "clean": "Redmi 9A",
+      "year": "2020",
+      "serie": "Redmi Series",
+      "codes": "M2006C3LG, M2006C3LI, M2006C3LC, M2004C3L",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_9a-pictures-10279.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_9a-10279.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Redmi 9AT; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-9",
+      "clean": "Redmi 9",
+      "year": "2020",
+      "serie": "Redmi Series",
+      "codes": "M2004J19G, M2004J19C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-9.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_9-pictures-10233.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_9-10233.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13117",
+      "webp": {
+        "bytes": 5964
+      },
+      "rawHash": "7a97e915c580381c12bb8297f1ade091fd00d83105759b6d2f1ddc128b1336c9",
+      "webpHash": "2484d786dc04551b3f1ae8b4cd21e045f5c9a62bbb7ddc6b9a4fbe05a5f6d9aa"
+    },
+    {
+      "slug": "redmi-8",
+      "clean": "Redmi 8",
+      "year": "2019",
+      "serie": "Redmi Series",
+      "codes": "M1908C3IC, MZB8255IN, M1908C3IG, M1908C3IH",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-8.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_8-pictures-9800.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_8-9800.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9918",
+      "webp": {
+        "bytes": 6212
+      },
+      "rawHash": "00247a9258553b665c7808d511aa80340463b63a1b76892a92d50e38e033c780",
+      "webpHash": "b403a5e79945fd961e2518dae30d5578a49acf097e683199fbafee980612de91"
+    },
+    {
+      "slug": "redmi-8a",
+      "clean": "Redmi 8A",
+      "year": "2019",
+      "serie": "Redmi Series",
+      "codes": "MZB8458IN, M1908C3KG, M1908C3KH",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-8a.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_8a-pictures-9897.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_8a-9897.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-8a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8253",
+      "webp": {
+        "bytes": 3590
+      },
+      "rawHash": "93fab0a09083c6abaaa0f32bafb9b1bcf885599cbff55a937c6c83de39883c2a",
+      "webpHash": "ee9fc5bb491370ef6d9ac1f50ff3669a3587804c90d984401bfa08e3c76e9a66"
+    },
+    {
+      "slug": "redmi-7a",
+      "clean": "Redmi 7A",
+      "year": "2019",
+      "serie": "Redmi Series",
+      "codes": "MZB7995IN, M1903C3EG, M1903C3EH, M1903C3EI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-7a-mzb8008in.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_7a-pictures-9716.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_7a-9716.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-7a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12079",
+      "webp": {
+        "bytes": 6616
+      },
+      "rawHash": "56d5ff2ecb10ef1b43687ed28c008aa3d384d8455667d5b94d2110494a20f452",
+      "webpHash": "5c29f7de52fe33b5c0d56d025861061c1c9963ebf8edd3c18c5ce6d6f00e8ce4"
+    },
+    {
+      "slug": "redmi-7-pro",
+      "clean": "Redmi 7 Pro",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-7",
+      "clean": "Redmi 7",
+      "year": "2019",
+      "serie": "Redmi Series",
+      "codes": "M1810F6LG, M1810F6LH, M1810F6LI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-7.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_7-pictures-9498.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_7-9498.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12969",
+      "webp": {
+        "bytes": 6404
+      },
+      "rawHash": "de1b643411f7154c69d88a629f79c7f882ac1ebd9aba89b457e3b089afe8d64a",
+      "webpHash": "e3571af1d726ec7700a66512fe52830fbc02d887a4bb2cdb1577e43ae62f1d2f"
+    },
+    {
+      "slug": "redmi-6a",
+      "clean": "Redmi 6A",
+      "year": "2018",
+      "serie": "Redmi Series",
+      "codes": "M1804C3CG, M1804C3CH, M1804C3CI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-6a.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_6a-pictures-9217.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_6a-9217.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-6a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7956",
+      "webp": {
+        "bytes": 3574
+      },
+      "rawHash": "206ddd93847b93d0f3aab62d984d7fffbd7c445aa5fc867b0b1b8f40567e078d",
+      "webpHash": "7b39dc3209dcc7bb18a67e83357c997b819a4d670bef4ac7fe300a3b6821177f"
+    },
+    {
+      "slug": "redmi-6-pro",
+      "clean": "Redmi 6 Pro",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-6",
+      "clean": "Redmi 6",
+      "year": "2018",
+      "serie": "Redmi Series",
+      "codes": "M1804C3DG, M1804C3DH, M1804C3DI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-6.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_6-pictures-9237.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_6-9237.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-6.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7692",
+      "webp": {
+        "bytes": 3492
+      },
+      "rawHash": "96d52d68305f85a10769a90e995c16f0556ae7fad749757dc3fe01affd6cc918",
+      "webpHash": "75e1b91936f8ac6b24e0da2b3e57ffe2140f59653af0d7973b6aace2934f5dc8"
+    },
+    {
+      "slug": "redmi-5-plus",
+      "clean": "Redmi 5 Plus",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-5a",
+      "clean": "Redmi 5A",
+      "year": "2017",
+      "serie": "Redmi Series",
+      "codes": "MCG3B, MCI3B",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-5a.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_5a-pictures-8898.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_5a-8898.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-5a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7996",
+      "webp": {
+        "bytes": 4158
+      },
+      "rawHash": "ad5155d2a2d7d95c0eeb57f642b6ea1fbc3de1860111c4ef74308cb2650db6f2",
+      "webpHash": "18faefed8ce170cc56fe7f08ac1c5996d2f402b026a91009f137b2a20c8aa4ac"
+    },
+    {
+      "slug": "redmi-5",
+      "clean": "Redmi 5",
+      "year": "2017",
+      "serie": "Redmi Series",
+      "codes": "MDG1, MDI1",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-5.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_5-pictures-8768.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_5-8768.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12042",
+      "webp": {
+        "bytes": 5936
+      },
+      "rawHash": "67d41d6039d44f56943b20888fa55b40f57b3d84a3b3e3559166a5d144c7da95",
+      "webpHash": "c39a721890b22addaa97b00efc92e4127d463ed99c17c63f57fbf6939903103c"
+    },
+    {
+      "slug": "redmi-4a",
+      "clean": "Redmi 4A",
+      "year": "2016",
+      "serie": "Redmi Series",
+      "codes": "2016117",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-4a-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_4a-pictures-8420.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_4a-8420.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-4a.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9952",
+      "webp": {
+        "bytes": 3918
+      },
+      "rawHash": "ddd126b67f86b0bcc9687b083aebcd454d742e31f7bce0b7d1020e2404c3fbcc",
+      "webpHash": "95c5603d52d82b3cefc5f5d3ab1adb2d12edb8f689029d755fcfeb6db5471013"
+    },
+    {
+      "slug": "redmi-s2",
+      "clean": "Redmi S2",
+      "year": "",
+      "serie": "Redmi Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-go",
+      "clean": "Redmi Go",
+      "year": "2019",
+      "serie": "Redmi Series",
+      "codes": "M1903C3GG, M1903C3GH, M1903C3GI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-go.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_go-pictures-9534.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_go-9534.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-go.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12109",
+      "webp": {
+        "bytes": 5692
+      },
+      "rawHash": "a1f344281250836454a0eabc065f857a6c9c4c5a3ec0909e22947b686ea5422e",
+      "webpHash": "b67bcf9dd3ff3d349ee595f0ff2dd534e1068497a96e06b08d9c029a0d4d3dfb"
+    },
+    {
+      "slug": "redmi-a7-pro",
+      "clean": "Redmi A7 Pro",
+      "year": "2026",
+      "serie": "Redmi A Series",
+      "codes": "25128RN17Y, 25128RN17A, 25128RN17L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-a7-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a7_pro-pictures-14463.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a7_pro-14463.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10480",
+      "webp": {
+        "bytes": 4250
+      },
+      "rawHash": "5323f9da41ce2c6767159803148db0f9129559af1b56cb7eceef4e40129868b1",
+      "webpHash": "90fac4be181fe402af9c5193e26af0457aa3ef9778b4450f08c7e0655eadc84c"
+    },
+    {
+      "slug": "redmi-a5-4g",
+      "clean": "Redmi A5 4G",
+      "year": "2025",
+      "serie": "Redmi A Series",
+      "codes": "25028PC03G, 25028RN03A, 25028RN03I, 25028RN03Y, 25028RN03L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-a5-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a5_4g-pictures-13737.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a5_4g-13737.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a5-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6429",
+      "webp": {
+        "bytes": 3778
+      },
+      "rawHash": "a2f3e0b3cf9eedfaf7ff97d799223fefa616f6410125ed486e1602ca920c9d11",
+      "webpHash": "514e7e3b91996f2ca8e85a8d703d5575991d0cb8445d26c728df56e561184dc6"
+    },
+    {
+      "slug": "redmi-a4-5g",
+      "clean": "Redmi A4 5G",
+      "year": "2024",
+      "serie": "Redmi A Series",
+      "codes": "24116RNC1I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-a4-5g-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a4-pictures-13444.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a4-13444.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a4-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 24845",
+      "webp": {
+        "bytes": 8364
+      },
+      "rawHash": "df1c14ee48aed5838750917739efb0ea146966ae628ffc048c1bf63a308c1c12",
+      "webpHash": "1030cdcbcbe111d5ac8387b28f0e4a8d42fedd08f3b9e374bb9a47e415f26fb4"
+    },
+    {
+      "slug": "redmi-a4",
+      "clean": "Redmi A4",
+      "year": "2024",
+      "serie": "Redmi A Series",
+      "codes": "24116RNC1I",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a4-pictures-13444.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a4-13444.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Redmi A4 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-a3-pro",
+      "clean": "Redmi A3 Pro",
+      "year": "2024",
+      "serie": "Redmi A Series",
+      "codes": "2409BRN2CG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-a3-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a3_pro-pictures-13432.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a3_pro-13432.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a3-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7569",
+      "webp": {
+        "bytes": 4648
+      },
+      "rawHash": "5b9536517651bcf087a1d9d411241ec235aef8ba51c89fb7ccb0294f76dbf5aa",
+      "webpHash": "cbd2bfd1e9a4d453e4a9a581ff735e5d374811ac32b936d012a2a5207ebd6cc0"
+    },
+    {
+      "slug": "redmi-a3x",
+      "clean": "Redmi A3x",
+      "year": "2024",
+      "serie": "Redmi A Series",
+      "codes": "24048RN6CG, 24048RN6CI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-a3x-new.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a3x-pictures-13053.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a3x-13053.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a3x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20905",
+      "webp": {
+        "bytes": 4652
+      },
+      "rawHash": "553fb010a3b0c8937adb7c1483afafb123923d6e44066218f1ea2199cef00652",
+      "webpHash": "cb3336fef3d84ace2024fdc1bfa8ae4689a2f7ed293df17ebbf1ac7091e0a2c6"
+    },
+    {
+      "slug": "redmi-a3",
+      "clean": "Redmi A3",
+      "year": "2024",
+      "serie": "Redmi A Series",
+      "codes": "23129RN51X, 23129RN51H, 2312CRNCCL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-a3.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a3-pictures-12822.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a3-12822.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11566",
+      "webp": {
+        "bytes": 7516
+      },
+      "rawHash": "b4abda1f3742e9e1ce77433bd0a898ca33defc169d6d6da8f828caa57790755c",
+      "webpHash": "f3b57c701118182081504ab6e517a0959eb426a3a98b15cdfbb7d6ef5074af3f"
+    },
+    {
+      "slug": "redmi-a2-plus",
+      "clean": "Redmi A2 Plus",
+      "year": "",
+      "serie": "Redmi A Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-a2",
+      "clean": "Redmi A2",
+      "year": "2023",
+      "serie": "Redmi A Series",
+      "codes": "23028RN4DG, 23026RN54G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-a2-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a2-pictures-12124.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a2-12124.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7493",
+      "webp": {
+        "bytes": 4428
+      },
+      "rawHash": "d3e8448ce3e22b9577545e1e5f2afc0fa3a181e75a85cd1d1c63bc8395996d5d",
+      "webpHash": "1aa66827b4c12effdd14a2c8f61712f8659218dda4762636694520855cb0cb42"
+    },
+    {
+      "slug": "redmi-a1-plus",
+      "clean": "Redmi A1 Plus",
+      "year": "2022",
+      "serie": "Redmi A Series",
+      "codes": "220733SFG, 220733SFH",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-a1-plus-new.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a1+-pictures-11909.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a1+-11909.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a1-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7029",
+      "webp": {
+        "bytes": 4036
+      },
+      "rawHash": "fa14a7a685470d104c69e6568d4187bf4b6c1e920ae41372498d35f65b0ac76c",
+      "webpHash": "fdc30684019c5f6428e45226db205d56e73c51777b7152ba9fd470dffde59ec4"
+    },
+    {
+      "slug": "redmi-a1",
+      "clean": "Redmi A1",
+      "year": "2022",
+      "serie": "Redmi A Series",
+      "codes": "220733SI, 220733SG, 220733SL, 220743FI, 220733SH",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-a1.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_a1-pictures-11848.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_a1-11848.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-a1.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8579",
+      "webp": {
+        "bytes": 5070
+      },
+      "rawHash": "3e6490633453a1564d67fbfd76fcf65e14c7f10fb91eaa75b629013430ffce78",
+      "webpHash": "e12f072a83413871b6951bcff42c818f19ba19d31d61d5bab4f753da1a5ccff3"
+    },
+    {
+      "slug": "redmi-k90-pro-max",
+      "clean": "Redmi K90 Pro Max",
+      "year": "2025",
+      "serie": "Redmi K Series",
+      "codes": "25102RKBEC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k90-pro-max.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k90_pro_max_5g-pictures-14252.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k90_pro_max_5g-14252.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k90-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10274",
+      "webp": {
+        "bytes": 4248
+      },
+      "rawHash": "87d79da3107fa4281c59e7825011ca89980942e1f1c6a6a31447fa56778a8182",
+      "webpHash": "1a50f3a32e2e7af284c22cd438980aa01c4873d7dc55a3bc2409688515371f37"
+    },
+    {
+      "slug": "redmi-k90-max",
+      "clean": "Redmi K90 Max",
+      "year": "2026",
+      "serie": "Redmi K Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k90-max-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k90_max_5g-pictures-14618.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k90_max_5g-14618.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-k90-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10196",
+      "webp": {
+        "bytes": 4420
+      },
+      "rawHash": "b9dfb0aa58e6bf334dafa2fd7cec7419f51de65e919d7fb2e31df111e6c5f96f",
+      "webpHash": "d0cbffd2128b6a0702a4653339e179ad935946f63c91571674c8fc37c2f7bf00"
+    },
+    {
+      "slug": "redmi-k90",
+      "clean": "Redmi K90",
+      "year": "2025",
+      "serie": "Redmi K Series",
+      "codes": "2510DRK44C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-90.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k90_5g-pictures-14280.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k90_5g-14280.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k90.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10607",
+      "webp": {
+        "bytes": 4692
+      },
+      "rawHash": "61653f553161d9ffa137c3345741d3a560ef6134263ba4dca13355773ae33e85",
+      "webpHash": "580a11a83eb060e726759bcaadcc8eb5be31e66e6186c38d57f6a51eb7500001"
+    },
+    {
+      "slug": "redmi-k80-pro",
+      "clean": "Redmi K80 Pro",
+      "year": "2024",
+      "serie": "Redmi K Series",
+      "codes": "24122RKC7C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k80-pro-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k80_pro-pictures-13524.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k80_pro-13524.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k80-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 5950",
+      "webp": {
+        "bytes": 3162
+      },
+      "rawHash": "967facdb635b2bdae0282f493e63c3c67ddfd560913391c8e7119358b8f290df",
+      "webpHash": "afc7a215a8b3ca6f673192d618c31083ff5cd5375429d0cfd20256cba6d2f857"
+    },
+    {
+      "slug": "redmi-k80",
+      "clean": "Redmi K80",
+      "year": "2024",
+      "serie": "Redmi K Series",
+      "codes": "24117RK2CC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k80-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k80-pictures-13525.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k80-13525.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k80.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6724",
+      "webp": {
+        "bytes": 3624
+      },
+      "rawHash": "152cbf6f5d9e3ee4958165d0cf47ed79d6e7114d2bce259097a15d1bdb07b69b",
+      "webpHash": "ec12c5c8a69ed6a8e728bf3416b7faf8a9402385803e0d75dd48bc196e9f1b5e"
+    },
+    {
+      "slug": "redmi-k70-ultra",
+      "clean": "Redmi K70 Ultra",
+      "year": "2024",
+      "serie": "Redmi K Series",
+      "codes": "2407FRK8EC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k70-ultra-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k70_ultra-pictures-13215.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k70_ultra-13215.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k70-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6623",
+      "webp": {
+        "bytes": 4276
+      },
+      "rawHash": "d7992d8975a1b3a53a58267158bd516d81dc9012305873b57436251485c1bbe0",
+      "webpHash": "1e60b76f38d1e1e741c312ee8596c6094a318a8c3ab0116390c1facd4aa68c6c"
+    },
+    {
+      "slug": "redmi-k70-pro",
+      "clean": "Redmi K70 Pro",
+      "year": "2023",
+      "serie": "Redmi K Series",
+      "codes": "23117RK66C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k70-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k70_pro-pictures-12714.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k70_pro-12714.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k70-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8070",
+      "webp": {
+        "bytes": 4864
+      },
+      "rawHash": "51f9c1d7c4a8c71dab3cdefffa5e6d9e65ef62f3640265161dacfd214a1f8fe7",
+      "webpHash": "d4fb22598ecc73342289f55dc532c1c40753fa971b1b3f2dda91611c2a380631"
+    },
+    {
+      "slug": "redmi-k70e",
+      "clean": "Redmi K70E",
+      "year": "2023",
+      "serie": "Redmi K Series",
+      "codes": "2311DRK48C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k70e.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k70e-pictures-12716.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k70e-12716.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k70e.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6815",
+      "webp": {
+        "bytes": 4110
+      },
+      "rawHash": "c935d81f9b5abd6d4e5367d6b17117fc62431fa33b93fcb707f58262346a999d",
+      "webpHash": "664643cc95c8668b34e23fd7cfb1601ce4ab3d983caacc649bf6b202b4ac5237"
+    },
+    {
+      "slug": "redmi-k70",
+      "clean": "Redmi K70",
+      "year": "2023",
+      "serie": "Redmi K Series",
+      "codes": "23113RKC6C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k70.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k70-pictures-12715.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k70-12715.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k70.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7432",
+      "webp": {
+        "bytes": 4480
+      },
+      "rawHash": "816c8cad4f5fb008c00339519a601f17fad1fb33fcd67fdf76163824b4cc9a8d",
+      "webpHash": "afb1ac9331d2da68b97bac2cab47dae5f3a33ca51eaa31f2eb55f45560fb2012"
+    },
+    {
+      "slug": "redmi-k60-ultra",
+      "clean": "Redmi K60 Ultra",
+      "year": "2023",
+      "serie": "Redmi K Series",
+      "codes": "23078RKD5C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k60-ultra.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k60_ultra-pictures-12470.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k60_ultra-12470.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k60-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8765",
+      "webp": {
+        "bytes": 5496
+      },
+      "rawHash": "1cd9f2abb623389cf32cb9912c8b123e194a4d869819e528af1c1b08c9f185c6",
+      "webpHash": "206022fc11ab941c28113b8450cd789d5cbb9bfb0c545cdfa829191300d32267"
+    },
+    {
+      "slug": "redmi-k60-pro",
+      "clean": "Redmi K60 Pro",
+      "year": "2023",
+      "serie": "Redmi K Series",
+      "codes": "22127RK46C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k60-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k60_pro-pictures-12046.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k60_pro-12046.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k60-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6147",
+      "webp": {
+        "bytes": 3208
+      },
+      "rawHash": "d1c8c15f34091024f5c31ffd17d85a69261facf4a4ad98334f32bb10d6e67f18",
+      "webpHash": "867e6bd8e2ccbbc59b16af9fd4478f31e10e03ea7602d217600c7c9741caeb19"
+    },
+    {
+      "slug": "redmi-k60",
+      "clean": "Redmi K60",
+      "year": "2023",
+      "serie": "Redmi K Series",
+      "codes": "23013RK75C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k60.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k60-pictures-11975.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k60-11975.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k60.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7956",
+      "webp": {
+        "bytes": 4772
+      },
+      "rawHash": "ff500a23fc3129d4f550b3cc1eadf24988719212e7bb11b7f42a00f14329d3e2",
+      "webpHash": "c299827ae97eef1cef33652e7f8c7b10f56f197963cbac2d1be2cf3e6eb163e6"
+    },
+    {
+      "slug": "redmi-k50-ultra",
+      "clean": "Redmi K50 Ultra",
+      "year": "2022",
+      "serie": "Redmi K Series",
+      "codes": "22081212C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k50-ultra.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k50_ultra-pictures-11580.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k50_ultra-11580.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k50-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8693",
+      "webp": {
+        "bytes": 5758
+      },
+      "rawHash": "6ca1a5057cf8a0a6e5297c10b36848fc2c4fa884bb7243915f75d3f7c69f3d0b",
+      "webpHash": "964bbbc35043925864309f3dfa45f79fc11b2f5ac5d9f5cbc9a3369ecc88b520"
+    },
+    {
+      "slug": "redmi-k50-pro",
+      "clean": "Redmi K50 Pro",
+      "year": "2022",
+      "serie": "Redmi K Series",
+      "codes": "22021211RC, 22011211C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k50-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k50_pro-pictures-11372.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k50_pro-11372.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k50-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15246",
+      "webp": {
+        "bytes": 8044
+      },
+      "rawHash": "6c07a57f648dadf769002e3f89a923e228a5a753acb81c4fa2b3425a0b08ea24",
+      "webpHash": "328814b15fc8ac6dbe7842dfddf54cae27a3d9ebf6dd2e238236c1b4293c0641"
+    },
+    {
+      "slug": "redmi-k50i",
+      "clean": "Redmi K50i",
+      "year": "2022",
+      "serie": "Redmi K Series",
+      "codes": "22041216I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k50i-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k50i-pictures-11653.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k50i-11653.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k50i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8275",
+      "webp": {
+        "bytes": 5126
+      },
+      "rawHash": "9dcd882b1dbc303dd235873daed7c49d0419e6f00f91f49b9f1c68f0422f642b",
+      "webpHash": "c8a89823d5a4c1542da281bd479a21d3df106d817a27b14714e9d81ee1ae8434"
+    },
+    {
+      "slug": "redmi-k50",
+      "clean": "Redmi K50",
+      "year": "2022",
+      "serie": "Redmi K Series",
+      "codes": "22041211AC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k50.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k50-pictures-11430.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k50-11430.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k50.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15459",
+      "webp": {
+        "bytes": 8126
+      },
+      "rawHash": "cae27f72ee436a07f641763eca95f1fb548e52d44691f5d74372d5269fe31622",
+      "webpHash": "62cb5ba05fc7b25de029e3ff1063adbf1da9a9afef49ad52497996a3700e929d"
+    },
+    {
+      "slug": "redmi-k50-gaming",
+      "clean": "Redmi K50 Gaming",
+      "year": "2022",
+      "serie": "Redmi K Series",
+      "codes": "21121210C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k50-gaming.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k50_gaming-pictures-11362.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k50_gaming-11362.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k50-gaming.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10733",
+      "webp": {
+        "bytes": 6974
+      },
+      "rawHash": "78c647e50d0536f81f9a1dec02f21a2cd64d6fcbc33d8045fb38886802350613",
+      "webpHash": "89720dc1714b3e0cbe8149cb3c793a7cae96c12ec79359abf2c6debe12ccd747"
+    },
+    {
+      "slug": "redmi-k40s",
+      "clean": "Redmi K40s",
+      "year": "2022",
+      "serie": "Redmi K Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k40s.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k40s-pictures-11431.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k40s-11431.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-k40s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 16473",
+      "webp": {
+        "bytes": 9454
+      },
+      "rawHash": "e62ecbc2d782c99620a9fcee968287f946d022672c1f8712675f9a1da83cc56e",
+      "webpHash": "50ecd7f90ee2a5d30c8c832c59baa5550852ca58ac1039554cd118be2747344a"
+    },
+    {
+      "slug": "redmi-k40-pro-plus",
+      "clean": "Redmi K40 Pro Plus",
+      "year": "2021",
+      "serie": "Redmi K Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k40-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k40_pro+-pictures-10752.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k40_pro+-10752.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-k40-pro-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7232",
+      "webp": {
+        "bytes": 4346
+      },
+      "rawHash": "67ad56a41d30666190cd82ba99cf6e9102954368f3e3666c03c1ca18edb4ad39",
+      "webpHash": "f274557120e0ec1a793b3a01ab17428ddcf058f305a1d5e50adcc7fbde9d46ad"
+    },
+    {
+      "slug": "redmi-k40-pro",
+      "clean": "Redmi K40 Pro",
+      "year": "2021",
+      "serie": "Redmi K Series",
+      "codes": "M2012K11C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k40-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k40_pro-pictures-10727.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k40_pro-10727.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k40-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6971",
+      "webp": {
+        "bytes": 3984
+      },
+      "rawHash": "4ff48cd4d595021d807abc5fde2279545a747ba3be8d4d5de8d756fd5c7307cf",
+      "webpHash": "fa5a164671d9726f459e5ab092e253414ebef30c6cc1bbea53cd849af0006584"
+    },
+    {
+      "slug": "redmi-k40",
+      "clean": "Redmi K40",
+      "year": "2021",
+      "serie": "Redmi K Series",
+      "codes": "M2012K11AC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k40.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k40-pictures-10728.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k40-10728.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k40.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6442",
+      "webp": {
+        "bytes": 3768
+      },
+      "rawHash": "c6d2573ded7ed7f80de429c13f2709f0dd82ee3d100ddf73932ce4438ee2072e",
+      "webpHash": "c5e05e569ae937f68076eed7913d5f6693c4dda451940d119a39827a3719435f"
+    },
+    {
+      "slug": "redmi-k30-ultra",
+      "clean": "Redmi K30 Ultra",
+      "year": "2020",
+      "serie": "Redmi K Series",
+      "codes": "M2006J10C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k30-ultra.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k30_ultra-pictures-10349.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k30_ultra-10349.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k30-ultra.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8375",
+      "webp": {
+        "bytes": 3992
+      },
+      "rawHash": "2f93f186d4d6ec7a08ce5994bab89df9ca344d33c897ee05702a914583550c62",
+      "webpHash": "799de67c33f6df3cbd80f24cb00aee82ef3def45216bafe164e9579919b375d5"
+    },
+    {
+      "slug": "redmi-k30s",
+      "clean": "Redmi K30S",
+      "year": "2020",
+      "serie": "Redmi K Series",
+      "codes": "M2007J3SC",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k30s-pictures-10517.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k30s-10517.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Xiaomi Mi 10T 5G; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-k30i",
+      "clean": "Redmi K30i",
+      "year": "2020",
+      "serie": "Redmi K Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k30i-5g-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k30i_5g-pictures-10200.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k30i_5g-10200.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-k30i.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9541",
+      "webp": {
+        "bytes": 4266
+      },
+      "rawHash": "e47cf78544be66beb678bcec6e9be9aa72f2375fcb871dbac53961441038c557",
+      "webpHash": "8bf467941a00a6189d81502a87b23893551e9e1ce6b9bf45059a93d4cef7239f"
+    },
+    {
+      "slug": "redmi-k30-pro",
+      "clean": "Redmi K30 Pro",
+      "year": "2020",
+      "serie": "Redmi K Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k30-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k30_pro-pictures-10140.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k30_pro-10140.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-k30-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10559",
+      "webp": {
+        "bytes": 7088
+      },
+      "rawHash": "de19099323cda96816dc5136b2fe35906780c33a4d574d197c18e24e90fc8820",
+      "webpHash": "087424e14c19d591e3e702e1e78e27200cb06fbbca3043b9c8229a35a43104d0"
+    },
+    {
+      "slug": "redmi-k30",
+      "clean": "Redmi K30",
+      "year": "2019",
+      "serie": "Redmi K Series",
+      "codes": "M1912G7BE, M1912G7BC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k30.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k30-pictures-9991.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k30-9991.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k30.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6306",
+      "webp": {
+        "bytes": 3610
+      },
+      "rawHash": "5204d0daf935984f1333ac42f8be37c11a386bac0bf2ddc54171940806d879e3",
+      "webpHash": "80e8a9422694c8f013bc39e01fb1a07f78b047f42d05e788378b806ed1585158"
+    },
+    {
+      "slug": "redmi-k20-pro",
+      "clean": "Redmi K20 Pro",
+      "year": "2019",
+      "serie": "Redmi K Series",
+      "codes": "M1903F11I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k20pro-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k20_pro-pictures-9708.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k20_pro-9708.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-k20-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13978",
+      "webp": {
+        "bytes": 6396
+      },
+      "rawHash": "25107e4e0f1c74b104ead411d7a803700032a6e6af34f923779c4d21d335f78a",
+      "webpHash": "3d68694cd54693bb9d91d49970f29b622edb0cd975b5de4d14b9688687bb1e8d"
+    },
+    {
+      "slug": "redmi-k20",
+      "clean": "Redmi K20",
+      "year": "2019",
+      "serie": "Redmi K Series",
+      "codes": "M1903F10I",
+      "fotoUrl": "",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_k20-pictures-9720.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_k20-9720.php",
+      "fotonota": "",
+      "pend": [
+        "Foto repetida con Redmi K20 Pro; marcada pendiente para no reutilizar"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-15-pro-plus-5g",
+      "clean": "Redmi Note 15 Pro Plus 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-15-pro-5g",
+      "clean": "Redmi Note 15 Pro 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-15-se-5g",
+      "clean": "Redmi Note 15 SE 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-15-5g",
+      "clean": "Redmi Note 15 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-15-4g",
+      "clean": "Redmi Note 15 4G",
+      "year": "2026",
+      "serie": "Redmi Note Series",
+      "codes": "2510DRA23E, 2510DRA23G, 2510DRA23L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-15-4g-global.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_15-pictures-14323.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_15-14323.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-15-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10375",
+      "webp": {
+        "bytes": 4454
+      },
+      "rawHash": "0c2b1b50d05d2829f985299410c2b2ea9fc098b8874b3df7ab060bd50c97796f",
+      "webpHash": "704ae82f0c4b16dbaac19cf395a3b355838e2c9e02fe55a2af70dca2f3bed2f2"
+    },
+    {
+      "slug": "redmi-note-14-pro-plus-5g",
+      "clean": "Redmi Note 14 Pro Plus 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-14-pro-5g",
+      "clean": "Redmi Note 14 Pro 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-14-pro-4g",
+      "clean": "Redmi Note 14 Pro 4G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-14s",
+      "clean": "Redmi Note 14S",
+      "year": "2025",
+      "serie": "Redmi Note Series",
+      "codes": "2502FRA65G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-14s.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_14s-pictures-13730.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_14s-13730.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-14s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6583",
+      "webp": {
+        "bytes": 3896
+      },
+      "rawHash": "e65ac513e9833fa9eabc0ee60d1df5876afc05f4e8c465bc76622e0beef716c3",
+      "webpHash": "a4368f5bec2df55fa5d79a763b232eeaa235ed746e5ed678e85401e4c963edd0"
+    },
+    {
+      "slug": "redmi-note-14-5g",
+      "clean": "Redmi Note 14 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-14-4g",
+      "clean": "Redmi Note 14 4G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-13r-pro",
+      "clean": "Redmi Note 13R Pro",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "2311FRAFDC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-13r-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_13r_pro-pictures-12697.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_13r_pro-12697.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-13r-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9058",
+      "webp": {
+        "bytes": 5508
+      },
+      "rawHash": "156c0231569e54835269209f651ce9dd0605844e86b220e4800ce7dbf90bd8c3",
+      "webpHash": "688c988c029acc5f689ae11cc90aaa91c4d62776822a2b21f6cd6f860b5e0916"
+    },
+    {
+      "slug": "redmi-note-13-pro-4g",
+      "clean": "Redmi Note 13 Pro 4G",
+      "year": "2024",
+      "serie": "Redmi Note Series",
+      "codes": "23117RA68G, 2312FPCA6G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-13-pro-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_13_pro_4g-pictures-12749.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_13_pro_4g-12749.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-13-pro-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9165",
+      "webp": {
+        "bytes": 3566
+      },
+      "rawHash": "8df85a3d95147684981c8adc8ef5ab331bdc9f181b6c35e3bf30de86796cf4bd",
+      "webpHash": "81e0a5efa88b943e799af5fa04359ee421179de082390e8e0ff490291eccecfa"
+    },
+    {
+      "slug": "redmi-note-13-5g",
+      "clean": "Redmi Note 13 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-13-4g",
+      "clean": "Redmi Note 13 4G",
+      "year": "2024",
+      "serie": "Redmi Note Series",
+      "codes": "23129RAA4G, 23124RA7EO, 23129RA5FL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-13-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_13_4g-pictures-12750.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_13_4g-12750.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-13-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9400",
+      "webp": {
+        "bytes": 3594
+      },
+      "rawHash": "d9ba5e950572679210ad0586ee4ae48829ee5daa28e3f8d2a66ca60f618710ac",
+      "webpHash": "957b310b71fb70565ca7de9dde379bbf3670130ab65b2f630b80c6164db1ebb7"
+    },
+    {
+      "slug": "redmi-note-12r-pro",
+      "clean": "Redmi Note 12R Pro",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "22101317C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12r-pro-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12r_pro-pictures-12245.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12r_pro-12245.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12r-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7164",
+      "webp": {
+        "bytes": 4514
+      },
+      "rawHash": "d7efdfd90fab4ad783be035a02a07164df741f703275d971b221440de3c61e1c",
+      "webpHash": "e54950af8171ce4d3ef79d4874696cf44f913b68a271a94d917b6a576ce9b4df"
+    },
+    {
+      "slug": "redmi-note-12r",
+      "clean": "Redmi Note 12R",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "23076RA4BC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12r.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12r-pictures-12392.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12r-12392.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7959",
+      "webp": {
+        "bytes": 5022
+      },
+      "rawHash": "bc0f53f94a33afaa9695e0d84a294dd84a5a7e6b3006424d32c8178422d4e823",
+      "webpHash": "c9067abe22f19c4a37695f120f7f71981af595b62e206032e71061019e744266"
+    },
+    {
+      "slug": "redmi-note-12t-pro",
+      "clean": "Redmi Note 12T Pro",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "23054RA19C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12t-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12t_pro-pictures-12298.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12t_pro-12298.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10114",
+      "webp": {
+        "bytes": 6220
+      },
+      "rawHash": "8675ad0a3d5d57dde6a3ed112b3b3e4b12649f147700cf97fa5b68cfb7566287",
+      "webpHash": "2ed38e4cee7133a4c8b1f5444feb31ac27b32339a30b4b9d8407109bf8dbfc9f"
+    },
+    {
+      "slug": "redmi-note-12s",
+      "clean": "Redmi Note 12S",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "2303CRA44A, 23030RAC7Y, 2303ERA42L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12s.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12s-pictures-12218.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12s-12218.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9725",
+      "webp": {
+        "bytes": 6316
+      },
+      "rawHash": "b2c9c7e9c3467d25f6320fc2396f2fc7f6b99550372f009f73f23ab235e46c28",
+      "webpHash": "1aa63e300ae082e37c85532f73e771de3007646db5f50fdf42a64355d16b12f8"
+    },
+    {
+      "slug": "redmi-note-12-turbo",
+      "clean": "Redmi Note 12 Turbo",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-12-pro-speed",
+      "clean": "Redmi Note 12 Pro Speed",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "22101320C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12-pro-speed.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12_pro_speed-pictures-12045.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12_pro_speed-12045.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12-pro-speed.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7626",
+      "webp": {
+        "bytes": 4474
+      },
+      "rawHash": "e241ef1cbd972c897b5bd4ad943597dde8ddc74ac875ece9933c802ba5bc9051",
+      "webpHash": "dac9b7c0b6c1ed178dec4bcad4a2d37ddfe4b82a838a7645734e1ee97d5c5c5d"
+    },
+    {
+      "slug": "redmi-note-12-pro-plus",
+      "clean": "Redmi Note 12 Pro Plus",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "22101316UCP, 22101316UG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12_pro+-pictures-11954.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12_pro+-11954.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12-pro-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9317",
+      "webp": {
+        "bytes": 6194
+      },
+      "rawHash": "8d347a5c1bfe3d24fdf3db8b4acd912e494fa951ec1bad065e7447a6ecfe6c37",
+      "webpHash": "22fa40d35483d0dd74ba73435d589de1b2af6076be1bae620ed74dcff0d45bc8"
+    },
+    {
+      "slug": "redmi-note-12-pro-5g",
+      "clean": "Redmi Note 12 Pro 5G",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "22101316C, 22101316I, 23013RK75C, 22101316G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12_pro-pictures-11955.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12_pro-11955.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10487",
+      "webp": {
+        "bytes": 6812
+      },
+      "rawHash": "050d87ebaf87cfebf4aecb01b31f4054e348d1c6eecaf048cb6721a37042dcf6",
+      "webpHash": "c434e785743debedf77bbbbcd311401e8797186c3df031e87f76cc32b7df0599"
+    },
+    {
+      "slug": "redmi-note-12-pro-4g",
+      "clean": "Redmi Note 12 Pro 4G",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "‎2209116AG, 2209116AG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12-pro-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12_pro_4g-pictures-12209.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12_pro_4g-12209.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12-pro-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9506",
+      "webp": {
+        "bytes": 5954
+      },
+      "rawHash": "1df142a3385066d8a2757472386936ac9325479eec669bda8c519fc532816457",
+      "webpHash": "834016d40ea17476a2fedcfd73d8a2b81e6cf8d455b632067064169021d7f6d3"
+    },
+    {
+      "slug": "redmi-note-11se",
+      "clean": "Redmi Note 11SE",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11se.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11se-pictures-11551.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11se-11551.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11se.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 15479",
+      "webp": {
+        "bytes": 7694
+      },
+      "rawHash": "d567aa54a131b5a052bece33559d823c1abe904f97dc6ebd34275d816c65e074",
+      "webpHash": "c4f4636e4234741e8ae03c08b6272b19b61f963bc96fc2d26ea038b64cba0798"
+    },
+    {
+      "slug": "redmi-note-11e",
+      "clean": "Redmi Note 11E",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "22041219C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11e.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11e-pictures-11396.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11e-11396.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11e.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9187",
+      "webp": {
+        "bytes": 5764
+      },
+      "rawHash": "344261469fddc8bde50e605f814aa36383a8f3d7ec0928e15302b2a078180964",
+      "webpHash": "111c0b3dde61af915a789ba3c02c5fcfe0a23ca0c764f88c95201ec3ac80c125"
+    },
+    {
+      "slug": "redmi-note-11s-5g",
+      "clean": "Redmi Note 11S 5G",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "22031116BG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11s-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11s_5g-pictures-11419.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11s_5g-11419.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11s-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12973",
+      "webp": {
+        "bytes": 5896
+      },
+      "rawHash": "7223ae07e2865a0ae97c7fcf21eb5a96c8118768f44d056833d5ed124a5a8453",
+      "webpHash": "72be8c1622e80f5763213bd7be90bbb42c27707331378ee863b022a98f0ae03e"
+    },
+    {
+      "slug": "redmi-note-11s-4g",
+      "clean": "Redmi Note 11S 4G",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "2201117SG, 2201117SI, 2201117SY, 2201117SL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11s-global.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11s-pictures-11335.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11s-11335.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11s-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8464",
+      "webp": {
+        "bytes": 5116
+      },
+      "rawHash": "bbca7a5242cbccfef70728479a94d398619efe729caf10e8212e6cf87fc25161",
+      "webpHash": "a58567952ca92e01e28d5f4fcd3b43d21bfca37bec9a1b78051326a9d5852d07"
+    },
+    {
+      "slug": "redmi-note-11t-pro-plus",
+      "clean": "Redmi Note 11T Pro Plus",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "22041216UC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11t-pro-plus.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11t_pro+-pictures-11549.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11t_pro+-11549.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11t-pro-plus.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12391",
+      "webp": {
+        "bytes": 6020
+      },
+      "rawHash": "b353a02f512ce2a80cbe86c6fd3f961ba23addaa9eae8eb78f214d1d2208f3f8",
+      "webpHash": "07d01d2d8e5c8c7b984149625570c5e69119e679e23a87947efd448b2f2e7c5d"
+    },
+    {
+      "slug": "redmi-note-11t-pro",
+      "clean": "Redmi Note 11T Pro",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "22041216C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11t-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11t_pro-pictures-11550.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11t_pro-11550.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11t-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12100",
+      "webp": {
+        "bytes": 5980
+      },
+      "rawHash": "2ad718553576172e68e807c32c3ea8e467e12837b145f07a863cc3235652c9c2",
+      "webpHash": "877fc3ba1fd15198d00f7fc4cd6556271054d617f4592cfd5d8ba2b83462349d"
+    },
+    {
+      "slug": "redmi-note-11t-5g",
+      "clean": "Redmi Note 11T 5G",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "21091116AI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11t-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11t_5g-pictures-11217.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11t_5g-11217.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11t-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12791",
+      "webp": {
+        "bytes": 8944
+      },
+      "rawHash": "b03b7e4ac71e78c371b4303f1c9cdd447426653b35468da42c460bf4b82323a0",
+      "webpHash": "27743abd7e7b42f9f3c01e016fdf0ccf09057408b9cade45a4d712c1c0dc3fbb"
+    },
+    {
+      "slug": "redmi-note-11-pro-plus-5g",
+      "clean": "Redmi Note 11 Pro Plus 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-11-pro-5g",
+      "clean": "Redmi Note 11 Pro 5G",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "21091116I, 2201116SG, 2201116SR",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11-pro-5g-global.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11_pro_5g-pictures-11333.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11_pro_5g-11333.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8483",
+      "webp": {
+        "bytes": 5114
+      },
+      "rawHash": "ea5812ef19a0585ff9391220a899aeca5cc0035d1f279378e0292aa239841f5e",
+      "webpHash": "d63a60ea74d642d1abf7554bbce6e477a6c69b82e2d2da2535500107ee266b2e"
+    },
+    {
+      "slug": "redmi-note-11-pro",
+      "clean": "Redmi Note 11 Pro",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "2201116TG, 2201116TI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11-pro-global.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11_pro-pictures-11334.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11_pro-11334.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7718",
+      "webp": {
+        "bytes": 4608
+      },
+      "rawHash": "76b81c4d68364a3812eda361878ceb788c5ebea4db0ca392ad943663c61e3433",
+      "webpHash": "7ec9d18528269246f250de5d2066e93c02cb33e276da503814eef7bb54843fa1"
+    },
+    {
+      "slug": "redmi-note-11",
+      "clean": "Redmi Note 11",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-10t-5g",
+      "clean": "Redmi Note 10T 5G",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "M2103K19I, M2103K19Y, 22021119KR",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-10t-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_10t_5g-pictures-11008.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_10t_5g-11008.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-10t-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11010",
+      "webp": {
+        "bytes": 7508
+      },
+      "rawHash": "81e115b033805ec8e09318d0752616e08cace5a33715b4c4eb9e3bafd50437e0",
+      "webpHash": "52cf2870e38645761e5d340dd244aea407160b4138bd0c4b7f7b6372167cac56"
+    },
+    {
+      "slug": "redmi-note-10-5g",
+      "clean": "Redmi Note 10 5G",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "M2103K19G, M2103K19C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note10-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_10_5g-pictures-10768.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_10_5g-10768.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-10-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7428",
+      "webp": {
+        "bytes": 4486
+      },
+      "rawHash": "bb04e5e7c237fa72fae914440f539706cc766db52d5913e956f181545284d12b",
+      "webpHash": "6451b7524d4fe0d09adc7410965de09d3a6c0c912d61e9063ff5a59d39630b57"
+    },
+    {
+      "slug": "redmi-note-10-lite",
+      "clean": "Redmi Note 10 Lite",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "M2002F4LG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-10-lite.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_10_lite-pictures-11137.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_10_lite-11137.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-10-lite.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11054",
+      "webp": {
+        "bytes": 7172
+      },
+      "rawHash": "e9cb62ebac57613f9455ab0d0a827716acf2e2f25d338529dafc5c442ac2a119",
+      "webpHash": "fbf63d04c26b0dd19c89eb057b3973540b4cc76da793bf848027a1891ac62a8b"
+    },
+    {
+      "slug": "redmi-note-10s",
+      "clean": "Redmi Note 10s",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "M2101K7BG, M2101K7BI, M2101K7BNY, M2101K7BL",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note10s.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_10s-pictures-10769.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_10s-10769.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-10s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6724",
+      "webp": {
+        "bytes": 4138
+      },
+      "rawHash": "4872f8211e029f3b8263b50867143f1793f7a63c2f05c109887629285d446676",
+      "webpHash": "54ffcdf421086724f4d31fe56d6305eb8b9a0649cf7108da879a81abaa578f8f"
+    },
+    {
+      "slug": "redmi-note-10",
+      "clean": "Redmi Note 10",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "M2101K7AI, M2101K7AG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note10--.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_10-pictures-10247.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_10-10247.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-10.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7177",
+      "webp": {
+        "bytes": 4494
+      },
+      "rawHash": "c056648af6e1c1103fcaca33baae2e98b82933187462e83ae4f50828281f2a1f",
+      "webpHash": "2d9ddf5bee46d3017b9669f7636da931bc3c5d1cb165cfb6450207fd88f49f4e"
+    },
+    {
+      "slug": "redmi-note-9-pro-5g",
+      "clean": "Redmi Note 9 Pro 5G",
+      "year": "2020",
+      "serie": "Redmi Note Series",
+      "codes": "M2007J17C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note9-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_9_pro_5g-pictures-10582.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_9_pro_5g-10582.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-9-pro-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6782",
+      "webp": {
+        "bytes": 3960
+      },
+      "rawHash": "35be9eba8db4a48bfde89781157a8c23f7a47d3a7117bcbb06a3b740adadb91f",
+      "webpHash": "c208d4656a6b647f05d575eb1f6573351cb6011dd7c333ca58043d4296a95cd5"
+    },
+    {
+      "slug": "redmi-note-9-pro",
+      "clean": "Redmi Note 9 Pro",
+      "year": "2020",
+      "serie": "Redmi Note Series",
+      "codes": "M2003J6B2G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-9-pro-global-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_9_pro-pictures-10217.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_9_pro-10217.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-9-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 17092",
+      "webp": {
+        "bytes": 7898
+      },
+      "rawHash": "4b95ffccbbdaa2f0f5fbcbbb7ea82b54fc8e0b0376a4b743d0d89f09d1b55698",
+      "webpHash": "16deb2993b25c0320d5b0894e7c5017846497843856739fa0ab489d624c2a27d"
+    },
+    {
+      "slug": "redmi-note-9s",
+      "clean": "Redmi Note 9S",
+      "year": "2020",
+      "serie": "Redmi Note Series",
+      "codes": "M2003J6A1G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-9-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_9s-pictures-10147.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_9s-10147.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-9s.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12382",
+      "webp": {
+        "bytes": 8134
+      },
+      "rawHash": "659d52541378096749064421cbc9fad32376e7f5862839ed49da77ee7b3c01e0",
+      "webpHash": "da585e871a068b73dd51169ed9ac0e597a120d7a0c32712b34543d671940c96a"
+    },
+    {
+      "slug": "redmi-note-9t",
+      "clean": "Redmi Note 9T",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "M2007J22G, J22",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-9t-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_9t-pictures-10661.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_9t-10661.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-9t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8066",
+      "webp": {
+        "bytes": 4100
+      },
+      "rawHash": "81909f1b6d6d5e6e2a2afd4b9b9f63d658bc039648faa63465cdcb2e751e4b70",
+      "webpHash": "1ab560730a3ffb4940e3daaf44ec37c7f8e02aeb7ac50d7161ee80f8b63e6996"
+    },
+    {
+      "slug": "redmi-note-9-5g",
+      "clean": "Redmi Note 9 5G",
+      "year": "2020",
+      "serie": "Redmi Note Series",
+      "codes": "M2007J22C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-9-5g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_9_5g-pictures-10581.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_9_5g-10581.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-9-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 6690",
+      "webp": {
+        "bytes": 4008
+      },
+      "rawHash": "5bb2ac64db2c38f40443ea9f81ac0facfff75206757ca50d159e348b4d1963a0",
+      "webpHash": "46ad8f6080d79b9fc6f83a78af2fdc51bada0408bc5c578b32e9941a445f9008"
+    },
+    {
+      "slug": "redmi-note-9",
+      "clean": "Redmi Note 9",
+      "year": "2020",
+      "serie": "Redmi Note Series",
+      "codes": "M2003J15SC, M2003J15SG, M2003J15SS",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-9.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_9-pictures-10192.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_9-10192.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-9.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 18028",
+      "webp": {
+        "bytes": 8800
+      },
+      "rawHash": "7e5ae3ed07b6a6f764bc190d9b3dd4a8d9020657a158b5cba7a47314632dd786",
+      "webpHash": "ae49711ce89f68770e0072101f5970cc54b648144587bc444b254be144e59328"
+    },
+    {
+      "slug": "redmi-note-9-4g",
+      "clean": "Redmi Note 9 4G",
+      "year": "2020",
+      "serie": "Redmi Note Series",
+      "codes": "M2010J19SC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note9-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_9_4g-pictures-10609.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_9_4g-10609.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-9-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7456",
+      "webp": {
+        "bytes": 4212
+      },
+      "rawHash": "5f353b354c49d5c79f5cfb87801c2d397ad92c18c3f306696dcf35b73952ee44",
+      "webpHash": "652c6d5d7bbcb635ceddd9feac338c02bf4837530999849c0ade4378de9c805d"
+    },
+    {
+      "slug": "redmi-note-8-pro",
+      "clean": "Redmi Note 8 Pro",
+      "year": "2019",
+      "serie": "Redmi Note Series",
+      "codes": "2015105, M1906G7I, M1906G7G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-8-pro-.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_8_pro-pictures-9812.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_8_pro-9812.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-8-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11574",
+      "webp": {
+        "bytes": 4892
+      },
+      "rawHash": "d3ca8849f41b48e35f2ec9c8ce53e6aab35d1f0da63ffac4c92a48968c466263",
+      "webpHash": "29c565696cb9b98d3d18f1c6c720cc23ab0e73686fcf7175439152b467df2819"
+    },
+    {
+      "slug": "redmi-note-8t",
+      "clean": "Redmi Note 8T",
+      "year": "2019",
+      "serie": "Redmi Note Series",
+      "codes": "M1908C3XG",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-8t.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_8t-pictures-9946.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_8t-9946.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-8t.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7796",
+      "webp": {
+        "bytes": 4536
+      },
+      "rawHash": "dd22167d8bc5101d06adf66a9777b1a7a86fe729ee20b02bd902cd87ee8ff052",
+      "webpHash": "a2d5a8922cf4ef80e78dbce4d5dee273501e06b454189f31e1fb0cce5d11e206"
+    },
+    {
+      "slug": "redmi-note-7",
+      "clean": "Redmi Note 7",
+      "year": "2019",
+      "serie": "Redmi Note Series",
+      "codes": "M1901F7G, M1901F7H, M1901F7I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-7.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_7-pictures-9513.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_7-9513.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-7.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11710",
+      "webp": {
+        "bytes": 5268
+      },
+      "rawHash": "4b2d3ca0aed499af3e392aa1464d22637782a2e50a783cf53522ba2234750bc5",
+      "webpHash": "2dddf22141cf81a9de860362f4182862d6673835c9d7aef530b42112a6a52899"
+    },
+    {
+      "slug": "redmi-note-6-pro",
+      "clean": "Redmi Note 6 Pro",
+      "year": "2018",
+      "serie": "Redmi Note Series",
+      "codes": "M1806E7TG, M1806E7TH, M1806E7TI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-6-pro-r.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_6_pro-pictures-9333.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_6_pro-9333.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-6-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 10326",
+      "webp": {
+        "bytes": 5212
+      },
+      "rawHash": "68ff99eb6d7eaa235d64bbfd5202dc2a756f5dc497849d767359ca05196410ab",
+      "webpHash": "b815fe58e90baafa609f19a03c3bcb1da66902c020d31a39491dee0e7afcc8db"
+    },
+    {
+      "slug": "redmi-note-6",
+      "clean": "Redmi Note 6",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-5-plus",
+      "clean": "Redmi Note 5 Plus",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-5a-32gb",
+      "clean": "Redmi Note 5A 32GB",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-5a-16gb",
+      "clean": "Redmi Note 5A 16GB",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-5-pro",
+      "clean": "Redmi Note 5 Pro",
+      "year": "2018",
+      "serie": "Redmi Note Series",
+      "codes": "MEI7S, MEI7",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-5-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_5_pro-pictures-8893.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_5_pro-8893.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-5-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8065",
+      "webp": {
+        "bytes": 4372
+      },
+      "rawHash": "8df46863d64a475ec5da6f59c2afc00a7f8a8d1e05b9423677ee55a1d709abd8",
+      "webpHash": "3508629069c23128358df3043a13fd21e41ec61a4f6625ab7562185b67becef4"
+    },
+    {
+      "slug": "redmi-note-5a",
+      "clean": "Redmi Note 5A",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-5",
+      "clean": "Redmi Note 5",
+      "year": "2018",
+      "serie": "Redmi Note Series",
+      "codes": "M1803E7SG, M1803E7SH",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-5-ai-dual-camera.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_5_ai_dual_camera-pictures-9120.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_5_ai_dual_camera-9120.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-5.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 11602",
+      "webp": {
+        "bytes": 5844
+      },
+      "rawHash": "18c1c56b0b2b4a8a230e120b7cd89c72e8a4685668fff463f25b922b137cb172",
+      "webpHash": "a0af02da03372f95d2665967c552bfda872c63cb87cf6ecbc8582308aab13207"
+    },
+    {
+      "slug": "redmi-note-4x",
+      "clean": "Redmi Note 4x",
+      "year": "2017",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-4x.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_4x-pictures-8580.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_4x-8580.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [
+        "Sin códigos técnicos listados en ficha GSMArena"
+      ],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-4x.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 4496",
+      "webp": {
+        "bytes": 2412
+      },
+      "rawHash": "a6ee84afe3d1dcb4182c29faf02a36a1b15b18313afe9f17b5ecbd2cdff4e01a",
+      "webpHash": "b3237090a3b59148c2f0fb523b89dde55cf29eb87f5ee307be51f39cf595a682"
+    },
+    {
+      "slug": "redmi-note-4",
+      "clean": "Redmi Note 4",
+      "year": "2017",
+      "serie": "Redmi Note Series",
+      "codes": "2016100",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-4-sn.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_4-pictures-8531.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_4-8531.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-4.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7985",
+      "webp": {
+        "bytes": 4580
+      },
+      "rawHash": "89f989fe72882d4c7573d0b6ec3c2a35abc4ad4ccd15dda472106670988b68d5",
+      "webpHash": "6624a580553951b9925d8c897fed9f5c8fa3dcd206df5be25426a88167d5a16a"
+    },
+    {
+      "slug": "redmi-note-3-pro",
+      "clean": "Redmi Note 3 Pro",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-3",
+      "clean": "Redmi Note 3",
+      "year": "2016",
+      "serie": "Redmi Note Series",
+      "codes": "2015116, 2015161",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-3.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_3-pictures-7863.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_3-7863.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-3.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8297",
+      "webp": {
+        "bytes": 3814
+      },
+      "rawHash": "6af0b9b3337c782aaed808138484d2358a7e626cb9b068747091a9d9b14f0211",
+      "webpHash": "24d0b088437d2f48c3a8f87a03fc0487d148956f3a02eb627f5f0af28a24420e"
+    },
+    {
+      "slug": "redmi-note-13r",
+      "clean": "Redmi Note 13R",
+      "year": "2024",
+      "serie": "Redmi Note Series",
+      "codes": "2406ERN9CC",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-13r.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_13r-pictures-13011.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_13r-13011.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-13r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8172",
+      "webp": {
+        "bytes": 5096
+      },
+      "rawHash": "e9bd30c481ef04327dc2c8de4a352bdd5adef8e725657f71efb2eef17e334094",
+      "webpHash": "bae9eed28bc5bb8d8f164f4e0ac15d75fee843a02522339ff05d28fb01e1d7f9"
+    },
+    {
+      "slug": "redmi-note-13-pro-plus-5g",
+      "clean": "Redmi Note 13 Pro Plus 5G",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "23090RA98C, 23090RA98G, 23090RA98I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-13-pro-plus-int.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_13_pro+-pictures-12572.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_13_pro+-12572.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-13-pro-plus-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 8757",
+      "webp": {
+        "bytes": 3106
+      },
+      "rawHash": "3afd07832e505597c63dc1b657f9c40f0553e0ecc8ffec7f2add9324132031be",
+      "webpHash": "495907fd8ab3b8d96eeb7d9075299bf29246cec9dea22d1fd0aaa6ef34125654"
+    },
+    {
+      "slug": "redmi-note-13-pro-5g",
+      "clean": "Redmi Note 13 Pro 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-12-5g",
+      "clean": "Redmi Note 12 5G",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "22111317I, 22111317G",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/redmi-note-12-5g-international.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12-pictures-12063.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12-12063.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12-5g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13484",
+      "webp": {
+        "bytes": 7270
+      },
+      "rawHash": "885a4c5cf0eb8abe991201b06aed20616b950e337a0a2e7803525367adbf0682",
+      "webpHash": "bba460d69ebb389e15c7ff4842a35be0fc2345f685d23b68c86b3c1c7645df41"
+    },
+    {
+      "slug": "redmi-note-12-4g",
+      "clean": "Redmi Note 12 4G",
+      "year": "2023",
+      "serie": "Redmi Note Series",
+      "codes": "23021RAAEG, 23021RAA2Y, 23027RAD4I, 23028RA60L",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/redmi-note-12-4g.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_12_4g-pictures-12188.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_12_4g-12188.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-12-4g.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 9591",
+      "webp": {
+        "bytes": 6212
+      },
+      "rawHash": "5a3bc861e484ad19e17ddbd9a65281e7e5471a7589fef7c396d782b11934e50b",
+      "webpHash": "8d029bd4daab7426616271aed0855076605caa81901201931fa5dbf7e6438a03"
+    },
+    {
+      "slug": "redmi-note-11r",
+      "clean": "Redmi Note 11R",
+      "year": "2022",
+      "serie": "Redmi Note Series",
+      "codes": "22095RA98C",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-11r.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_11r-pictures-11904.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_11r-11904.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-11r.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 20838",
+      "webp": {
+        "bytes": 4206
+      },
+      "rawHash": "cf704961c92ba4f5e16c667a9e0b9daa8f75a63aa8e3664ba3c268cc638408a6",
+      "webpHash": "53a7b5da5e802315d653ec4c45b96ed5bce26305ef78426ae77ff3397ac6859b"
+    },
+    {
+      "slug": "redmi-note-10-pro-max",
+      "clean": "Redmi Note 10 Pro Max",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "M2101K6I",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note10-pro-india.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_10_pro_max-pictures-10770.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_10_pro_max-10770.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-10-pro-max.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7524",
+      "webp": {
+        "bytes": 4734
+      },
+      "rawHash": "cfa0108b4e17fcc90077cf558bd3d1be267e0133e61b42e298e2c1814d15cb1b",
+      "webpHash": "a56078271f57ba1c749d15ff640609addc79b404e9b9a7e729fe5ab439f8f8a8"
+    },
+    {
+      "slug": "redmi-note-10-pro-5g",
+      "clean": "Redmi Note 10 Pro 5G",
+      "year": "",
+      "serie": "Redmi Note Series",
+      "codes": "",
+      "fotoUrl": "",
+      "pics": "",
+      "spec": "",
+      "fotonota": "",
+      "pend": [
+        "Sin ficha verificada en GSMArena (nombre distinto, variante regional o no lanzado)"
+      ],
+      "imagen": "assets/hc/modelos/redmi/placeholder.webp",
+      "fotoReal": false,
+      "download": "",
+      "webp": null,
+      "rawHash": "",
+      "webpHash": ""
+    },
+    {
+      "slug": "redmi-note-10-pro",
+      "clean": "Redmi Note 10 Pro",
+      "year": "2021",
+      "serie": "Redmi Note Series",
+      "codes": "M2101K6G, M2101K6R",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note10-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_10_pro-pictures-10662.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_10_pro-10662.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-10-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7104",
+      "webp": {
+        "bytes": 4424
+      },
+      "rawHash": "bc5c8c13f45a27d6542a9b4cef75201c2329ed09924b20cdbd1b31660efaf059",
+      "webpHash": "4c241d181398938354f6312c6fd9659f896b7dd38c0497be58873c36d8be2a5d"
+    },
+    {
+      "slug": "redmi-note-8",
+      "clean": "Redmi Note 8",
+      "year": "2019",
+      "serie": "Redmi Note Series",
+      "codes": "M1908C3JH, M1908C3JG, M1908C3JI",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-8-1.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_8-pictures-9814.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_8-9814.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-8.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 13339",
+      "webp": {
+        "bytes": 6156
+      },
+      "rawHash": "5de0d25dff4277b9b39695a3165abdff156fbe52d06675dfc13dd09008da6236",
+      "webpHash": "dabfcf4c93ba119eef34f085b0559e29f68264eae90bc3d87d452b287bd6ffb3"
+    },
+    {
+      "slug": "redmi-note-7-pro",
+      "clean": "Redmi Note 7 Pro",
+      "year": "2019",
+      "serie": "Redmi Note Series",
+      "codes": "M1901F7S",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-7-pro.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_7_pro-pictures-9521.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_7_pro-9521.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-7-pro.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 12624",
+      "webp": {
+        "bytes": 5804
+      },
+      "rawHash": "73d60385623e7e6d049e713eb4cec2664058a7b8076e1b0bc548665fdbd35239",
+      "webpHash": "08d483ac69d72cad175f5f5afe065300cf662b80b81c6b27442904041f4346cd"
+    },
+    {
+      "slug": "redmi-note-2",
+      "clean": "Redmi Note 2",
+      "year": "2015",
+      "serie": "Redmi Note Series",
+      "codes": "2015051",
+      "fotoUrl": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-2--.jpg",
+      "pics": "https://www.gsmarena.com/xiaomi_redmi_note_2-pictures-6992.php",
+      "spec": "https://www.gsmarena.com/xiaomi_redmi_note_2-6992.php",
+      "fotonota": "frente+trasera (estudio oficial GSMArena bigpic)",
+      "pend": [],
+      "imagen": "assets/hc/modelos/redmi/redmi-note-2.webp",
+      "fotoReal": true,
+      "download": "200 image/jpeg 7722",
+      "webp": {
+        "bytes": 3256
+      },
+      "rawHash": "1c17bcf1eeef6bf8ec0a3318d6984de05ae1278a479752c88f808fb3e058e29b",
+      "webpHash": "95fdcc05ebe7ea40da83eb00aea378462d17a285585d6ffe94d5c85bfddcb5f7"
+    }
+  ]
+}
