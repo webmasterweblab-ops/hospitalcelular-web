@@ -305,7 +305,10 @@ function writePage(p, html, kind) {
 // SEO 17-dic-2026: H1 y texto estáticos en la portada (mismo bloque seo-pre que /servicios/); app.js lo reemplaza al cargar.
 const PRE_INICIO = `<section class="sec seo-pre"><div class="wrap"><h1>Reparación de celulares en Monterrey</h1><p>En Hospital Celular reparamos tu celular de cualquier marca: cambio de pantalla, batería, centro de carga y fallas de software. Trae tu equipo a nuestro taller en Monterrey o cotiza por WhatsApp.</p><p><a class="btn btn-main btn-cotiza" href="/modelos/">Cotiza tu reparación</a></p></div></section>`;
 // SEO 22-dic-2026 (auditoría, punto 5): la portada no pasa por setHead(), así que se le agrega og:url aquí (las internas ya lo traen).
-const HOME_HTML = setMain(withLd(TEMPLATE, [NEGOCIO]), PRE_INICIO);
+const HOME_HTML = setMain(withLd(TEMPLATE, [NEGOCIO]), PRE_INICIO).replace(
+  '<a class="btn btn-main" href="https://wa.me/528111138300?text=Hola%2C%20quiero%20cotizar%20una%20reparaci%C3%B3n." target="_blank" rel="noopener">Cotiza tu reparación</a>',
+  '<a class="btn btn-main" href="/modelos/">Cotiza tu reparación</a>'
+);
 fs.writeFileSync(path.join(OUT, "index.html"), HOME_HTML.includes('property="og:url"') ? HOME_HTML : HOME_HTML.replace('<meta property="og:type" content="website">', `<meta property="og:type" content="website">\n<meta property="og:url" content="${DOMAIN}/">`));
 written.push({ p: "/", kind: "inicio" });
 
