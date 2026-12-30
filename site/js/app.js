@@ -208,7 +208,7 @@
           <div class="play rv rv-d${i}"><span class="num">0${i + 1}</span><h3 class="h3">${t}</h3><p>${p}</p></div>`).join("")}
           <div class="play play-garantia rv" id="paso-garantia"><span class="num">04</span><h3 class="h3">Garantía de 30 días por escrito</h3><p>Cada reparación sale con garantía por escrito. Si algo falla dentro del periodo, lo revisamos.</p></div>
         </div>
-        <div style="margin-top:32px" class="rv"><a class="btn btn-main" href="${wa("Hola, quiero cotizar una reparación.")}" target="_blank" rel="noopener">Cotiza tu reparación</a></div>
+        <div style="margin-top:32px" class="rv"><a class="btn btn-main" href="/modelos/">Cotiza tu reparación</a></div>
       </div>
     </section>
 
@@ -243,7 +243,7 @@
               ${p.flag ? `<span class="svc-glass-flag">${p.flag}</span>` : ""}
               <h3 class="svc-glass-name">${p.nombre}</h3>
               <ul>${p.puntos.map(x => `<li>${x}</li>`).join("")}</ul>
-              <a class="btn btn-main svc-glass-btn" href="${wa("Hola, quiero cotizar: " + p.nombre + ".")}" target="_blank" rel="noopener">Cotiza este servicio</a>
+              <a class="btn btn-main svc-glass-btn" href="/modelos/">Cotiza este servicio</a>
             </article>`).join("")}
           </div>
           <div class="svc-tipos-art" aria-hidden="true">
@@ -264,7 +264,7 @@
           </div>
           <form id="cotizaForm" class="form-inline">
             <label class="full"><small>¿Qué le pasa al equipo?</small><textarea class="inp" name="detalle" rows="3" placeholder="Ejemplo: se me rompió la pantalla de un Samsung"></textarea></label>
-            <button class="btn btn-ink" type="submit">Cotiza por WhatsApp ${ARROW}</button>
+            <a class="btn btn-ink" href="/modelos/">Cotiza por WhatsApp ${ARROW}</a>
           </form>
         </div>
       </div>
@@ -1398,16 +1398,28 @@
     window.dataLayer.push({ event: "virtual_page_view", page_path: location.pathname + (location.hash || ""), page_title: document.title, hc_route: name });
   }
 
+  /* La franja final del inicio lleva a Marcas; en las demás rutas conserva WhatsApp. */
+  function syncFooterCotiza() {
+    const a = $(".ft-cta-actions > a.btn:first-child");
+    if (!a) return;
+    if (!isStaticLanding() && document.body.dataset.route === "home") {
+      a.setAttribute("href", "/modelos/");
+      a.removeAttribute("target");
+      a.removeAttribute("rel");
+    } else {
+      a.setAttribute("href", wa("Hola, quiero cotizar una reparación."));
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "noopener");
+    }
+  }
+
   function bindHome() {
+    syncFooterCotiza();
     $("#cotizaForm")?.addEventListener("submit", e => {
       e.preventDefault();
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: "form_cotiza", form_id: "cotizaForm" });
-      const detalle = e.target.detalle.value.trim();
-      const text = detalle
-        ? `Hola, quiero cotizar una reparación. ${detalle}`
-        : "Hola, quiero cotizar una reparación.";
-      window.open(wa(text), "_blank", "noopener");
+      location.assign("/modelos/");
     });
     initHero();
     initPosters();
