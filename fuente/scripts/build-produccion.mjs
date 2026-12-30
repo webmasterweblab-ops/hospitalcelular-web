@@ -359,6 +359,7 @@ for (const s of SECUNDARIAS) {
 }
 
 // 4) páginas de marca (contenido estático real)
+const FORM_ICO = '<svg class="hc-form-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>';
 const WA_ICO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1z"/></svg>';
 // v78: catálogo dentro de cada página de marca (filtro solo con las series de la marca + cuadrícula de sus modelos).
 // El HTML trae la primera página (12 modelos) y la lista completa de enlaces; app.js (initBrandShop) filtra, busca y pagina.
@@ -400,7 +401,10 @@ function cardStatic(m) {
       <h3 class="mod-card-name"><a href="${esc(r)}">${esc(nombre)}</a></h3>
       ${codes ? `<p class="tab-codes">Modelos: ${esc(codes)}</p>` : ""}
       ${tabSvcsHtml(m.id)}
-      <div class="mod-card-btn"><a class="btn btn-main" href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${fullName(m)}.`))}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a></div>
+      <div class="mod-card-btn hc-card-actions">
+        <a class="btn btn-main hc-wa-compact" href="${esc(WA(`Hola, quiero cotizar la reparación de mi ${fullName(m)}.`))}" target="_blank" rel="noopener" aria-label="Cotizar reparación por WhatsApp" title="Cotizar reparación por WhatsApp">${WA_ICO}<span class="hc-wa-caption" aria-hidden="true">WhatsApp</span></a>
+        <button type="button" class="btn btn-main hc-form-open" aria-haspopup="dialog" aria-controls="hcCotDrawer" data-modelo="${esc(fullName(m))}" data-codigos="${esc(codes)}">${FORM_ICO} Cotizar con formulario</button>
+      </div>
     </article>`;
   }
   const sub = [m.familia, m.ejemplo ? "Ejemplo" : ""].filter(Boolean).join(" · ");
