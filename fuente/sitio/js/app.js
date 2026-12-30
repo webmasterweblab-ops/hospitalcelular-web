@@ -524,6 +524,7 @@
 
   const MDATA = () => window.HC_MODELOS || { marcas: [], modelos: [], familias: {}, omitidos: [], pagina: 12 };
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const FORM_ICO = `<svg class="hc-form-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>`;
   const WA_ICO = `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.4z"/></svg>`;
   const FUNNEL = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6.5 8v5l-3 1.5v-6.5L4 5z"/></svg>`;
   const SEARCH_ICO = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>`;
@@ -841,8 +842,9 @@
       <h3 class="mod-card-name">${href ? `<a href="${esc(href)}">${esc(nombre)}</a>` : esc(nombre)}</h3>
       ${codes ? `<p class="tab-codes">Modelos: ${esc(codes)}</p>` : ""}
       ${tabSvcsHtml(m.id)}
-      <div class="mod-card-btn">
-        <a class="btn btn-main" href="${wa("Hola, quiero cotizar la reparación de mi " + label + ".")}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a>
+      <div class="mod-card-btn hc-card-actions">
+        <a class="btn btn-main hc-wa-compact" href="${wa("Hola, quiero cotizar la reparación de mi " + label + ".")}" target="_blank" rel="noopener" aria-label="Cotizar reparación por WhatsApp" title="Cotizar reparación por WhatsApp">${WA_ICO}<span class="hc-wa-caption" aria-hidden="true">WhatsApp</span></a>
+        <button type="button" class="btn btn-main hc-form-open" aria-haspopup="dialog" aria-controls="hcCotDrawer" data-modelo="${esc(label)}" data-codigos="${esc(codes)}">${FORM_ICO} Cotizar con formulario</button>
       </div>
     </article>`;
     }
@@ -1699,6 +1701,211 @@
     }, true);
     if (/[?&]buscar=/.test(location.search)) pedir();
   }
+
+
+  /* 30-dic-2026 (comandante): propuesta B. Cada tarjeta del catálogo tiene el botón verde de WhatsApp
+     y «Cotizar con formulario», que abre un panel lateral (escritorio) u hoja inferior (móvil).
+     El formulario arma un mensaje de WhatsApp con el modelo, los códigos, las reparaciones y los datos. */
+  (function initCotDrawer() {
+    const REPAIRS = [
+      ["Pantalla", TAB_SVC_ICOS[0][2]],
+      ["Batería (pila)", TAB_SVC_ICOS[1][2]],
+      ["Cámara", TAB_SVC_ICOS[2][2]],
+      ["Puerto de carga", TAB_SVC_ICOS[3][2]],
+      ["Microsoldadura", TAB_SVC_ICOS[4][2]],
+      ["Otro", `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>`]
+    ];
+    const tiles = REPAIRS.map(([n, ico]) => `<label class="hc-cot-tile"><input type="checkbox" name="reparacion" value="${esc(n)}"><span class="hc-cot-tile-in">${ico}<span>${esc(n)}</span></span></label>`).join("");
+    const overlay = document.createElement("div");
+    overlay.className = "hc-cot-overlay";
+    overlay.id = "hcCotDrawer";
+    overlay.hidden = true;
+    overlay.innerHTML = `
+      <div class="hc-cot-drawer" role="dialog" aria-modal="true" aria-labelledby="hcCotTitle" tabindex="-1">
+        <header class="hc-cot-head">
+          <div class="hc-cot-grab" aria-hidden="true"></div>
+          <div class="hc-cot-headrow">
+            <div>
+              <div class="hc-cot-kicker">Hospital Celular</div>
+              <h2 id="hcCotTitle">Formulario de cotización</h2>
+              <p class="hc-cot-sub">Indica qué necesita tu equipo.</p>
+            </div>
+            <button type="button" class="hc-cot-x" aria-label="Cerrar formulario"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+          </div>
+          <div class="hc-cot-device"><img alt="" width="48" height="48"><div><strong class="hc-cot-model"></strong><span class="hc-cot-codes"></span></div></div>
+        </header>
+        <form class="hc-cot-form" novalidate>
+          <div class="hc-cot-body">
+            <fieldset class="hc-cot-repairs">
+              <legend>¿Qué reparación necesitas? <span class="hc-cot-req" aria-hidden="true">*</span></legend>
+              <p class="hc-cot-help" id="hcCotHelp">Puedes elegir una o varias opciones.</p>
+              <div class="hc-cot-tiles">${tiles}</div>
+            </fieldset>
+            <div class="hc-cot-other" hidden>
+              <label for="hcCotOtro">Describe la reparación <span class="hc-cot-req" aria-hidden="true">*</span></label>
+              <input type="text" id="hcCotOtro" name="otro" maxlength="120" placeholder="Ejemplo: no se escucha el audio">
+            </div>
+            <div class="hc-cot-two hc-cot-prefilled">
+              <div><label for="hcCotModelo">Modelo</label><input type="text" id="hcCotModelo" readonly></div>
+              <div class="hc-cot-codes-field"><label for="hcCotCodigos">Códigos de modelo</label><input type="text" id="hcCotCodigos" readonly></div>
+            </div>
+            <hr class="hc-cot-div">
+            <h3 class="hc-cot-h3">Tus datos</h3>
+            <div class="hc-cot-two">
+              <div><label for="hcCotNombre">Nombre <span class="hc-cot-req" aria-hidden="true">*</span></label><input type="text" id="hcCotNombre" name="nombre" autocomplete="name" maxlength="100" placeholder="Tu nombre" required></div>
+              <div><label for="hcCotTel">Teléfono <span class="hc-cot-req" aria-hidden="true">*</span></label><input type="tel" id="hcCotTel" name="telefono" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="10 dígitos" required></div>
+            </div>
+            <div class="hc-cot-comment">
+              <label for="hcCotComentario">Comentario <small>(opcional)</small></label>
+              <textarea id="hcCotComentario" name="comentario" rows="2" maxlength="1000" placeholder="Cuéntanos cualquier detalle adicional"></textarea>
+            </div>
+            <p class="hc-cot-error" id="hcCotError" role="alert"></p>
+          </div>
+          <footer class="hc-cot-foot">
+            <button type="submit" class="btn btn-main hc-cot-submit">${WA_ICO} Continuar en WhatsApp</button>
+            <p class="hc-cot-note">Se abrirá WhatsApp con tu mensaje listo. Revísalo y envíalo desde ahí.</p>
+          </footer>
+        </form>
+      </div>`;
+    document.body.appendChild(overlay);
+
+    const drawer = $(".hc-cot-drawer", overlay);
+    const form = $(".hc-cot-form", overlay);
+    const err = $("#hcCotError", overlay);
+    const otherBox = $(".hc-cot-other", overlay);
+    let opener = null;
+    let current = { modelo: "", codigos: "" };
+    let locked = null;
+
+    const focusables = () => [...drawer.querySelectorAll('button, [href], input:not([type=hidden]), textarea, select, [tabindex]:not([tabindex="-1"])')]
+      .filter(el => !el.disabled && el.getClientRects().length && !(el.tagName === "INPUT" && el.readOnly));
+
+    function lockScroll() {
+      if (locked) return;
+      const b = document.body, h = document.documentElement;
+      locked = { bo: b.style.overflow, ho: h.style.overflow, pr: b.style.paddingRight };
+      const gap = window.innerWidth - h.clientWidth;
+      b.style.overflow = "hidden";
+      h.style.overflow = "hidden";
+      if (gap > 0) b.style.paddingRight = gap + "px";
+    }
+    function unlockScroll() {
+      if (!locked) return;
+      document.body.style.overflow = locked.bo;
+      document.documentElement.style.overflow = locked.ho;
+      document.body.style.paddingRight = locked.pr;
+      locked = null;
+    }
+    function syncOther() {
+      const other = [...form.querySelectorAll('input[name="reparacion"]:checked')].some(i => i.value === "Otro");
+      otherBox.hidden = !other;
+      if (!other) $("#hcCotOtro", overlay).removeAttribute("aria-invalid");
+    }
+    function openDrawer(btn) {
+      const card = btn.closest(".mod-card");
+      const modelo = btn.dataset.modelo || (card && card.querySelector(".mod-card-name") ? card.querySelector(".mod-card-name").textContent : "").trim();
+      const codigos = (btn.dataset.codigos || "").trim();
+      const img = card ? card.querySelector(".mod-card-media img") : null;
+      current = { modelo, codigos };
+      form.reset();
+      err.textContent = "";
+      form.querySelectorAll("[aria-invalid]").forEach(el => el.removeAttribute("aria-invalid"));
+      $(".hc-cot-repairs", overlay).removeAttribute("aria-invalid");
+      syncOther();
+      $(".hc-cot-model", overlay).textContent = modelo;
+      const codesEl = $(".hc-cot-codes", overlay);
+      codesEl.textContent = codigos ? "Modelos: " + codigos : "";
+      codesEl.hidden = !codigos;
+      $("#hcCotModelo", overlay).value = modelo;
+      $("#hcCotCodigos", overlay).value = codigos;
+      $(".hc-cot-codes-field", overlay).hidden = !codigos;
+      const dimg = $(".hc-cot-device img", overlay);
+      if (img && img.getAttribute("src")) { dimg.src = img.getAttribute("src"); dimg.hidden = false; }
+      else dimg.hidden = true;
+      opener = btn;
+      overlay.hidden = false;
+      lockScroll();
+      $(".hc-cot-body", overlay).scrollTop = 0;
+      requestAnimationFrame(() => $(".hc-cot-x", overlay).focus({ preventScroll: true }));
+    }
+    function closeDrawer() {
+      if (overlay.hidden) return;
+      overlay.hidden = true;
+      unlockScroll();
+      if (opener && document.contains(opener)) opener.focus({ preventScroll: true });
+      opener = null;
+    }
+    function fail(msg, target) {
+      err.textContent = msg;
+      if (target) {
+        target.setAttribute("aria-invalid", "true");
+        target.focus({ preventScroll: false });
+      }
+    }
+
+    document.addEventListener("click", e => {
+      const btn = e.target.closest && e.target.closest(".hc-form-open");
+      if (btn) { e.preventDefault(); openDrawer(btn); return; }
+      if (!overlay.hidden && e.target === overlay) closeDrawer();
+    });
+    $(".hc-cot-x", overlay).addEventListener("click", closeDrawer);
+    form.addEventListener("change", e => {
+      if (e.target.name === "reparacion") {
+        syncOther();
+        err.textContent = "";
+        $(".hc-cot-repairs", overlay).removeAttribute("aria-invalid");
+      }
+    });
+    form.addEventListener("input", e => {
+      if (e.target.getAttribute && e.target.getAttribute("aria-invalid")) e.target.removeAttribute("aria-invalid");
+      if (err.textContent) err.textContent = "";
+    });
+    document.addEventListener("keydown", e => {
+      if (overlay.hidden) return;
+      if (e.key === "Escape") { e.preventDefault(); closeDrawer(); return; }
+      if (e.key !== "Tab") return;
+      const f = focusables();
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (!drawer.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+      else if (e.shiftKey && (document.activeElement === first || document.activeElement === drawer)) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }, true);
+
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      form.querySelectorAll("[aria-invalid]").forEach(el => el.removeAttribute("aria-invalid"));
+      const reps = [...form.querySelectorAll('input[name="reparacion"]:checked')].map(i => i.value);
+      const otro = $("#hcCotOtro", overlay).value.trim();
+      const nombre = $("#hcCotNombre", overlay).value.trim();
+      const tel = $("#hcCotTel", overlay).value.trim();
+      const comentario = $("#hcCotComentario", overlay).value.trim();
+      if (!reps.length) return fail("Elige al menos una reparación.", $(".hc-cot-repairs input", overlay));
+      if (reps.includes("Otro") && !otro) return fail("Cuéntanos brevemente qué otra reparación necesitas.", $("#hcCotOtro", overlay));
+      if (!nombre) return fail("Escribe tu nombre.", $("#hcCotNombre", overlay));
+      const digits = tel.replace(/\D/g, "");
+      if (!digits) return fail("Escribe tu teléfono para poder contactarte.", $("#hcCotTel", overlay));
+      if (!/^(52)?\d{10}$/.test(digits)) return fail("Revisa tu teléfono: debe tener 10 dígitos.", $("#hcCotTel", overlay));
+      err.textContent = "";
+      const reparaciones = reps.map(r => r === "Otro" ? "Otro: " + otro : r).join(", ");
+      const lines = [
+        "Hola, quiero cotizar una reparación.",
+        "Equipo: " + current.modelo
+      ];
+      if (current.codigos) lines.push("Modelos: " + current.codigos);
+      lines.push("Reparación: " + reparaciones, "Nombre: " + nombre, "Teléfono: " + tel);
+      if (comentario) lines.push("Comentario: " + comentario);
+      const url = wa(lines.join("\n"));
+      const mobile = window.matchMedia("(max-width: 860px), (pointer: coarse)").matches;
+      if (mobile) {
+        window.location.href = url;
+      } else {
+        const w = window.open(url, "_blank");
+        if (w) { try { w.opener = null; } catch (x) {} }
+        else window.location.href = url;
+      }
+    });
+  })();
 
   window.addEventListener("hashchange", routeTrasModelos);
   prepararModelosBuscador();
