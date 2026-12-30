@@ -1649,7 +1649,7 @@
   const MODELOS_SRC = (() => {
     const s = document.querySelector('script[src*="js/app.js"]');
     const src = s ? s.getAttribute("src") || "" : "";
-    return (src ? src.replace(/js\/app\.js.*$/, "js/modelos.js") : "js/modelos.js") + "?v=95";
+    return (src ? src.replace(/js\/app\.js.*$/, "js/modelos.js") : "js/modelos.js") + "?v=96";
   })();
   let modelosPromesa = null;
   function cargarModelos() {
