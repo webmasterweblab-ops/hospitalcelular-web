@@ -894,7 +894,7 @@ if (MODE !== "produccion") {
     const boot = t.match(/window\.HC_BOOT=(\{.*?\});/);
     let necesita = t.includes('id="land-shop"');
     if (boot) { try { necesita = necesita || JSON.parse(boot[1]).route === "modelos"; } catch (e) {} }
-    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=94" defer></script>')); conModelos++; }
+    if (necesita) { fs.writeFileSync(f, t.replace(MARCA_MODELOS, '<script src="js/modelos.js?v=95" defer></script>')); conModelos++; }
     else sinModelos++;
   }
   console.log(`[${MODE}] modelos.js en HTML: ${conModelos} páginas que lo usan al arrancar; bajo demanda en ${sinModelos} páginas`);
