@@ -33,14 +33,6 @@
   .wa-float:hover{transform:scale(1.08) rotate(-6deg)}
   .wa-float svg{width:32px;height:32px;fill:#fff;height:32px}
 </style>
-<!-- WL ChatBot (solo hospitalcelular.net; carga diferida) -->
-<script>(function(w,d){var h=(location.hostname||"").toLowerCase();if(h!=="hospitalcelular.net"&&h!=="www.hospitalcelular.net"){try{if(localStorage.getItem("hc_chatbot")!=="prueba")return;}catch(e){return;}}
-// GTM-only: el install.js carga gtag directo si el chatbot trae Google Ads "direct"; esto lo bloquea (marca todo ID como ya cargado).
-if(typeof Proxy!=="function")return;try{w.__WEBLAB_GOOGLE_TAGS__=new Proxy({},{get:function(){return true;}});}catch(e){return;}
-var s="https://weblab-chatbot-backend-dxxn.onrender.com/api/chatbot-integration/72107219-368f-45cb-8b68-ce8ac569e717/install",done=false,ev=["touchstart","scroll","mousemove","keydown","wheel"];
-function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventListener(e,load,{passive:true});});var el=d.createElement("script");el.src=s;el.async=true;var go=function(){d.body.appendChild(el);};if("requestIdleCallback" in w)requestIdleCallback(go,{timeout:1500});else setTimeout(go,1);}
-ev.forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});setTimeout(load,5000);})(window,document);</script>
-<!-- End WL ChatBot -->
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Página no encontrada · Hospital Celular">
 <meta name="twitter:description" content="Esta página no existe. Visita Hospital Celular para cotizar la reparación de tu celular en Monterrey.">
