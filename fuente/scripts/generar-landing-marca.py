@@ -121,19 +121,14 @@ def landing_main(mods: list[dict], c: dict) -> str:
   </div>
 </section>
 
-<section class="sec land-sec" id="land-{B}-intro">
+<section class="sec land-sec land-models" id="land-{B}-modelos">
   <div class="wrap">
-    <div class="land-cta">
+        <div class="land-cta land-cta-contacto">
       <a class="btn btn-main" href="/#/modelos?marca={B}">Ver modelos {esc(N)}</a>
       <a class="btn btn-line" href="/#/contacto">Contacto</a>
       <a class="btn btn-line" href="tel:+528183707373" aria-label="Llamar a Hospital Celular">Llamar</a>
       <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
     </div>
-  </div>
-</section>
-
-<section class="sec land-sec land-models" id="land-{B}-modelos">
-  <div class="wrap">
     <h2 class="h2 land-h2">Modelos {esc(N)} que reparamos</h2>
     <p class="lead land-lead">{esc(count)} en el catálogo. Elige el tuyo y cotiza la reparación por WhatsApp.</p>
     {note}    <div class="land-grid">

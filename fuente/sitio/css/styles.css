@@ -97,7 +97,7 @@ button{cursor:pointer;background:none;border:0}
 @keyframes tick{to{transform:translateX(-50%)}}
 
 /* secciones */
-.sec{padding:clamp(72px,10vw,140px) 0}
+.sec{padding:20px 0}
 .sec-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,4vw,48px);flex-wrap:wrap}
 .sec-hd .lead{margin-top:12px}
 .dark{background:var(--ink);color:var(--white)}
@@ -210,7 +210,7 @@ details.q .a ul{padding-left:18px;margin-top:8px}
 .wa-float svg{width:30px;height:30px;fill:#fff}
 
 /* encabezado de página interna */
-.phd{background:var(--blue);color:var(--white);padding:120px 0 34px;position:relative;overflow:hidden}
+.phd{background:var(--blue);color:var(--white);padding:40px 0 20px;position:relative;overflow:hidden}
 .phd .big{font-size:clamp(76px,15vw,220px);position:relative;z-index:1}
 .phd .ghost{position:absolute;right:-2vw;bottom:-4vw;font-size:clamp(140px,26vw,380px);color:rgba(255,255,255,.07);z-index:0;white-space:nowrap}
 .phd p{max-width:56ch;opacity:.85;margin-top:10px;position:relative;z-index:1}

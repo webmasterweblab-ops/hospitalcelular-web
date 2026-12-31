@@ -621,6 +621,12 @@ ${lista}
 </section>`;
 }
 
+function integrarContacto(modelos, contactos) {
+  const m = modelos.match(/<section[^>]*>\s*<div class="wrap">/);
+  if (!m) throw new Error("No se encontró el contenedor para los botones de contacto");
+  const i = m.index + m[0].length;
+  return modelos.slice(0, i) + "\n    " + contactos + modelos.slice(i);
+}
 function brandMain(b) {
   const mods = MODELOS.filter(b.filtro);
   const sust = b.sustantivo || "celular";
@@ -638,6 +644,12 @@ function brandMain(b) {
   </div>
 </section>`;
   }
+  const contactosMarca = `<div class="land-cta land-cta-contacto">
+      <a class="btn btn-main" href="${esc(WA(waTxt))}" target="_blank" rel="noopener">${WA_ICO} Cotizar por WhatsApp</a>
+      <a class="btn btn-line" href="/contacto/">Contacto</a>
+      <a class="btn btn-line" href="${TEL}" aria-label="Llamar a Hospital Celular">Llamar</a>
+      <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
+    </div>`;
   return `
 <section class="phd hc-sec land-hero" id="land-${esc(b.key)}-hero">
   <div class="wrap">
@@ -648,17 +660,7 @@ function brandMain(b) {
   </div>
 </section>
 
-<section class="sec land-sec">
-  <div class="wrap">
-    <div class="land-cta">
-      <a class="btn btn-main" href="${esc(WA(waTxt))}" target="_blank" rel="noopener">${WA_ICO} Cotizar por WhatsApp</a>
-      <a class="btn btn-line" href="/contacto/">Contacto</a>
-      <a class="btn btn-line" href="${TEL}" aria-label="Llamar a Hospital Celular">Llamar</a>
-      <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
-    </div>
-  </div>
-</section>
-${modelos}
+${integrarContacto(modelos, contactosMarca)}
 `;
 }
 for (const b of BRANDS) {

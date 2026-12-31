@@ -2657,10 +2657,10 @@ html[data-theme="dark"] .mnav .mnav-logo {
 
 /* v61: más aire entre el encabezado de páginas internas (.phd) y la primera sección */
 .phd + .sec,
-.phd + .sec.faq-scene { padding-top: 88px !important; }
+.phd + .sec.faq-scene { padding-top: 20px !important; }
 @media (max-width: 860px) {
   .phd + .sec,
-  .phd + .sec.faq-scene { padding-top: 56px !important; }
+  .phd + .sec.faq-scene { padding-top: 14px !important; }
 }
 /* v61: foto del taller en Nosotros */
 .about img.about-taller { aspect-ratio: 1437 / 1095; object-fit: cover; object-position: 50% 50%; height: auto; }
@@ -2979,7 +2979,7 @@ html[data-theme="dark"] .mnav > a:not(.logo) { border-bottom-color: rgba(255,255
 }
 .tab-card .mod-card-btn { padding-top: 12px; }
 .tab-card .mod-card-btn .btn { border-radius: 999px; }
-.tab-ficha { padding: 36px 0 64px; }
+.tab-ficha { padding: 28px 0 20px; }
 .tab-ficha-grid {
   display: grid;
   grid-template-columns: minmax(0, 340px) minmax(0, 1fr);

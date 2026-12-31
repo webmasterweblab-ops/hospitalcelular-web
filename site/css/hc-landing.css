@@ -1,6 +1,6 @@
 /* Landing pages (v63+, v67 Honor): /reparacion-de-celular-motorola-en-monterrey/ y /reparacion-de-celular-honor-en-monterrey/ */
-.land-sec { padding-top: 48px; padding-bottom: 24px; }
-.land-models { padding-bottom: 80px; }
+.land-sec { padding-top: 20px; padding-bottom: 20px; }
+.land-models { padding-bottom: 20px; }
 .land-h2 { margin: 0 0 10px; }
 .land-lead { max-width: 62ch; margin: 0 0 28px; }
 .land-cta {
@@ -78,3 +78,107 @@ a.mod-filter-clear { display: block; text-align: center; text-decoration: none; 
   .land-shop .mod-grid.mod-grid-uno { grid-template-columns: minmax(0, calc(50% - 5px)); }
 }
 
+/* v93: ritmo compacto y uniforme entre secciones.
+   Escritorio: ~40px; móvil: ~28px entre el contenido de secciones consecutivas. */
+:root { --hc-section-space: 20px; }
+main#app > .sec,
+main#app > .sec.land-sec,
+main#app > .sec.land-models,
+main#app > .sec.land-shop,
+main#app > .sec.mod-shop,
+main#app > .sec.faq-scene,
+main#app > .sec.svc-tipos,
+main#app > .sec.posters-sec,
+main#app > #hc06.hc06-fondo,
+main#app > .cats-dest,
+main#app > .phd + .sec,
+main#app > .phd + .sec.faq-scene {
+  padding-top: var(--hc-section-space) !important;
+  padding-bottom: var(--hc-section-space) !important;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+main#app > .sec.tab-ficha {
+  padding-top: 28px !important;
+}
+main#app > #hc10 {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+#hc10 .alert-band {
+  padding-top: var(--hc-section-space);
+  padding-bottom: var(--hc-section-space);
+}
+main#app > .phd,
+main#app > .phd.land-hero,
+main#app > #hc36.phd {
+  padding-top: 40px !important;
+  padding-bottom: var(--hc-section-space) !important;
+}
+main#app > #hc36.phd {
+  min-height: 0 !important;
+}
+main#app > .phd > .wrap > :last-child,
+main#app > .sec > .wrap:last-child > :last-child {
+  margin-bottom: 0;
+}
+.land-cta.land-cta-contacto {
+  margin: 0 0 40px;
+}
+.land-cta.land-cta-bottom { margin-top: 24px; }
+#hc03.band,
+.band.band-marcas {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+.ft-main.ft-v44 {
+  padding-bottom: 20px !important;
+  margin-top: 0;
+}
+.ft-v44 .ft-cta {
+  padding-top: var(--hc-section-space);
+  padding-bottom: var(--hc-section-space);
+}
+.ft-v44 .ft-cols {
+  margin-top: 0;
+  padding-top: 24px;
+}
+.ft-v44 .ft-low {
+  margin-top: 20px;
+  padding-top: 16px;
+}
+.sec-hd { margin-bottom: 24px; }
+
+@media (min-width: 721px) {
+  .hero.hero-v4 {
+    height: 520px;
+    min-height: 520px;
+    max-height: 520px;
+  }
+  .hero-v4-in { padding-bottom: 36px; }
+}
+@media (max-width: 860px) {
+  :root { --hc-section-space: 14px; }
+  main#app > .phd,
+  main#app > .phd.land-hero,
+  main#app > #hc36.phd {
+    padding-top: 24px !important;
+  }
+  main#app > .sec.tab-ficha {
+    padding-top: 20px !important;
+  }
+  .land-cta.land-cta-contacto { margin-bottom: 28px; }
+  .land-cta.land-cta-bottom { margin-top: 20px; }
+  .sec-hd { margin-bottom: 18px; }
+  #hc03.band,
+  .band.band-marcas {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .ft-v44 .ft-cols { padding-top: 18px; }
+}
+
+/* Reduce el relleno inferior del carrusel de problemas. */
+main#app > #hc06 .posters {
+  padding-bottom: 8px;
+}
