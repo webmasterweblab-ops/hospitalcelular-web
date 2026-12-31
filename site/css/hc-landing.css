@@ -10,25 +10,6 @@
   margin: 0 0 48px;
 }
 .land-cta-bottom { margin: 36px 0 0; }
-.land-svcs {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-.land-svc {
-  background: #fff;
-  border-radius: 16px;
-  box-shadow: 0 8px 28px rgba(10,12,16,.07);
-  padding: 20px 20px 22px;
-}
-.land-svc h3 {
-  margin: 0 0 8px;
-  font-family: var(--f-cond);
-  font-weight: 800;
-  font-size: 20px;
-  color: #d60000;
-}
-.land-svc p { margin: 0; font-size: 15px; line-height: 1.45; color: inherit; opacity: .86; }
 .land-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -36,7 +17,6 @@
 }
 @media (max-width: 1100px) {
   .land-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .land-svcs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 /* H1 del hero: la mitad del tamaño de v63, solo en esta landing.
    Base .phd .big era clamp(76px, 15vw, 220px); en móvil teníamos clamp(36px, 11vw, 64px). */
@@ -63,7 +43,7 @@
 }
 
 @media (max-width: 640px) {
-  .land-grid, .land-svcs { grid-template-columns: 1fr; }
+  .land-grid { grid-template-columns: 1fr; }
   .land-sec { padding-top: 32px; }
   .land-cta { margin-bottom: 36px; }
   .land-hero { padding-bottom: 36px; }
@@ -74,11 +54,6 @@ html[data-theme="dark"] body[data-landing] {
   background: var(--hc-bg);
   color: var(--hc-fg);
 }
-html[data-theme="dark"] .land-svc {
-  background: #1c1d24;
-  box-shadow: 0 8px 28px rgba(0,0,0,.28);
-}
-html[data-theme="dark"] .land-svc h3 { color: var(--hc-link, #ff6b6b); }
 
 /* v78: catálogo dentro de las páginas de marca (filtro de series + cuadrícula) y página de modelo */
 .land-shop { padding-top: 40px; padding-bottom: 24px; }

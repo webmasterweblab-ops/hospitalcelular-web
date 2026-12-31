@@ -624,7 +624,6 @@ ${lista}
 function brandMain(b) {
   const mods = MODELOS.filter(b.filtro);
   const sust = b.sustantivo || "celular";
-  const svcs = SERVICIOS.map(([n, t]) => `        <article class="land-svc"><h3>${esc(n)}</h3><p>${esc(t)}</p></article>`).join("\n");
   const waTxt = `Hola, quiero cotizar la reparación de mi ${["iPhone", "iPad", "Apple Watch", "Samsung Galaxy Tab"].includes(b.nombre) ? b.nombre : sust + " " + b.nombre}.`;
   let modelos = "";
   if (mods.length) {
@@ -656,11 +655,6 @@ function brandMain(b) {
       <a class="btn btn-line" href="/contacto/">Contacto</a>
       <a class="btn btn-line" href="${TEL}" aria-label="Llamar a Hospital Celular">Llamar</a>
       <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
-    </div>
-    <h2 class="h2 land-h2">Servicios para tu ${esc(b.nombre)}</h2>
-    <p class="lead land-lead">Te explicamos el servicio antes de comenzar y cada reparación lleva garantía por escrito.</p>
-    <div class="land-svcs">
-${svcs}
     </div>
   </div>
 </section>
