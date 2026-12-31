@@ -1020,19 +1020,15 @@
     return `
     ${landHero("land-modelo-hero", corto, `Reparación de ${esc(label)} en Monterrey`,
       `Reparamos tu ${esc(label)}: cambio de pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito. Estamos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Cotiza por WhatsApp al (81) 1113 8300 o llámanos al (81) 8370 7373.`)}
-    <section class="sec land-sec">
+<section class="sec mod-shop land-shop hc-sec" id="land-shop-modelo">
       <div class="wrap">
-        <div class="land-cta">
+            <div class="land-cta land-cta-contacto">
           <a class="btn btn-main" href="${esc(wtxt)}" target="_blank" rel="noopener">${WA_ICO} Cotizar por WhatsApp</a>
           <a class="btn btn-line" href="/contacto/">Contacto</a>
           <a class="btn btn-line" href="tel:+528183707373" aria-label="Llamar a Hospital Celular">Llamar</a>
           <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
         </div>
-      </div>
-    </section>
-    <section class="sec mod-shop land-shop hc-sec" id="land-shop-modelo">
-      <div class="wrap">
-        <h2 class="h2 land-h2">Tu modelo: ${esc(label)}</h2>
+    <h2 class="h2 land-h2">Tu modelo: ${esc(label)}</h2>
         <p class="lead land-lead">Este es el modelo que elegiste. Cotiza su reparación por WhatsApp.</p>
       </div>
       <div class="wrap mod-shop-grid">
