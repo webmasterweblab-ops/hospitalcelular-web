@@ -43,15 +43,6 @@ def cfg(bid: str) -> dict:
 WA_ICO = (
     '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.4z"/></svg>'
 )
-def servicios(n: str):
-    return [
-        ("Cambio de pantalla", f"Reparamos o sustituimos la pantalla de tu {n}. Te explicamos el servicio al revisar el equipo."),
-        ("Batería", "Si la batería ya no dura o el equipo se apaga solo, la revisamos y te indicamos la reparación recomendada."),
-        ("Cámara", f"Atendemos fallas de cámara, enfoque o imagen en equipos {n}."),
-        ("Puerto de carga", f"Si tu {n} no carga o el puerto falla, lo revisamos y te explicamos cómo proceder."),
-        ("Microsoldadura", "Reparación a nivel componente cuando el daño lo permite. Te informamos antes de comenzar."),
-        ("Diagnóstico", f"Revisamos tu {n} y te explicamos el servicio antes de comenzar."),
-    ]
 
 
 def load_brand(bid: str):
@@ -117,10 +108,6 @@ def landing_main(mods: list[dict], c: dict) -> str:
             '<p class="mod-note">Los modelos de ' + esc(N) + ' son de ejemplo. '
             "Se sustituirán cuando llegue el CSV de la marca.</p>\n"
         )
-    svcs = "\n".join(
-        f'        <article class="land-svc"><h3>{esc(n)}</h3><p>{esc(t)}</p></article>'
-        for n, t in servicios(N)
-    )
     n = len(mods)
     count = f"{n} modelo" if n == 1 else f"{n} modelos"
     return f'''
@@ -141,11 +128,6 @@ def landing_main(mods: list[dict], c: dict) -> str:
       <a class="btn btn-line" href="/#/contacto">Contacto</a>
       <a class="btn btn-line" href="tel:+528183707373" aria-label="Llamar a Hospital Celular">Llamar</a>
       <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
-    </div>
-    <h2 class="h2 land-h2">Servicios para tu {esc(N)}</h2>
-    <p class="lead land-lead">Atendemos reparación de celulares y pantallas {esc(N)}. Te explicamos el servicio antes de comenzar y cada reparación lleva garantía por escrito.</p>
-    <div class="land-svcs">
-{svcs}
     </div>
   </div>
 </section>

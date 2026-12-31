@@ -943,14 +943,6 @@
   /* v78: «Modelos» ya no trae filtro ni cuadrícula: solo la cabecera y las losetas de marca (todas visibles, sin carrusel).
      Cada loseta lleva a la página real de su marca (hero + servicios + filtro de series + cuadrícula, ver initBrandShop).
      Las URLs de modelo (/a20s-a207-2019/) muestran la página del modelo (modelView). */
-  const LAND_SVCS = [
-    ["Cambio de pantalla", "Reparamos o sustituimos la pantalla de tu equipo. Te explicamos el servicio y el tiempo estimado al revisarlo."],
-    ["Batería", "Si la batería ya no dura o el equipo se apaga solo, la revisamos y te indicamos la reparación recomendada."],
-    ["Cámara", "Atendemos fallas de cámara, enfoque o imagen. El diagnóstico se confirma al revisar el equipo."],
-    ["Puerto de carga", "Si tu equipo no carga o el puerto falla, lo revisamos y te explicamos cómo proceder."],
-    ["Microsoldadura", "Reparación a nivel componente cuando el daño lo permite. Te informamos antes de comenzar."],
-    ["Diagnóstico", "Revisamos tu equipo y te explicamos el servicio antes de comenzar."]
-  ];
   const RUTA_TAB = "/samsung-galaxy-tab-reparacion-monterrey/";
   function brandRouteFor(marcaId, familia) {
     const f = familia || "";
@@ -1002,7 +994,6 @@
     const label = waModelo(m);
     const codes = String(m.codigos || "").trim();
     const wtxt = wa(`Hola, quiero cotizar la reparación de mi ${label}.`);
-    const svcs = LAND_SVCS.map(([n, t]) => `<article class="land-svc"><h3>${esc(n)}</h3><p>${esc(t)}</p></article>`).join("");
     return `
     <section class="sec tab-ficha">
       <div class="wrap tab-ficha-grid">
@@ -1017,14 +1008,8 @@
           <a class="btn btn-main" href="${esc(wtxt)}" target="_blank" rel="noopener">${WA_ICO} Cotizar reparación</a>
         </div>
       </div>
-    </section>
-    <section class="sec land-sec">
-      <div class="wrap">
-        <h2 class="h2 land-h2">Servicios para tu ${esc(label)}</h2>
-        <p class="lead land-lead">Te explicamos el servicio antes de comenzar y cada reparación lleva garantía por escrito.</p>
-        <div class="land-svcs">${svcs}</div>
-      </div>
     </section>`;
+
   }
   function modelView(m) {
     if (esTab(m) || m.catalogoReal) return tabFicha(m);
@@ -1032,7 +1017,6 @@
     const corto = String(m.nombre || "").replace(/\s*\(.*?\)/g, "").trim() || m.nombre;
     const ruta = brandRouteFor(m.marcaId, m.familia);
     const wtxt = wa(`Hola, quiero cotizar la reparación de mi ${label}.`);
-    const svcs = LAND_SVCS.map(([n, t]) => `<article class="land-svc"><h3>${esc(n)}</h3><p>${esc(t)}</p></article>`).join("");
     return `
     ${landHero("land-modelo-hero", corto, `Reparación de ${esc(label)} en Monterrey`,
       `Reparamos tu ${esc(label)}: cambio de pantalla, batería, cámara, puerto de carga y microsoldadura, con garantía por escrito. Estamos en Jaumave #4269, Col. Jardín de las Mitras, Monterrey. Cotiza por WhatsApp al (81) 1113 8300 o llámanos al (81) 8370 7373.`)}
@@ -1044,9 +1028,6 @@
           <a class="btn btn-line" href="tel:+528183707373" aria-label="Llamar a Hospital Celular">Llamar</a>
           <a class="btn btn-main" href="mailto:info@hospitalcelular.net">Correo</a>
         </div>
-        <h2 class="h2 land-h2">Servicios para tu ${esc(label)}</h2>
-        <p class="lead land-lead">Te explicamos el servicio antes de comenzar y cada reparación lleva garantía por escrito.</p>
-        <div class="land-svcs">${svcs}</div>
       </div>
     </section>
     <section class="sec mod-shop land-shop hc-sec" id="land-shop-modelo">
